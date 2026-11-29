@@ -26,6 +26,14 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class ReconcileStatus(str, Enum, metaclass=utils.OpenEnumMeta):
+    r"""Bank reconciliation state of the transaction"""
+
+    UNRECONCILED = "UNRECONCILED"
+    CLEARED = "CLEARED"
+    RECONCILED = "RECONCILED"
+
+
 class AccountingTransactionStatus(str, Enum, metaclass=utils.OpenEnumMeta):
     r"""Posting state of the transaction"""
 
@@ -56,6 +64,8 @@ class AccountingTransactionTypedDict(TypedDict):
     project_id: NotRequired[str]
     r"""(reference to TaskProject)"""
     raw: NotRequired[Dict[str, Any]]
+    reconcile_status: NotRequired[ReconcileStatus]
+    r"""Bank reconciliation state of the transaction"""
     reference: NotRequired[str]
     split_account_id: NotRequired[str]
     status: NotRequired[AccountingTransactionStatus]
@@ -110,6 +120,9 @@ class AccountingTransaction(BaseModel):
 
     raw: Optional[Dict[str, Any]] = None
 
+    reconcile_status: Optional[ReconcileStatus] = None
+    r"""Bank reconciliation state of the transaction"""
+
     reference: Optional[str] = None
 
     split_account_id: Optional[str] = None
@@ -133,6 +146,15 @@ class AccountingTransaction(BaseModel):
 
     updated_at: Optional[datetime] = None
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+
+    @field_serializer("reconcile_status")
+    def serialize_reconcile_status(self, value):
+        if isinstance(value, str):
+            try:
+                return shared.ReconcileStatus(value)
+            except ValueError:
+                return value
+        return value
 
     @field_serializer("status")
     def serialize_status(self, value):
@@ -166,6 +188,7 @@ class AccountingTransaction(BaseModel):
                 "payment_terms",
                 "project_id",
                 "raw",
+                "reconcile_status",
                 "reference",
                 "split_account_id",
                 "status",
