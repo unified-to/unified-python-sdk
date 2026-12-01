@@ -17,6 +17,17 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class AuthMethod(str, Enum, metaclass=utils.OpenEnumMeta):
+    r"""How the call was authenticated"""
+
+    SESSION = "session"
+    ENTERPRISE_MANAGED = "enterprise_managed"
+    SERVICE_KEY = "service_key"
+    API_KEY = "api_key"
+    LEGACY_API_KEY = "legacy_api_key"
+    MCP_CONNECTION_TOKEN = "mcp_connection_token"
+
+
 class APICallType(str, Enum, metaclass=utils.OpenEnumMeta):
     r"""The type of API Call being logged"""
 
@@ -38,6 +49,8 @@ class APICallTypedDict(TypedDict):
     r"""The resulting HTTP status code (200)"""
     type: APICallType
     r"""The type of API Call being logged"""
+    auth_method: NotRequired[AuthMethod]
+    r"""How the call was authenticated"""
     connection_id: NotRequired[str]
     created_at: NotRequired[datetime]
     r"""The date that this object was created (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
@@ -51,12 +64,16 @@ class APICallTypedDict(TypedDict):
     r"""Unique identifier for this API call"""
     ip_address: NotRequired[str]
     is_billable: NotRequired[bool]
+    key_id: NotRequired[str]
+    r"""The ID of the API key that made this call (never the key itself)"""
     query_params: NotRequired[List[str]]
     r"""Names of the query-string parameters sent with this API call (eg. updated_gte, offset). Values are not stored."""
     size: NotRequired[float]
     r"""The size of the response"""
     unified_response_time: NotRequired[float]
     user_agent: NotRequired[str]
+    user_id: NotRequired[str]
+    r"""The workspace user ID for the caller when known (omitted for service keys) (reference to HrisEmployee)"""
     webhook_id: NotRequired[str]
     workspace_id: NotRequired[str]
     r"""(reference to KmsSpace)"""
@@ -80,6 +97,9 @@ class APICall(BaseModel):
     type: APICallType
     r"""The type of API Call being logged"""
 
+    auth_method: Optional[AuthMethod] = None
+    r"""How the call was authenticated"""
+
     connection_id: Optional[str] = None
 
     created_at: Optional[datetime] = None
@@ -102,6 +122,9 @@ class APICall(BaseModel):
 
     is_billable: Optional[bool] = None
 
+    key_id: Optional[str] = None
+    r"""The ID of the API key that made this call (never the key itself)"""
+
     query_params: Optional[List[str]] = None
     r"""Names of the query-string parameters sent with this API call (eg. updated_gte, offset). Values are not stored."""
 
@@ -112,10 +135,22 @@ class APICall(BaseModel):
 
     user_agent: Optional[str] = None
 
+    user_id: Optional[str] = None
+    r"""The workspace user ID for the caller when known (omitted for service keys) (reference to HrisEmployee)"""
+
     webhook_id: Optional[str] = None
 
     workspace_id: Optional[str] = None
     r"""(reference to KmsSpace)"""
+
+    @field_serializer("auth_method")
+    def serialize_auth_method(self, value):
+        if isinstance(value, str):
+            try:
+                return shared.AuthMethod(value)
+            except ValueError:
+                return value
+        return value
 
     @field_serializer("type")
     def serialize_type(self, value):
@@ -133,6 +168,7 @@ class APICall(BaseModel):
     def serialize_model(self, handler):
         optional_fields = set(
             [
+                "auth_method",
                 "connection_id",
                 "created_at",
                 "endapi_response_time",
@@ -142,10 +178,12 @@ class APICall(BaseModel):
                 "id",
                 "ip_address",
                 "is_billable",
+                "key_id",
                 "query_params",
                 "size",
                 "unified_response_time",
                 "user_agent",
+                "user_id",
                 "webhook_id",
                 "workspace_id",
             ]

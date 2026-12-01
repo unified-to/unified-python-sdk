@@ -17,7 +17,7 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
-class Priority(str, Enum, metaclass=utils.OpenEnumMeta):
+class PropertyCrmEventTaskPriority(str, Enum, metaclass=utils.OpenEnumMeta):
     HIGH = "HIGH"
     MEDIUM = "MEDIUM"
     LOW = "LOW"
@@ -41,7 +41,7 @@ class PropertyCrmEventTaskTypedDict(TypedDict):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     name: NotRequired[str]
     r"""The event task's nametitle/subject"""
-    priority: NotRequired[Priority]
+    priority: NotRequired[PropertyCrmEventTaskPriority]
     status: NotRequired[PropertyCrmEventTaskStatus]
     r"""The event task's status"""
 
@@ -58,7 +58,7 @@ class PropertyCrmEventTask(BaseModel):
     name: Optional[str] = None
     r"""The event task's nametitle/subject"""
 
-    priority: Optional[Priority] = None
+    priority: Optional[PropertyCrmEventTaskPriority] = None
 
     status: Optional[PropertyCrmEventTaskStatus] = None
     r"""The event task's status"""
@@ -67,7 +67,7 @@ class PropertyCrmEventTask(BaseModel):
     def serialize_priority(self, value):
         if isinstance(value, str):
             try:
-                return shared.Priority(value)
+                return shared.PropertyCrmEventTaskPriority(value)
             except ValueError:
                 return value
         return value

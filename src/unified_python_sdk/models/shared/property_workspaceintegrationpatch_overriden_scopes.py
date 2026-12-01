@@ -404,19 +404,35 @@ class PropertyWorkspaceIntegrationPatchOverridenScopesTypedDict(TypedDict):
     printing_template_read: NotRequired[str]
     printing_template_write: NotRequired[str]
     property_availability_read: NotRequired[str]
+    property_building_read: NotRequired[str]
+    property_building_write: NotRequired[str]
+    property_charge_read: NotRequired[str]
+    property_charge_write: NotRequired[str]
     property_conversation_read: NotRequired[str]
     property_conversation_write: NotRequired[str]
     property_guest_read: NotRequired[str]
     property_guest_write: NotRequired[str]
+    property_lease_read: NotRequired[str]
+    property_lease_write: NotRequired[str]
     property_listing_read: NotRequired[str]
     property_listing_write: NotRequired[str]
+    property_payment_read: NotRequired[str]
+    property_payment_write: NotRequired[str]
+    property_prospect_read: NotRequired[str]
+    property_prospect_write: NotRequired[str]
     property_quote_read: NotRequired[str]
     property_quote_write: NotRequired[str]
     property_reservation_read: NotRequired[str]
     property_reservation_write: NotRequired[str]
+    property_resident_read: NotRequired[str]
+    property_resident_write: NotRequired[str]
     property_review_read: NotRequired[str]
     property_review_write: NotRequired[str]
+    property_unit_read: NotRequired[str]
+    property_unit_write: NotRequired[str]
     property_unittype_read: NotRequired[str]
+    property_workorder_read: NotRequired[str]
+    property_workorder_write: NotRequired[str]
     qms_action_read: NotRequired[str]
     qms_action_write: NotRequired[str]
     qms_audit_read: NotRequired[str]
@@ -1278,6 +1294,14 @@ class PropertyWorkspaceIntegrationPatchOverridenScopes(BaseModel):
 
     property_availability_read: Optional[str] = None
 
+    property_building_read: Optional[str] = None
+
+    property_building_write: Optional[str] = None
+
+    property_charge_read: Optional[str] = None
+
+    property_charge_write: Optional[str] = None
+
     property_conversation_read: Optional[str] = None
 
     property_conversation_write: Optional[str] = None
@@ -1286,9 +1310,21 @@ class PropertyWorkspaceIntegrationPatchOverridenScopes(BaseModel):
 
     property_guest_write: Optional[str] = None
 
+    property_lease_read: Optional[str] = None
+
+    property_lease_write: Optional[str] = None
+
     property_listing_read: Optional[str] = None
 
     property_listing_write: Optional[str] = None
+
+    property_payment_read: Optional[str] = None
+
+    property_payment_write: Optional[str] = None
+
+    property_prospect_read: Optional[str] = None
+
+    property_prospect_write: Optional[str] = None
 
     property_quote_read: Optional[str] = None
 
@@ -1298,11 +1334,23 @@ class PropertyWorkspaceIntegrationPatchOverridenScopes(BaseModel):
 
     property_reservation_write: Optional[str] = None
 
+    property_resident_read: Optional[str] = None
+
+    property_resident_write: Optional[str] = None
+
     property_review_read: Optional[str] = None
 
     property_review_write: Optional[str] = None
 
+    property_unit_read: Optional[str] = None
+
+    property_unit_write: Optional[str] = None
+
     property_unittype_read: Optional[str] = None
+
+    property_workorder_read: Optional[str] = None
+
+    property_workorder_write: Optional[str] = None
 
     qms_action_read: Optional[str] = None
 
@@ -1857,19 +1905,35 @@ class PropertyWorkspaceIntegrationPatchOverridenScopes(BaseModel):
                 "printing_template_read",
                 "printing_template_write",
                 "property_availability_read",
+                "property_building_read",
+                "property_building_write",
+                "property_charge_read",
+                "property_charge_write",
                 "property_conversation_read",
                 "property_conversation_write",
                 "property_guest_read",
                 "property_guest_write",
+                "property_lease_read",
+                "property_lease_write",
                 "property_listing_read",
                 "property_listing_write",
+                "property_payment_read",
+                "property_payment_write",
+                "property_prospect_read",
+                "property_prospect_write",
                 "property_quote_read",
                 "property_quote_write",
                 "property_reservation_read",
                 "property_reservation_write",
+                "property_resident_read",
+                "property_resident_write",
                 "property_review_read",
                 "property_review_write",
+                "property_unit_read",
+                "property_unit_write",
                 "property_unittype_read",
+                "property_workorder_read",
+                "property_workorder_write",
                 "qms_action_read",
                 "qms_action_write",
                 "qms_audit_read",

@@ -5,7 +5,7 @@ from .property_integrationsupport_webhook_events import (
     PropertyIntegrationSupportWebhookEvents,
     PropertyIntegrationSupportWebhookEventsTypedDict,
 )
-from .virtual_webhook_bankfeedaccount_id import (
+from .virtual_webhook_ad_id import (
     FromWebhook,
     ListAccountID,
     ListAdID,
@@ -17,6 +17,7 @@ from .virtual_webhook_bankfeedaccount_id import (
     ListBenefitID,
     ListBillID,
     ListBranchID,
+    ListBuildingID,
     ListCalendarID,
     ListCallID,
     ListCampaignID,
@@ -58,6 +59,7 @@ from .virtual_webhook_bankfeedaccount_id import (
     ListJobID,
     ListLabelID,
     ListLeadID,
+    ListLeaseID,
     ListLimit,
     ListLinkID,
     ListListID,
@@ -91,6 +93,7 @@ from .virtual_webhook_bankfeedaccount_id import (
     ListRegionID,
     ListRepoID,
     ListReservationID,
+    ListResidentID,
     ListRoleID,
     ListRoomID,
     ListRootID,
@@ -114,6 +117,7 @@ from .virtual_webhook_bankfeedaccount_id import (
     ListTemplateID,
     ListTicketID,
     ListType,
+    ListUnitID,
     ListUnittypeID,
     ListUpdatedGte,
     ListUserID,
@@ -152,10 +156,6 @@ from .virtual_webhook_bankfeedaccount_id import (
     SearchTwitter,
     VirtualWebhookAccountID,
     VirtualWebhookAdID,
-    VirtualWebhookApplicationID,
-    VirtualWebhookApproverUserID,
-    VirtualWebhookAssignedUserID,
-    VirtualWebhookBankfeedaccountID,
 )
 from enum import Enum
 from pydantic import field_serializer, model_serializer
@@ -172,6 +172,30 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class VirtualWebhookApplicationID(str, Enum, metaclass=utils.OpenEnumMeta):
+    SUPPORTED_REQUIRED = "supported-required"
+    SUPPORTED = "supported"
+    NOT_SUPPORTED = "not-supported"
+
+
+class VirtualWebhookApproverUserID(str, Enum, metaclass=utils.OpenEnumMeta):
+    SUPPORTED_REQUIRED = "supported-required"
+    SUPPORTED = "supported"
+    NOT_SUPPORTED = "not-supported"
+
+
+class VirtualWebhookAssignedUserID(str, Enum, metaclass=utils.OpenEnumMeta):
+    SUPPORTED_REQUIRED = "supported-required"
+    SUPPORTED = "supported"
+    NOT_SUPPORTED = "not-supported"
+
+
+class VirtualWebhookBankfeedaccountID(str, Enum, metaclass=utils.OpenEnumMeta):
+    SUPPORTED_REQUIRED = "supported-required"
+    SUPPORTED = "supported"
+    NOT_SUPPORTED = "not-supported"
+
+
 class VirtualWebhookBenefitID(str, Enum, metaclass=utils.OpenEnumMeta):
     SUPPORTED_REQUIRED = "supported-required"
     SUPPORTED = "supported"
@@ -185,6 +209,12 @@ class VirtualWebhookBillID(str, Enum, metaclass=utils.OpenEnumMeta):
 
 
 class VirtualWebhookBranchID(str, Enum, metaclass=utils.OpenEnumMeta):
+    SUPPORTED_REQUIRED = "supported-required"
+    SUPPORTED = "supported"
+    NOT_SUPPORTED = "not-supported"
+
+
+class VirtualWebhookBuildingID(str, Enum, metaclass=utils.OpenEnumMeta):
     SUPPORTED_REQUIRED = "supported-required"
     SUPPORTED = "supported"
     NOT_SUPPORTED = "not-supported"
@@ -370,6 +400,12 @@ class VirtualWebhookLeadID(str, Enum, metaclass=utils.OpenEnumMeta):
     NOT_SUPPORTED = "not-supported"
 
 
+class VirtualWebhookLeaseID(str, Enum, metaclass=utils.OpenEnumMeta):
+    SUPPORTED_REQUIRED = "supported-required"
+    SUPPORTED = "supported"
+    NOT_SUPPORTED = "not-supported"
+
+
 class VirtualWebhookLimit(str, Enum, metaclass=utils.OpenEnumMeta):
     SUPPORTED_REQUIRED = "supported-required"
     SUPPORTED = "supported"
@@ -514,6 +550,12 @@ class VirtualWebhookReservationID(str, Enum, metaclass=utils.OpenEnumMeta):
     NOT_SUPPORTED = "not-supported"
 
 
+class VirtualWebhookResidentID(str, Enum, metaclass=utils.OpenEnumMeta):
+    SUPPORTED_REQUIRED = "supported-required"
+    SUPPORTED = "supported"
+    NOT_SUPPORTED = "not-supported"
+
+
 class VirtualWebhookSaleschannelID(str, Enum, metaclass=utils.OpenEnumMeta):
     SUPPORTED_REQUIRED = "supported-required"
     SUPPORTED = "supported"
@@ -586,6 +628,12 @@ class VirtualWebhookType(str, Enum, metaclass=utils.OpenEnumMeta):
     NOT_SUPPORTED = "not-supported"
 
 
+class VirtualWebhookUnitID(str, Enum, metaclass=utils.OpenEnumMeta):
+    SUPPORTED_REQUIRED = "supported-required"
+    SUPPORTED = "supported"
+    NOT_SUPPORTED = "not-supported"
+
+
 class VirtualWebhookUpdatedGte(str, Enum, metaclass=utils.OpenEnumMeta):
     SUPPORTED_REQUIRED = "supported-required"
     SUPPORTED = "supported"
@@ -631,6 +679,7 @@ class IntegrationSupportTypedDict(TypedDict):
     list_benefit_id: NotRequired[ListBenefitID]
     list_bill_id: NotRequired[ListBillID]
     list_branch_id: NotRequired[ListBranchID]
+    list_building_id: NotRequired[ListBuildingID]
     list_calendar_id: NotRequired[ListCalendarID]
     list_call_id: NotRequired[ListCallID]
     list_campaign_id: NotRequired[ListCampaignID]
@@ -672,6 +721,7 @@ class IntegrationSupportTypedDict(TypedDict):
     list_job_id: NotRequired[ListJobID]
     list_label_id: NotRequired[ListLabelID]
     list_lead_id: NotRequired[ListLeadID]
+    list_lease_id: NotRequired[ListLeaseID]
     list_limit: NotRequired[ListLimit]
     list_link_id: NotRequired[ListLinkID]
     list_list_id: NotRequired[ListListID]
@@ -705,6 +755,7 @@ class IntegrationSupportTypedDict(TypedDict):
     list_region_id: NotRequired[ListRegionID]
     list_repo_id: NotRequired[ListRepoID]
     list_reservation_id: NotRequired[ListReservationID]
+    list_resident_id: NotRequired[ListResidentID]
     list_role_id: NotRequired[ListRoleID]
     list_room_id: NotRequired[ListRoomID]
     list_root_id: NotRequired[ListRootID]
@@ -728,6 +779,7 @@ class IntegrationSupportTypedDict(TypedDict):
     list_template_id: NotRequired[ListTemplateID]
     list_ticket_id: NotRequired[ListTicketID]
     list_type: NotRequired[ListType]
+    list_unit_id: NotRequired[ListUnitID]
     list_unittype_id: NotRequired[ListUnittypeID]
     list_updated_gte: NotRequired[ListUpdatedGte]
     list_user_id: NotRequired[ListUserID]
@@ -776,6 +828,7 @@ class IntegrationSupportTypedDict(TypedDict):
     virtual_webhook_benefit_id: NotRequired[VirtualWebhookBenefitID]
     virtual_webhook_bill_id: NotRequired[VirtualWebhookBillID]
     virtual_webhook_branch_id: NotRequired[VirtualWebhookBranchID]
+    virtual_webhook_building_id: NotRequired[VirtualWebhookBuildingID]
     virtual_webhook_calendar_id: NotRequired[VirtualWebhookCalendarID]
     virtual_webhook_call_id: NotRequired[VirtualWebhookCallID]
     virtual_webhook_campaign_id: NotRequired[VirtualWebhookCampaignID]
@@ -806,6 +859,7 @@ class IntegrationSupportTypedDict(TypedDict):
     virtual_webhook_job_id: NotRequired[VirtualWebhookJobID]
     virtual_webhook_label_id: NotRequired[VirtualWebhookLabelID]
     virtual_webhook_lead_id: NotRequired[VirtualWebhookLeadID]
+    virtual_webhook_lease_id: NotRequired[VirtualWebhookLeaseID]
     virtual_webhook_limit: NotRequired[VirtualWebhookLimit]
     virtual_webhook_link_id: NotRequired[VirtualWebhookLinkID]
     virtual_webhook_list_id: NotRequired[VirtualWebhookListID]
@@ -830,6 +884,7 @@ class IntegrationSupportTypedDict(TypedDict):
     virtual_webhook_reference: NotRequired[VirtualWebhookReference]
     virtual_webhook_repo_id: NotRequired[VirtualWebhookRepoID]
     virtual_webhook_reservation_id: NotRequired[VirtualWebhookReservationID]
+    virtual_webhook_resident_id: NotRequired[VirtualWebhookResidentID]
     virtual_webhook_saleschannel_id: NotRequired[VirtualWebhookSaleschannelID]
     virtual_webhook_session_id: NotRequired[VirtualWebhookSessionID]
     virtual_webhook_shipment_id: NotRequired[VirtualWebhookShipmentID]
@@ -842,6 +897,7 @@ class IntegrationSupportTypedDict(TypedDict):
     virtual_webhook_template_id: NotRequired[VirtualWebhookTemplateID]
     virtual_webhook_ticket_id: NotRequired[VirtualWebhookTicketID]
     virtual_webhook_type: NotRequired[VirtualWebhookType]
+    virtual_webhook_unit_id: NotRequired[VirtualWebhookUnitID]
     virtual_webhook_updated_gte: NotRequired[VirtualWebhookUpdatedGte]
     virtual_webhook_user_id: NotRequired[VirtualWebhookUserID]
     virtual_webhook_user_mentioned_id: NotRequired[VirtualWebhookUserMentionedID]
@@ -877,6 +933,8 @@ class IntegrationSupport(BaseModel):
     list_bill_id: Optional[ListBillID] = None
 
     list_branch_id: Optional[ListBranchID] = None
+
+    list_building_id: Optional[ListBuildingID] = None
 
     list_calendar_id: Optional[ListCalendarID] = None
 
@@ -960,6 +1018,8 @@ class IntegrationSupport(BaseModel):
 
     list_lead_id: Optional[ListLeadID] = None
 
+    list_lease_id: Optional[ListLeaseID] = None
+
     list_limit: Optional[ListLimit] = None
 
     list_link_id: Optional[ListLinkID] = None
@@ -1026,6 +1086,8 @@ class IntegrationSupport(BaseModel):
 
     list_reservation_id: Optional[ListReservationID] = None
 
+    list_resident_id: Optional[ListResidentID] = None
+
     list_role_id: Optional[ListRoleID] = None
 
     list_room_id: Optional[ListRoomID] = None
@@ -1071,6 +1133,8 @@ class IntegrationSupport(BaseModel):
     list_ticket_id: Optional[ListTicketID] = None
 
     list_type: Optional[ListType] = None
+
+    list_unit_id: Optional[ListUnitID] = None
 
     list_unittype_id: Optional[ListUnittypeID] = None
 
@@ -1168,6 +1232,8 @@ class IntegrationSupport(BaseModel):
 
     virtual_webhook_branch_id: Optional[VirtualWebhookBranchID] = None
 
+    virtual_webhook_building_id: Optional[VirtualWebhookBuildingID] = None
+
     virtual_webhook_calendar_id: Optional[VirtualWebhookCalendarID] = None
 
     virtual_webhook_call_id: Optional[VirtualWebhookCallID] = None
@@ -1228,6 +1294,8 @@ class IntegrationSupport(BaseModel):
 
     virtual_webhook_lead_id: Optional[VirtualWebhookLeadID] = None
 
+    virtual_webhook_lease_id: Optional[VirtualWebhookLeaseID] = None
+
     virtual_webhook_limit: Optional[VirtualWebhookLimit] = None
 
     virtual_webhook_link_id: Optional[VirtualWebhookLinkID] = None
@@ -1276,6 +1344,8 @@ class IntegrationSupport(BaseModel):
 
     virtual_webhook_reservation_id: Optional[VirtualWebhookReservationID] = None
 
+    virtual_webhook_resident_id: Optional[VirtualWebhookResidentID] = None
+
     virtual_webhook_saleschannel_id: Optional[VirtualWebhookSaleschannelID] = None
 
     virtual_webhook_session_id: Optional[VirtualWebhookSessionID] = None
@@ -1299,6 +1369,8 @@ class IntegrationSupport(BaseModel):
     virtual_webhook_ticket_id: Optional[VirtualWebhookTicketID] = None
 
     virtual_webhook_type: Optional[VirtualWebhookType] = None
+
+    virtual_webhook_unit_id: Optional[VirtualWebhookUnitID] = None
 
     virtual_webhook_updated_gte: Optional[VirtualWebhookUpdatedGte] = None
 
@@ -1407,6 +1479,15 @@ class IntegrationSupport(BaseModel):
         if isinstance(value, str):
             try:
                 return shared.ListBranchID(value)
+            except ValueError:
+                return value
+        return value
+
+    @field_serializer("list_building_id")
+    def serialize_list_building_id(self, value):
+        if isinstance(value, str):
+            try:
+                return shared.ListBuildingID(value)
             except ValueError:
                 return value
         return value
@@ -1780,6 +1861,15 @@ class IntegrationSupport(BaseModel):
                 return value
         return value
 
+    @field_serializer("list_lease_id")
+    def serialize_list_lease_id(self, value):
+        if isinstance(value, str):
+            try:
+                return shared.ListLeaseID(value)
+            except ValueError:
+                return value
+        return value
+
     @field_serializer("list_limit")
     def serialize_list_limit(self, value):
         if isinstance(value, str):
@@ -2077,6 +2167,15 @@ class IntegrationSupport(BaseModel):
                 return value
         return value
 
+    @field_serializer("list_resident_id")
+    def serialize_list_resident_id(self, value):
+        if isinstance(value, str):
+            try:
+                return shared.ListResidentID(value)
+            except ValueError:
+                return value
+        return value
+
     @field_serializer("list_role_id")
     def serialize_list_role_id(self, value):
         if isinstance(value, str):
@@ -2280,6 +2379,15 @@ class IntegrationSupport(BaseModel):
         if isinstance(value, str):
             try:
                 return shared.ListType(value)
+            except ValueError:
+                return value
+        return value
+
+    @field_serializer("list_unit_id")
+    def serialize_list_unit_id(self, value):
+        if isinstance(value, str):
+            try:
+                return shared.ListUnitID(value)
             except ValueError:
                 return value
         return value
@@ -2689,6 +2797,15 @@ class IntegrationSupport(BaseModel):
                 return value
         return value
 
+    @field_serializer("virtual_webhook_building_id")
+    def serialize_virtual_webhook_building_id(self, value):
+        if isinstance(value, str):
+            try:
+                return shared.VirtualWebhookBuildingID(value)
+            except ValueError:
+                return value
+        return value
+
     @field_serializer("virtual_webhook_calendar_id")
     def serialize_virtual_webhook_calendar_id(self, value):
         if isinstance(value, str):
@@ -2959,6 +3076,15 @@ class IntegrationSupport(BaseModel):
                 return value
         return value
 
+    @field_serializer("virtual_webhook_lease_id")
+    def serialize_virtual_webhook_lease_id(self, value):
+        if isinstance(value, str):
+            try:
+                return shared.VirtualWebhookLeaseID(value)
+            except ValueError:
+                return value
+        return value
+
     @field_serializer("virtual_webhook_limit")
     def serialize_virtual_webhook_limit(self, value):
         if isinstance(value, str):
@@ -3175,6 +3301,15 @@ class IntegrationSupport(BaseModel):
                 return value
         return value
 
+    @field_serializer("virtual_webhook_resident_id")
+    def serialize_virtual_webhook_resident_id(self, value):
+        if isinstance(value, str):
+            try:
+                return shared.VirtualWebhookResidentID(value)
+            except ValueError:
+                return value
+        return value
+
     @field_serializer("virtual_webhook_saleschannel_id")
     def serialize_virtual_webhook_saleschannel_id(self, value):
         if isinstance(value, str):
@@ -3283,6 +3418,15 @@ class IntegrationSupport(BaseModel):
                 return value
         return value
 
+    @field_serializer("virtual_webhook_unit_id")
+    def serialize_virtual_webhook_unit_id(self, value):
+        if isinstance(value, str):
+            try:
+                return shared.VirtualWebhookUnitID(value)
+            except ValueError:
+                return value
+        return value
+
     @field_serializer("virtual_webhook_updated_gte")
     def serialize_virtual_webhook_updated_gte(self, value):
         if isinstance(value, str):
@@ -3347,6 +3491,7 @@ class IntegrationSupport(BaseModel):
                 "list_benefit_id",
                 "list_bill_id",
                 "list_branch_id",
+                "list_building_id",
                 "list_calendar_id",
                 "list_call_id",
                 "list_campaign_id",
@@ -3388,6 +3533,7 @@ class IntegrationSupport(BaseModel):
                 "list_job_id",
                 "list_label_id",
                 "list_lead_id",
+                "list_lease_id",
                 "list_limit",
                 "list_link_id",
                 "list_list_id",
@@ -3421,6 +3567,7 @@ class IntegrationSupport(BaseModel):
                 "list_region_id",
                 "list_repo_id",
                 "list_reservation_id",
+                "list_resident_id",
                 "list_role_id",
                 "list_room_id",
                 "list_root_id",
@@ -3444,6 +3591,7 @@ class IntegrationSupport(BaseModel):
                 "list_template_id",
                 "list_ticket_id",
                 "list_type",
+                "list_unit_id",
                 "list_unittype_id",
                 "list_updated_gte",
                 "list_user_id",
@@ -3492,6 +3640,7 @@ class IntegrationSupport(BaseModel):
                 "virtual_webhook_benefit_id",
                 "virtual_webhook_bill_id",
                 "virtual_webhook_branch_id",
+                "virtual_webhook_building_id",
                 "virtual_webhook_calendar_id",
                 "virtual_webhook_call_id",
                 "virtual_webhook_campaign_id",
@@ -3522,6 +3671,7 @@ class IntegrationSupport(BaseModel):
                 "virtual_webhook_job_id",
                 "virtual_webhook_label_id",
                 "virtual_webhook_lead_id",
+                "virtual_webhook_lease_id",
                 "virtual_webhook_limit",
                 "virtual_webhook_link_id",
                 "virtual_webhook_list_id",
@@ -3546,6 +3696,7 @@ class IntegrationSupport(BaseModel):
                 "virtual_webhook_reference",
                 "virtual_webhook_repo_id",
                 "virtual_webhook_reservation_id",
+                "virtual_webhook_resident_id",
                 "virtual_webhook_saleschannel_id",
                 "virtual_webhook_session_id",
                 "virtual_webhook_shipment_id",
@@ -3558,6 +3709,7 @@ class IntegrationSupport(BaseModel):
                 "virtual_webhook_template_id",
                 "virtual_webhook_ticket_id",
                 "virtual_webhook_type",
+                "virtual_webhook_unit_id",
                 "virtual_webhook_updated_gte",
                 "virtual_webhook_user_id",
                 "virtual_webhook_user_mentioned_id",

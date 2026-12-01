@@ -1,11 +1,13 @@
 # Priority
 
+the work order priority
+
 ## Example Usage
 
 ```python
 from unified_python_sdk.models.shared import Priority
 
-value = Priority.HIGH
+value = Priority.LOW
 
 # Open enum: unrecognized values are captured as UnrecognizedStr
 ```
@@ -13,8 +15,9 @@ value = Priority.HIGH
 
 ## Values
 
-| Name     | Value    |
-| -------- | -------- |
-| `HIGH`   | HIGH     |
-| `MEDIUM` | MEDIUM   |
-| `LOW`    | LOW      |
+| Name        | Value       |
+| ----------- | ----------- |
+| `LOW`       | LOW         |
+| `MEDIUM`    | MEDIUM      |
+| `HIGH`      | HIGH        |
+| `EMERGENCY` | EMERGENCY   |

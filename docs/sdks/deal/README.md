@@ -33,19 +33,19 @@ with UnifiedTo(
     res = unified_to.deal.create_crm_deal(request={
         "crm_deal": {
             "amount": 98162.0,
-            "closed_at": parse_datetime("2024-03-18T12:28:47.685Z"),
-            "closing_at": parse_datetime("2025-09-26T02:20:01.929Z"),
+            "closed_at": parse_datetime("2024-03-18T22:13:55.629Z"),
+            "closing_at": parse_datetime("2025-09-27T09:07:31.484Z"),
             "created_at": parse_datetime("2023-07-04T12:48:48.470Z"),
             "currency": "USD",
             "description": "Trans tubineus adfectus cubo causa suus.",
-            "id": "3024cf66-03a2-4d9e-815f-9de19ac4b954",
+            "id": "edd022eb-a170-461e-a910-29c9537ad2b5",
             "metadata": [
                 {
                     "extra_data": {
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CrmMetadataFormat.TEXT,
-                    "id": "364e6858-390d-4cd8-b573-4b91181bdd24",
+                    "id": "eb468730-e84c-4e5b-9a2c-c2e1a4371d8a",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "tandem",
@@ -58,7 +58,7 @@ with UnifiedTo(
                 "sol",
                 "odit",
             ],
-            "updated_at": parse_datetime("2024-10-26T23:10:46.910Z"),
+            "updated_at": parse_datetime("2024-10-27T17:20:26.313Z"),
             "won_reason": "Libero soleo cetera unus caterva.",
         },
         "connection_id": "<id>",
@@ -203,19 +203,19 @@ with UnifiedTo(
     res = unified_to.deal.patch_crm_deal(request={
         "crm_deal": {
             "amount": 98162.0,
-            "closed_at": parse_datetime("2024-03-18T12:28:47.688Z"),
-            "closing_at": parse_datetime("2025-09-26T02:20:01.938Z"),
+            "closed_at": parse_datetime("2024-03-18T22:13:55.634Z"),
+            "closing_at": parse_datetime("2025-09-27T09:07:31.498Z"),
             "created_at": parse_datetime("2023-07-04T12:48:48.470Z"),
             "currency": "USD",
             "description": "Trans tubineus adfectus cubo causa suus.",
-            "id": "85da03f9-caf9-43d4-a5f3-5435312e10f1",
+            "id": "e9932b47-7ec3-4f6a-83e4-36e767e98a80",
             "metadata": [
                 {
                     "extra_data": {
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CrmMetadataFormat.TEXT,
-                    "id": "1ec43a98-8d4e-4848-ab1f-5991591b1cea",
+                    "id": "4331cfe4-f24d-4339-a022-a142ab12a437",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "tandem",
@@ -228,7 +228,7 @@ with UnifiedTo(
                 "sol",
                 "odit",
             ],
-            "updated_at": parse_datetime("2024-10-26T23:10:46.916Z"),
+            "updated_at": parse_datetime("2024-10-27T17:20:26.321Z"),
             "won_reason": "Libero soleo cetera unus caterva.",
         },
         "connection_id": "<id>",
@@ -328,19 +328,19 @@ with UnifiedTo(
     res = unified_to.deal.update_crm_deal(request={
         "crm_deal": {
             "amount": 98162.0,
-            "closed_at": parse_datetime("2024-03-18T12:28:47.688Z"),
-            "closing_at": parse_datetime("2025-09-26T02:20:01.938Z"),
+            "closed_at": parse_datetime("2024-03-18T22:13:55.634Z"),
+            "closing_at": parse_datetime("2025-09-27T09:07:31.498Z"),
             "created_at": parse_datetime("2023-07-04T12:48:48.470Z"),
             "currency": "USD",
             "description": "Trans tubineus adfectus cubo causa suus.",
-            "id": "85da03f9-caf9-43d4-a5f3-5435312e10f1",
+            "id": "e9932b47-7ec3-4f6a-83e4-36e767e98a80",
             "metadata": [
                 {
                     "extra_data": {
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CrmMetadataFormat.TEXT,
-                    "id": "1ec43a98-8d4e-4848-ab1f-5991591b1cea",
+                    "id": "4331cfe4-f24d-4339-a022-a142ab12a437",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "tandem",
@@ -353,7 +353,7 @@ with UnifiedTo(
                 "sol",
                 "odit",
             ],
-            "updated_at": parse_datetime("2024-10-26T23:10:46.916Z"),
+            "updated_at": parse_datetime("2024-10-27T17:20:26.321Z"),
             "won_reason": "Libero soleo cetera unus caterva.",
         },
         "connection_id": "<id>",

@@ -5,40 +5,88 @@
 ### Available Operations
 
 * [create_analytics_property](#create_analytics_property) - Create a property
+* [create_property_building](#create_property_building) - Create a building
+* [create_property_charge](#create_property_charge) - Create a charge
 * [create_property_conversation](#create_property_conversation) - Create a conversation
 * [create_property_guest](#create_property_guest) - Create a guest
+* [create_property_lease](#create_property_lease) - Create a lease
 * [create_property_listing](#create_property_listing) - Create a listing
+* [create_property_payment](#create_property_payment) - Create a payment
+* [create_property_prospect](#create_property_prospect) - Create a prospect
 * [create_property_quote](#create_property_quote) - Create a quote
 * [create_property_reservation](#create_property_reservation) - Create a reservation
+* [create_property_resident](#create_property_resident) - Create a resident
+* [create_property_unit](#create_property_unit) - Create an unit
+* [create_property_workorder](#create_property_workorder) - Create a workorder
 * [get_analytics_property](#get_analytics_property) - Retrieve a property
+* [get_property_building](#get_property_building) - Retrieve a building
+* [get_property_charge](#get_property_charge) - Retrieve a charge
 * [get_property_conversation](#get_property_conversation) - Retrieve a conversation
 * [get_property_guest](#get_property_guest) - Retrieve a guest
+* [get_property_lease](#get_property_lease) - Retrieve a lease
 * [get_property_listing](#get_property_listing) - Retrieve a listing
+* [get_property_payment](#get_property_payment) - Retrieve a payment
+* [get_property_prospect](#get_property_prospect) - Retrieve a prospect
 * [get_property_reservation](#get_property_reservation) - Retrieve a reservation
+* [get_property_resident](#get_property_resident) - Retrieve a resident
 * [get_property_review](#get_property_review) - Retrieve a review
+* [get_property_unit](#get_property_unit) - Retrieve an unit
 * [get_property_unittype](#get_property_unittype) - Retrieve an unittype
+* [get_property_workorder](#get_property_workorder) - Retrieve a workorder
 * [list_analytics_properties](#list_analytics_properties) - List all properties
 * [list_property_availabilities](#list_property_availabilities) - List all availabilities
+* [list_property_buildings](#list_property_buildings) - List all buildings
+* [list_property_charges](#list_property_charges) - List all charges
 * [list_property_conversations](#list_property_conversations) - List all conversations
 * [list_property_guests](#list_property_guests) - List all guests
+* [list_property_leases](#list_property_leases) - List all leases
 * [list_property_listings](#list_property_listings) - List all listings
+* [list_property_payments](#list_property_payments) - List all payments
+* [list_property_prospects](#list_property_prospects) - List all prospects
 * [list_property_reservations](#list_property_reservations) - List all reservations
+* [list_property_residents](#list_property_residents) - List all residents
 * [list_property_reviews](#list_property_reviews) - List all reviews
+* [list_property_units](#list_property_units) - List all units
 * [list_property_unittypes](#list_property_unittypes) - List all unittypes
+* [list_property_workorders](#list_property_workorders) - List all workorders
 * [patch_analytics_property](#patch_analytics_property) - Update a property
+* [patch_property_building](#patch_property_building) - Update a building
+* [patch_property_charge](#patch_property_charge) - Update a charge
 * [patch_property_guest](#patch_property_guest) - Update a guest
+* [patch_property_lease](#patch_property_lease) - Update a lease
 * [patch_property_listing](#patch_property_listing) - Update a listing
+* [patch_property_payment](#patch_property_payment) - Update a payment
+* [patch_property_prospect](#patch_property_prospect) - Update a prospect
 * [patch_property_reservation](#patch_property_reservation) - Update a reservation
+* [patch_property_resident](#patch_property_resident) - Update a resident
 * [patch_property_review](#patch_property_review) - Update a review
+* [patch_property_unit](#patch_property_unit) - Update an unit
+* [patch_property_workorder](#patch_property_workorder) - Update a workorder
 * [remove_analytics_property](#remove_analytics_property) - Remove a property
+* [remove_property_building](#remove_property_building) - Remove a building
+* [remove_property_charge](#remove_property_charge) - Remove a charge
 * [remove_property_guest](#remove_property_guest) - Remove a guest
+* [remove_property_lease](#remove_property_lease) - Remove a lease
 * [remove_property_listing](#remove_property_listing) - Remove a listing
+* [remove_property_payment](#remove_property_payment) - Remove a payment
+* [remove_property_prospect](#remove_property_prospect) - Remove a prospect
 * [remove_property_reservation](#remove_property_reservation) - Remove a reservation
+* [remove_property_resident](#remove_property_resident) - Remove a resident
+* [remove_property_unit](#remove_property_unit) - Remove an unit
+* [remove_property_workorder](#remove_property_workorder) - Remove a workorder
 * [update_analytics_property](#update_analytics_property) - Update a property
+* [update_property_building](#update_property_building) - Update a building
+* [update_property_charge](#update_property_charge) - Update a charge
 * [update_property_guest](#update_property_guest) - Update a guest
+* [update_property_lease](#update_property_lease) - Update a lease
 * [update_property_listing](#update_property_listing) - Update a listing
+* [update_property_payment](#update_property_payment) - Update a payment
+* [update_property_prospect](#update_property_prospect) - Update a prospect
 * [update_property_reservation](#update_property_reservation) - Update a reservation
+* [update_property_resident](#update_property_resident) - Update a resident
 * [update_property_review](#update_property_review) - Update a review
+* [update_property_unit](#update_property_unit) - Update an unit
+* [update_property_workorder](#update_property_workorder) - Update a workorder
 
 ## create_analytics_property
 
@@ -63,10 +111,10 @@ with UnifiedTo(
         "analytics_property": {
             "created_at": parse_datetime("2021-09-05T19:04:58.430Z"),
             "currency": "USD",
-            "id": "1361f3c2-d24e-4e44-b68d-d5234913519b",
+            "id": "e24d4fe2-98b2-4ac8-964e-3f4f812be517",
             "name": "Graham - Glover",
             "timezone": "UTC",
-            "updated_at": parse_datetime("2021-09-15T00:58:21.977Z"),
+            "updated_at": parse_datetime("2021-09-15T01:12:01.002Z"),
         },
         "connection_id": "<id>",
     })
@@ -88,6 +136,153 @@ with UnifiedTo(
 ### Response
 
 **[operations.CreateAnalyticsPropertyResponse](../../models/operations/createanalyticspropertyresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## create_property_building
+
+Creates a PropertyBuilding. Provide the unified PropertyBuilding fields in the request body; they are mapped to the provider's API. Returns the created PropertyBuilding.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="createPropertyBuilding" method="post" path="/property/{connection_id}/building" example="property_building" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.create_property_building(request={
+        "property_building": {
+            "address": {
+                "address1": "29067 West Street",
+                "city": "West Noemy",
+                "country": "United States",
+                "country_code": "US",
+                "postal_code": "72912-3359",
+                "region": "Arkansas",
+                "region_code": "NJ",
+            },
+            "created_at": parse_datetime("2023-05-07T18:53:59.761Z"),
+            "description": "Auctus asporto deserunt uredo vae adsidue mollitia laboriosam temeritas cerno. Venustas maiores consectetur. Cito somnus provident.",
+            "emails": [
+                {
+                    "email": "Nathan_Walter@gmail.com",
+                    "type": shared.PropertyEmailType.WORK,
+                },
+            ],
+            "id": "f6b3965e-5dd6-4130-9ac8-bf2e71a76c12",
+            "image_urls": [
+                "https://picsum.photos/seed/iKwTH/3933/54",
+            ],
+            "is_active": False,
+            "latitude": -57.9167,
+            "longitude": 167.1389,
+            "metadata": [],
+            "name": "Murphy Ways Lofts",
+            "telephones": [
+                {
+                    "telephone": "+19309710348",
+                    "type": shared.PropertyTelephoneType.WORK,
+                },
+            ],
+            "timezone": "America/Los_Angeles",
+            "type": shared.PropertyBuildingType.STUDENT,
+            "unit_count": 132.0,
+            "updated_at": parse_datetime("2026-09-16T22:28:23.283Z"),
+            "year_built": 1963.0,
+        },
+        "connection_id": "<id>",
+    })
+
+    assert res.property_building is not None
+
+    # Handle response
+    print(res.property_building)
+
+```
+
+### Parameters
+
+| Parameter                                                                                            | Type                                                                                                 | Required                                                                                             | Description                                                                                          |
+| ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `request`                                                                                            | [operations.CreatePropertyBuildingRequest](../../models/operations/createpropertybuildingrequest.md) | :heavy_check_mark:                                                                                   | The request object to use for the request.                                                           |
+| `retries`                                                                                            | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                     | :heavy_minus_sign:                                                                                   | Configuration to override the default retry behavior of the client.                                  |
+
+### Response
+
+**[operations.CreatePropertyBuildingResponse](../../models/operations/createpropertybuildingresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## create_property_charge
+
+Creates a PropertyCharge. Provide the unified PropertyCharge fields in the request body; they are mapped to the provider's API. Returns the created PropertyCharge.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="createPropertyCharge" method="post" path="/property/{connection_id}/charge" example="property_charge" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.create_property_charge(request={
+        "property_charge": {
+            "balance_amount": 2174.0,
+            "created_at": parse_datetime("2020-02-13T15:06:35.052Z"),
+            "currency": "USD",
+            "due_at": parse_datetime("2023-06-13T08:54:02.758Z"),
+            "id": "634ebcf6-ab7d-4cfa-b97b-80ed2ed264d8",
+            "is_recurring": True,
+            "metadata": [],
+            "name": "Rent",
+            "posted_at": parse_datetime("2023-06-13T08:54:02.758Z"),
+            "total_amount": 2174.0,
+            "type": shared.PropertyChargeType.RENT,
+            "updated_at": parse_datetime("2021-08-04T04:14:50.113Z"),
+        },
+        "connection_id": "<id>",
+    })
+
+    assert res.property_charge is not None
+
+    # Handle response
+    print(res.property_charge)
+
+```
+
+### Parameters
+
+| Parameter                                                                                        | Type                                                                                             | Required                                                                                         | Description                                                                                      |
+| ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| `request`                                                                                        | [operations.CreatePropertyChargeRequest](../../models/operations/createpropertychargerequest.md) | :heavy_check_mark:                                                                               | The request object to use for the request.                                                       |
+| `retries`                                                                                        | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                 | :heavy_minus_sign:                                                                               | Configuration to override the default retry behavior of the client.                              |
+
+### Response
+
+**[operations.CreatePropertyChargeResponse](../../models/operations/createpropertychargeresponse.md)**
 
 ### Errors
 
@@ -118,13 +313,13 @@ with UnifiedTo(
         "property_conversation": {
             "created_at": parse_datetime("2022-06-20T00:02:46.530Z"),
             "guest_name": "Maida Funk",
-            "id": "a24947b9-8244-43c4-8540-b6211f35cbd0",
+            "id": "b88ca808-0719-49f2-a548-88d86e7cde1f",
             "is_unread": False,
             "messages": [
                 {
                     "attachments": [],
-                    "created_at": parse_datetime("2025-05-11T22:54:47.328Z"),
-                    "id": "7475b728-03a7-46f4-b35a-823fa596543c",
+                    "created_at": parse_datetime("2025-05-13T05:31:29.231Z"),
+                    "id": "ec68562f-367e-49e8-ba73-cae2ae710652",
                     "is_automatic": False,
                     "message": "Sophismata admitto colo.",
                     "sender_name": "Maida Funk",
@@ -132,8 +327,8 @@ with UnifiedTo(
                 },
                 {
                     "attachments": [],
-                    "created_at": parse_datetime("2026-06-01T08:24:59.012Z"),
-                    "id": "aa588145-519c-4ef2-b576-24b10f7adf74",
+                    "created_at": parse_datetime("2026-06-03T02:11:23.759Z"),
+                    "id": "99851cb6-da07-412d-8656-806b5001a330",
                     "message": "Aufero torrens tonsor aequitas torqueo curiositas cimentarius repellendus auditor.",
                     "sender_name": "Alysson Sanford",
                     "sender_type": shared.SenderType.HOST,
@@ -141,7 +336,7 @@ with UnifiedTo(
             ],
             "metadata": [],
             "source": "Airbnb",
-            "updated_at": parse_datetime("2026-06-01T08:24:59.012Z"),
+            "updated_at": parse_datetime("2026-06-03T02:11:23.759Z"),
         },
         "connection_id": "<id>",
     })
@@ -208,7 +403,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Ed",
-            "id": "6cc0c197-0992-40f6-a38c-6fbca9f4e09a",
+            "id": "38f9237f-4388-4f6f-999c-81d4b127388e",
             "image_url": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg",
             "language": "es",
             "last_name": "Pacocha",
@@ -222,7 +417,7 @@ with UnifiedTo(
                     "type": shared.PropertyTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2025-07-25T16:27:22.983Z"),
+            "updated_at": parse_datetime("2025-07-27T03:06:13.386Z"),
         },
         "connection_id": "<id>",
     })
@@ -244,6 +439,68 @@ with UnifiedTo(
 ### Response
 
 **[operations.CreatePropertyGuestResponse](../../models/operations/createpropertyguestresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## create_property_lease
+
+Creates a PropertyLease. Provide the unified PropertyLease fields in the request body; they are mapped to the provider's API. Returns the created PropertyLease.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="createPropertyLease" method="post" path="/property/{connection_id}/lease" example="property_lease" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.create_property_lease(request={
+        "property_lease": {
+            "balance_amount": 0.0,
+            "created_at": parse_datetime("2023-06-18T17:26:45.443Z"),
+            "currency": "USD",
+            "end_at": parse_datetime("2023-10-11T17:49:50.467Z"),
+            "id": "2e263bb1-8e5f-433e-9cee-d3c721a0cf84",
+            "is_month_to_month": True,
+            "metadata": [],
+            "move_in_at": parse_datetime("2022-10-11T17:49:50.467Z"),
+            "notes": "Ascisco aliquam vulariter brevis amissio.",
+            "rent_amount": 974.0,
+            "start_at": parse_datetime("2022-10-11T17:49:50.467Z"),
+            "status": shared.PropertyLeaseStatus.ACTIVE,
+            "updated_at": parse_datetime("2024-01-23T12:44:03.950Z"),
+        },
+        "connection_id": "<id>",
+    })
+
+    assert res.property_lease is not None
+
+    # Handle response
+    print(res.property_lease)
+
+```
+
+### Parameters
+
+| Parameter                                                                                      | Type                                                                                           | Required                                                                                       | Description                                                                                    |
+| ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `request`                                                                                      | [operations.CreatePropertyLeaseRequest](../../models/operations/createpropertyleaserequest.md) | :heavy_check_mark:                                                                             | The request object to use for the request.                                                     |
+| `retries`                                                                                      | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                               | :heavy_minus_sign:                                                                             | Configuration to override the default retry behavior of the client.                            |
+
+### Response
+
+**[operations.CreatePropertyLeaseResponse](../../models/operations/createpropertyleaseresponse.md)**
 
 ### Errors
 
@@ -303,7 +560,7 @@ with UnifiedTo(
             "currency": "USD",
             "description": "Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.",
             "house_rules": "No smoking. No parties or events.",
-            "id": "6cfa1bbd-ef70-4536-a199-f5b48a1a579a",
+            "id": "9b9ff2f1-1cce-41e8-a214-d6b0069b7c8f",
             "image_urls": [
                 "https://picsum.photos/seed/cCdY57x3Vw/2822/2061",
                 "https://picsum.photos/seed/nH6zsBCr/1004/2259",
@@ -320,7 +577,7 @@ with UnifiedTo(
             "start_price_amount": 470.0,
             "timezone": "America/Los_Angeles",
             "type": shared.PropertyListingType.ROOM,
-            "updated_at": parse_datetime("2026-10-06T03:33:18.366Z"),
+            "updated_at": parse_datetime("2026-10-08T01:23:01.439Z"),
             "web_url": "https://oval-junior.info",
         },
         "connection_id": "<id>",
@@ -343,6 +600,138 @@ with UnifiedTo(
 ### Response
 
 **[operations.CreatePropertyListingResponse](../../models/operations/createpropertylistingresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## create_property_payment
+
+Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are mapped to the provider's API. Returns the created PropertyPayment.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="createPropertyPayment" method="post" path="/property/{connection_id}/payment" example="property_payment" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.create_property_payment(request={
+        "property_payment": {
+            "created_at": parse_datetime("2021-04-12T17:20:54.352Z"),
+            "currency": "USD",
+            "id": "9d70b402-46fb-4dfc-a468-1c01b7c5a9d1",
+            "metadata": [],
+            "method": shared.Method.DEBIT_CARD,
+            "notes": "Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.",
+            "paid_at": parse_datetime("2023-12-18T07:11:07.579Z"),
+            "status": shared.PropertyPaymentStatus.OTHER,
+            "total_amount": 4484.0,
+            "updated_at": parse_datetime("2021-12-21T09:28:47.310Z"),
+        },
+        "connection_id": "<id>",
+    })
+
+    assert res.property_payment is not None
+
+    # Handle response
+    print(res.property_payment)
+
+```
+
+### Parameters
+
+| Parameter                                                                                          | Type                                                                                               | Required                                                                                           | Description                                                                                        |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `request`                                                                                          | [operations.CreatePropertyPaymentRequest](../../models/operations/createpropertypaymentrequest.md) | :heavy_check_mark:                                                                                 | The request object to use for the request.                                                         |
+| `retries`                                                                                          | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                   | :heavy_minus_sign:                                                                                 | Configuration to override the default retry behavior of the client.                                |
+
+### Response
+
+**[operations.CreatePropertyPaymentResponse](../../models/operations/createpropertypaymentresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## create_property_prospect
+
+Creates a PropertyProspect. Provide the unified PropertyProspect fields in the request body; they are mapped to the provider's API. Returns the created PropertyProspect.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="createPropertyProspect" method="post" path="/property/{connection_id}/prospect" example="property_prospect" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.create_property_prospect(request={
+        "property_prospect": {
+            "created_at": parse_datetime("2020-10-31T22:28:29.008Z"),
+            "currency": "USD",
+            "desired_move_in_at": parse_datetime("2024-01-28T11:44:15.995Z"),
+            "emails": [
+                {
+                    "email": "kristian.howe@outlook.com",
+                    "type": shared.PropertyEmailType.HOME,
+                },
+            ],
+            "first_name": "Kristian",
+            "id": "f4f80a6c-259c-49da-85a5-91f8d2d5d90a",
+            "last_name": "Howe",
+            "max_rent_amount": 1113.0,
+            "metadata": [],
+            "name": "Kristian Howe",
+            "source": "Walk-in",
+            "status": shared.PropertyProspectStatus.LEASED,
+            "telephones": [
+                {
+                    "telephone": "+12616412510",
+                    "type": shared.PropertyTelephoneType.MOBILE,
+                },
+            ],
+            "updated_at": parse_datetime("2026-10-27T02:12:26.683Z"),
+        },
+        "connection_id": "<id>",
+    })
+
+    assert res.property_prospect is not None
+
+    # Handle response
+    print(res.property_prospect)
+
+```
+
+### Parameters
+
+| Parameter                                                                                            | Type                                                                                                 | Required                                                                                             | Description                                                                                          |
+| ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `request`                                                                                            | [operations.CreatePropertyProspectRequest](../../models/operations/createpropertyprospectrequest.md) | :heavy_check_mark:                                                                                   | The request object to use for the request.                                                           |
+| `retries`                                                                                            | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                     | :heavy_minus_sign:                                                                                   | Configuration to override the default retry behavior of the client.                                  |
+
+### Response
+
+**[operations.CreatePropertyProspectResponse](../../models/operations/createpropertyprospectresponse.md)**
 
 ### Errors
 
@@ -376,9 +765,9 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-12-18T19:14:11.415Z"),
             "currency": "USD",
             "deposit_amount": 594.54,
-            "end_at": parse_datetime("2026-12-13"),
+            "end_at": parse_datetime("2026-12-15"),
             "guests": 2.0,
-            "id": "1c108268-435c-419c-a917-c8bfba4049bb",
+            "id": "e1dfc849-c814-4c68-993d-6d526a8fcb47",
             "line_items": [
                 {
                     "amount": 1665.0,
@@ -400,7 +789,7 @@ with UnifiedTo(
                     "type": shared.PropertyLineitemType.TAX,
                 },
             ],
-            "start_at": parse_datetime("2026-12-04"),
+            "start_at": parse_datetime("2026-12-06"),
             "total_amount": 1981.8,
         },
         "connection_id": "<id>",
@@ -462,7 +851,7 @@ with UnifiedTo(
             "guest_email": "mariam.metz@hotmail.com",
             "guest_name": "Mariam Metz",
             "guests": 6.0,
-            "id": "dcc732ae-ecb3-4468-a4fb-437678f29c61",
+            "id": "f0cad3d9-76de-46fd-b6ec-153382456997",
             "line_items": [
                 {
                     "amount": 1980.0,
@@ -499,7 +888,7 @@ with UnifiedTo(
             "start_at": parse_datetime("2022-09-25T17:17:08.838Z"),
             "status": shared.PropertyReservationStatus.PENDING,
             "total_amount": 2181.6,
-            "updated_at": parse_datetime("2022-11-19T13:13:33.725Z"),
+            "updated_at": parse_datetime("2022-11-19T18:05:02.065Z"),
             "web_url": "https://winged-lox.name/",
         },
         "connection_id": "<id>",
@@ -522,6 +911,213 @@ with UnifiedTo(
 ### Response
 
 **[operations.CreatePropertyReservationResponse](../../models/operations/createpropertyreservationresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## create_property_resident
+
+Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they are mapped to the provider's API. Returns the created PropertyResident.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="createPropertyResident" method="post" path="/property/{connection_id}/resident" example="property_resident" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.create_property_resident(request={
+        "property_resident": {
+            "balance_amount": 1150.0,
+            "created_at": parse_datetime("2020-07-09T03:49:17.269Z"),
+            "currency": "USD",
+            "emails": [
+                {
+                    "email": "sallie.daniel@hotmail.com",
+                    "type": shared.PropertyEmailType.HOME,
+                },
+            ],
+            "first_name": "Sallie",
+            "id": "260ce6f1-a384-405e-92fd-e518c9395935",
+            "last_name": "Daniel",
+            "metadata": [],
+            "move_in_at": parse_datetime("2022-12-15T17:17:10.101Z"),
+            "name": "Sallie Daniel",
+            "notes": "Ait canto arguo optio ventus adiuvo odio abeo.",
+            "status": shared.PropertyResidentStatus.OTHER,
+            "telephones": [
+                {
+                    "telephone": "+13365370073",
+                    "type": shared.PropertyTelephoneType.MOBILE,
+                },
+            ],
+            "type": shared.PropertyResidentType.CO_RESIDENT,
+            "updated_at": parse_datetime("2021-12-27T14:57:39.793Z"),
+        },
+        "connection_id": "<id>",
+    })
+
+    assert res.property_resident is not None
+
+    # Handle response
+    print(res.property_resident)
+
+```
+
+### Parameters
+
+| Parameter                                                                                            | Type                                                                                                 | Required                                                                                             | Description                                                                                          |
+| ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `request`                                                                                            | [operations.CreatePropertyResidentRequest](../../models/operations/createpropertyresidentrequest.md) | :heavy_check_mark:                                                                                   | The request object to use for the request.                                                           |
+| `retries`                                                                                            | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                     | :heavy_minus_sign:                                                                                   | Configuration to override the default retry behavior of the client.                                  |
+
+### Response
+
+**[operations.CreatePropertyResidentResponse](../../models/operations/createpropertyresidentresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## create_property_unit
+
+Creates a PropertyUnit. Provide the unified PropertyUnit fields in the request body; they are mapped to the provider's API. Returns the created PropertyUnit.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="createPropertyUnit" method="post" path="/property/{connection_id}/unit" example="property_unit" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.create_property_unit(request={
+        "property_unit": {
+            "amenities": [
+                "Dishwasher",
+                "In-unit laundry",
+                "Balcony",
+            ],
+            "bathrooms": 3.0,
+            "bedrooms": 2.0,
+            "created_at": parse_datetime("2022-05-30T23:01:41.452Z"),
+            "currency": "USD",
+            "description": "Conqueror optio vix fuga voveo.",
+            "floor": "2",
+            "id": "59a3283b-def9-42b9-b4a7-bec828e2ed01",
+            "image_urls": [],
+            "is_available": False,
+            "market_rent_amount": 3829.0,
+            "metadata": [],
+            "name": "1946",
+            "square_feet": 598.0,
+            "status": shared.PropertyUnitStatus.UNAVAILABLE,
+            "updated_at": parse_datetime("2026-04-08T04:22:29.951Z"),
+        },
+        "connection_id": "<id>",
+    })
+
+    assert res.property_unit is not None
+
+    # Handle response
+    print(res.property_unit)
+
+```
+
+### Parameters
+
+| Parameter                                                                                    | Type                                                                                         | Required                                                                                     | Description                                                                                  |
+| -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `request`                                                                                    | [operations.CreatePropertyUnitRequest](../../models/operations/createpropertyunitrequest.md) | :heavy_check_mark:                                                                           | The request object to use for the request.                                                   |
+| `retries`                                                                                    | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                             | :heavy_minus_sign:                                                                           | Configuration to override the default retry behavior of the client.                          |
+
+### Response
+
+**[operations.CreatePropertyUnitResponse](../../models/operations/createpropertyunitresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## create_property_workorder
+
+Creates a PropertyWorkorder. Provide the unified PropertyWorkorder fields in the request body; they are mapped to the provider's API. Returns the created PropertyWorkorder.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="createPropertyWorkorder" method="post" path="/property/{connection_id}/workorder" example="property_workorder" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.create_property_workorder(request={
+        "property_workorder": {
+            "category": "General",
+            "completed_at": parse_datetime("2021-12-10T12:37:48.239Z"),
+            "cost_amount": 1363.0,
+            "created_at": parse_datetime("2020-02-29T13:01:14.602Z"),
+            "currency": "USD",
+            "description": "Substantia confido accommodo verumtamen valetudo numquam.",
+            "due_at": parse_datetime("2024-01-05T21:50:39.334Z"),
+            "id": "849d8e6e-9a61-4f1d-a508-569724e1c5f3",
+            "is_entry_permitted": False,
+            "metadata": [],
+            "name": "Broken dishwasher",
+            "priority": shared.Priority.HIGH,
+            "scheduled_at": parse_datetime("2024-01-02T03:43:37.840Z"),
+            "status": shared.PropertyWorkorderStatus.COMPLETED,
+            "updated_at": parse_datetime("2020-11-26T21:54:16.679Z"),
+        },
+        "connection_id": "<id>",
+    })
+
+    assert res.property_workorder is not None
+
+    # Handle response
+    print(res.property_workorder)
+
+```
+
+### Parameters
+
+| Parameter                                                                                              | Type                                                                                                   | Required                                                                                               | Description                                                                                            |
+| ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ |
+| `request`                                                                                              | [operations.CreatePropertyWorkorderRequest](../../models/operations/createpropertyworkorderrequest.md) | :heavy_check_mark:                                                                                     | The request object to use for the request.                                                             |
+| `retries`                                                                                              | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                       | :heavy_minus_sign:                                                                                     | Configuration to override the default retry behavior of the client.                                    |
+
+### Response
+
+**[operations.CreatePropertyWorkorderResponse](../../models/operations/createpropertyworkorderresponse.md)**
 
 ### Errors
 
@@ -569,6 +1165,100 @@ with UnifiedTo(
 ### Response
 
 **[operations.GetAnalyticsPropertyResponse](../../models/operations/getanalyticspropertyresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## get_property_building
+
+Retrieves a single PropertyBuilding by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="getPropertyBuilding" method="get" path="/property/{connection_id}/building/{id}" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.get_property_building(request={
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.property_building is not None
+
+    # Handle response
+    print(res.property_building)
+
+```
+
+### Parameters
+
+| Parameter                                                                                      | Type                                                                                           | Required                                                                                       | Description                                                                                    |
+| ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `request`                                                                                      | [operations.GetPropertyBuildingRequest](../../models/operations/getpropertybuildingrequest.md) | :heavy_check_mark:                                                                             | The request object to use for the request.                                                     |
+| `retries`                                                                                      | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                               | :heavy_minus_sign:                                                                             | Configuration to override the default retry behavior of the client.                            |
+
+### Response
+
+**[operations.GetPropertyBuildingResponse](../../models/operations/getpropertybuildingresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## get_property_charge
+
+Retrieves a single PropertyCharge by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="getPropertyCharge" method="get" path="/property/{connection_id}/charge/{id}" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.get_property_charge(request={
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.property_charge is not None
+
+    # Handle response
+    print(res.property_charge)
+
+```
+
+### Parameters
+
+| Parameter                                                                                  | Type                                                                                       | Required                                                                                   | Description                                                                                |
+| ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
+| `request`                                                                                  | [operations.GetPropertyChargeRequest](../../models/operations/getpropertychargerequest.md) | :heavy_check_mark:                                                                         | The request object to use for the request.                                                 |
+| `retries`                                                                                  | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                           | :heavy_minus_sign:                                                                         | Configuration to override the default retry behavior of the client.                        |
+
+### Response
+
+**[operations.GetPropertyChargeResponse](../../models/operations/getpropertychargeresponse.md)**
 
 ### Errors
 
@@ -670,6 +1360,53 @@ with UnifiedTo(
 | --------------- | --------------- | --------------- |
 | errors.SDKError | 4XX, 5XX        | \*/\*           |
 
+## get_property_lease
+
+Retrieves a single PropertyLease by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="getPropertyLease" method="get" path="/property/{connection_id}/lease/{id}" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.get_property_lease(request={
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.property_lease is not None
+
+    # Handle response
+    print(res.property_lease)
+
+```
+
+### Parameters
+
+| Parameter                                                                                | Type                                                                                     | Required                                                                                 | Description                                                                              |
+| ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| `request`                                                                                | [operations.GetPropertyLeaseRequest](../../models/operations/getpropertyleaserequest.md) | :heavy_check_mark:                                                                       | The request object to use for the request.                                               |
+| `retries`                                                                                | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                         | :heavy_minus_sign:                                                                       | Configuration to override the default retry behavior of the client.                      |
+
+### Response
+
+**[operations.GetPropertyLeaseResponse](../../models/operations/getpropertyleaseresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
 ## get_property_listing
 
 Retrieves a single PropertyListing by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
@@ -710,6 +1447,100 @@ with UnifiedTo(
 ### Response
 
 **[operations.GetPropertyListingResponse](../../models/operations/getpropertylistingresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## get_property_payment
+
+Retrieves a single PropertyPayment by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="getPropertyPayment" method="get" path="/property/{connection_id}/payment/{id}" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.get_property_payment(request={
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.property_payment is not None
+
+    # Handle response
+    print(res.property_payment)
+
+```
+
+### Parameters
+
+| Parameter                                                                                    | Type                                                                                         | Required                                                                                     | Description                                                                                  |
+| -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `request`                                                                                    | [operations.GetPropertyPaymentRequest](../../models/operations/getpropertypaymentrequest.md) | :heavy_check_mark:                                                                           | The request object to use for the request.                                                   |
+| `retries`                                                                                    | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                             | :heavy_minus_sign:                                                                           | Configuration to override the default retry behavior of the client.                          |
+
+### Response
+
+**[operations.GetPropertyPaymentResponse](../../models/operations/getpropertypaymentresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## get_property_prospect
+
+Retrieves a single PropertyProspect by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="getPropertyProspect" method="get" path="/property/{connection_id}/prospect/{id}" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.get_property_prospect(request={
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.property_prospect is not None
+
+    # Handle response
+    print(res.property_prospect)
+
+```
+
+### Parameters
+
+| Parameter                                                                                      | Type                                                                                           | Required                                                                                       | Description                                                                                    |
+| ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `request`                                                                                      | [operations.GetPropertyProspectRequest](../../models/operations/getpropertyprospectrequest.md) | :heavy_check_mark:                                                                             | The request object to use for the request.                                                     |
+| `retries`                                                                                      | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                               | :heavy_minus_sign:                                                                             | Configuration to override the default retry behavior of the client.                            |
+
+### Response
+
+**[operations.GetPropertyProspectResponse](../../models/operations/getpropertyprospectresponse.md)**
 
 ### Errors
 
@@ -764,6 +1595,53 @@ with UnifiedTo(
 | --------------- | --------------- | --------------- |
 | errors.SDKError | 4XX, 5XX        | \*/\*           |
 
+## get_property_resident
+
+Retrieves a single PropertyResident by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="getPropertyResident" method="get" path="/property/{connection_id}/resident/{id}" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.get_property_resident(request={
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.property_resident is not None
+
+    # Handle response
+    print(res.property_resident)
+
+```
+
+### Parameters
+
+| Parameter                                                                                      | Type                                                                                           | Required                                                                                       | Description                                                                                    |
+| ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `request`                                                                                      | [operations.GetPropertyResidentRequest](../../models/operations/getpropertyresidentrequest.md) | :heavy_check_mark:                                                                             | The request object to use for the request.                                                     |
+| `retries`                                                                                      | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                               | :heavy_minus_sign:                                                                             | Configuration to override the default retry behavior of the client.                            |
+
+### Response
+
+**[operations.GetPropertyResidentResponse](../../models/operations/getpropertyresidentresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
 ## get_property_review
 
 Retrieves a single PropertyReview by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
@@ -811,6 +1689,53 @@ with UnifiedTo(
 | --------------- | --------------- | --------------- |
 | errors.SDKError | 4XX, 5XX        | \*/\*           |
 
+## get_property_unit
+
+Retrieves a single PropertyUnit by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="getPropertyUnit" method="get" path="/property/{connection_id}/unit/{id}" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.get_property_unit(request={
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.property_unit is not None
+
+    # Handle response
+    print(res.property_unit)
+
+```
+
+### Parameters
+
+| Parameter                                                                              | Type                                                                                   | Required                                                                               | Description                                                                            |
+| -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| `request`                                                                              | [operations.GetPropertyUnitRequest](../../models/operations/getpropertyunitrequest.md) | :heavy_check_mark:                                                                     | The request object to use for the request.                                             |
+| `retries`                                                                              | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                       | :heavy_minus_sign:                                                                     | Configuration to override the default retry behavior of the client.                    |
+
+### Response
+
+**[operations.GetPropertyUnitResponse](../../models/operations/getpropertyunitresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
 ## get_property_unittype
 
 Retrieves a single PropertyUnittype by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
@@ -851,6 +1776,53 @@ with UnifiedTo(
 ### Response
 
 **[operations.GetPropertyUnittypeResponse](../../models/operations/getpropertyunittyperesponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## get_property_workorder
+
+Retrieves a single PropertyWorkorder by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="getPropertyWorkorder" method="get" path="/property/{connection_id}/workorder/{id}" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.get_property_workorder(request={
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.property_workorder is not None
+
+    # Handle response
+    print(res.property_workorder)
+
+```
+
+### Parameters
+
+| Parameter                                                                                        | Type                                                                                             | Required                                                                                         | Description                                                                                      |
+| ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| `request`                                                                                        | [operations.GetPropertyWorkorderRequest](../../models/operations/getpropertyworkorderrequest.md) | :heavy_check_mark:                                                                               | The request object to use for the request.                                                       |
+| `retries`                                                                                        | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                 | :heavy_minus_sign:                                                                               | Configuration to override the default retry behavior of the client.                              |
+
+### Response
+
+**[operations.GetPropertyWorkorderResponse](../../models/operations/getpropertyworkorderresponse.md)**
 
 ### Errors
 
@@ -950,6 +1922,98 @@ with UnifiedTo(
 | --------------- | --------------- | --------------- |
 | errors.SDKError | 4XX, 5XX        | \*/\*           |
 
+## list_property_buildings
+
+Returns a list of PropertyBuildings. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="listPropertyBuildings" method="get" path="/property/{connection_id}/building" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.list_property_buildings(request={
+        "connection_id": "<id>",
+    })
+
+    assert res.property_buildings is not None
+
+    # Handle response
+    print(res.property_buildings)
+
+```
+
+### Parameters
+
+| Parameter                                                                                          | Type                                                                                               | Required                                                                                           | Description                                                                                        |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `request`                                                                                          | [operations.ListPropertyBuildingsRequest](../../models/operations/listpropertybuildingsrequest.md) | :heavy_check_mark:                                                                                 | The request object to use for the request.                                                         |
+| `retries`                                                                                          | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                   | :heavy_minus_sign:                                                                                 | Configuration to override the default retry behavior of the client.                                |
+
+### Response
+
+**[operations.ListPropertyBuildingsResponse](../../models/operations/listpropertybuildingsresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## list_property_charges
+
+Returns a list of PropertyCharges. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="listPropertyCharges" method="get" path="/property/{connection_id}/charge" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.list_property_charges(request={
+        "connection_id": "<id>",
+    })
+
+    assert res.property_charges is not None
+
+    # Handle response
+    print(res.property_charges)
+
+```
+
+### Parameters
+
+| Parameter                                                                                      | Type                                                                                           | Required                                                                                       | Description                                                                                    |
+| ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `request`                                                                                      | [operations.ListPropertyChargesRequest](../../models/operations/listpropertychargesrequest.md) | :heavy_check_mark:                                                                             | The request object to use for the request.                                                     |
+| `retries`                                                                                      | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                               | :heavy_minus_sign:                                                                             | Configuration to override the default retry behavior of the client.                            |
+
+### Response
+
+**[operations.ListPropertyChargesResponse](../../models/operations/listpropertychargesresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
 ## list_property_conversations
 
 Returns a list of PropertyConversations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
@@ -1042,6 +2106,52 @@ with UnifiedTo(
 | --------------- | --------------- | --------------- |
 | errors.SDKError | 4XX, 5XX        | \*/\*           |
 
+## list_property_leases
+
+Returns a list of PropertyLeases. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="listPropertyLeases" method="get" path="/property/{connection_id}/lease" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.list_property_leases(request={
+        "connection_id": "<id>",
+    })
+
+    assert res.property_leases is not None
+
+    # Handle response
+    print(res.property_leases)
+
+```
+
+### Parameters
+
+| Parameter                                                                                    | Type                                                                                         | Required                                                                                     | Description                                                                                  |
+| -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `request`                                                                                    | [operations.ListPropertyLeasesRequest](../../models/operations/listpropertyleasesrequest.md) | :heavy_check_mark:                                                                           | The request object to use for the request.                                                   |
+| `retries`                                                                                    | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                             | :heavy_minus_sign:                                                                           | Configuration to override the default retry behavior of the client.                          |
+
+### Response
+
+**[operations.ListPropertyLeasesResponse](../../models/operations/listpropertyleasesresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
 ## list_property_listings
 
 Returns a list of PropertyListings. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
@@ -1081,6 +2191,98 @@ with UnifiedTo(
 ### Response
 
 **[operations.ListPropertyListingsResponse](../../models/operations/listpropertylistingsresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## list_property_payments
+
+Returns a list of PropertyPayments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="listPropertyPayments" method="get" path="/property/{connection_id}/payment" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.list_property_payments(request={
+        "connection_id": "<id>",
+    })
+
+    assert res.property_payments is not None
+
+    # Handle response
+    print(res.property_payments)
+
+```
+
+### Parameters
+
+| Parameter                                                                                        | Type                                                                                             | Required                                                                                         | Description                                                                                      |
+| ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| `request`                                                                                        | [operations.ListPropertyPaymentsRequest](../../models/operations/listpropertypaymentsrequest.md) | :heavy_check_mark:                                                                               | The request object to use for the request.                                                       |
+| `retries`                                                                                        | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                 | :heavy_minus_sign:                                                                               | Configuration to override the default retry behavior of the client.                              |
+
+### Response
+
+**[operations.ListPropertyPaymentsResponse](../../models/operations/listpropertypaymentsresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## list_property_prospects
+
+Returns a list of PropertyProspects. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="listPropertyProspects" method="get" path="/property/{connection_id}/prospect" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.list_property_prospects(request={
+        "connection_id": "<id>",
+    })
+
+    assert res.property_prospects is not None
+
+    # Handle response
+    print(res.property_prospects)
+
+```
+
+### Parameters
+
+| Parameter                                                                                          | Type                                                                                               | Required                                                                                           | Description                                                                                        |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `request`                                                                                          | [operations.ListPropertyProspectsRequest](../../models/operations/listpropertyprospectsrequest.md) | :heavy_check_mark:                                                                                 | The request object to use for the request.                                                         |
+| `retries`                                                                                          | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                   | :heavy_minus_sign:                                                                                 | Configuration to override the default retry behavior of the client.                                |
+
+### Response
+
+**[operations.ListPropertyProspectsResponse](../../models/operations/listpropertyprospectsresponse.md)**
 
 ### Errors
 
@@ -1134,6 +2336,52 @@ with UnifiedTo(
 | --------------- | --------------- | --------------- |
 | errors.SDKError | 4XX, 5XX        | \*/\*           |
 
+## list_property_residents
+
+Returns a list of PropertyResidents. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="listPropertyResidents" method="get" path="/property/{connection_id}/resident" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.list_property_residents(request={
+        "connection_id": "<id>",
+    })
+
+    assert res.property_residents is not None
+
+    # Handle response
+    print(res.property_residents)
+
+```
+
+### Parameters
+
+| Parameter                                                                                          | Type                                                                                               | Required                                                                                           | Description                                                                                        |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `request`                                                                                          | [operations.ListPropertyResidentsRequest](../../models/operations/listpropertyresidentsrequest.md) | :heavy_check_mark:                                                                                 | The request object to use for the request.                                                         |
+| `retries`                                                                                          | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                   | :heavy_minus_sign:                                                                                 | Configuration to override the default retry behavior of the client.                                |
+
+### Response
+
+**[operations.ListPropertyResidentsResponse](../../models/operations/listpropertyresidentsresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
 ## list_property_reviews
 
 Returns a list of PropertyReviews. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
@@ -1173,6 +2421,52 @@ with UnifiedTo(
 ### Response
 
 **[operations.ListPropertyReviewsResponse](../../models/operations/listpropertyreviewsresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## list_property_units
+
+Returns a list of PropertyUnits. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="listPropertyUnits" method="get" path="/property/{connection_id}/unit" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.list_property_units(request={
+        "connection_id": "<id>",
+    })
+
+    assert res.property_units is not None
+
+    # Handle response
+    print(res.property_units)
+
+```
+
+### Parameters
+
+| Parameter                                                                                  | Type                                                                                       | Required                                                                                   | Description                                                                                |
+| ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
+| `request`                                                                                  | [operations.ListPropertyUnitsRequest](../../models/operations/listpropertyunitsrequest.md) | :heavy_check_mark:                                                                         | The request object to use for the request.                                                 |
+| `retries`                                                                                  | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                           | :heavy_minus_sign:                                                                         | Configuration to override the default retry behavior of the client.                        |
+
+### Response
+
+**[operations.ListPropertyUnitsResponse](../../models/operations/listpropertyunitsresponse.md)**
 
 ### Errors
 
@@ -1226,6 +2520,52 @@ with UnifiedTo(
 | --------------- | --------------- | --------------- |
 | errors.SDKError | 4XX, 5XX        | \*/\*           |
 
+## list_property_workorders
+
+Returns a list of PropertyWorkorders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="listPropertyWorkorders" method="get" path="/property/{connection_id}/workorder" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.list_property_workorders(request={
+        "connection_id": "<id>",
+    })
+
+    assert res.property_workorders is not None
+
+    # Handle response
+    print(res.property_workorders)
+
+```
+
+### Parameters
+
+| Parameter                                                                                            | Type                                                                                                 | Required                                                                                             | Description                                                                                          |
+| ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `request`                                                                                            | [operations.ListPropertyWorkordersRequest](../../models/operations/listpropertyworkordersrequest.md) | :heavy_check_mark:                                                                                   | The request object to use for the request.                                                           |
+| `retries`                                                                                            | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                     | :heavy_minus_sign:                                                                                   | Configuration to override the default retry behavior of the client.                                  |
+
+### Response
+
+**[operations.ListPropertyWorkordersResponse](../../models/operations/listpropertyworkordersresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
 ## patch_analytics_property
 
 Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body.
@@ -1249,10 +2589,10 @@ with UnifiedTo(
         "analytics_property": {
             "created_at": parse_datetime("2021-09-05T19:04:58.430Z"),
             "currency": "USD",
-            "id": "716dc2d1-0c70-4eca-a85c-3740bf412362",
+            "id": "19138ec4-b7ec-47c2-ab19-0486b1aba87c",
             "name": "Graham - Glover",
             "timezone": "UTC",
-            "updated_at": parse_datetime("2021-09-15T00:58:21.977Z"),
+            "updated_at": parse_datetime("2021-09-15T01:12:01.002Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1275,6 +2615,155 @@ with UnifiedTo(
 ### Response
 
 **[operations.PatchAnalyticsPropertyResponse](../../models/operations/patchanalyticspropertyresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## patch_property_building
+
+Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="patchPropertyBuilding" method="patch" path="/property/{connection_id}/building/{id}" example="property_building" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.patch_property_building(request={
+        "property_building": {
+            "address": {
+                "address1": "29067 West Street",
+                "city": "West Noemy",
+                "country": "United States",
+                "country_code": "US",
+                "postal_code": "72912-3359",
+                "region": "Arkansas",
+                "region_code": "NJ",
+            },
+            "created_at": parse_datetime("2023-05-07T18:53:59.761Z"),
+            "description": "Auctus asporto deserunt uredo vae adsidue mollitia laboriosam temeritas cerno. Venustas maiores consectetur. Cito somnus provident.",
+            "emails": [
+                {
+                    "email": "Nathan_Walter@gmail.com",
+                    "type": shared.PropertyEmailType.WORK,
+                },
+            ],
+            "id": "a3fd9f0b-13b4-40d6-8cd4-9a43e6d20643",
+            "image_urls": [
+                "https://picsum.photos/seed/iKwTH/3933/54",
+            ],
+            "is_active": False,
+            "latitude": -57.9167,
+            "longitude": 167.1389,
+            "metadata": [],
+            "name": "Murphy Ways Lofts",
+            "telephones": [
+                {
+                    "telephone": "+19309710348",
+                    "type": shared.PropertyTelephoneType.WORK,
+                },
+            ],
+            "timezone": "America/Los_Angeles",
+            "type": shared.PropertyBuildingType.STUDENT,
+            "unit_count": 132.0,
+            "updated_at": parse_datetime("2026-09-16T22:28:23.306Z"),
+            "year_built": 1963.0,
+        },
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.property_building is not None
+
+    # Handle response
+    print(res.property_building)
+
+```
+
+### Parameters
+
+| Parameter                                                                                          | Type                                                                                               | Required                                                                                           | Description                                                                                        |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `request`                                                                                          | [operations.PatchPropertyBuildingRequest](../../models/operations/patchpropertybuildingrequest.md) | :heavy_check_mark:                                                                                 | The request object to use for the request.                                                         |
+| `retries`                                                                                          | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                   | :heavy_minus_sign:                                                                                 | Configuration to override the default retry behavior of the client.                                |
+
+### Response
+
+**[operations.PatchPropertyBuildingResponse](../../models/operations/patchpropertybuildingresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## patch_property_charge
+
+Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="patchPropertyCharge" method="patch" path="/property/{connection_id}/charge/{id}" example="property_charge" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.patch_property_charge(request={
+        "property_charge": {
+            "balance_amount": 2174.0,
+            "created_at": parse_datetime("2020-02-13T15:06:35.052Z"),
+            "currency": "USD",
+            "due_at": parse_datetime("2023-06-13T08:54:02.758Z"),
+            "id": "37590521-3de6-4f9a-bbdd-ed73ba742192",
+            "is_recurring": True,
+            "metadata": [],
+            "name": "Rent",
+            "posted_at": parse_datetime("2023-06-13T08:54:02.758Z"),
+            "total_amount": 2174.0,
+            "type": shared.PropertyChargeType.RENT,
+            "updated_at": parse_datetime("2021-08-04T04:14:50.118Z"),
+        },
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.property_charge is not None
+
+    # Handle response
+    print(res.property_charge)
+
+```
+
+### Parameters
+
+| Parameter                                                                                      | Type                                                                                           | Required                                                                                       | Description                                                                                    |
+| ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `request`                                                                                      | [operations.PatchPropertyChargeRequest](../../models/operations/patchpropertychargerequest.md) | :heavy_check_mark:                                                                             | The request object to use for the request.                                                     |
+| `retries`                                                                                      | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                               | :heavy_minus_sign:                                                                             | Configuration to override the default retry behavior of the client.                            |
+
+### Response
+
+**[operations.PatchPropertyChargeResponse](../../models/operations/patchpropertychargeresponse.md)**
 
 ### Errors
 
@@ -1320,7 +2809,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Ed",
-            "id": "1d6ab377-ecd4-4d63-a3bc-0c5273450f47",
+            "id": "90ec53cd-120b-4b8f-895f-27af741f2252",
             "image_url": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg",
             "language": "es",
             "last_name": "Pacocha",
@@ -1334,7 +2823,7 @@ with UnifiedTo(
                     "type": shared.PropertyTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2025-07-25T16:27:22.994Z"),
+            "updated_at": parse_datetime("2025-07-27T03:06:13.402Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1357,6 +2846,69 @@ with UnifiedTo(
 ### Response
 
 **[operations.PatchPropertyGuestResponse](../../models/operations/patchpropertyguestresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## patch_property_lease
+
+Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="patchPropertyLease" method="patch" path="/property/{connection_id}/lease/{id}" example="property_lease" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.patch_property_lease(request={
+        "property_lease": {
+            "balance_amount": 0.0,
+            "created_at": parse_datetime("2023-06-18T17:26:45.443Z"),
+            "currency": "USD",
+            "end_at": parse_datetime("2023-10-11T17:49:50.467Z"),
+            "id": "261285fa-6510-4540-b698-303972706923",
+            "is_month_to_month": True,
+            "metadata": [],
+            "move_in_at": parse_datetime("2022-10-11T17:49:50.467Z"),
+            "notes": "Ascisco aliquam vulariter brevis amissio.",
+            "rent_amount": 974.0,
+            "start_at": parse_datetime("2022-10-11T17:49:50.467Z"),
+            "status": shared.PropertyLeaseStatus.ACTIVE,
+            "updated_at": parse_datetime("2024-01-23T12:44:03.954Z"),
+        },
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.property_lease is not None
+
+    # Handle response
+    print(res.property_lease)
+
+```
+
+### Parameters
+
+| Parameter                                                                                    | Type                                                                                         | Required                                                                                     | Description                                                                                  |
+| -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `request`                                                                                    | [operations.PatchPropertyLeaseRequest](../../models/operations/patchpropertyleaserequest.md) | :heavy_check_mark:                                                                           | The request object to use for the request.                                                   |
+| `retries`                                                                                    | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                             | :heavy_minus_sign:                                                                           | Configuration to override the default retry behavior of the client.                          |
+
+### Response
+
+**[operations.PatchPropertyLeaseResponse](../../models/operations/patchpropertyleaseresponse.md)**
 
 ### Errors
 
@@ -1416,7 +2968,7 @@ with UnifiedTo(
             "currency": "USD",
             "description": "Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.",
             "house_rules": "No smoking. No parties or events.",
-            "id": "2850c385-13aa-4694-bcb6-548b30d5ad0a",
+            "id": "14a0751a-c6a3-40ad-aa44-3ffcbc5fe610",
             "image_urls": [
                 "https://picsum.photos/seed/cCdY57x3Vw/2822/2061",
                 "https://picsum.photos/seed/nH6zsBCr/1004/2259",
@@ -1433,7 +2985,7 @@ with UnifiedTo(
             "start_price_amount": 470.0,
             "timezone": "America/Los_Angeles",
             "type": shared.PropertyListingType.ROOM,
-            "updated_at": parse_datetime("2026-10-06T03:33:18.388Z"),
+            "updated_at": parse_datetime("2026-10-08T01:23:01.469Z"),
             "web_url": "https://oval-junior.info",
         },
         "connection_id": "<id>",
@@ -1457,6 +3009,140 @@ with UnifiedTo(
 ### Response
 
 **[operations.PatchPropertyListingResponse](../../models/operations/patchpropertylistingresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## patch_property_payment
+
+Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="patchPropertyPayment" method="patch" path="/property/{connection_id}/payment/{id}" example="property_payment" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.patch_property_payment(request={
+        "property_payment": {
+            "created_at": parse_datetime("2021-04-12T17:20:54.352Z"),
+            "currency": "USD",
+            "id": "f91502d8-01b5-433a-bde2-ef8d36a1a196",
+            "metadata": [],
+            "method": shared.Method.DEBIT_CARD,
+            "notes": "Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.",
+            "paid_at": parse_datetime("2023-12-18T07:11:07.579Z"),
+            "status": shared.PropertyPaymentStatus.OTHER,
+            "total_amount": 4484.0,
+            "updated_at": parse_datetime("2021-12-21T09:28:47.312Z"),
+        },
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.property_payment is not None
+
+    # Handle response
+    print(res.property_payment)
+
+```
+
+### Parameters
+
+| Parameter                                                                                        | Type                                                                                             | Required                                                                                         | Description                                                                                      |
+| ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| `request`                                                                                        | [operations.PatchPropertyPaymentRequest](../../models/operations/patchpropertypaymentrequest.md) | :heavy_check_mark:                                                                               | The request object to use for the request.                                                       |
+| `retries`                                                                                        | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                 | :heavy_minus_sign:                                                                               | Configuration to override the default retry behavior of the client.                              |
+
+### Response
+
+**[operations.PatchPropertyPaymentResponse](../../models/operations/patchpropertypaymentresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## patch_property_prospect
+
+Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="patchPropertyProspect" method="patch" path="/property/{connection_id}/prospect/{id}" example="property_prospect" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.patch_property_prospect(request={
+        "property_prospect": {
+            "created_at": parse_datetime("2020-10-31T22:28:29.008Z"),
+            "currency": "USD",
+            "desired_move_in_at": parse_datetime("2024-01-28T11:44:15.995Z"),
+            "emails": [
+                {
+                    "email": "kristian.howe@outlook.com",
+                    "type": shared.PropertyEmailType.HOME,
+                },
+            ],
+            "first_name": "Kristian",
+            "id": "3ef5c36e-3baf-4991-a6e7-cb56badeb43b",
+            "last_name": "Howe",
+            "max_rent_amount": 1113.0,
+            "metadata": [],
+            "name": "Kristian Howe",
+            "source": "Walk-in",
+            "status": shared.PropertyProspectStatus.LEASED,
+            "telephones": [
+                {
+                    "telephone": "+12616412510",
+                    "type": shared.PropertyTelephoneType.MOBILE,
+                },
+            ],
+            "updated_at": parse_datetime("2026-10-27T02:12:26.701Z"),
+        },
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.property_prospect is not None
+
+    # Handle response
+    print(res.property_prospect)
+
+```
+
+### Parameters
+
+| Parameter                                                                                          | Type                                                                                               | Required                                                                                           | Description                                                                                        |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `request`                                                                                          | [operations.PatchPropertyProspectRequest](../../models/operations/patchpropertyprospectrequest.md) | :heavy_check_mark:                                                                                 | The request object to use for the request.                                                         |
+| `retries`                                                                                          | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                   | :heavy_minus_sign:                                                                                 | Configuration to override the default retry behavior of the client.                                |
+
+### Response
+
+**[operations.PatchPropertyProspectResponse](../../models/operations/patchpropertyprospectresponse.md)**
 
 ### Errors
 
@@ -1496,7 +3182,7 @@ with UnifiedTo(
             "guest_email": "mariam.metz@hotmail.com",
             "guest_name": "Mariam Metz",
             "guests": 6.0,
-            "id": "9018b760-27e9-40b3-aca8-72f12a5f6e4b",
+            "id": "b54ef530-cb95-43be-b61e-a942b777dc2d",
             "line_items": [
                 {
                     "amount": 1980.0,
@@ -1533,7 +3219,7 @@ with UnifiedTo(
             "start_at": parse_datetime("2022-09-25T17:17:08.838Z"),
             "status": shared.PropertyReservationStatus.PENDING,
             "total_amount": 2181.6,
-            "updated_at": parse_datetime("2022-11-19T13:13:33.727Z"),
+            "updated_at": parse_datetime("2022-11-19T18:05:02.068Z"),
             "web_url": "https://winged-lox.name/",
         },
         "connection_id": "<id>",
@@ -1557,6 +3243,81 @@ with UnifiedTo(
 ### Response
 
 **[operations.PatchPropertyReservationResponse](../../models/operations/patchpropertyreservationresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## patch_property_resident
+
+Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="patchPropertyResident" method="patch" path="/property/{connection_id}/resident/{id}" example="property_resident" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.patch_property_resident(request={
+        "property_resident": {
+            "balance_amount": 1150.0,
+            "created_at": parse_datetime("2020-07-09T03:49:17.269Z"),
+            "currency": "USD",
+            "emails": [
+                {
+                    "email": "sallie.daniel@hotmail.com",
+                    "type": shared.PropertyEmailType.HOME,
+                },
+            ],
+            "first_name": "Sallie",
+            "id": "3d2fcdb9-477e-4c81-8275-5aa714e24927",
+            "last_name": "Daniel",
+            "metadata": [],
+            "move_in_at": parse_datetime("2022-12-15T17:17:10.101Z"),
+            "name": "Sallie Daniel",
+            "notes": "Ait canto arguo optio ventus adiuvo odio abeo.",
+            "status": shared.PropertyResidentStatus.OTHER,
+            "telephones": [
+                {
+                    "telephone": "+13365370073",
+                    "type": shared.PropertyTelephoneType.MOBILE,
+                },
+            ],
+            "type": shared.PropertyResidentType.CO_RESIDENT,
+            "updated_at": parse_datetime("2021-12-27T14:57:39.799Z"),
+        },
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.property_resident is not None
+
+    # Handle response
+    print(res.property_resident)
+
+```
+
+### Parameters
+
+| Parameter                                                                                          | Type                                                                                               | Required                                                                                           | Description                                                                                        |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `request`                                                                                          | [operations.PatchPropertyResidentRequest](../../models/operations/patchpropertyresidentrequest.md) | :heavy_check_mark:                                                                                 | The request object to use for the request.                                                         |
+| `retries`                                                                                          | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                   | :heavy_minus_sign:                                                                                 | Configuration to override the default retry behavior of the client.                                |
+
+### Response
+
+**[operations.PatchPropertyResidentResponse](../../models/operations/patchpropertyresidentresponse.md)**
 
 ### Errors
 
@@ -1617,13 +3378,13 @@ with UnifiedTo(
             ],
             "content": "Attonbitus comitatus auditor. Tergo nostrum deleo vomica comprehendo tertius summopere. Apparatus incidunt tabula pauci confido colo fugiat umquam perferendis amitto.",
             "created_at": parse_datetime("2022-10-17T11:17:07.682Z"),
-            "id": "74590f5c-cca4-4237-a1f3-9fe149780e27",
+            "id": "046524c8-e45d-422b-8f6c-c1277338f6e0",
             "is_public": True,
             "metadata": [],
             "private_feedback": "Patria stella magni.",
             "rating": 3.0,
             "source": "Airbnb",
-            "updated_at": parse_datetime("2026-03-15T05:51:33.567Z"),
+            "updated_at": parse_datetime("2026-03-16T20:46:30.774Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1646,6 +3407,141 @@ with UnifiedTo(
 ### Response
 
 **[operations.PatchPropertyReviewResponse](../../models/operations/patchpropertyreviewresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## patch_property_unit
+
+Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="patchPropertyUnit" method="patch" path="/property/{connection_id}/unit/{id}" example="property_unit" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.patch_property_unit(request={
+        "property_unit": {
+            "amenities": [
+                "Dishwasher",
+                "In-unit laundry",
+                "Balcony",
+            ],
+            "bathrooms": 3.0,
+            "bedrooms": 2.0,
+            "created_at": parse_datetime("2022-05-30T23:01:41.452Z"),
+            "currency": "USD",
+            "description": "Conqueror optio vix fuga voveo.",
+            "floor": "2",
+            "id": "50f67778-e5a0-4ff1-b71f-2c2e84526a75",
+            "image_urls": [],
+            "is_available": False,
+            "market_rent_amount": 3829.0,
+            "metadata": [],
+            "name": "1946",
+            "square_feet": 598.0,
+            "status": shared.PropertyUnitStatus.UNAVAILABLE,
+            "updated_at": parse_datetime("2026-04-08T04:22:29.980Z"),
+        },
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.property_unit is not None
+
+    # Handle response
+    print(res.property_unit)
+
+```
+
+### Parameters
+
+| Parameter                                                                                  | Type                                                                                       | Required                                                                                   | Description                                                                                |
+| ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
+| `request`                                                                                  | [operations.PatchPropertyUnitRequest](../../models/operations/patchpropertyunitrequest.md) | :heavy_check_mark:                                                                         | The request object to use for the request.                                                 |
+| `retries`                                                                                  | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                           | :heavy_minus_sign:                                                                         | Configuration to override the default retry behavior of the client.                        |
+
+### Response
+
+**[operations.PatchPropertyUnitResponse](../../models/operations/patchpropertyunitresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## patch_property_workorder
+
+Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="patchPropertyWorkorder" method="patch" path="/property/{connection_id}/workorder/{id}" example="property_workorder" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.patch_property_workorder(request={
+        "property_workorder": {
+            "category": "General",
+            "completed_at": parse_datetime("2021-12-10T12:37:48.245Z"),
+            "cost_amount": 1363.0,
+            "created_at": parse_datetime("2020-02-29T13:01:14.602Z"),
+            "currency": "USD",
+            "description": "Substantia confido accommodo verumtamen valetudo numquam.",
+            "due_at": parse_datetime("2024-01-05T21:50:39.334Z"),
+            "id": "639a1cfc-1c4f-40c8-b6e6-243fd4a5c6d9",
+            "is_entry_permitted": False,
+            "metadata": [],
+            "name": "Broken dishwasher",
+            "priority": shared.Priority.HIGH,
+            "scheduled_at": parse_datetime("2024-01-02T03:43:37.840Z"),
+            "status": shared.PropertyWorkorderStatus.COMPLETED,
+            "updated_at": parse_datetime("2020-11-26T21:54:16.681Z"),
+        },
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.property_workorder is not None
+
+    # Handle response
+    print(res.property_workorder)
+
+```
+
+### Parameters
+
+| Parameter                                                                                            | Type                                                                                                 | Required                                                                                             | Description                                                                                          |
+| ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `request`                                                                                            | [operations.PatchPropertyWorkorderRequest](../../models/operations/patchpropertyworkorderrequest.md) | :heavy_check_mark:                                                                                   | The request object to use for the request.                                                           |
+| `retries`                                                                                            | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                     | :heavy_minus_sign:                                                                                   | Configuration to override the default retry behavior of the client.                                  |
+
+### Response
+
+**[operations.PatchPropertyWorkorderResponse](../../models/operations/patchpropertyworkorderresponse.md)**
 
 ### Errors
 
@@ -1700,6 +3596,100 @@ with UnifiedTo(
 | --------------- | --------------- | --------------- |
 | errors.SDKError | 4XX, 5XX        | \*/\*           |
 
+## remove_property_building
+
+Deletes the PropertyBuilding identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="removePropertyBuilding" method="delete" path="/property/{connection_id}/building/{id}" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.remove_property_building(request={
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res is not None
+
+    # Handle response
+    print(res)
+
+```
+
+### Parameters
+
+| Parameter                                                                                            | Type                                                                                                 | Required                                                                                             | Description                                                                                          |
+| ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `request`                                                                                            | [operations.RemovePropertyBuildingRequest](../../models/operations/removepropertybuildingrequest.md) | :heavy_check_mark:                                                                                   | The request object to use for the request.                                                           |
+| `retries`                                                                                            | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                     | :heavy_minus_sign:                                                                                   | Configuration to override the default retry behavior of the client.                                  |
+
+### Response
+
+**[operations.RemovePropertyBuildingResponse](../../models/operations/removepropertybuildingresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## remove_property_charge
+
+Deletes the PropertyCharge identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="removePropertyCharge" method="delete" path="/property/{connection_id}/charge/{id}" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.remove_property_charge(request={
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res is not None
+
+    # Handle response
+    print(res)
+
+```
+
+### Parameters
+
+| Parameter                                                                                        | Type                                                                                             | Required                                                                                         | Description                                                                                      |
+| ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| `request`                                                                                        | [operations.RemovePropertyChargeRequest](../../models/operations/removepropertychargerequest.md) | :heavy_check_mark:                                                                               | The request object to use for the request.                                                       |
+| `retries`                                                                                        | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                 | :heavy_minus_sign:                                                                               | Configuration to override the default retry behavior of the client.                              |
+
+### Response
+
+**[operations.RemovePropertyChargeResponse](../../models/operations/removepropertychargeresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
 ## remove_property_guest
 
 Deletes the PropertyGuest identified by `id`.
@@ -1740,6 +3730,53 @@ with UnifiedTo(
 ### Response
 
 **[operations.RemovePropertyGuestResponse](../../models/operations/removepropertyguestresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## remove_property_lease
+
+Deletes the PropertyLease identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="removePropertyLease" method="delete" path="/property/{connection_id}/lease/{id}" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.remove_property_lease(request={
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res is not None
+
+    # Handle response
+    print(res)
+
+```
+
+### Parameters
+
+| Parameter                                                                                      | Type                                                                                           | Required                                                                                       | Description                                                                                    |
+| ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `request`                                                                                      | [operations.RemovePropertyLeaseRequest](../../models/operations/removepropertyleaserequest.md) | :heavy_check_mark:                                                                             | The request object to use for the request.                                                     |
+| `retries`                                                                                      | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                               | :heavy_minus_sign:                                                                             | Configuration to override the default retry behavior of the client.                            |
+
+### Response
+
+**[operations.RemovePropertyLeaseResponse](../../models/operations/removepropertyleaseresponse.md)**
 
 ### Errors
 
@@ -1794,6 +3831,100 @@ with UnifiedTo(
 | --------------- | --------------- | --------------- |
 | errors.SDKError | 4XX, 5XX        | \*/\*           |
 
+## remove_property_payment
+
+Deletes the PropertyPayment identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="removePropertyPayment" method="delete" path="/property/{connection_id}/payment/{id}" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.remove_property_payment(request={
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res is not None
+
+    # Handle response
+    print(res)
+
+```
+
+### Parameters
+
+| Parameter                                                                                          | Type                                                                                               | Required                                                                                           | Description                                                                                        |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `request`                                                                                          | [operations.RemovePropertyPaymentRequest](../../models/operations/removepropertypaymentrequest.md) | :heavy_check_mark:                                                                                 | The request object to use for the request.                                                         |
+| `retries`                                                                                          | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                   | :heavy_minus_sign:                                                                                 | Configuration to override the default retry behavior of the client.                                |
+
+### Response
+
+**[operations.RemovePropertyPaymentResponse](../../models/operations/removepropertypaymentresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## remove_property_prospect
+
+Deletes the PropertyProspect identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="removePropertyProspect" method="delete" path="/property/{connection_id}/prospect/{id}" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.remove_property_prospect(request={
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res is not None
+
+    # Handle response
+    print(res)
+
+```
+
+### Parameters
+
+| Parameter                                                                                            | Type                                                                                                 | Required                                                                                             | Description                                                                                          |
+| ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `request`                                                                                            | [operations.RemovePropertyProspectRequest](../../models/operations/removepropertyprospectrequest.md) | :heavy_check_mark:                                                                                   | The request object to use for the request.                                                           |
+| `retries`                                                                                            | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                     | :heavy_minus_sign:                                                                                   | Configuration to override the default retry behavior of the client.                                  |
+
+### Response
+
+**[operations.RemovePropertyProspectResponse](../../models/operations/removepropertyprospectresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
 ## remove_property_reservation
 
 Deletes the PropertyReservation identified by `id`.
@@ -1841,6 +3972,147 @@ with UnifiedTo(
 | --------------- | --------------- | --------------- |
 | errors.SDKError | 4XX, 5XX        | \*/\*           |
 
+## remove_property_resident
+
+Deletes the PropertyResident identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="removePropertyResident" method="delete" path="/property/{connection_id}/resident/{id}" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.remove_property_resident(request={
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res is not None
+
+    # Handle response
+    print(res)
+
+```
+
+### Parameters
+
+| Parameter                                                                                            | Type                                                                                                 | Required                                                                                             | Description                                                                                          |
+| ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `request`                                                                                            | [operations.RemovePropertyResidentRequest](../../models/operations/removepropertyresidentrequest.md) | :heavy_check_mark:                                                                                   | The request object to use for the request.                                                           |
+| `retries`                                                                                            | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                     | :heavy_minus_sign:                                                                                   | Configuration to override the default retry behavior of the client.                                  |
+
+### Response
+
+**[operations.RemovePropertyResidentResponse](../../models/operations/removepropertyresidentresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## remove_property_unit
+
+Deletes the PropertyUnit identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="removePropertyUnit" method="delete" path="/property/{connection_id}/unit/{id}" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.remove_property_unit(request={
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res is not None
+
+    # Handle response
+    print(res)
+
+```
+
+### Parameters
+
+| Parameter                                                                                    | Type                                                                                         | Required                                                                                     | Description                                                                                  |
+| -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `request`                                                                                    | [operations.RemovePropertyUnitRequest](../../models/operations/removepropertyunitrequest.md) | :heavy_check_mark:                                                                           | The request object to use for the request.                                                   |
+| `retries`                                                                                    | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                             | :heavy_minus_sign:                                                                           | Configuration to override the default retry behavior of the client.                          |
+
+### Response
+
+**[operations.RemovePropertyUnitResponse](../../models/operations/removepropertyunitresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## remove_property_workorder
+
+Deletes the PropertyWorkorder identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="removePropertyWorkorder" method="delete" path="/property/{connection_id}/workorder/{id}" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.remove_property_workorder(request={
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res is not None
+
+    # Handle response
+    print(res)
+
+```
+
+### Parameters
+
+| Parameter                                                                                              | Type                                                                                                   | Required                                                                                               | Description                                                                                            |
+| ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ |
+| `request`                                                                                              | [operations.RemovePropertyWorkorderRequest](../../models/operations/removepropertyworkorderrequest.md) | :heavy_check_mark:                                                                                     | The request object to use for the request.                                                             |
+| `retries`                                                                                              | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                       | :heavy_minus_sign:                                                                                     | Configuration to override the default retry behavior of the client.                                    |
+
+### Response
+
+**[operations.RemovePropertyWorkorderResponse](../../models/operations/removepropertyworkorderresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
 ## update_analytics_property
 
 Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body.
@@ -1864,10 +4136,10 @@ with UnifiedTo(
         "analytics_property": {
             "created_at": parse_datetime("2021-09-05T19:04:58.430Z"),
             "currency": "USD",
-            "id": "716dc2d1-0c70-4eca-a85c-3740bf412362",
+            "id": "19138ec4-b7ec-47c2-ab19-0486b1aba87c",
             "name": "Graham - Glover",
             "timezone": "UTC",
-            "updated_at": parse_datetime("2021-09-15T00:58:21.977Z"),
+            "updated_at": parse_datetime("2021-09-15T01:12:01.002Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1890,6 +4162,155 @@ with UnifiedTo(
 ### Response
 
 **[operations.UpdateAnalyticsPropertyResponse](../../models/operations/updateanalyticspropertyresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## update_property_building
+
+Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="updatePropertyBuilding" method="put" path="/property/{connection_id}/building/{id}" example="property_building" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.update_property_building(request={
+        "property_building": {
+            "address": {
+                "address1": "29067 West Street",
+                "city": "West Noemy",
+                "country": "United States",
+                "country_code": "US",
+                "postal_code": "72912-3359",
+                "region": "Arkansas",
+                "region_code": "NJ",
+            },
+            "created_at": parse_datetime("2023-05-07T18:53:59.761Z"),
+            "description": "Auctus asporto deserunt uredo vae adsidue mollitia laboriosam temeritas cerno. Venustas maiores consectetur. Cito somnus provident.",
+            "emails": [
+                {
+                    "email": "Nathan_Walter@gmail.com",
+                    "type": shared.PropertyEmailType.WORK,
+                },
+            ],
+            "id": "a3fd9f0b-13b4-40d6-8cd4-9a43e6d20643",
+            "image_urls": [
+                "https://picsum.photos/seed/iKwTH/3933/54",
+            ],
+            "is_active": False,
+            "latitude": -57.9167,
+            "longitude": 167.1389,
+            "metadata": [],
+            "name": "Murphy Ways Lofts",
+            "telephones": [
+                {
+                    "telephone": "+19309710348",
+                    "type": shared.PropertyTelephoneType.WORK,
+                },
+            ],
+            "timezone": "America/Los_Angeles",
+            "type": shared.PropertyBuildingType.STUDENT,
+            "unit_count": 132.0,
+            "updated_at": parse_datetime("2026-09-16T22:28:23.306Z"),
+            "year_built": 1963.0,
+        },
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.property_building is not None
+
+    # Handle response
+    print(res.property_building)
+
+```
+
+### Parameters
+
+| Parameter                                                                                            | Type                                                                                                 | Required                                                                                             | Description                                                                                          |
+| ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `request`                                                                                            | [operations.UpdatePropertyBuildingRequest](../../models/operations/updatepropertybuildingrequest.md) | :heavy_check_mark:                                                                                   | The request object to use for the request.                                                           |
+| `retries`                                                                                            | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                     | :heavy_minus_sign:                                                                                   | Configuration to override the default retry behavior of the client.                                  |
+
+### Response
+
+**[operations.UpdatePropertyBuildingResponse](../../models/operations/updatepropertybuildingresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## update_property_charge
+
+Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="updatePropertyCharge" method="put" path="/property/{connection_id}/charge/{id}" example="property_charge" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.update_property_charge(request={
+        "property_charge": {
+            "balance_amount": 2174.0,
+            "created_at": parse_datetime("2020-02-13T15:06:35.052Z"),
+            "currency": "USD",
+            "due_at": parse_datetime("2023-06-13T08:54:02.758Z"),
+            "id": "37590521-3de6-4f9a-bbdd-ed73ba742192",
+            "is_recurring": True,
+            "metadata": [],
+            "name": "Rent",
+            "posted_at": parse_datetime("2023-06-13T08:54:02.758Z"),
+            "total_amount": 2174.0,
+            "type": shared.PropertyChargeType.RENT,
+            "updated_at": parse_datetime("2021-08-04T04:14:50.118Z"),
+        },
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.property_charge is not None
+
+    # Handle response
+    print(res.property_charge)
+
+```
+
+### Parameters
+
+| Parameter                                                                                        | Type                                                                                             | Required                                                                                         | Description                                                                                      |
+| ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| `request`                                                                                        | [operations.UpdatePropertyChargeRequest](../../models/operations/updatepropertychargerequest.md) | :heavy_check_mark:                                                                               | The request object to use for the request.                                                       |
+| `retries`                                                                                        | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                 | :heavy_minus_sign:                                                                               | Configuration to override the default retry behavior of the client.                              |
+
+### Response
+
+**[operations.UpdatePropertyChargeResponse](../../models/operations/updatepropertychargeresponse.md)**
 
 ### Errors
 
@@ -1935,7 +4356,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Ed",
-            "id": "1d6ab377-ecd4-4d63-a3bc-0c5273450f47",
+            "id": "90ec53cd-120b-4b8f-895f-27af741f2252",
             "image_url": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg",
             "language": "es",
             "last_name": "Pacocha",
@@ -1949,7 +4370,7 @@ with UnifiedTo(
                     "type": shared.PropertyTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2025-07-25T16:27:22.994Z"),
+            "updated_at": parse_datetime("2025-07-27T03:06:13.402Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1972,6 +4393,69 @@ with UnifiedTo(
 ### Response
 
 **[operations.UpdatePropertyGuestResponse](../../models/operations/updatepropertyguestresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## update_property_lease
+
+Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="updatePropertyLease" method="put" path="/property/{connection_id}/lease/{id}" example="property_lease" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.update_property_lease(request={
+        "property_lease": {
+            "balance_amount": 0.0,
+            "created_at": parse_datetime("2023-06-18T17:26:45.443Z"),
+            "currency": "USD",
+            "end_at": parse_datetime("2023-10-11T17:49:50.467Z"),
+            "id": "261285fa-6510-4540-b698-303972706923",
+            "is_month_to_month": True,
+            "metadata": [],
+            "move_in_at": parse_datetime("2022-10-11T17:49:50.467Z"),
+            "notes": "Ascisco aliquam vulariter brevis amissio.",
+            "rent_amount": 974.0,
+            "start_at": parse_datetime("2022-10-11T17:49:50.467Z"),
+            "status": shared.PropertyLeaseStatus.ACTIVE,
+            "updated_at": parse_datetime("2024-01-23T12:44:03.954Z"),
+        },
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.property_lease is not None
+
+    # Handle response
+    print(res.property_lease)
+
+```
+
+### Parameters
+
+| Parameter                                                                                      | Type                                                                                           | Required                                                                                       | Description                                                                                    |
+| ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `request`                                                                                      | [operations.UpdatePropertyLeaseRequest](../../models/operations/updatepropertyleaserequest.md) | :heavy_check_mark:                                                                             | The request object to use for the request.                                                     |
+| `retries`                                                                                      | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                               | :heavy_minus_sign:                                                                             | Configuration to override the default retry behavior of the client.                            |
+
+### Response
+
+**[operations.UpdatePropertyLeaseResponse](../../models/operations/updatepropertyleaseresponse.md)**
 
 ### Errors
 
@@ -2031,7 +4515,7 @@ with UnifiedTo(
             "currency": "USD",
             "description": "Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.",
             "house_rules": "No smoking. No parties or events.",
-            "id": "2850c385-13aa-4694-bcb6-548b30d5ad0a",
+            "id": "14a0751a-c6a3-40ad-aa44-3ffcbc5fe610",
             "image_urls": [
                 "https://picsum.photos/seed/cCdY57x3Vw/2822/2061",
                 "https://picsum.photos/seed/nH6zsBCr/1004/2259",
@@ -2048,7 +4532,7 @@ with UnifiedTo(
             "start_price_amount": 470.0,
             "timezone": "America/Los_Angeles",
             "type": shared.PropertyListingType.ROOM,
-            "updated_at": parse_datetime("2026-10-06T03:33:18.388Z"),
+            "updated_at": parse_datetime("2026-10-08T01:23:01.469Z"),
             "web_url": "https://oval-junior.info",
         },
         "connection_id": "<id>",
@@ -2072,6 +4556,140 @@ with UnifiedTo(
 ### Response
 
 **[operations.UpdatePropertyListingResponse](../../models/operations/updatepropertylistingresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## update_property_payment
+
+Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="updatePropertyPayment" method="put" path="/property/{connection_id}/payment/{id}" example="property_payment" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.update_property_payment(request={
+        "property_payment": {
+            "created_at": parse_datetime("2021-04-12T17:20:54.352Z"),
+            "currency": "USD",
+            "id": "f91502d8-01b5-433a-bde2-ef8d36a1a196",
+            "metadata": [],
+            "method": shared.Method.DEBIT_CARD,
+            "notes": "Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.",
+            "paid_at": parse_datetime("2023-12-18T07:11:07.579Z"),
+            "status": shared.PropertyPaymentStatus.OTHER,
+            "total_amount": 4484.0,
+            "updated_at": parse_datetime("2021-12-21T09:28:47.312Z"),
+        },
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.property_payment is not None
+
+    # Handle response
+    print(res.property_payment)
+
+```
+
+### Parameters
+
+| Parameter                                                                                          | Type                                                                                               | Required                                                                                           | Description                                                                                        |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `request`                                                                                          | [operations.UpdatePropertyPaymentRequest](../../models/operations/updatepropertypaymentrequest.md) | :heavy_check_mark:                                                                                 | The request object to use for the request.                                                         |
+| `retries`                                                                                          | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                   | :heavy_minus_sign:                                                                                 | Configuration to override the default retry behavior of the client.                                |
+
+### Response
+
+**[operations.UpdatePropertyPaymentResponse](../../models/operations/updatepropertypaymentresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## update_property_prospect
+
+Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="updatePropertyProspect" method="put" path="/property/{connection_id}/prospect/{id}" example="property_prospect" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.update_property_prospect(request={
+        "property_prospect": {
+            "created_at": parse_datetime("2020-10-31T22:28:29.008Z"),
+            "currency": "USD",
+            "desired_move_in_at": parse_datetime("2024-01-28T11:44:15.995Z"),
+            "emails": [
+                {
+                    "email": "kristian.howe@outlook.com",
+                    "type": shared.PropertyEmailType.HOME,
+                },
+            ],
+            "first_name": "Kristian",
+            "id": "3ef5c36e-3baf-4991-a6e7-cb56badeb43b",
+            "last_name": "Howe",
+            "max_rent_amount": 1113.0,
+            "metadata": [],
+            "name": "Kristian Howe",
+            "source": "Walk-in",
+            "status": shared.PropertyProspectStatus.LEASED,
+            "telephones": [
+                {
+                    "telephone": "+12616412510",
+                    "type": shared.PropertyTelephoneType.MOBILE,
+                },
+            ],
+            "updated_at": parse_datetime("2026-10-27T02:12:26.701Z"),
+        },
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.property_prospect is not None
+
+    # Handle response
+    print(res.property_prospect)
+
+```
+
+### Parameters
+
+| Parameter                                                                                            | Type                                                                                                 | Required                                                                                             | Description                                                                                          |
+| ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `request`                                                                                            | [operations.UpdatePropertyProspectRequest](../../models/operations/updatepropertyprospectrequest.md) | :heavy_check_mark:                                                                                   | The request object to use for the request.                                                           |
+| `retries`                                                                                            | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                     | :heavy_minus_sign:                                                                                   | Configuration to override the default retry behavior of the client.                                  |
+
+### Response
+
+**[operations.UpdatePropertyProspectResponse](../../models/operations/updatepropertyprospectresponse.md)**
 
 ### Errors
 
@@ -2111,7 +4729,7 @@ with UnifiedTo(
             "guest_email": "mariam.metz@hotmail.com",
             "guest_name": "Mariam Metz",
             "guests": 6.0,
-            "id": "9018b760-27e9-40b3-aca8-72f12a5f6e4b",
+            "id": "b54ef530-cb95-43be-b61e-a942b777dc2d",
             "line_items": [
                 {
                     "amount": 1980.0,
@@ -2148,7 +4766,7 @@ with UnifiedTo(
             "start_at": parse_datetime("2022-09-25T17:17:08.838Z"),
             "status": shared.PropertyReservationStatus.PENDING,
             "total_amount": 2181.6,
-            "updated_at": parse_datetime("2022-11-19T13:13:33.727Z"),
+            "updated_at": parse_datetime("2022-11-19T18:05:02.068Z"),
             "web_url": "https://winged-lox.name/",
         },
         "connection_id": "<id>",
@@ -2172,6 +4790,81 @@ with UnifiedTo(
 ### Response
 
 **[operations.UpdatePropertyReservationResponse](../../models/operations/updatepropertyreservationresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## update_property_resident
+
+Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="updatePropertyResident" method="put" path="/property/{connection_id}/resident/{id}" example="property_resident" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.update_property_resident(request={
+        "property_resident": {
+            "balance_amount": 1150.0,
+            "created_at": parse_datetime("2020-07-09T03:49:17.269Z"),
+            "currency": "USD",
+            "emails": [
+                {
+                    "email": "sallie.daniel@hotmail.com",
+                    "type": shared.PropertyEmailType.HOME,
+                },
+            ],
+            "first_name": "Sallie",
+            "id": "3d2fcdb9-477e-4c81-8275-5aa714e24927",
+            "last_name": "Daniel",
+            "metadata": [],
+            "move_in_at": parse_datetime("2022-12-15T17:17:10.101Z"),
+            "name": "Sallie Daniel",
+            "notes": "Ait canto arguo optio ventus adiuvo odio abeo.",
+            "status": shared.PropertyResidentStatus.OTHER,
+            "telephones": [
+                {
+                    "telephone": "+13365370073",
+                    "type": shared.PropertyTelephoneType.MOBILE,
+                },
+            ],
+            "type": shared.PropertyResidentType.CO_RESIDENT,
+            "updated_at": parse_datetime("2021-12-27T14:57:39.799Z"),
+        },
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.property_resident is not None
+
+    # Handle response
+    print(res.property_resident)
+
+```
+
+### Parameters
+
+| Parameter                                                                                            | Type                                                                                                 | Required                                                                                             | Description                                                                                          |
+| ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `request`                                                                                            | [operations.UpdatePropertyResidentRequest](../../models/operations/updatepropertyresidentrequest.md) | :heavy_check_mark:                                                                                   | The request object to use for the request.                                                           |
+| `retries`                                                                                            | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                     | :heavy_minus_sign:                                                                                   | Configuration to override the default retry behavior of the client.                                  |
+
+### Response
+
+**[operations.UpdatePropertyResidentResponse](../../models/operations/updatepropertyresidentresponse.md)**
 
 ### Errors
 
@@ -2232,13 +4925,13 @@ with UnifiedTo(
             ],
             "content": "Attonbitus comitatus auditor. Tergo nostrum deleo vomica comprehendo tertius summopere. Apparatus incidunt tabula pauci confido colo fugiat umquam perferendis amitto.",
             "created_at": parse_datetime("2022-10-17T11:17:07.682Z"),
-            "id": "74590f5c-cca4-4237-a1f3-9fe149780e27",
+            "id": "046524c8-e45d-422b-8f6c-c1277338f6e0",
             "is_public": True,
             "metadata": [],
             "private_feedback": "Patria stella magni.",
             "rating": 3.0,
             "source": "Airbnb",
-            "updated_at": parse_datetime("2026-03-15T05:51:33.567Z"),
+            "updated_at": parse_datetime("2026-03-16T20:46:30.774Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2261,6 +4954,141 @@ with UnifiedTo(
 ### Response
 
 **[operations.UpdatePropertyReviewResponse](../../models/operations/updatepropertyreviewresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## update_property_unit
+
+Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="updatePropertyUnit" method="put" path="/property/{connection_id}/unit/{id}" example="property_unit" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.update_property_unit(request={
+        "property_unit": {
+            "amenities": [
+                "Dishwasher",
+                "In-unit laundry",
+                "Balcony",
+            ],
+            "bathrooms": 3.0,
+            "bedrooms": 2.0,
+            "created_at": parse_datetime("2022-05-30T23:01:41.452Z"),
+            "currency": "USD",
+            "description": "Conqueror optio vix fuga voveo.",
+            "floor": "2",
+            "id": "50f67778-e5a0-4ff1-b71f-2c2e84526a75",
+            "image_urls": [],
+            "is_available": False,
+            "market_rent_amount": 3829.0,
+            "metadata": [],
+            "name": "1946",
+            "square_feet": 598.0,
+            "status": shared.PropertyUnitStatus.UNAVAILABLE,
+            "updated_at": parse_datetime("2026-04-08T04:22:29.980Z"),
+        },
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.property_unit is not None
+
+    # Handle response
+    print(res.property_unit)
+
+```
+
+### Parameters
+
+| Parameter                                                                                    | Type                                                                                         | Required                                                                                     | Description                                                                                  |
+| -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `request`                                                                                    | [operations.UpdatePropertyUnitRequest](../../models/operations/updatepropertyunitrequest.md) | :heavy_check_mark:                                                                           | The request object to use for the request.                                                   |
+| `retries`                                                                                    | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                             | :heavy_minus_sign:                                                                           | Configuration to override the default retry behavior of the client.                          |
+
+### Response
+
+**[operations.UpdatePropertyUnitResponse](../../models/operations/updatepropertyunitresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## update_property_workorder
+
+Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="updatePropertyWorkorder" method="put" path="/property/{connection_id}/workorder/{id}" example="property_workorder" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.update_property_workorder(request={
+        "property_workorder": {
+            "category": "General",
+            "completed_at": parse_datetime("2021-12-10T12:37:48.245Z"),
+            "cost_amount": 1363.0,
+            "created_at": parse_datetime("2020-02-29T13:01:14.602Z"),
+            "currency": "USD",
+            "description": "Substantia confido accommodo verumtamen valetudo numquam.",
+            "due_at": parse_datetime("2024-01-05T21:50:39.334Z"),
+            "id": "639a1cfc-1c4f-40c8-b6e6-243fd4a5c6d9",
+            "is_entry_permitted": False,
+            "metadata": [],
+            "name": "Broken dishwasher",
+            "priority": shared.Priority.HIGH,
+            "scheduled_at": parse_datetime("2024-01-02T03:43:37.840Z"),
+            "status": shared.PropertyWorkorderStatus.COMPLETED,
+            "updated_at": parse_datetime("2020-11-26T21:54:16.681Z"),
+        },
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.property_workorder is not None
+
+    # Handle response
+    print(res.property_workorder)
+
+```
+
+### Parameters
+
+| Parameter                                                                                              | Type                                                                                                   | Required                                                                                               | Description                                                                                            |
+| ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ |
+| `request`                                                                                              | [operations.UpdatePropertyWorkorderRequest](../../models/operations/updatepropertyworkorderrequest.md) | :heavy_check_mark:                                                                                     | The request object to use for the request.                                                             |
+| `retries`                                                                                              | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                       | :heavy_minus_sign:                                                                                     | Configuration to override the default retry behavior of the client.                                    |
+
+### Response
+
+**[operations.UpdatePropertyWorkorderResponse](../../models/operations/updatepropertyworkorderresponse.md)**
 
 ### Errors
 

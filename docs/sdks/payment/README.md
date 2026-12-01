@@ -7,25 +7,31 @@
 * [create_payment_link](#create_payment_link) - Create a link
 * [create_payment_payment](#create_payment_payment) - Create a payment
 * [create_payment_subscription](#create_payment_subscription) - Create a subscription
+* [create_property_payment](#create_property_payment) - Create a payment
 * [get_payment_link](#get_payment_link) - Retrieve a link
 * [get_payment_payment](#get_payment_payment) - Retrieve a payment
 * [get_payment_payout](#get_payment_payout) - Retrieve a payout
 * [get_payment_refund](#get_payment_refund) - Retrieve a refund
 * [get_payment_subscription](#get_payment_subscription) - Retrieve a subscription
+* [get_property_payment](#get_property_payment) - Retrieve a payment
 * [list_payment_links](#list_payment_links) - List all links
 * [list_payment_payments](#list_payment_payments) - List all payments
 * [list_payment_payouts](#list_payment_payouts) - List all payouts
 * [list_payment_refunds](#list_payment_refunds) - List all refunds
 * [list_payment_subscriptions](#list_payment_subscriptions) - List all subscriptions
+* [list_property_payments](#list_property_payments) - List all payments
 * [patch_payment_link](#patch_payment_link) - Update a link
 * [patch_payment_payment](#patch_payment_payment) - Update a payment
 * [patch_payment_subscription](#patch_payment_subscription) - Update a subscription
+* [patch_property_payment](#patch_property_payment) - Update a payment
 * [remove_payment_link](#remove_payment_link) - Remove a link
 * [remove_payment_payment](#remove_payment_payment) - Remove a payment
 * [remove_payment_subscription](#remove_payment_subscription) - Remove a subscription
+* [remove_property_payment](#remove_property_payment) - Remove a payment
 * [update_payment_link](#update_payment_link) - Update a link
 * [update_payment_payment](#update_payment_payment) - Update a payment
 * [update_payment_subscription](#update_payment_subscription) - Update a subscription
+* [update_property_payment](#update_property_payment) - Update a payment
 
 ## create_payment_link
 
@@ -55,13 +61,13 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
             "currency": "CAD",
             "description": "The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen",
-            "id": "9eb11c61-8204-4d7e-9185-837fc650acd2",
+            "id": "d1e3967c-f3ea-49de-a44d-3009c0c6ff41",
             "is_active": True,
             "is_chargeable_now": True,
             "lineitems": [
                 {
                     "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
-                    "id": "0746f44c-d487-4fd9-8802-9c30c9d1e520",
+                    "id": "a448d394-8c96-4435-9400-d0babcd8074a",
                     "item_description": "Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship",
                     "item_name": "Electronic Metal Tuna",
                     "tax_amount": 0.0,
@@ -73,7 +79,7 @@ with UnifiedTo(
                 {
                     "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
                     "discount_amount": 424.32,
-                    "id": "fe447b35-74a9-4b27-85cf-7c18858ffef9",
+                    "id": "80a20914-ff44-4f8a-9b8f-8e457d81ba0f",
                     "item_description": "Soft Computer designed with Bronze for junior performance",
                     "item_name": "Rustic Concrete Shoes",
                     "notes": "Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.",
@@ -85,7 +91,7 @@ with UnifiedTo(
                 },
                 {
                     "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
-                    "id": "f5f03946-15a7-41a8-9875-5a720974dcd8",
+                    "id": "36f6c474-ef54-420d-af79-7bf8fae08a75",
                     "item_description": "The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons",
                     "item_name": "Intelligent Marble Keyboard",
                     "notes": "Damnatio aut bene.",
@@ -98,8 +104,8 @@ with UnifiedTo(
             ],
             "metadata": [],
             "success_url": "https://finished-retention.com",
-            "updated_at": parse_datetime("2024-04-23T07:38:35.835Z"),
-            "url": "https://pay.example.com/9eb11c61-8204-4d7e-9185-837fc650acd2",
+            "updated_at": parse_datetime("2024-04-23T19:35:26.353Z"),
+            "url": "https://pay.example.com/d1e3967c-f3ea-49de-a44d-3009c0c6ff41",
         },
         "connection_id": "<id>",
     })
@@ -156,7 +162,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-03-10T00:19:42.086Z"),
             "currency": "EUR",
             "fee_amount": 2055.82,
-            "id": "21716812-3abf-4a65-82d4-9e6d44521b59",
+            "id": "181255bf-723d-4c56-97f0-fae0e96ff19b",
             "metadata": [],
             "net_amount": 68824.18,
             "notes": "Auctus patruus causa vulnus decet thymum curvo eligendi.",
@@ -168,7 +174,7 @@ with UnifiedTo(
             "tip_amount": 0.0,
             "total_amount": 70880.0,
             "type": shared.PaymentPaymentType.INVOICE,
-            "updated_at": parse_datetime("2025-11-07T07:25:46.032Z"),
+            "updated_at": parse_datetime("2025-11-08T19:53:51.094Z"),
         },
         "connection_id": "<id>",
     })
@@ -224,7 +230,7 @@ with UnifiedTo(
             "current_period_start_at": parse_datetime("2023-05-08T10:11:03.414Z"),
             "day_of_month": 8.0,
             "description": "New Bike model with 94 GB RAM, 813 GB storage, and narrow features",
-            "id": "e2884cf5-7922-42a6-92e1-014ddbf07c5d",
+            "id": "d323b6d1-6ced-44f3-bfdb-8c1dcf52ca04",
             "interval": 1.0,
             "interval_unit": shared.IntervalUnit.YEAR,
             "lineitems": [],
@@ -233,7 +239,7 @@ with UnifiedTo(
             "start_at": parse_datetime("2023-05-08T10:11:03.414Z"),
             "status": shared.PaymentSubscriptionStatus.ACTIVE,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2023-10-09T03:36:54.215Z"),
+            "updated_at": parse_datetime("2023-10-09T09:10:15.579Z"),
         },
         "connection_id": "<id>",
     })
@@ -255,6 +261,65 @@ with UnifiedTo(
 ### Response
 
 **[operations.CreatePaymentSubscriptionResponse](../../models/operations/createpaymentsubscriptionresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## create_property_payment
+
+Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are mapped to the provider's API. Returns the created PropertyPayment.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="createPropertyPayment" method="post" path="/property/{connection_id}/payment" example="property_payment" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.payment.create_property_payment(request={
+        "property_payment": {
+            "created_at": parse_datetime("2021-04-12T17:20:54.352Z"),
+            "currency": "USD",
+            "id": "9d70b402-46fb-4dfc-a468-1c01b7c5a9d1",
+            "metadata": [],
+            "method": shared.Method.DEBIT_CARD,
+            "notes": "Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.",
+            "paid_at": parse_datetime("2023-12-18T07:11:07.579Z"),
+            "status": shared.PropertyPaymentStatus.OTHER,
+            "total_amount": 4484.0,
+            "updated_at": parse_datetime("2021-12-21T09:28:47.310Z"),
+        },
+        "connection_id": "<id>",
+    })
+
+    assert res.property_payment is not None
+
+    # Handle response
+    print(res.property_payment)
+
+```
+
+### Parameters
+
+| Parameter                                                                                          | Type                                                                                               | Required                                                                                           | Description                                                                                        |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `request`                                                                                          | [operations.CreatePropertyPaymentRequest](../../models/operations/createpropertypaymentrequest.md) | :heavy_check_mark:                                                                                 | The request object to use for the request.                                                         |
+| `retries`                                                                                          | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                   | :heavy_minus_sign:                                                                                 | Configuration to override the default retry behavior of the client.                                |
+
+### Response
+
+**[operations.CreatePropertyPaymentResponse](../../models/operations/createpropertypaymentresponse.md)**
 
 ### Errors
 
@@ -497,6 +562,53 @@ with UnifiedTo(
 | --------------- | --------------- | --------------- |
 | errors.SDKError | 4XX, 5XX        | \*/\*           |
 
+## get_property_payment
+
+Retrieves a single PropertyPayment by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="getPropertyPayment" method="get" path="/property/{connection_id}/payment/{id}" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.payment.get_property_payment(request={
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.property_payment is not None
+
+    # Handle response
+    print(res.property_payment)
+
+```
+
+### Parameters
+
+| Parameter                                                                                    | Type                                                                                         | Required                                                                                     | Description                                                                                  |
+| -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `request`                                                                                    | [operations.GetPropertyPaymentRequest](../../models/operations/getpropertypaymentrequest.md) | :heavy_check_mark:                                                                           | The request object to use for the request.                                                   |
+| `retries`                                                                                    | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                             | :heavy_minus_sign:                                                                           | Configuration to override the default retry behavior of the client.                          |
+
+### Response
+
+**[operations.GetPropertyPaymentResponse](../../models/operations/getpropertypaymentresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
 ## list_payment_links
 
 Returns a list of PaymentLinks. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
@@ -727,6 +839,52 @@ with UnifiedTo(
 | --------------- | --------------- | --------------- |
 | errors.SDKError | 4XX, 5XX        | \*/\*           |
 
+## list_property_payments
+
+Returns a list of PropertyPayments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="listPropertyPayments" method="get" path="/property/{connection_id}/payment" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.payment.list_property_payments(request={
+        "connection_id": "<id>",
+    })
+
+    assert res.property_payments is not None
+
+    # Handle response
+    print(res.property_payments)
+
+```
+
+### Parameters
+
+| Parameter                                                                                        | Type                                                                                             | Required                                                                                         | Description                                                                                      |
+| ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| `request`                                                                                        | [operations.ListPropertyPaymentsRequest](../../models/operations/listpropertypaymentsrequest.md) | :heavy_check_mark:                                                                               | The request object to use for the request.                                                       |
+| `retries`                                                                                        | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                 | :heavy_minus_sign:                                                                               | Configuration to override the default retry behavior of the client.                              |
+
+### Response
+
+**[operations.ListPropertyPaymentsResponse](../../models/operations/listpropertypaymentsresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
 ## patch_payment_link
 
 Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
@@ -755,13 +913,13 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
             "currency": "CAD",
             "description": "The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen",
-            "id": "0085d043-8f2b-44e5-bc9b-627b68a87bc4",
+            "id": "598fdc14-84eb-48a4-acb8-e87579b7005c",
             "is_active": True,
             "is_chargeable_now": True,
             "lineitems": [
                 {
                     "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
-                    "id": "c0ae4657-d372-4f74-9cd3-b50bba3025be",
+                    "id": "a8295baa-28f8-4c18-b692-96356a0cc16d",
                     "item_description": "Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship",
                     "item_name": "Electronic Metal Tuna",
                     "tax_amount": 0.0,
@@ -773,7 +931,7 @@ with UnifiedTo(
                 {
                     "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
                     "discount_amount": 424.32,
-                    "id": "b6168262-c65b-4a07-8a4f-f77bd70b44a5",
+                    "id": "2854a563-cfc2-4648-bcf0-978ae7919d68",
                     "item_description": "Soft Computer designed with Bronze for junior performance",
                     "item_name": "Rustic Concrete Shoes",
                     "notes": "Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.",
@@ -785,7 +943,7 @@ with UnifiedTo(
                 },
                 {
                     "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
-                    "id": "4f82c0f6-8356-4bf2-9eb3-7a6551a541dd",
+                    "id": "88b0ba6c-5463-401e-916f-b2b5d691a9c5",
                     "item_description": "The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons",
                     "item_name": "Intelligent Marble Keyboard",
                     "notes": "Damnatio aut bene.",
@@ -798,8 +956,8 @@ with UnifiedTo(
             ],
             "metadata": [],
             "success_url": "https://finished-retention.com",
-            "updated_at": parse_datetime("2024-04-23T07:38:35.841Z"),
-            "url": "https://pay.example.com/0085d043-8f2b-44e5-bc9b-627b68a87bc4",
+            "updated_at": parse_datetime("2024-04-23T19:35:26.359Z"),
+            "url": "https://pay.example.com/598fdc14-84eb-48a4-acb8-e87579b7005c",
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -857,7 +1015,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-03-10T00:19:42.086Z"),
             "currency": "EUR",
             "fee_amount": 2055.82,
-            "id": "d1dc5b8e-32f9-4d68-a576-f9019b1a4686",
+            "id": "f5406500-a53d-4ae2-ad8d-8b3687e1b9d4",
             "metadata": [],
             "net_amount": 68824.18,
             "notes": "Auctus patruus causa vulnus decet thymum curvo eligendi.",
@@ -869,7 +1027,7 @@ with UnifiedTo(
             "tip_amount": 0.0,
             "total_amount": 70880.0,
             "type": shared.PaymentPaymentType.INVOICE,
-            "updated_at": parse_datetime("2025-11-07T07:25:46.043Z"),
+            "updated_at": parse_datetime("2025-11-08T19:53:51.115Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -926,7 +1084,7 @@ with UnifiedTo(
             "current_period_start_at": parse_datetime("2023-05-08T10:11:03.414Z"),
             "day_of_month": 8.0,
             "description": "New Bike model with 94 GB RAM, 813 GB storage, and narrow features",
-            "id": "b7289a0a-94f5-4fb7-bf75-4ffdf92eef4c",
+            "id": "0188d421-c522-4273-bba0-1b595b34debb",
             "interval": 1.0,
             "interval_unit": shared.IntervalUnit.YEAR,
             "lineitems": [],
@@ -935,7 +1093,7 @@ with UnifiedTo(
             "start_at": parse_datetime("2023-05-08T10:11:03.414Z"),
             "status": shared.PaymentSubscriptionStatus.ACTIVE,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2023-10-09T03:36:54.218Z"),
+            "updated_at": parse_datetime("2023-10-09T09:10:15.582Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -958,6 +1116,66 @@ with UnifiedTo(
 ### Response
 
 **[operations.PatchPaymentSubscriptionResponse](../../models/operations/patchpaymentsubscriptionresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## patch_property_payment
+
+Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="patchPropertyPayment" method="patch" path="/property/{connection_id}/payment/{id}" example="property_payment" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.payment.patch_property_payment(request={
+        "property_payment": {
+            "created_at": parse_datetime("2021-04-12T17:20:54.352Z"),
+            "currency": "USD",
+            "id": "f91502d8-01b5-433a-bde2-ef8d36a1a196",
+            "metadata": [],
+            "method": shared.Method.DEBIT_CARD,
+            "notes": "Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.",
+            "paid_at": parse_datetime("2023-12-18T07:11:07.579Z"),
+            "status": shared.PropertyPaymentStatus.OTHER,
+            "total_amount": 4484.0,
+            "updated_at": parse_datetime("2021-12-21T09:28:47.312Z"),
+        },
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.property_payment is not None
+
+    # Handle response
+    print(res.property_payment)
+
+```
+
+### Parameters
+
+| Parameter                                                                                        | Type                                                                                             | Required                                                                                         | Description                                                                                      |
+| ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| `request`                                                                                        | [operations.PatchPropertyPaymentRequest](../../models/operations/patchpropertypaymentrequest.md) | :heavy_check_mark:                                                                               | The request object to use for the request.                                                       |
+| `retries`                                                                                        | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                 | :heavy_minus_sign:                                                                               | Configuration to override the default retry behavior of the client.                              |
+
+### Response
+
+**[operations.PatchPropertyPaymentResponse](../../models/operations/patchpropertypaymentresponse.md)**
 
 ### Errors
 
@@ -1106,6 +1324,53 @@ with UnifiedTo(
 | --------------- | --------------- | --------------- |
 | errors.SDKError | 4XX, 5XX        | \*/\*           |
 
+## remove_property_payment
+
+Deletes the PropertyPayment identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="removePropertyPayment" method="delete" path="/property/{connection_id}/payment/{id}" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.payment.remove_property_payment(request={
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res is not None
+
+    # Handle response
+    print(res)
+
+```
+
+### Parameters
+
+| Parameter                                                                                          | Type                                                                                               | Required                                                                                           | Description                                                                                        |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `request`                                                                                          | [operations.RemovePropertyPaymentRequest](../../models/operations/removepropertypaymentrequest.md) | :heavy_check_mark:                                                                                 | The request object to use for the request.                                                         |
+| `retries`                                                                                          | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                   | :heavy_minus_sign:                                                                                 | Configuration to override the default retry behavior of the client.                                |
+
+### Response
+
+**[operations.RemovePropertyPaymentResponse](../../models/operations/removepropertypaymentresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
 ## update_payment_link
 
 Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
@@ -1134,13 +1399,13 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
             "currency": "CAD",
             "description": "The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen",
-            "id": "0085d043-8f2b-44e5-bc9b-627b68a87bc4",
+            "id": "598fdc14-84eb-48a4-acb8-e87579b7005c",
             "is_active": True,
             "is_chargeable_now": True,
             "lineitems": [
                 {
                     "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
-                    "id": "c0ae4657-d372-4f74-9cd3-b50bba3025be",
+                    "id": "a8295baa-28f8-4c18-b692-96356a0cc16d",
                     "item_description": "Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship",
                     "item_name": "Electronic Metal Tuna",
                     "tax_amount": 0.0,
@@ -1152,7 +1417,7 @@ with UnifiedTo(
                 {
                     "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
                     "discount_amount": 424.32,
-                    "id": "b6168262-c65b-4a07-8a4f-f77bd70b44a5",
+                    "id": "2854a563-cfc2-4648-bcf0-978ae7919d68",
                     "item_description": "Soft Computer designed with Bronze for junior performance",
                     "item_name": "Rustic Concrete Shoes",
                     "notes": "Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.",
@@ -1164,7 +1429,7 @@ with UnifiedTo(
                 },
                 {
                     "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
-                    "id": "4f82c0f6-8356-4bf2-9eb3-7a6551a541dd",
+                    "id": "88b0ba6c-5463-401e-916f-b2b5d691a9c5",
                     "item_description": "The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons",
                     "item_name": "Intelligent Marble Keyboard",
                     "notes": "Damnatio aut bene.",
@@ -1177,8 +1442,8 @@ with UnifiedTo(
             ],
             "metadata": [],
             "success_url": "https://finished-retention.com",
-            "updated_at": parse_datetime("2024-04-23T07:38:35.841Z"),
-            "url": "https://pay.example.com/0085d043-8f2b-44e5-bc9b-627b68a87bc4",
+            "updated_at": parse_datetime("2024-04-23T19:35:26.359Z"),
+            "url": "https://pay.example.com/598fdc14-84eb-48a4-acb8-e87579b7005c",
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1236,7 +1501,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-03-10T00:19:42.086Z"),
             "currency": "EUR",
             "fee_amount": 2055.82,
-            "id": "d1dc5b8e-32f9-4d68-a576-f9019b1a4686",
+            "id": "f5406500-a53d-4ae2-ad8d-8b3687e1b9d4",
             "metadata": [],
             "net_amount": 68824.18,
             "notes": "Auctus patruus causa vulnus decet thymum curvo eligendi.",
@@ -1248,7 +1513,7 @@ with UnifiedTo(
             "tip_amount": 0.0,
             "total_amount": 70880.0,
             "type": shared.PaymentPaymentType.INVOICE,
-            "updated_at": parse_datetime("2025-11-07T07:25:46.043Z"),
+            "updated_at": parse_datetime("2025-11-08T19:53:51.115Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1305,7 +1570,7 @@ with UnifiedTo(
             "current_period_start_at": parse_datetime("2023-05-08T10:11:03.414Z"),
             "day_of_month": 8.0,
             "description": "New Bike model with 94 GB RAM, 813 GB storage, and narrow features",
-            "id": "b7289a0a-94f5-4fb7-bf75-4ffdf92eef4c",
+            "id": "0188d421-c522-4273-bba0-1b595b34debb",
             "interval": 1.0,
             "interval_unit": shared.IntervalUnit.YEAR,
             "lineitems": [],
@@ -1314,7 +1579,7 @@ with UnifiedTo(
             "start_at": parse_datetime("2023-05-08T10:11:03.414Z"),
             "status": shared.PaymentSubscriptionStatus.ACTIVE,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2023-10-09T03:36:54.218Z"),
+            "updated_at": parse_datetime("2023-10-09T09:10:15.582Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1337,6 +1602,66 @@ with UnifiedTo(
 ### Response
 
 **[operations.UpdatePaymentSubscriptionResponse](../../models/operations/updatepaymentsubscriptionresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## update_property_payment
+
+Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="updatePropertyPayment" method="put" path="/property/{connection_id}/payment/{id}" example="property_payment" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.payment.update_property_payment(request={
+        "property_payment": {
+            "created_at": parse_datetime("2021-04-12T17:20:54.352Z"),
+            "currency": "USD",
+            "id": "f91502d8-01b5-433a-bde2-ef8d36a1a196",
+            "metadata": [],
+            "method": shared.Method.DEBIT_CARD,
+            "notes": "Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.",
+            "paid_at": parse_datetime("2023-12-18T07:11:07.579Z"),
+            "status": shared.PropertyPaymentStatus.OTHER,
+            "total_amount": 4484.0,
+            "updated_at": parse_datetime("2021-12-21T09:28:47.312Z"),
+        },
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.property_payment is not None
+
+    # Handle response
+    print(res.property_payment)
+
+```
+
+### Parameters
+
+| Parameter                                                                                          | Type                                                                                               | Required                                                                                           | Description                                                                                        |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `request`                                                                                          | [operations.UpdatePropertyPaymentRequest](../../models/operations/updatepropertypaymentrequest.md) | :heavy_check_mark:                                                                                 | The request object to use for the request.                                                         |
+| `retries`                                                                                          | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                   | :heavy_minus_sign:                                                                                 | Configuration to override the default retry behavior of the client.                                |
+
+### Response
+
+**[operations.UpdatePropertyPaymentResponse](../../models/operations/updatepropertypaymentresponse.md)**
 
 ### Errors
 

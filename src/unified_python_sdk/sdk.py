@@ -49,6 +49,7 @@ if TYPE_CHECKING:
     from unified_python_sdk.bomline import Bomline
     from unified_python_sdk.bot import Bot
     from unified_python_sdk.branch import Branch
+    from unified_python_sdk.building import Building
     from unified_python_sdk.busy import Busy
     from unified_python_sdk.calendar import Calendar
     from unified_python_sdk.call import Call
@@ -61,6 +62,7 @@ if TYPE_CHECKING:
     from unified_python_sdk.cdp import Cdp
     from unified_python_sdk.change import Change
     from unified_python_sdk.channel import Channel
+    from unified_python_sdk.charge import Charge
     from unified_python_sdk.class_ import Class
     from unified_python_sdk.clubs import Clubs
     from unified_python_sdk.collection import Collection
@@ -134,6 +136,7 @@ if TYPE_CHECKING:
     from unified_python_sdk.kms import Kms
     from unified_python_sdk.label import Label
     from unified_python_sdk.lead import Lead
+    from unified_python_sdk.lease import Lease
     from unified_python_sdk.legal import Legal
     from unified_python_sdk.link import Link
     from unified_python_sdk.list import ListT
@@ -185,6 +188,7 @@ if TYPE_CHECKING:
     from unified_python_sdk.promoted import Promoted
     from unified_python_sdk.prompt import Prompt
     from unified_python_sdk.property import Property
+    from unified_python_sdk.prospect import Prospect
     from unified_python_sdk.pullrequest import Pullrequest
     from unified_python_sdk.purchaseorder import Purchaseorder
     from unified_python_sdk.purchasereceipt import Purchasereceipt
@@ -202,6 +206,7 @@ if TYPE_CHECKING:
     from unified_python_sdk.repository import Repository
     from unified_python_sdk.request import Request
     from unified_python_sdk.reservation import Reservation
+    from unified_python_sdk.resident import Resident
     from unified_python_sdk.return_ import Return
     from unified_python_sdk.review import Review
     from unified_python_sdk.room import Room
@@ -247,6 +252,7 @@ if TYPE_CHECKING:
     from unified_python_sdk.trialbalance import Trialbalance
     from unified_python_sdk.uc import Uc
     from unified_python_sdk.unified import Unified
+    from unified_python_sdk.unit import Unit
     from unified_python_sdk.unittype import Unittype
     from unified_python_sdk.usage import Usage
     from unified_python_sdk.user import User
@@ -258,6 +264,7 @@ if TYPE_CHECKING:
     from unified_python_sdk.volume import Volume
     from unified_python_sdk.webhook import Webhook
     from unified_python_sdk.webinar import Webinar
+    from unified_python_sdk.workorder import Workorder
     from unified_python_sdk.workspaceintegration import Workspaceintegration
 
 
@@ -459,10 +466,17 @@ class UnifiedTo(BaseSDK):
     printing: "Printing"
     file: "File"
     product: "Product"
+    building: "Building"
+    charge: "Charge"
     conversation: "Conversation"
     guest: "Guest"
+    lease: "Lease"
     listing: "Listing"
+    prospect: "Prospect"
+    resident: "Resident"
+    unit: "Unit"
     unittype: "Unittype"
+    workorder: "Workorder"
     qms: "Qms"
     action: "Action"
     audit: "Audit"
@@ -715,10 +729,17 @@ class UnifiedTo(BaseSDK):
         "printing": ("unified_python_sdk.printing", "Printing"),
         "file": ("unified_python_sdk.file", "File"),
         "product": ("unified_python_sdk.product", "Product"),
+        "building": ("unified_python_sdk.building", "Building"),
+        "charge": ("unified_python_sdk.charge", "Charge"),
         "conversation": ("unified_python_sdk.conversation", "Conversation"),
         "guest": ("unified_python_sdk.guest", "Guest"),
+        "lease": ("unified_python_sdk.lease", "Lease"),
         "listing": ("unified_python_sdk.listing", "Listing"),
+        "prospect": ("unified_python_sdk.prospect", "Prospect"),
+        "resident": ("unified_python_sdk.resident", "Resident"),
+        "unit": ("unified_python_sdk.unit", "Unit"),
         "unittype": ("unified_python_sdk.unittype", "Unittype"),
+        "workorder": ("unified_python_sdk.workorder", "Workorder"),
         "qms": ("unified_python_sdk.qms", "Qms"),
         "action": ("unified_python_sdk.action", "Action"),
         "audit": ("unified_python_sdk.audit", "Audit"),
