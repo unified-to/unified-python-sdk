@@ -36,10 +36,10 @@ with UnifiedTo(
             "currency": "USD",
             "discount_amount": 0.0,
             "freight_amount": 0.0,
-            "id": "576d0d2a-e773-438b-b29f-276d693f691d",
+            "id": "727041fb-5bf3-47db-afa7-ffc012795baf",
             "lines": [
                 {
-                    "id": "8916f9e9-048c-4cf3-9e73-ec1229c56fb9",
+                    "id": "717cfe36-e161-4b03-a7f2-47dde0ddef86",
                     "pay_type": shared.DmsPartlinePayType.CUSTOMER,
                     "quantity": 5.0,
                     "quantity_ordered": 5.0,
@@ -47,7 +47,7 @@ with UnifiedTo(
                     "unit_price_amount": 98.29,
                 },
                 {
-                    "id": "e8cf31eb-b84d-414d-8f9c-5bc291530abe",
+                    "id": "ea74dfad-eb91-4f57-bd61-114e45787913",
                     "pay_type": shared.DmsPartlinePayType.CUSTOMER,
                     "quantity": 2.0,
                     "quantity_ordered": 2.0,
@@ -55,7 +55,7 @@ with UnifiedTo(
                     "unit_price_amount": 120.45,
                 },
                 {
-                    "id": "2f82678b-88ba-4bd5-a13a-75692562ddff",
+                    "id": "8a831fd5-d12a-428f-b874-4936ccd52f48",
                     "pay_type": shared.DmsPartlinePayType.CUSTOMER,
                     "quantity": 3.0,
                     "quantity_ordered": 3.0,
@@ -71,7 +71,7 @@ with UnifiedTo(
             "tax_amount": 68.73,
             "total_amount": 1050.62,
             "type": shared.DmsPartsaleType.SALE,
-            "updated_at": parse_datetime("2026-04-21T20:12:38.965Z"),
+            "updated_at": parse_datetime("2026-04-22T16:25:49.098Z"),
         },
         "connection_id": "<id>",
     })
@@ -219,10 +219,10 @@ with UnifiedTo(
             "currency": "USD",
             "discount_amount": 0.0,
             "freight_amount": 0.0,
-            "id": "85dc09d9-7c1e-4980-af8d-7c9943992e0c",
+            "id": "46aabc44-f901-47fd-9280-73c2d882c488",
             "lines": [
                 {
-                    "id": "e1543fbd-a5f6-466a-8380-f238fc9b607e",
+                    "id": "f12cee5e-f910-4696-998d-fa7430309474",
                     "pay_type": shared.DmsPartlinePayType.CUSTOMER,
                     "quantity": 5.0,
                     "quantity_ordered": 5.0,
@@ -230,7 +230,7 @@ with UnifiedTo(
                     "unit_price_amount": 98.29,
                 },
                 {
-                    "id": "fd8b74e1-0907-4383-917e-d0f49bc40e5b",
+                    "id": "ac4802fa-494d-42e9-b38a-feffb58ad805",
                     "pay_type": shared.DmsPartlinePayType.CUSTOMER,
                     "quantity": 2.0,
                     "quantity_ordered": 2.0,
@@ -238,7 +238,7 @@ with UnifiedTo(
                     "unit_price_amount": 120.45,
                 },
                 {
-                    "id": "c87018b8-e5ff-4140-acda-a8fd28be6eb8",
+                    "id": "2d4491e0-c92d-4335-bcb7-428f787e815b",
                     "pay_type": shared.DmsPartlinePayType.CUSTOMER,
                     "quantity": 3.0,
                     "quantity_ordered": 3.0,
@@ -254,7 +254,7 @@ with UnifiedTo(
             "tax_amount": 68.73,
             "total_amount": 1050.62,
             "type": shared.DmsPartsaleType.SALE,
-            "updated_at": parse_datetime("2026-04-21T20:12:38.993Z"),
+            "updated_at": parse_datetime("2026-04-22T16:25:49.137Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -310,10 +310,10 @@ with UnifiedTo(
             "currency": "USD",
             "discount_amount": 0.0,
             "freight_amount": 0.0,
-            "id": "85dc09d9-7c1e-4980-af8d-7c9943992e0c",
+            "id": "46aabc44-f901-47fd-9280-73c2d882c488",
             "lines": [
                 {
-                    "id": "e1543fbd-a5f6-466a-8380-f238fc9b607e",
+                    "id": "f12cee5e-f910-4696-998d-fa7430309474",
                     "pay_type": shared.DmsPartlinePayType.CUSTOMER,
                     "quantity": 5.0,
                     "quantity_ordered": 5.0,
@@ -321,7 +321,7 @@ with UnifiedTo(
                     "unit_price_amount": 98.29,
                 },
                 {
-                    "id": "fd8b74e1-0907-4383-917e-d0f49bc40e5b",
+                    "id": "ac4802fa-494d-42e9-b38a-feffb58ad805",
                     "pay_type": shared.DmsPartlinePayType.CUSTOMER,
                     "quantity": 2.0,
                     "quantity_ordered": 2.0,
@@ -329,7 +329,7 @@ with UnifiedTo(
                     "unit_price_amount": 120.45,
                 },
                 {
-                    "id": "c87018b8-e5ff-4140-acda-a8fd28be6eb8",
+                    "id": "2d4491e0-c92d-4335-bcb7-428f787e815b",
                     "pay_type": shared.DmsPartlinePayType.CUSTOMER,
                     "quantity": 3.0,
                     "quantity_ordered": 3.0,
@@ -345,7 +345,7 @@ with UnifiedTo(
             "tax_amount": 68.73,
             "total_amount": 1050.62,
             "type": shared.DmsPartsaleType.SALE,
-            "updated_at": parse_datetime("2026-04-21T20:12:38.993Z"),
+            "updated_at": parse_datetime("2026-04-22T16:25:49.137Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

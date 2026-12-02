@@ -2,10 +2,21 @@
 
 from __future__ import annotations
 import httpx
-from typing import Dict, List
-from typing_extensions import Annotated, TypedDict
-from unified_python_sdk.types import BaseModel
-from unified_python_sdk.utils import FieldMetadata, PathParamMetadata
+from pydantic import model_serializer
+from typing import Dict, List, Optional
+from typing_extensions import Annotated, NotRequired, TypedDict
+from unified_python_sdk.types import (
+    BaseModel,
+    UNSET_SENTINEL,
+    current_exclude_none,
+    serialize_with_info,
+)
+from unified_python_sdk.types.basemodel import current_filtered_dump
+from unified_python_sdk.utils import (
+    FieldMetadata,
+    PathParamMetadata,
+    QueryParamMetadata,
+)
 
 
 class RemoveShippingShipmentRequestTypedDict(TypedDict):
@@ -13,6 +24,8 @@ class RemoveShippingShipmentRequestTypedDict(TypedDict):
     r"""ID of the connection"""
     id: str
     r"""ID of the Shipment"""
+    notify: NotRequired[bool]
+    r"""Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies."""
 
 
 class RemoveShippingShipmentRequest(BaseModel):
@@ -25,6 +38,35 @@ class RemoveShippingShipmentRequest(BaseModel):
         str, FieldMetadata(path=PathParamMetadata(style="simple", explode=False))
     ]
     r"""ID of the Shipment"""
+
+    notify: Annotated[
+        Optional[bool],
+        FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
+    ] = None
+    r"""Whether to notify the people or systems attached to this resource (e.g. a calendar event's attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration's default applies."""
+
+    @model_serializer(mode="wrap")
+    def _serialize_model_with_info(self, handler, info):
+        return serialize_with_info(self.serialize_model, handler, info)
+
+    def serialize_model(self, handler):
+        optional_fields = set(["notify"])
+        exclude_none = current_exclude_none()
+        skip_filtered = exclude_none is False or current_filtered_dump()
+        serialized = handler(self)
+        m = {}
+
+        for n, f in type(self).model_fields.items():
+            k = f.alias if f.alias is not None else n
+            if k not in serialized and n not in serialized and skip_filtered:
+                continue
+            val = serialized.get(k, serialized.get(n))
+
+            if val != UNSET_SENTINEL:
+                if val is not None or k not in optional_fields:
+                    m[k] = val
+
+        return m
 
 
 class RemoveShippingShipmentResponseTypedDict(TypedDict):

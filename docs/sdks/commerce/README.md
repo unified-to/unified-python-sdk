@@ -81,7 +81,7 @@ with UnifiedTo(
         "commerce_collection": {
             "created_at": parse_datetime("2023-07-14T00:42:54.742Z"),
             "description": "Ward - Hudson's most advanced Computer technology increases graceful capabilities",
-            "id": "d023ddbc-cc55-4c07-8535-b9a181581274",
+            "id": "db4bd45f-d36a-4dd9-b938-9b1cba4619e9",
             "is_active": True,
             "is_featured": False,
             "is_visible": False,
@@ -90,10 +90,10 @@ with UnifiedTo(
                 {
                     "alt": "Armarium amiculum amet defendo.",
                     "height": 759.0,
-                    "id": "086fcb3d-9e86-447d-baaf-43e1559a4a06",
+                    "id": "6d1d4068-dd2c-4c4c-a895-60653028854c",
                     "metadata": [
                         {
-                            "id": "94532302-f26f-421a-aacb-df230f83f057",
+                            "id": "dae132d5-92dc-4696-9ff1-bcd4758f8765",
                             "slug": "cernuus",
                             "value": "torrens",
                         },
@@ -106,7 +106,7 @@ with UnifiedTo(
             ],
             "metadata": [
                 {
-                    "id": "a05c6f0a-0bf9-4c4e-bf27-59430e38d07d",
+                    "id": "78f90e18-028b-405c-a168-f54c4ece28dd",
                     "slug": "velit",
                     "value": "aureus",
                 },
@@ -120,7 +120,7 @@ with UnifiedTo(
                 "comparo",
             ],
             "type": shared.CommerceCollectionType.COLLECTION,
-            "updated_at": parse_datetime("2025-04-04T23:34:05.902Z"),
+            "updated_at": parse_datetime("2025-04-05T12:03:05.800Z"),
         },
         "connection_id": "<id>",
     })
@@ -171,9 +171,9 @@ with UnifiedTo(
     res = unified_to.commerce.create_commerce_inventory(request={
         "commerce_inventory": {
             "available": 337.0,
-            "id": "845f8427-c541-4de2-89ca-e90baf3258e1",
+            "id": "4a104352-feb3-40aa-b58d-97b2f765720b",
             "metadata": [],
-            "updated_at": parse_datetime("2025-12-23T10:32:57.900Z"),
+            "updated_at": parse_datetime("2025-12-24T06:15:08.140Z"),
         },
         "connection_id": "<id>",
     })
@@ -228,7 +228,7 @@ with UnifiedTo(
             "description": "Abeo surculus custodia ventus solio.",
             "duration": 104.0,
             "global_code": "978-0-85270-680-0",
-            "id": "e484a7d6-e000-4d72-8d4b-156e4fa2c868",
+            "id": "fbe45d0c-ba2e-4564-a6bd-042d04a96b17",
             "is_active": False,
             "is_featured": False,
             "is_taxable": True,
@@ -237,10 +237,10 @@ with UnifiedTo(
                 {
                     "alt": "Eveniet acies.",
                     "height": 876.0,
-                    "id": "ea52eaa7-23c3-4ee4-b41e-0182d8a7aeaf",
+                    "id": "1cc2599a-d9d5-4183-921c-8a6372bd10d0",
                     "metadata": [
                         {
-                            "id": "5d110898-60bc-46d2-8379-dbf23d604f2f",
+                            "id": "e1cc09d7-4e54-4300-a3a0-d7fa6311cac6",
                             "slug": "candidus",
                             "value": "doloremque",
                         },
@@ -253,10 +253,10 @@ with UnifiedTo(
                 {
                     "alt": "Comedo.",
                     "height": 651.0,
-                    "id": "33f73b99-1385-45c9-8597-219492fb57ef",
+                    "id": "c4fabc1b-70e4-4fc8-982c-be97d044bf8f",
                     "metadata": [
                         {
-                            "id": "832b18f6-c60a-47a9-80f5-f5bb550a5816",
+                            "id": "58137706-e8ab-4a42-8f36-e03c90d10b8c",
                             "slug": "bis",
                             "value": "somniculosus",
                         },
@@ -273,7 +273,7 @@ with UnifiedTo(
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CommerceMetadataFormat.TEXT,
-                    "id": "1e264428-1af3-4607-8768-998ab1bacc14",
+                    "id": "80b815cb-dda4-44b6-9e4d-e34c8c7083b1",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "abstergo",
@@ -296,7 +296,7 @@ with UnifiedTo(
             ],
             "total_stock": 682.0,
             "type": "SERVICE",
-            "updated_at": parse_datetime("2022-05-05T07:23:28.313Z"),
+            "updated_at": parse_datetime("2022-05-05T16:49:12.021Z"),
             "vendor_name": "Rohan - Pouros",
             "weight": 37.0,
             "weight_unit": shared.WeightUnit.OZ,
@@ -353,7 +353,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-01-20T13:49:12.968Z"),
             "description": "Our dog-friendly Bacon ensures pessimistic comfort for your pets",
             "height": 54.0,
-            "id": "3d98753b-e2cc-4cc3-a203-53db19f37e45",
+            "id": "f9d3e836-cf7e-4b7c-bda8-fd3009e1d67e",
             "is_active": True,
             "is_featured": False,
             "is_visible": False,
@@ -362,10 +362,10 @@ with UnifiedTo(
                 {
                     "alt": "Calcar delibero cursim summisse.",
                     "height": 961.0,
-                    "id": "3d437177-19fe-4e39-9f04-4f521c21327a",
+                    "id": "c897d91b-712d-4f44-b009-84c6059a6625",
                     "metadata": [
                         {
-                            "id": "286a28fb-1ee7-408c-9888-c4b4ae6563b7",
+                            "id": "56053ee0-a62e-4866-bd69-1c92a81e7ab6",
                             "slug": "illo",
                             "value": "quia",
                         },
@@ -382,7 +382,7 @@ with UnifiedTo(
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CommerceMetadataFormat.TEXT,
-                    "id": "6bba21bc-dd73-4616-b347-008867444c3f",
+                    "id": "70b07e4e-7770-4062-a846-32438f26c1b5",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "colligo",
@@ -391,7 +391,7 @@ with UnifiedTo(
             "name": "Table",
             "options": [
                 {
-                    "id": "17b4ddce-e133-474c-af98-af9d0678fb77",
+                    "id": "03ad8988-ca2f-4d12-bed2-7a90172848a7",
                     "name": "Color",
                     "position": 1.0,
                     "values": [
@@ -399,7 +399,7 @@ with UnifiedTo(
                     ],
                 },
                 {
-                    "id": "7d9828fc-1c48-4f24-ac09-4fe0c06159f1",
+                    "id": "163f1e5f-68e2-42e1-a909-23f5a8bdf455",
                     "name": "Size",
                     "position": 2.0,
                     "values": [
@@ -422,7 +422,7 @@ with UnifiedTo(
                 "labore",
             ],
             "total_stock": 436.0,
-            "updated_at": parse_datetime("2026-04-14T08:24:11.520Z"),
+            "updated_at": parse_datetime("2026-04-15T05:40:47.176Z"),
             "weight": 46.0,
             "weight_unit": shared.CommerceItemvariantWeightUnit.OZ,
             "width": 40.0,
@@ -487,7 +487,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-12-29T04:15:21.195Z"),
             "currency": "WST",
             "description": "Vulgaris cruciamentum hic numquam tutamen.",
-            "id": "f115029d-5c79-41b4-a249-dda660070524",
+            "id": "58f0a5e2-965c-41eb-8d66-9c44b8812c6b",
             "image_url": "https://picsum.photos/seed/3ZlSMHUYq/1895/67",
             "is_active": False,
             "language_locale": "cibus",
@@ -498,10 +498,10 @@ with UnifiedTo(
                 {
                     "alt": "Amoveo cinis demulceo tutamen.",
                     "height": 283.0,
-                    "id": "75247314-99fa-458b-aedf-8ccd16c53fd2",
+                    "id": "7f7e239c-aef9-48fb-8dc0-1a5102d05d49",
                     "metadata": [
                         {
-                            "id": "1de89d95-8392-491c-8dc3-07e62bf298e5",
+                            "id": "e761d2f7-ff89-4cb8-af01-51b950080893",
                             "slug": "taedium",
                             "value": "censura",
                         },
@@ -527,7 +527,7 @@ with UnifiedTo(
                     "type": shared.CommerceTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2024-05-04T20:14:49.646Z"),
+            "updated_at": parse_datetime("2024-05-05T04:39:18.995Z"),
             "web_url": "https://formal-declaration.info/",
         },
         "connection_id": "<id>",
@@ -583,13 +583,13 @@ with UnifiedTo(
             "guest_email": "alford.schiller@icloud.com",
             "guest_name": "Alford Schiller",
             "guest_phone": "(849) 626-2062",
-            "id": "1d22c6bd-b5a1-4fab-a09c-8d80ebb03214",
+            "id": "189731f0-dbeb-4ff5-ac46-8d7db1b8f0d0",
             "metadata": [],
             "notes": "Despecto stultus calculus.",
             "size": 10.0,
             "start_at": parse_datetime("2021-12-18T00:40:25.125Z"),
             "status": shared.CommerceReservationStatus.PENDING,
-            "updated_at": parse_datetime("2023-01-12T19:17:51.359Z"),
+            "updated_at": parse_datetime("2023-01-13T00:36:50.077Z"),
             "url": "https://wee-tuba.biz/",
         },
         "connection_id": "<id>",
@@ -648,7 +648,7 @@ with UnifiedTo(
             "content": "Vix taedium thymum adipiscor amicitia.",
             "created_at": parse_datetime("2019-12-12T18:10:22.988Z"),
             "helpful_votes": 66.0,
-            "id": "01aed15d-47c7-4ad2-b7cf-60ebcda05194",
+            "id": "6652b08f-535a-485a-bdef-a2cdcfa0f5fe",
             "is_featured": False,
             "is_public": True,
             "is_verified": False,
@@ -656,10 +656,10 @@ with UnifiedTo(
                 {
                     "alt": "Teneo.",
                     "height": 749.0,
-                    "id": "15c832f1-9a11-4fba-968b-99541b9dcf4e",
+                    "id": "d4292eec-db8c-4c39-abfd-5f2cf37e24d7",
                     "metadata": [
                         {
-                            "id": "53e31228-d933-4b20-9b5c-39df5c0a1246",
+                            "id": "4d07e783-2d42-446c-bd52-e311e4ddcaee",
                             "slug": "numquam",
                             "value": "bos",
                         },
@@ -672,10 +672,10 @@ with UnifiedTo(
                 {
                     "alt": "Ratione vulticulus arbitro ultio pauci.",
                     "height": 957.0,
-                    "id": "72378494-fdf2-49b4-b394-39a78ceef55c",
+                    "id": "d24e3bf3-9c05-4616-9045-fa368645ab68",
                     "metadata": [
                         {
-                            "id": "706c1e32-7181-46f4-888b-91422849e59b",
+                            "id": "1da939a0-b73c-4736-9d63-86bc0de1dff7",
                             "slug": "timidus",
                             "value": "sol",
                         },
@@ -691,7 +691,7 @@ with UnifiedTo(
             "status": shared.CommerceReviewStatus.APPROVED,
             "title": "Auxilium.",
             "unhelpful_votes": 88.0,
-            "updated_at": parse_datetime("2025-09-24T09:21:19.279Z"),
+            "updated_at": parse_datetime("2025-09-25T05:39:08.571Z"),
             "url": "https://whispered-hawk.name",
             "verified_purchase": True,
         },
@@ -746,11 +746,11 @@ with UnifiedTo(
             "collections": [],
             "created_at": parse_datetime("2021-12-12T06:19:55.421Z"),
             "description": "Solus speciosus caveo aegrus.",
-            "id": "b04bf653-1215-443e-a36e-9113c00a0166",
+            "id": "1d69f79f-4030-46da-89b4-ba5c29ad5b38",
             "is_active": False,
             "metadata": [],
             "slug": "dapifer-utroque-denuncio",
-            "updated_at": parse_datetime("2025-02-23T09:53:45.332Z"),
+            "updated_at": parse_datetime("2025-02-24T01:39:00.263Z"),
         },
         "connection_id": "<id>",
     })
@@ -1778,7 +1778,7 @@ with UnifiedTo(
         "commerce_collection": {
             "created_at": parse_datetime("2023-07-14T00:42:54.742Z"),
             "description": "Ward - Hudson's most advanced Computer technology increases graceful capabilities",
-            "id": "129d8172-0003-4e3e-b562-5a18029f9069",
+            "id": "8c12506c-f592-4cc6-a333-b4e35a2a52d0",
             "is_active": True,
             "is_featured": False,
             "is_visible": False,
@@ -1787,10 +1787,10 @@ with UnifiedTo(
                 {
                     "alt": "Armarium amiculum amet defendo.",
                     "height": 759.0,
-                    "id": "450c6492-edb9-4c79-b29e-18f90079aeea",
+                    "id": "08d0ec83-5448-4f91-8c5c-ddd6bf7e1be2",
                     "metadata": [
                         {
-                            "id": "b36f9c0e-2841-44b3-b96c-e82fae2685bf",
+                            "id": "88048c4a-75c8-4b1e-9873-3377908939dc",
                             "slug": "cernuus",
                             "value": "torrens",
                         },
@@ -1803,7 +1803,7 @@ with UnifiedTo(
             ],
             "metadata": [
                 {
-                    "id": "9c7b5bc0-8a87-4704-97a9-37e4928069c9",
+                    "id": "932ae113-6f5e-4a65-b5e9-22146df7f7b5",
                     "slug": "velit",
                     "value": "aureus",
                 },
@@ -1817,7 +1817,7 @@ with UnifiedTo(
                 "comparo",
             ],
             "type": shared.CommerceCollectionType.COLLECTION,
-            "updated_at": parse_datetime("2025-04-04T23:34:05.919Z"),
+            "updated_at": parse_datetime("2025-04-05T12:03:05.817Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1869,9 +1869,9 @@ with UnifiedTo(
     res = unified_to.commerce.patch_commerce_inventory(request={
         "commerce_inventory": {
             "available": 337.0,
-            "id": "8ca64e80-2968-4dad-ac18-55078085fc5f",
+            "id": "118ade6d-a77d-45ae-a16d-e909c3b73ef7",
             "metadata": [],
-            "updated_at": parse_datetime("2025-12-23T10:32:57.911Z"),
+            "updated_at": parse_datetime("2025-12-24T06:15:08.153Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1927,7 +1927,7 @@ with UnifiedTo(
             "description": "Abeo surculus custodia ventus solio.",
             "duration": 104.0,
             "global_code": "978-0-85270-680-0",
-            "id": "0f8280a1-1c76-4210-b115-fcd4987ce3bf",
+            "id": "2fa6eaa8-9d12-4b2c-8d8c-d69e6189d42a",
             "is_active": False,
             "is_featured": False,
             "is_taxable": True,
@@ -1936,10 +1936,10 @@ with UnifiedTo(
                 {
                     "alt": "Eveniet acies.",
                     "height": 876.0,
-                    "id": "a9de1b13-cef9-490e-8237-e7863a2ef4f2",
+                    "id": "e0460de4-23bb-40f9-be25-242a41391d00",
                     "metadata": [
                         {
-                            "id": "172e6a71-6055-4bf7-80f1-bae1b8032a2e",
+                            "id": "e8c33146-5da5-479e-803c-76e0adda7fa9",
                             "slug": "candidus",
                             "value": "doloremque",
                         },
@@ -1952,10 +1952,10 @@ with UnifiedTo(
                 {
                     "alt": "Comedo.",
                     "height": 651.0,
-                    "id": "e68f3d2c-1667-4009-899a-aaf90b5febab",
+                    "id": "5dbd6c37-923f-484e-ae9c-1012e9712d31",
                     "metadata": [
                         {
-                            "id": "6ec3b458-ff3f-408a-9272-168c9edb165f",
+                            "id": "95253d77-4b4b-462a-aa5d-cfedad134561",
                             "slug": "bis",
                             "value": "somniculosus",
                         },
@@ -1972,7 +1972,7 @@ with UnifiedTo(
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CommerceMetadataFormat.TEXT,
-                    "id": "859ed275-0271-41eb-9cf9-4b9d5030a623",
+                    "id": "85008904-69bf-4ff1-88fb-cd89d20ac402",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "abstergo",
@@ -1995,7 +1995,7 @@ with UnifiedTo(
             ],
             "total_stock": 682.0,
             "type": "SERVICE",
-            "updated_at": parse_datetime("2022-05-05T07:23:28.334Z"),
+            "updated_at": parse_datetime("2022-05-05T16:49:12.030Z"),
             "vendor_name": "Rohan - Pouros",
             "weight": 37.0,
             "weight_unit": shared.WeightUnit.OZ,
@@ -2053,7 +2053,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-01-20T13:49:12.968Z"),
             "description": "Our dog-friendly Bacon ensures pessimistic comfort for your pets",
             "height": 54.0,
-            "id": "91e73e46-74c1-4e36-8913-3c7a9e1f5e2b",
+            "id": "cc61749b-c47f-450e-9019-dead0d207b9e",
             "is_active": True,
             "is_featured": False,
             "is_visible": False,
@@ -2062,10 +2062,10 @@ with UnifiedTo(
                 {
                     "alt": "Calcar delibero cursim summisse.",
                     "height": 961.0,
-                    "id": "2378595e-bd74-48de-9e8c-304a544a96a7",
+                    "id": "f6f322a9-18e6-49e7-ae0a-9457d6956338",
                     "metadata": [
                         {
-                            "id": "9417b60f-ffa1-461b-a7ff-7c5dc00916e3",
+                            "id": "081b351d-3ebf-438c-a78e-89ae6e67518f",
                             "slug": "illo",
                             "value": "quia",
                         },
@@ -2082,7 +2082,7 @@ with UnifiedTo(
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CommerceMetadataFormat.TEXT,
-                    "id": "8f1cea91-7809-4382-b7b3-1b21dfebf80f",
+                    "id": "945aa3da-71df-40a4-be9d-72bfcc7141b3",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "colligo",
@@ -2091,7 +2091,7 @@ with UnifiedTo(
             "name": "Table",
             "options": [
                 {
-                    "id": "a49589ed-e263-458c-a4b9-e25c46a6b65e",
+                    "id": "34ff709c-69a9-4ce9-95c7-aef1fb050428",
                     "name": "Color",
                     "position": 1.0,
                     "values": [
@@ -2099,7 +2099,7 @@ with UnifiedTo(
                     ],
                 },
                 {
-                    "id": "05ee5b7c-3473-4c88-9f10-c2d0a374b8e5",
+                    "id": "b7549e38-eeb7-411d-927e-06233519ad33",
                     "name": "Size",
                     "position": 2.0,
                     "values": [
@@ -2122,7 +2122,7 @@ with UnifiedTo(
                 "labore",
             ],
             "total_stock": 436.0,
-            "updated_at": parse_datetime("2026-04-14T08:24:11.550Z"),
+            "updated_at": parse_datetime("2026-04-15T05:40:47.202Z"),
             "weight": 46.0,
             "weight_unit": shared.CommerceItemvariantWeightUnit.OZ,
             "width": 40.0,
@@ -2188,7 +2188,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-12-29T04:15:21.195Z"),
             "currency": "WST",
             "description": "Vulgaris cruciamentum hic numquam tutamen.",
-            "id": "0eb68d21-f314-4d2c-944c-f7238628c9e1",
+            "id": "e072cfa3-449c-41f7-a184-d5e4399f2a54",
             "image_url": "https://picsum.photos/seed/3ZlSMHUYq/1895/67",
             "is_active": False,
             "language_locale": "cibus",
@@ -2199,10 +2199,10 @@ with UnifiedTo(
                 {
                     "alt": "Amoveo cinis demulceo tutamen.",
                     "height": 283.0,
-                    "id": "b496ac91-ff29-4ef4-b8bb-9639ec21579a",
+                    "id": "242e6e3b-1cfe-4fff-83a3-d75b157d587a",
                     "metadata": [
                         {
-                            "id": "40a4e092-8757-4076-bc13-b1454e90dd7d",
+                            "id": "0bd0ec78-164e-4e23-8d8b-159971d84b53",
                             "slug": "taedium",
                             "value": "censura",
                         },
@@ -2228,7 +2228,7 @@ with UnifiedTo(
                     "type": shared.CommerceTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2024-05-04T20:14:49.659Z"),
+            "updated_at": parse_datetime("2024-05-05T04:39:19.010Z"),
             "web_url": "https://formal-declaration.info/",
         },
         "connection_id": "<id>",
@@ -2285,13 +2285,13 @@ with UnifiedTo(
             "guest_email": "alford.schiller@icloud.com",
             "guest_name": "Alford Schiller",
             "guest_phone": "(849) 626-2062",
-            "id": "c54d8a53-7eeb-4b8a-be06-168826f53a17",
+            "id": "e54476eb-6a5e-44a0-8ba0-a3bd6d57573c",
             "metadata": [],
             "notes": "Despecto stultus calculus.",
             "size": 10.0,
             "start_at": parse_datetime("2021-12-18T00:40:25.125Z"),
             "status": shared.CommerceReservationStatus.PENDING,
-            "updated_at": parse_datetime("2023-01-12T19:17:51.365Z"),
+            "updated_at": parse_datetime("2023-01-13T00:36:50.080Z"),
             "url": "https://wee-tuba.biz/",
         },
         "connection_id": "<id>",
@@ -2351,7 +2351,7 @@ with UnifiedTo(
             "content": "Vix taedium thymum adipiscor amicitia.",
             "created_at": parse_datetime("2019-12-12T18:10:22.988Z"),
             "helpful_votes": 66.0,
-            "id": "e48b621a-445f-4191-a10b-e6f66299d453",
+            "id": "ddb244be-c31c-46f0-b60b-5ba2fe3c20d0",
             "is_featured": False,
             "is_public": True,
             "is_verified": False,
@@ -2359,10 +2359,10 @@ with UnifiedTo(
                 {
                     "alt": "Teneo.",
                     "height": 749.0,
-                    "id": "5075c92e-2369-4a2e-b31d-3e7a118786dc",
+                    "id": "af877861-2f00-4835-8895-d5bb4c922b5c",
                     "metadata": [
                         {
-                            "id": "5ec21f86-50b8-488a-a3ce-1a6af86df582",
+                            "id": "cf8f900f-4a71-42a4-8de0-7e4d65bb1065",
                             "slug": "numquam",
                             "value": "bos",
                         },
@@ -2375,10 +2375,10 @@ with UnifiedTo(
                 {
                     "alt": "Ratione vulticulus arbitro ultio pauci.",
                     "height": 957.0,
-                    "id": "ad64ec69-4c52-497b-8b51-c9cbeb567d33",
+                    "id": "6f532e05-97b0-4c23-a95d-db430bf8ce72",
                     "metadata": [
                         {
-                            "id": "0a66bc60-5402-400e-9659-99e173b38d4d",
+                            "id": "63e6a501-acf0-4120-bc74-36f0671a7a34",
                             "slug": "timidus",
                             "value": "sol",
                         },
@@ -2394,7 +2394,7 @@ with UnifiedTo(
             "status": shared.CommerceReviewStatus.APPROVED,
             "title": "Auxilium.",
             "unhelpful_votes": 88.0,
-            "updated_at": parse_datetime("2025-09-24T09:21:19.321Z"),
+            "updated_at": parse_datetime("2025-09-25T05:39:08.601Z"),
             "url": "https://whispered-hawk.name",
             "verified_purchase": True,
         },
@@ -2450,11 +2450,11 @@ with UnifiedTo(
             "collections": [],
             "created_at": parse_datetime("2021-12-12T06:19:55.421Z"),
             "description": "Solus speciosus caveo aegrus.",
-            "id": "45df063e-4d55-48cb-bdde-5594f4d56701",
+            "id": "031fb251-7f4f-4db1-8b89-c37cd6af58e4",
             "is_active": False,
             "metadata": [],
             "slug": "dapifer-utroque-denuncio",
-            "updated_at": parse_datetime("2025-02-23T09:53:45.340Z"),
+            "updated_at": parse_datetime("2025-02-24T01:39:00.270Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2883,7 +2883,7 @@ with UnifiedTo(
         "commerce_collection": {
             "created_at": parse_datetime("2023-07-14T00:42:54.742Z"),
             "description": "Ward - Hudson's most advanced Computer technology increases graceful capabilities",
-            "id": "129d8172-0003-4e3e-b562-5a18029f9069",
+            "id": "8c12506c-f592-4cc6-a333-b4e35a2a52d0",
             "is_active": True,
             "is_featured": False,
             "is_visible": False,
@@ -2892,10 +2892,10 @@ with UnifiedTo(
                 {
                     "alt": "Armarium amiculum amet defendo.",
                     "height": 759.0,
-                    "id": "450c6492-edb9-4c79-b29e-18f90079aeea",
+                    "id": "08d0ec83-5448-4f91-8c5c-ddd6bf7e1be2",
                     "metadata": [
                         {
-                            "id": "b36f9c0e-2841-44b3-b96c-e82fae2685bf",
+                            "id": "88048c4a-75c8-4b1e-9873-3377908939dc",
                             "slug": "cernuus",
                             "value": "torrens",
                         },
@@ -2908,7 +2908,7 @@ with UnifiedTo(
             ],
             "metadata": [
                 {
-                    "id": "9c7b5bc0-8a87-4704-97a9-37e4928069c9",
+                    "id": "932ae113-6f5e-4a65-b5e9-22146df7f7b5",
                     "slug": "velit",
                     "value": "aureus",
                 },
@@ -2922,7 +2922,7 @@ with UnifiedTo(
                 "comparo",
             ],
             "type": shared.CommerceCollectionType.COLLECTION,
-            "updated_at": parse_datetime("2025-04-04T23:34:05.919Z"),
+            "updated_at": parse_datetime("2025-04-05T12:03:05.817Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2974,9 +2974,9 @@ with UnifiedTo(
     res = unified_to.commerce.update_commerce_inventory(request={
         "commerce_inventory": {
             "available": 337.0,
-            "id": "8ca64e80-2968-4dad-ac18-55078085fc5f",
+            "id": "118ade6d-a77d-45ae-a16d-e909c3b73ef7",
             "metadata": [],
-            "updated_at": parse_datetime("2025-12-23T10:32:57.911Z"),
+            "updated_at": parse_datetime("2025-12-24T06:15:08.153Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3032,7 +3032,7 @@ with UnifiedTo(
             "description": "Abeo surculus custodia ventus solio.",
             "duration": 104.0,
             "global_code": "978-0-85270-680-0",
-            "id": "0f8280a1-1c76-4210-b115-fcd4987ce3bf",
+            "id": "2fa6eaa8-9d12-4b2c-8d8c-d69e6189d42a",
             "is_active": False,
             "is_featured": False,
             "is_taxable": True,
@@ -3041,10 +3041,10 @@ with UnifiedTo(
                 {
                     "alt": "Eveniet acies.",
                     "height": 876.0,
-                    "id": "a9de1b13-cef9-490e-8237-e7863a2ef4f2",
+                    "id": "e0460de4-23bb-40f9-be25-242a41391d00",
                     "metadata": [
                         {
-                            "id": "172e6a71-6055-4bf7-80f1-bae1b8032a2e",
+                            "id": "e8c33146-5da5-479e-803c-76e0adda7fa9",
                             "slug": "candidus",
                             "value": "doloremque",
                         },
@@ -3057,10 +3057,10 @@ with UnifiedTo(
                 {
                     "alt": "Comedo.",
                     "height": 651.0,
-                    "id": "e68f3d2c-1667-4009-899a-aaf90b5febab",
+                    "id": "5dbd6c37-923f-484e-ae9c-1012e9712d31",
                     "metadata": [
                         {
-                            "id": "6ec3b458-ff3f-408a-9272-168c9edb165f",
+                            "id": "95253d77-4b4b-462a-aa5d-cfedad134561",
                             "slug": "bis",
                             "value": "somniculosus",
                         },
@@ -3077,7 +3077,7 @@ with UnifiedTo(
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CommerceMetadataFormat.TEXT,
-                    "id": "859ed275-0271-41eb-9cf9-4b9d5030a623",
+                    "id": "85008904-69bf-4ff1-88fb-cd89d20ac402",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "abstergo",
@@ -3100,7 +3100,7 @@ with UnifiedTo(
             ],
             "total_stock": 682.0,
             "type": "SERVICE",
-            "updated_at": parse_datetime("2022-05-05T07:23:28.334Z"),
+            "updated_at": parse_datetime("2022-05-05T16:49:12.030Z"),
             "vendor_name": "Rohan - Pouros",
             "weight": 37.0,
             "weight_unit": shared.WeightUnit.OZ,
@@ -3158,7 +3158,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-01-20T13:49:12.968Z"),
             "description": "Our dog-friendly Bacon ensures pessimistic comfort for your pets",
             "height": 54.0,
-            "id": "91e73e46-74c1-4e36-8913-3c7a9e1f5e2b",
+            "id": "cc61749b-c47f-450e-9019-dead0d207b9e",
             "is_active": True,
             "is_featured": False,
             "is_visible": False,
@@ -3167,10 +3167,10 @@ with UnifiedTo(
                 {
                     "alt": "Calcar delibero cursim summisse.",
                     "height": 961.0,
-                    "id": "2378595e-bd74-48de-9e8c-304a544a96a7",
+                    "id": "f6f322a9-18e6-49e7-ae0a-9457d6956338",
                     "metadata": [
                         {
-                            "id": "9417b60f-ffa1-461b-a7ff-7c5dc00916e3",
+                            "id": "081b351d-3ebf-438c-a78e-89ae6e67518f",
                             "slug": "illo",
                             "value": "quia",
                         },
@@ -3187,7 +3187,7 @@ with UnifiedTo(
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CommerceMetadataFormat.TEXT,
-                    "id": "8f1cea91-7809-4382-b7b3-1b21dfebf80f",
+                    "id": "945aa3da-71df-40a4-be9d-72bfcc7141b3",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "colligo",
@@ -3196,7 +3196,7 @@ with UnifiedTo(
             "name": "Table",
             "options": [
                 {
-                    "id": "a49589ed-e263-458c-a4b9-e25c46a6b65e",
+                    "id": "34ff709c-69a9-4ce9-95c7-aef1fb050428",
                     "name": "Color",
                     "position": 1.0,
                     "values": [
@@ -3204,7 +3204,7 @@ with UnifiedTo(
                     ],
                 },
                 {
-                    "id": "05ee5b7c-3473-4c88-9f10-c2d0a374b8e5",
+                    "id": "b7549e38-eeb7-411d-927e-06233519ad33",
                     "name": "Size",
                     "position": 2.0,
                     "values": [
@@ -3227,7 +3227,7 @@ with UnifiedTo(
                 "labore",
             ],
             "total_stock": 436.0,
-            "updated_at": parse_datetime("2026-04-14T08:24:11.550Z"),
+            "updated_at": parse_datetime("2026-04-15T05:40:47.202Z"),
             "weight": 46.0,
             "weight_unit": shared.CommerceItemvariantWeightUnit.OZ,
             "width": 40.0,
@@ -3293,7 +3293,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-12-29T04:15:21.195Z"),
             "currency": "WST",
             "description": "Vulgaris cruciamentum hic numquam tutamen.",
-            "id": "0eb68d21-f314-4d2c-944c-f7238628c9e1",
+            "id": "e072cfa3-449c-41f7-a184-d5e4399f2a54",
             "image_url": "https://picsum.photos/seed/3ZlSMHUYq/1895/67",
             "is_active": False,
             "language_locale": "cibus",
@@ -3304,10 +3304,10 @@ with UnifiedTo(
                 {
                     "alt": "Amoveo cinis demulceo tutamen.",
                     "height": 283.0,
-                    "id": "b496ac91-ff29-4ef4-b8bb-9639ec21579a",
+                    "id": "242e6e3b-1cfe-4fff-83a3-d75b157d587a",
                     "metadata": [
                         {
-                            "id": "40a4e092-8757-4076-bc13-b1454e90dd7d",
+                            "id": "0bd0ec78-164e-4e23-8d8b-159971d84b53",
                             "slug": "taedium",
                             "value": "censura",
                         },
@@ -3333,7 +3333,7 @@ with UnifiedTo(
                     "type": shared.CommerceTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2024-05-04T20:14:49.659Z"),
+            "updated_at": parse_datetime("2024-05-05T04:39:19.010Z"),
             "web_url": "https://formal-declaration.info/",
         },
         "connection_id": "<id>",
@@ -3390,13 +3390,13 @@ with UnifiedTo(
             "guest_email": "alford.schiller@icloud.com",
             "guest_name": "Alford Schiller",
             "guest_phone": "(849) 626-2062",
-            "id": "c54d8a53-7eeb-4b8a-be06-168826f53a17",
+            "id": "e54476eb-6a5e-44a0-8ba0-a3bd6d57573c",
             "metadata": [],
             "notes": "Despecto stultus calculus.",
             "size": 10.0,
             "start_at": parse_datetime("2021-12-18T00:40:25.125Z"),
             "status": shared.CommerceReservationStatus.PENDING,
-            "updated_at": parse_datetime("2023-01-12T19:17:51.365Z"),
+            "updated_at": parse_datetime("2023-01-13T00:36:50.080Z"),
             "url": "https://wee-tuba.biz/",
         },
         "connection_id": "<id>",
@@ -3456,7 +3456,7 @@ with UnifiedTo(
             "content": "Vix taedium thymum adipiscor amicitia.",
             "created_at": parse_datetime("2019-12-12T18:10:22.988Z"),
             "helpful_votes": 66.0,
-            "id": "e48b621a-445f-4191-a10b-e6f66299d453",
+            "id": "ddb244be-c31c-46f0-b60b-5ba2fe3c20d0",
             "is_featured": False,
             "is_public": True,
             "is_verified": False,
@@ -3464,10 +3464,10 @@ with UnifiedTo(
                 {
                     "alt": "Teneo.",
                     "height": 749.0,
-                    "id": "5075c92e-2369-4a2e-b31d-3e7a118786dc",
+                    "id": "af877861-2f00-4835-8895-d5bb4c922b5c",
                     "metadata": [
                         {
-                            "id": "5ec21f86-50b8-488a-a3ce-1a6af86df582",
+                            "id": "cf8f900f-4a71-42a4-8de0-7e4d65bb1065",
                             "slug": "numquam",
                             "value": "bos",
                         },
@@ -3480,10 +3480,10 @@ with UnifiedTo(
                 {
                     "alt": "Ratione vulticulus arbitro ultio pauci.",
                     "height": 957.0,
-                    "id": "ad64ec69-4c52-497b-8b51-c9cbeb567d33",
+                    "id": "6f532e05-97b0-4c23-a95d-db430bf8ce72",
                     "metadata": [
                         {
-                            "id": "0a66bc60-5402-400e-9659-99e173b38d4d",
+                            "id": "63e6a501-acf0-4120-bc74-36f0671a7a34",
                             "slug": "timidus",
                             "value": "sol",
                         },
@@ -3499,7 +3499,7 @@ with UnifiedTo(
             "status": shared.CommerceReviewStatus.APPROVED,
             "title": "Auxilium.",
             "unhelpful_votes": 88.0,
-            "updated_at": parse_datetime("2025-09-24T09:21:19.321Z"),
+            "updated_at": parse_datetime("2025-09-25T05:39:08.601Z"),
             "url": "https://whispered-hawk.name",
             "verified_purchase": True,
         },
@@ -3555,11 +3555,11 @@ with UnifiedTo(
             "collections": [],
             "created_at": parse_datetime("2021-12-12T06:19:55.421Z"),
             "description": "Solus speciosus caveo aegrus.",
-            "id": "45df063e-4d55-48cb-bdde-5594f4d56701",
+            "id": "031fb251-7f4f-4db1-8b89-c37cd6af58e4",
             "is_active": False,
             "metadata": [],
             "slug": "dapifer-utroque-denuncio",
-            "updated_at": parse_datetime("2025-02-23T09:53:45.340Z"),
+            "updated_at": parse_datetime("2025-02-24T01:39:00.270Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

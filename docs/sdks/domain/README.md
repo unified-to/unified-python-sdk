@@ -33,12 +33,12 @@ with UnifiedTo(
     res = unified_to.domain.create_compute_domain(request={
         "compute_domain": {
             "created_at": parse_datetime("2019-11-22T16:38:26.009Z"),
-            "id": "dac2b52a-7fac-4b95-848b-5e872f687703",
+            "id": "ccb8ba2c-9fc4-4ccf-a9f6-9b6104bc049c",
             "is_primary": False,
             "metadata": [],
             "name": "steel-hovercraft.humiliating-lender.com",
             "status": shared.ComputeDomainStatus.PENDING,
-            "updated_at": parse_datetime("2023-11-27T01:12:20.366Z"),
+            "updated_at": parse_datetime("2023-11-27T15:10:26.051Z"),
         },
         "connection_id": "<id>",
     })
@@ -182,12 +182,12 @@ with UnifiedTo(
     res = unified_to.domain.patch_compute_domain(request={
         "compute_domain": {
             "created_at": parse_datetime("2019-11-22T16:38:26.009Z"),
-            "id": "19e3ac08-4635-4439-9358-84f074195ac3",
+            "id": "077f7f74-e8f9-4edb-824d-ad26f48b1f0c",
             "is_primary": False,
             "metadata": [],
             "name": "steel-hovercraft.humiliating-lender.com",
             "status": shared.ComputeDomainStatus.PENDING,
-            "updated_at": parse_datetime("2023-11-27T01:12:20.372Z"),
+            "updated_at": parse_datetime("2023-11-27T15:10:26.057Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -286,12 +286,12 @@ with UnifiedTo(
     res = unified_to.domain.update_compute_domain(request={
         "compute_domain": {
             "created_at": parse_datetime("2019-11-22T16:38:26.009Z"),
-            "id": "19e3ac08-4635-4439-9358-84f074195ac3",
+            "id": "077f7f74-e8f9-4edb-824d-ad26f48b1f0c",
             "is_primary": False,
             "metadata": [],
             "name": "steel-hovercraft.humiliating-lender.com",
             "status": shared.ComputeDomainStatus.PENDING,
-            "updated_at": parse_datetime("2023-11-27T01:12:20.372Z"),
+            "updated_at": parse_datetime("2023-11-27T15:10:26.057Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
