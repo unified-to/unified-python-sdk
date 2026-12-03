@@ -54,6 +54,7 @@ class GetPropertyReservationQueryParamFields(str, Enum):
     NOTES = "notes"
     CANCELLED_AT = "cancelled_at"
     WEB_URL = "web_url"
+    RATEPLAN_IDS = "rateplan_ids"
     METADATA = "metadata"
     RAW = "raw"
 

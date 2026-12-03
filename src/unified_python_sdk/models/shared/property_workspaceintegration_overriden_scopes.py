@@ -422,6 +422,7 @@ class PropertyWorkspaceIntegrationOverridenScopesTypedDict(TypedDict):
     property_prospect_write: NotRequired[str]
     property_quote_read: NotRequired[str]
     property_quote_write: NotRequired[str]
+    property_rateplan_read: NotRequired[str]
     property_reservation_read: NotRequired[str]
     property_reservation_write: NotRequired[str]
     property_resident_read: NotRequired[str]
@@ -1330,6 +1331,8 @@ class PropertyWorkspaceIntegrationOverridenScopes(BaseModel):
 
     property_quote_write: Optional[str] = None
 
+    property_rateplan_read: Optional[str] = None
+
     property_reservation_read: Optional[str] = None
 
     property_reservation_write: Optional[str] = None
@@ -1923,6 +1926,7 @@ class PropertyWorkspaceIntegrationOverridenScopes(BaseModel):
                 "property_prospect_write",
                 "property_quote_read",
                 "property_quote_write",
+                "property_rateplan_read",
                 "property_reservation_read",
                 "property_reservation_write",
                 "property_resident_read",

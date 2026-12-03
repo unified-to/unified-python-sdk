@@ -38,6 +38,8 @@ class PropertyQuoteTypedDict(TypedDict):
     r"""pointer to the Property Listing to price"""
     promotion_code: NotRequired[str]
     r"""promotion or coupon code to apply"""
+    rateplan_id: NotRequired[str]
+    r"""pointer to the Property Rateplan to price the stay with"""
     raw: NotRequired[Dict[str, Any]]
     r"""raw data from the integration"""
     start_at: NotRequired[datetime]
@@ -82,6 +84,9 @@ class PropertyQuote(BaseModel):
     promotion_code: Optional[str] = None
     r"""promotion or coupon code to apply"""
 
+    rateplan_id: Optional[str] = None
+    r"""pointer to the Property Rateplan to price the stay with"""
+
     raw: Optional[Dict[str, Any]] = None
     r"""raw data from the integration"""
 
@@ -112,6 +117,7 @@ class PropertyQuote(BaseModel):
                 "line_items",
                 "listing_id",
                 "promotion_code",
+                "rateplan_id",
                 "raw",
                 "start_at",
                 "total_amount",

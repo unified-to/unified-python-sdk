@@ -5,7 +5,7 @@ from .property_integrationsupport_webhook_events import (
     PropertyIntegrationSupportWebhookEvents,
     PropertyIntegrationSupportWebhookEventsTypedDict,
 )
-from .virtual_webhook_ad_id import (
+from .virtual_webhook_account_id import (
     FromWebhook,
     ListAccountID,
     ListAdID,
@@ -88,6 +88,7 @@ from .virtual_webhook_ad_id import (
     ListProjectID,
     ListPropertyID,
     ListQuery,
+    ListRateplanID,
     ListRawFields,
     ListReference,
     ListRegionID,
@@ -155,7 +156,6 @@ from .virtual_webhook_ad_id import (
     SearchName,
     SearchTwitter,
     VirtualWebhookAccountID,
-    VirtualWebhookAdID,
 )
 from enum import Enum
 from pydantic import field_serializer, model_serializer
@@ -170,6 +170,12 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class VirtualWebhookAdID(str, Enum, metaclass=utils.OpenEnumMeta):
+    SUPPORTED_REQUIRED = "supported-required"
+    SUPPORTED = "supported"
+    NOT_SUPPORTED = "not-supported"
 
 
 class VirtualWebhookApplicationID(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -750,6 +756,7 @@ class IntegrationSupportTypedDict(TypedDict):
     list_project_id: NotRequired[ListProjectID]
     list_property_id: NotRequired[ListPropertyID]
     list_query: NotRequired[ListQuery]
+    list_rateplan_id: NotRequired[ListRateplanID]
     list_raw_fields: NotRequired[ListRawFields]
     list_reference: NotRequired[ListReference]
     list_region_id: NotRequired[ListRegionID]
@@ -1075,6 +1082,8 @@ class IntegrationSupport(BaseModel):
     list_property_id: Optional[ListPropertyID] = None
 
     list_query: Optional[ListQuery] = None
+
+    list_rateplan_id: Optional[ListRateplanID] = None
 
     list_raw_fields: Optional[ListRawFields] = None
 
@@ -2118,6 +2127,15 @@ class IntegrationSupport(BaseModel):
         if isinstance(value, str):
             try:
                 return shared.ListQuery(value)
+            except ValueError:
+                return value
+        return value
+
+    @field_serializer("list_rateplan_id")
+    def serialize_list_rateplan_id(self, value):
+        if isinstance(value, str):
+            try:
+                return shared.ListRateplanID(value)
             except ValueError:
                 return value
         return value
@@ -3562,6 +3580,7 @@ class IntegrationSupport(BaseModel):
                 "list_project_id",
                 "list_property_id",
                 "list_query",
+                "list_rateplan_id",
                 "list_raw_fields",
                 "list_reference",
                 "list_region_id",

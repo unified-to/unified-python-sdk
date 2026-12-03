@@ -196,6 +196,7 @@ if TYPE_CHECKING:
     from unified_python_sdk.query import Query
     from unified_python_sdk.quote import Quote
     from unified_python_sdk.rate import Rate
+    from unified_python_sdk.rateplan import Rateplan
     from unified_python_sdk.record import Record
     from unified_python_sdk.recording import Recording
     from unified_python_sdk.refund import Refund
@@ -473,6 +474,7 @@ class UnifiedTo(BaseSDK):
     lease: "Lease"
     listing: "Listing"
     prospect: "Prospect"
+    rateplan: "Rateplan"
     resident: "Resident"
     unit: "Unit"
     unittype: "Unittype"
@@ -736,6 +738,7 @@ class UnifiedTo(BaseSDK):
         "lease": ("unified_python_sdk.lease", "Lease"),
         "listing": ("unified_python_sdk.listing", "Listing"),
         "prospect": ("unified_python_sdk.prospect", "Prospect"),
+        "rateplan": ("unified_python_sdk.rateplan", "Rateplan"),
         "resident": ("unified_python_sdk.resident", "Resident"),
         "unit": ("unified_python_sdk.unit", "Unit"),
         "unittype": ("unified_python_sdk.unittype", "Unittype"),

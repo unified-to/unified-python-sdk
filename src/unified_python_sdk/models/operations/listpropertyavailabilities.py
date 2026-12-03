@@ -35,6 +35,7 @@ class ListPropertyAvailabilitiesQueryParamFields(str, Enum):
     MIN_NIGHTS = "min_nights"
     MAX_NIGHTS = "max_nights"
     RESERVATION_IDS = "reservation_ids"
+    RATEPLAN_ID = "rateplan_id"
     RAW = "raw"
 
 
@@ -52,6 +53,8 @@ class ListPropertyAvailabilitiesRequestTypedDict(TypedDict):
     order: NotRequired[str]
     query: NotRequired[str]
     r"""Query string to search. eg. email address or name"""
+    rateplan_id: NotRequired[str]
+    r"""The property rate plan ID to filter by"""
     raw: NotRequired[str]
     r"""Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar"""
     sort: NotRequired[str]
@@ -108,6 +111,12 @@ class ListPropertyAvailabilitiesRequest(BaseModel):
     ] = None
     r"""Query string to search. eg. email address or name"""
 
+    rateplan_id: Annotated[
+        Optional[str],
+        FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
+    ] = None
+    r"""The property rate plan ID to filter by"""
+
     raw: Annotated[
         Optional[str],
         FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
@@ -151,6 +160,7 @@ class ListPropertyAvailabilitiesRequest(BaseModel):
                 "offset",
                 "order",
                 "query",
+                "rateplan_id",
                 "raw",
                 "sort",
                 "start_gte",

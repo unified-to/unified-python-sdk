@@ -34,7 +34,7 @@ with UnifiedTo(
         "genai_memory": {
             "content": "Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.",
             "created_at": parse_datetime("2021-10-22T04:14:41.668Z"),
-            "id": "ef412158-f263-44d8-9c57-11319d63ea91",
+            "id": "2a767407-031b-438d-9615-9027902c5ea7",
             "metadata": [
                 {
                     "extra_data": {
@@ -49,7 +49,7 @@ with UnifiedTo(
             ],
             "name": "tabella.md",
             "type": shared.GenaiMemoryType.MEMORY,
-            "updated_at": parse_datetime("2023-05-08T13:47:16.049Z"),
+            "updated_at": parse_datetime("2023-05-08T20:31:46.381Z"),
             "user_identifier": "70613433-847d-4db6-a8ea-96a2d7513dad",
         },
         "connection_id": "<id>",
@@ -195,7 +195,7 @@ with UnifiedTo(
         "genai_memory": {
             "content": "Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.",
             "created_at": parse_datetime("2021-10-22T04:14:41.668Z"),
-            "id": "6f327dfc-3297-422b-92af-0a4e183fd01d",
+            "id": "d38d98df-5795-4141-ad53-8c6e3dbcd711",
             "metadata": [
                 {
                     "extra_data": {
@@ -210,7 +210,7 @@ with UnifiedTo(
             ],
             "name": "tabella.md",
             "type": shared.GenaiMemoryType.MEMORY,
-            "updated_at": parse_datetime("2023-05-08T13:47:16.053Z"),
+            "updated_at": parse_datetime("2023-05-08T20:31:46.383Z"),
             "user_identifier": "70613433-847d-4db6-a8ea-96a2d7513dad",
         },
         "connection_id": "<id>",
@@ -311,7 +311,7 @@ with UnifiedTo(
         "genai_memory": {
             "content": "Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.",
             "created_at": parse_datetime("2021-10-22T04:14:41.668Z"),
-            "id": "6f327dfc-3297-422b-92af-0a4e183fd01d",
+            "id": "d38d98df-5795-4141-ad53-8c6e3dbcd711",
             "metadata": [
                 {
                     "extra_data": {
@@ -326,7 +326,7 @@ with UnifiedTo(
             ],
             "name": "tabella.md",
             "type": shared.GenaiMemoryType.MEMORY,
-            "updated_at": parse_datetime("2023-05-08T13:47:16.053Z"),
+            "updated_at": parse_datetime("2023-05-08T20:31:46.383Z"),
             "user_identifier": "70613433-847d-4db6-a8ea-96a2d7513dad",
         },
         "connection_id": "<id>",

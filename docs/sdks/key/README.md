@@ -33,11 +33,11 @@ with UnifiedTo(
     res = unified_to.key.create_compute_key(request={
         "compute_key": {
             "created_at": parse_datetime("2023-08-19T14:31:46.492Z"),
-            "id": "3551f623-ace9-4b6b-8a70-e54c10141cb3",
+            "id": "15402197-7c51-4751-bb19-3d8730582d76",
             "metadata": [],
             "name": "huels-secret",
             "type": shared.ComputeKeyType.SECRET,
-            "updated_at": parse_datetime("2024-10-22T00:02:00.529Z"),
+            "updated_at": parse_datetime("2024-10-22T08:01:27.018Z"),
         },
         "connection_id": "<id>",
     })
@@ -181,11 +181,11 @@ with UnifiedTo(
     res = unified_to.key.patch_compute_key(request={
         "compute_key": {
             "created_at": parse_datetime("2023-08-19T14:31:46.492Z"),
-            "id": "18a83464-6fc7-4499-ac36-dd599ed0ab58",
+            "id": "247fadd9-eb4a-41f0-9c69-57150daa7a00",
             "metadata": [],
             "name": "huels-secret",
             "type": shared.ComputeKeyType.SECRET,
-            "updated_at": parse_datetime("2024-10-22T00:02:00.534Z"),
+            "updated_at": parse_datetime("2024-10-22T08:01:27.019Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -284,11 +284,11 @@ with UnifiedTo(
     res = unified_to.key.update_compute_key(request={
         "compute_key": {
             "created_at": parse_datetime("2023-08-19T14:31:46.492Z"),
-            "id": "18a83464-6fc7-4499-ac36-dd599ed0ab58",
+            "id": "247fadd9-eb4a-41f0-9c69-57150daa7a00",
             "metadata": [],
             "name": "huels-secret",
             "type": shared.ComputeKeyType.SECRET,
-            "updated_at": parse_datetime("2024-10-22T00:02:00.534Z"),
+            "updated_at": parse_datetime("2024-10-22T08:01:27.019Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

@@ -27,6 +27,7 @@
 * [get_property_listing](#get_property_listing) - Retrieve a listing
 * [get_property_payment](#get_property_payment) - Retrieve a payment
 * [get_property_prospect](#get_property_prospect) - Retrieve a prospect
+* [get_property_rateplan](#get_property_rateplan) - Retrieve a rateplan
 * [get_property_reservation](#get_property_reservation) - Retrieve a reservation
 * [get_property_resident](#get_property_resident) - Retrieve a resident
 * [get_property_review](#get_property_review) - Retrieve a review
@@ -43,6 +44,7 @@
 * [list_property_listings](#list_property_listings) - List all listings
 * [list_property_payments](#list_property_payments) - List all payments
 * [list_property_prospects](#list_property_prospects) - List all prospects
+* [list_property_rateplans](#list_property_rateplans) - List all rateplans
 * [list_property_reservations](#list_property_reservations) - List all reservations
 * [list_property_residents](#list_property_residents) - List all residents
 * [list_property_reviews](#list_property_reviews) - List all reviews
@@ -111,10 +113,10 @@ with UnifiedTo(
         "analytics_property": {
             "created_at": parse_datetime("2021-09-05T19:04:58.430Z"),
             "currency": "USD",
-            "id": "4ac52e7f-817b-4b9b-ad29-e1b7d442fa26",
+            "id": "3a679441-4459-48f4-b9a8-516d143d03bc",
             "name": "Graham - Glover",
             "timezone": "UTC",
-            "updated_at": parse_datetime("2021-09-15T01:19:07.070Z"),
+            "updated_at": parse_datetime("2021-09-15T01:25:36.291Z"),
         },
         "connection_id": "<id>",
     })
@@ -181,7 +183,7 @@ with UnifiedTo(
                     "type": shared.PropertyEmailType.WORK,
                 },
             ],
-            "id": "ace2a5b3-005d-4377-b636-7a6b93b61457",
+            "id": "d60382e5-bc71-4c7e-8786-61734d9da73b",
             "image_urls": [
                 "https://picsum.photos/seed/iKwTH/3933/54",
             ],
@@ -199,7 +201,7 @@ with UnifiedTo(
             "timezone": "America/Los_Angeles",
             "type": shared.PropertyBuildingType.STUDENT,
             "unit_count": 132.0,
-            "updated_at": parse_datetime("2026-09-17T21:31:05.234Z"),
+            "updated_at": parse_datetime("2026-09-18T18:34:11.833Z"),
             "year_built": 1963.0,
         },
         "connection_id": "<id>",
@@ -254,14 +256,14 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-02-13T15:06:35.052Z"),
             "currency": "USD",
             "due_at": parse_datetime("2023-06-13T08:54:02.758Z"),
-            "id": "3885fe27-32f0-412c-b28b-8db354a4e563",
+            "id": "80f9edd3-252d-447e-be0a-a0f0cb6804f2",
             "is_recurring": True,
             "metadata": [],
             "name": "Rent",
             "posted_at": parse_datetime("2023-06-13T08:54:02.758Z"),
             "total_amount": 2174.0,
             "type": shared.PropertyChargeType.RENT,
-            "updated_at": parse_datetime("2021-08-04T09:32:33.076Z"),
+            "updated_at": parse_datetime("2021-08-04T14:22:47.251Z"),
         },
         "connection_id": "<id>",
     })
@@ -313,13 +315,13 @@ with UnifiedTo(
         "property_conversation": {
             "created_at": parse_datetime("2022-06-20T00:02:46.530Z"),
             "guest_name": "Maida Funk",
-            "id": "9f4e2e8a-1029-47d2-be53-83aa87063f94",
+            "id": "1acac496-1ee9-4def-84b8-571f9395c5e0",
             "is_unread": False,
             "messages": [
                 {
                     "attachments": [],
-                    "created_at": parse_datetime("2025-05-13T21:26:57.449Z"),
-                    "id": "2219a48a-b447-4db2-9e31-f2567f6185ab",
+                    "created_at": parse_datetime("2025-05-14T11:59:47.378Z"),
+                    "id": "baebdf07-39a1-4647-a940-fe2222178508",
                     "is_automatic": False,
                     "message": "Sophismata admitto colo.",
                     "sender_name": "Maida Funk",
@@ -327,8 +329,8 @@ with UnifiedTo(
                 },
                 {
                     "attachments": [],
-                    "created_at": parse_datetime("2026-06-03T23:55:15.526Z"),
-                    "id": "afc4f808-dd3d-4d4c-b787-1ede8147c61d",
+                    "created_at": parse_datetime("2026-06-04T19:46:21.066Z"),
+                    "id": "dc1bcf17-a67f-4b4f-914c-31869c6612bf",
                     "message": "Aufero torrens tonsor aequitas torqueo curiositas cimentarius repellendus auditor.",
                     "sender_name": "Alysson Sanford",
                     "sender_type": shared.SenderType.HOST,
@@ -336,7 +338,7 @@ with UnifiedTo(
             ],
             "metadata": [],
             "source": "Airbnb",
-            "updated_at": parse_datetime("2026-06-03T23:55:15.526Z"),
+            "updated_at": parse_datetime("2026-06-04T19:46:21.066Z"),
         },
         "connection_id": "<id>",
     })
@@ -403,7 +405,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Ed",
-            "id": "b388cee0-6be8-4784-9329-56cd084811f4",
+            "id": "e5e5abe6-b3a4-487d-a8a4-1dcc00a97683",
             "image_url": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg",
             "language": "es",
             "last_name": "Pacocha",
@@ -417,7 +419,7 @@ with UnifiedTo(
                     "type": shared.PropertyTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2025-07-27T21:07:39.506Z"),
+            "updated_at": parse_datetime("2025-07-28T13:35:33.721Z"),
         },
         "connection_id": "<id>",
     })
@@ -471,7 +473,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-06-18T17:26:45.443Z"),
             "currency": "USD",
             "end_at": parse_datetime("2023-10-11T17:49:50.467Z"),
-            "id": "75e6dc97-24a0-44b5-8f24-3db1a48b0358",
+            "id": "2a6b2393-80d6-425b-a1f0-ae7bc53f4639",
             "is_month_to_month": True,
             "metadata": [],
             "move_in_at": parse_datetime("2022-10-11T17:49:50.467Z"),
@@ -479,7 +481,7 @@ with UnifiedTo(
             "rent_amount": 974.0,
             "start_at": parse_datetime("2022-10-11T17:49:50.467Z"),
             "status": shared.PropertyLeaseStatus.ACTIVE,
-            "updated_at": parse_datetime("2024-01-23T16:58:35.707Z"),
+            "updated_at": parse_datetime("2024-01-23T20:51:06.592Z"),
         },
         "connection_id": "<id>",
     })
@@ -560,7 +562,7 @@ with UnifiedTo(
             "currency": "USD",
             "description": "Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.",
             "house_rules": "No smoking. No parties or events.",
-            "id": "7cdefcb1-4d3e-45cf-a4c6-a199289eb145",
+            "id": "ef9077e7-879d-4e51-b66a-8831bdda49cb",
             "image_urls": [
                 "https://picsum.photos/seed/cCdY57x3Vw/2822/2061",
                 "https://picsum.photos/seed/nH6zsBCr/1004/2259",
@@ -577,7 +579,7 @@ with UnifiedTo(
             "start_price_amount": 470.0,
             "timezone": "America/Los_Angeles",
             "type": shared.PropertyListingType.ROOM,
-            "updated_at": parse_datetime("2026-10-09T01:13:27.451Z"),
+            "updated_at": parse_datetime("2026-10-09T23:00:10.557Z"),
             "web_url": "https://oval-junior.info",
         },
         "connection_id": "<id>",
@@ -630,14 +632,14 @@ with UnifiedTo(
         "property_payment": {
             "created_at": parse_datetime("2021-04-12T17:20:54.352Z"),
             "currency": "USD",
-            "id": "23c44937-bb03-4a0a-a16b-514e3dae012c",
+            "id": "8391b78d-5473-4567-89bd-1256d1db1479",
             "metadata": [],
             "method": shared.Method.DEBIT_CARD,
             "notes": "Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.",
             "paid_at": parse_datetime("2023-12-18T07:11:07.579Z"),
             "status": shared.PropertyPaymentStatus.OTHER,
             "total_amount": 4484.0,
-            "updated_at": parse_datetime("2021-12-21T12:28:54.044Z"),
+            "updated_at": parse_datetime("2021-12-21T15:13:26.081Z"),
         },
         "connection_id": "<id>",
     })
@@ -697,7 +699,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Kristian",
-            "id": "7864cd0e-09ce-4adb-9028-aa1414e97626",
+            "id": "64c4893e-8dbc-4bf7-a1f1-8878fe4e9d9d",
             "last_name": "Howe",
             "max_rent_amount": 1113.0,
             "metadata": [],
@@ -710,7 +712,7 @@ with UnifiedTo(
                     "type": shared.PropertyTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2026-10-28T02:16:35.114Z"),
+            "updated_at": parse_datetime("2026-10-29T00:15:49.099Z"),
         },
         "connection_id": "<id>",
     })
@@ -765,9 +767,9 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-12-18T19:14:11.415Z"),
             "currency": "USD",
             "deposit_amount": 594.54,
-            "end_at": parse_datetime("2026-12-16"),
+            "end_at": parse_datetime("2026-12-17"),
             "guests": 2.0,
-            "id": "1c6d345b-9be8-49f6-9286-8727d6555901",
+            "id": "4528d140-23ef-4800-8922-4f83260d2575",
             "line_items": [
                 {
                     "amount": 1665.0,
@@ -789,7 +791,7 @@ with UnifiedTo(
                     "type": shared.PropertyLineitemType.TAX,
                 },
             ],
-            "start_at": parse_datetime("2026-12-07"),
+            "start_at": parse_datetime("2026-12-08"),
             "total_amount": 1981.8,
         },
         "connection_id": "<id>",
@@ -851,7 +853,7 @@ with UnifiedTo(
             "guest_email": "mariam.metz@hotmail.com",
             "guest_name": "Mariam Metz",
             "guests": 6.0,
-            "id": "1ff74f11-5dac-4855-98d7-ac98acac3bf8",
+            "id": "f296e950-98ad-432d-a1a1-063b1a44ad45",
             "line_items": [
                 {
                     "amount": 1980.0,
@@ -888,7 +890,7 @@ with UnifiedTo(
             "start_at": parse_datetime("2022-09-25T17:17:08.838Z"),
             "status": shared.PropertyReservationStatus.PENDING,
             "total_amount": 2181.6,
-            "updated_at": parse_datetime("2022-11-19T20:36:39.690Z"),
+            "updated_at": parse_datetime("2022-11-19T22:55:10.471Z"),
             "web_url": "https://winged-lox.name/",
         },
         "connection_id": "<id>",
@@ -949,7 +951,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Sallie",
-            "id": "ede810e2-43a9-4a7c-ba5b-aa2b8623fca1",
+            "id": "a4d1eeea-6dcb-4639-b9c7-a91eaa425f1f",
             "last_name": "Daniel",
             "metadata": [],
             "move_in_at": parse_datetime("2022-12-15T17:17:10.101Z"),
@@ -963,7 +965,7 @@ with UnifiedTo(
                 },
             ],
             "type": shared.PropertyResidentType.CO_RESIDENT,
-            "updated_at": parse_datetime("2021-12-27T20:34:37.776Z"),
+            "updated_at": parse_datetime("2021-12-28T01:42:27.094Z"),
         },
         "connection_id": "<id>",
     })
@@ -1024,7 +1026,7 @@ with UnifiedTo(
             "currency": "USD",
             "description": "Conqueror optio vix fuga voveo.",
             "floor": "2",
-            "id": "3824c332-ffe5-4fd3-a020-df4ede8ce3bf",
+            "id": "ccff92c4-b81a-44fe-9d79-64695e882d2d",
             "image_urls": [],
             "is_available": False,
             "market_rent_amount": 3829.0,
@@ -1032,7 +1034,7 @@ with UnifiedTo(
             "name": "1946",
             "square_feet": 598.0,
             "status": shared.PropertyUnitStatus.UNAVAILABLE,
-            "updated_at": parse_datetime("2026-04-09T01:18:29.213Z"),
+            "updated_at": parse_datetime("2026-04-09T20:25:50.644Z"),
         },
         "connection_id": "<id>",
     })
@@ -1083,20 +1085,20 @@ with UnifiedTo(
     res = unified_to.property.create_property_workorder(request={
         "property_workorder": {
             "category": "General",
-            "completed_at": parse_datetime("2021-12-10T19:04:27.231Z"),
+            "completed_at": parse_datetime("2021-12-11T00:57:39.689Z"),
             "cost_amount": 1363.0,
             "created_at": parse_datetime("2020-02-29T13:01:14.602Z"),
             "currency": "USD",
             "description": "Substantia confido accommodo verumtamen valetudo numquam.",
             "due_at": parse_datetime("2024-01-05T21:50:39.334Z"),
-            "id": "dd998d22-79b2-46d7-a4d9-37c1a230851f",
+            "id": "396e7819-a052-4823-bfe6-577117300074",
             "is_entry_permitted": False,
             "metadata": [],
             "name": "Broken dishwasher",
             "priority": shared.Priority.HIGH,
             "scheduled_at": parse_datetime("2024-01-02T03:43:37.840Z"),
             "status": shared.PropertyWorkorderStatus.COMPLETED,
-            "updated_at": parse_datetime("2020-11-27T00:35:42.328Z"),
+            "updated_at": parse_datetime("2020-11-27T03:03:10.243Z"),
         },
         "connection_id": "<id>",
     })
@@ -1541,6 +1543,53 @@ with UnifiedTo(
 ### Response
 
 **[operations.GetPropertyProspectResponse](../../models/operations/getpropertyprospectresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## get_property_rateplan
+
+Retrieves a single PropertyRateplan by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="getPropertyRateplan" method="get" path="/property/{connection_id}/rateplan/{id}" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.get_property_rateplan(request={
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.property_rateplan is not None
+
+    # Handle response
+    print(res.property_rateplan)
+
+```
+
+### Parameters
+
+| Parameter                                                                                      | Type                                                                                           | Required                                                                                       | Description                                                                                    |
+| ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `request`                                                                                      | [operations.GetPropertyRateplanRequest](../../models/operations/getpropertyrateplanrequest.md) | :heavy_check_mark:                                                                             | The request object to use for the request.                                                     |
+| `retries`                                                                                      | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                               | :heavy_minus_sign:                                                                             | Configuration to override the default retry behavior of the client.                            |
+
+### Response
+
+**[operations.GetPropertyRateplanResponse](../../models/operations/getpropertyrateplanresponse.md)**
 
 ### Errors
 
@@ -2290,6 +2339,52 @@ with UnifiedTo(
 | --------------- | --------------- | --------------- |
 | errors.SDKError | 4XX, 5XX        | \*/\*           |
 
+## list_property_rateplans
+
+Returns a list of PropertyRateplans. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="listPropertyRateplans" method="get" path="/property/{connection_id}/rateplan" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.property.list_property_rateplans(request={
+        "connection_id": "<id>",
+    })
+
+    assert res.property_rateplans is not None
+
+    # Handle response
+    print(res.property_rateplans)
+
+```
+
+### Parameters
+
+| Parameter                                                                                          | Type                                                                                               | Required                                                                                           | Description                                                                                        |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `request`                                                                                          | [operations.ListPropertyRateplansRequest](../../models/operations/listpropertyrateplansrequest.md) | :heavy_check_mark:                                                                                 | The request object to use for the request.                                                         |
+| `retries`                                                                                          | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                   | :heavy_minus_sign:                                                                                 | Configuration to override the default retry behavior of the client.                                |
+
+### Response
+
+**[operations.ListPropertyRateplansResponse](../../models/operations/listpropertyrateplansresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
 ## list_property_reservations
 
 Returns a list of PropertyReservations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
@@ -2589,10 +2684,10 @@ with UnifiedTo(
         "analytics_property": {
             "created_at": parse_datetime("2021-09-05T19:04:58.430Z"),
             "currency": "USD",
-            "id": "feeb9fdd-e383-4a82-962b-6e87a045a5f0",
+            "id": "d27851ab-5967-4969-8e18-c83983e615b2",
             "name": "Graham - Glover",
             "timezone": "UTC",
-            "updated_at": parse_datetime("2021-09-15T01:19:07.070Z"),
+            "updated_at": parse_datetime("2021-09-15T01:25:36.291Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2660,7 +2755,7 @@ with UnifiedTo(
                     "type": shared.PropertyEmailType.WORK,
                 },
             ],
-            "id": "3d802290-7953-4b08-8455-192f6164d0d4",
+            "id": "4a63be2f-1b20-4b00-892c-dde9d06ab818",
             "image_urls": [
                 "https://picsum.photos/seed/iKwTH/3933/54",
             ],
@@ -2678,7 +2773,7 @@ with UnifiedTo(
             "timezone": "America/Los_Angeles",
             "type": shared.PropertyBuildingType.STUDENT,
             "unit_count": 132.0,
-            "updated_at": parse_datetime("2026-09-17T21:31:05.259Z"),
+            "updated_at": parse_datetime("2026-09-18T18:34:11.843Z"),
             "year_built": 1963.0,
         },
         "connection_id": "<id>",
@@ -2734,14 +2829,14 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-02-13T15:06:35.052Z"),
             "currency": "USD",
             "due_at": parse_datetime("2023-06-13T08:54:02.758Z"),
-            "id": "f326b063-b88d-435d-9a74-1066aba32af9",
+            "id": "17fc9167-774f-414c-aafa-c45e112f01aa",
             "is_recurring": True,
             "metadata": [],
             "name": "Rent",
             "posted_at": parse_datetime("2023-06-13T08:54:02.758Z"),
             "total_amount": 2174.0,
             "type": shared.PropertyChargeType.RENT,
-            "updated_at": parse_datetime("2021-08-04T09:32:33.080Z"),
+            "updated_at": parse_datetime("2021-08-04T14:22:47.253Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2809,7 +2904,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Ed",
-            "id": "a92ea607-e48c-4745-a3ff-c8b337d5faba",
+            "id": "839eb277-6172-44b5-8c9a-af1de0a5f672",
             "image_url": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg",
             "language": "es",
             "last_name": "Pacocha",
@@ -2823,7 +2918,7 @@ with UnifiedTo(
                     "type": shared.PropertyTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2025-07-27T21:07:39.524Z"),
+            "updated_at": parse_datetime("2025-07-28T13:35:33.730Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2878,7 +2973,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-06-18T17:26:45.443Z"),
             "currency": "USD",
             "end_at": parse_datetime("2023-10-11T17:49:50.467Z"),
-            "id": "28516ec8-e925-4c1a-9cd6-5e28819839f2",
+            "id": "c708adba-82e0-4030-8827-13d3bbceeabc",
             "is_month_to_month": True,
             "metadata": [],
             "move_in_at": parse_datetime("2022-10-11T17:49:50.467Z"),
@@ -2886,7 +2981,7 @@ with UnifiedTo(
             "rent_amount": 974.0,
             "start_at": parse_datetime("2022-10-11T17:49:50.467Z"),
             "status": shared.PropertyLeaseStatus.ACTIVE,
-            "updated_at": parse_datetime("2024-01-23T16:58:35.713Z"),
+            "updated_at": parse_datetime("2024-01-23T20:51:06.593Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2968,7 +3063,7 @@ with UnifiedTo(
             "currency": "USD",
             "description": "Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.",
             "house_rules": "No smoking. No parties or events.",
-            "id": "e6a89831-d9cb-42bb-8b8a-b94869db0bf0",
+            "id": "46a7ac1e-58ae-4e9b-8402-ef212548c34c",
             "image_urls": [
                 "https://picsum.photos/seed/cCdY57x3Vw/2822/2061",
                 "https://picsum.photos/seed/nH6zsBCr/1004/2259",
@@ -2985,7 +3080,7 @@ with UnifiedTo(
             "start_price_amount": 470.0,
             "timezone": "America/Los_Angeles",
             "type": shared.PropertyListingType.ROOM,
-            "updated_at": parse_datetime("2026-10-09T01:13:27.483Z"),
+            "updated_at": parse_datetime("2026-10-09T23:00:10.569Z"),
             "web_url": "https://oval-junior.info",
         },
         "connection_id": "<id>",
@@ -3039,14 +3134,14 @@ with UnifiedTo(
         "property_payment": {
             "created_at": parse_datetime("2021-04-12T17:20:54.352Z"),
             "currency": "USD",
-            "id": "c9839946-ee0b-4c9d-b0e6-315087bf5466",
+            "id": "e822899e-cc9d-47fb-aa9b-da85e4a355b4",
             "metadata": [],
             "method": shared.Method.DEBIT_CARD,
             "notes": "Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.",
             "paid_at": parse_datetime("2023-12-18T07:11:07.579Z"),
             "status": shared.PropertyPaymentStatus.OTHER,
             "total_amount": 4484.0,
-            "updated_at": parse_datetime("2021-12-21T12:28:54.046Z"),
+            "updated_at": parse_datetime("2021-12-21T15:13:26.082Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3107,7 +3202,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Kristian",
-            "id": "0f4b042d-588e-4dc5-b232-8b8d474eefc4",
+            "id": "dd76e904-9938-4328-893a-2048e0fb6341",
             "last_name": "Howe",
             "max_rent_amount": 1113.0,
             "metadata": [],
@@ -3120,7 +3215,7 @@ with UnifiedTo(
                     "type": shared.PropertyTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2026-10-28T02:16:35.134Z"),
+            "updated_at": parse_datetime("2026-10-29T00:15:49.106Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3182,7 +3277,7 @@ with UnifiedTo(
             "guest_email": "mariam.metz@hotmail.com",
             "guest_name": "Mariam Metz",
             "guests": 6.0,
-            "id": "5909ff51-ba84-4e52-bfcf-4e02961660ca",
+            "id": "d8d4c214-4e2b-4e8f-b0dc-198fdb486cba",
             "line_items": [
                 {
                     "amount": 1980.0,
@@ -3219,7 +3314,7 @@ with UnifiedTo(
             "start_at": parse_datetime("2022-09-25T17:17:08.838Z"),
             "status": shared.PropertyReservationStatus.PENDING,
             "total_amount": 2181.6,
-            "updated_at": parse_datetime("2022-11-19T20:36:39.692Z"),
+            "updated_at": parse_datetime("2022-11-19T22:55:10.472Z"),
             "web_url": "https://winged-lox.name/",
         },
         "connection_id": "<id>",
@@ -3281,7 +3376,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Sallie",
-            "id": "3cf1f6e2-b153-4601-8f3f-5863f5462c41",
+            "id": "23c0f57a-0368-4f67-af54-90d886db8a58",
             "last_name": "Daniel",
             "metadata": [],
             "move_in_at": parse_datetime("2022-12-15T17:17:10.101Z"),
@@ -3295,7 +3390,7 @@ with UnifiedTo(
                 },
             ],
             "type": shared.PropertyResidentType.CO_RESIDENT,
-            "updated_at": parse_datetime("2021-12-27T20:34:37.782Z"),
+            "updated_at": parse_datetime("2021-12-28T01:42:27.097Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3378,13 +3473,13 @@ with UnifiedTo(
             ],
             "content": "Attonbitus comitatus auditor. Tergo nostrum deleo vomica comprehendo tertius summopere. Apparatus incidunt tabula pauci confido colo fugiat umquam perferendis amitto.",
             "created_at": parse_datetime("2022-10-17T11:17:07.682Z"),
-            "id": "a810578c-c0f7-4c2d-a42d-93bc3baec690",
+            "id": "09175424-5ff8-41a4-ab58-290e28cb4339",
             "is_public": True,
             "metadata": [],
             "private_feedback": "Patria stella magni.",
             "rating": 3.0,
             "source": "Airbnb",
-            "updated_at": parse_datetime("2026-03-17T17:01:10.852Z"),
+            "updated_at": parse_datetime("2026-03-18T11:30:47.580Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3446,7 +3541,7 @@ with UnifiedTo(
             "currency": "USD",
             "description": "Conqueror optio vix fuga voveo.",
             "floor": "2",
-            "id": "dd782eee-c29f-4032-a9b5-a1d509e6095e",
+            "id": "05daa756-3b7f-4a55-837e-a2c9ad71c720",
             "image_urls": [],
             "is_available": False,
             "market_rent_amount": 3829.0,
@@ -3454,7 +3549,7 @@ with UnifiedTo(
             "name": "1946",
             "square_feet": 598.0,
             "status": shared.PropertyUnitStatus.UNAVAILABLE,
-            "updated_at": parse_datetime("2026-04-09T01:18:29.233Z"),
+            "updated_at": parse_datetime("2026-04-09T20:25:50.652Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3506,20 +3601,20 @@ with UnifiedTo(
     res = unified_to.property.patch_property_workorder(request={
         "property_workorder": {
             "category": "General",
-            "completed_at": parse_datetime("2021-12-10T19:04:27.237Z"),
+            "completed_at": parse_datetime("2021-12-11T00:57:39.691Z"),
             "cost_amount": 1363.0,
             "created_at": parse_datetime("2020-02-29T13:01:14.602Z"),
             "currency": "USD",
             "description": "Substantia confido accommodo verumtamen valetudo numquam.",
             "due_at": parse_datetime("2024-01-05T21:50:39.334Z"),
-            "id": "96ed4d4a-eb8d-44cf-8dd7-68e39338d562",
+            "id": "88473fb4-d874-4b26-82e8-b57222723bb3",
             "is_entry_permitted": False,
             "metadata": [],
             "name": "Broken dishwasher",
             "priority": shared.Priority.HIGH,
             "scheduled_at": parse_datetime("2024-01-02T03:43:37.840Z"),
             "status": shared.PropertyWorkorderStatus.COMPLETED,
-            "updated_at": parse_datetime("2020-11-27T00:35:42.330Z"),
+            "updated_at": parse_datetime("2020-11-27T03:03:10.244Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -4136,10 +4231,10 @@ with UnifiedTo(
         "analytics_property": {
             "created_at": parse_datetime("2021-09-05T19:04:58.430Z"),
             "currency": "USD",
-            "id": "feeb9fdd-e383-4a82-962b-6e87a045a5f0",
+            "id": "d27851ab-5967-4969-8e18-c83983e615b2",
             "name": "Graham - Glover",
             "timezone": "UTC",
-            "updated_at": parse_datetime("2021-09-15T01:19:07.070Z"),
+            "updated_at": parse_datetime("2021-09-15T01:25:36.291Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -4207,7 +4302,7 @@ with UnifiedTo(
                     "type": shared.PropertyEmailType.WORK,
                 },
             ],
-            "id": "3d802290-7953-4b08-8455-192f6164d0d4",
+            "id": "4a63be2f-1b20-4b00-892c-dde9d06ab818",
             "image_urls": [
                 "https://picsum.photos/seed/iKwTH/3933/54",
             ],
@@ -4225,7 +4320,7 @@ with UnifiedTo(
             "timezone": "America/Los_Angeles",
             "type": shared.PropertyBuildingType.STUDENT,
             "unit_count": 132.0,
-            "updated_at": parse_datetime("2026-09-17T21:31:05.259Z"),
+            "updated_at": parse_datetime("2026-09-18T18:34:11.843Z"),
             "year_built": 1963.0,
         },
         "connection_id": "<id>",
@@ -4281,14 +4376,14 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-02-13T15:06:35.052Z"),
             "currency": "USD",
             "due_at": parse_datetime("2023-06-13T08:54:02.758Z"),
-            "id": "f326b063-b88d-435d-9a74-1066aba32af9",
+            "id": "17fc9167-774f-414c-aafa-c45e112f01aa",
             "is_recurring": True,
             "metadata": [],
             "name": "Rent",
             "posted_at": parse_datetime("2023-06-13T08:54:02.758Z"),
             "total_amount": 2174.0,
             "type": shared.PropertyChargeType.RENT,
-            "updated_at": parse_datetime("2021-08-04T09:32:33.080Z"),
+            "updated_at": parse_datetime("2021-08-04T14:22:47.253Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -4356,7 +4451,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Ed",
-            "id": "a92ea607-e48c-4745-a3ff-c8b337d5faba",
+            "id": "839eb277-6172-44b5-8c9a-af1de0a5f672",
             "image_url": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg",
             "language": "es",
             "last_name": "Pacocha",
@@ -4370,7 +4465,7 @@ with UnifiedTo(
                     "type": shared.PropertyTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2025-07-27T21:07:39.524Z"),
+            "updated_at": parse_datetime("2025-07-28T13:35:33.730Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -4425,7 +4520,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-06-18T17:26:45.443Z"),
             "currency": "USD",
             "end_at": parse_datetime("2023-10-11T17:49:50.467Z"),
-            "id": "28516ec8-e925-4c1a-9cd6-5e28819839f2",
+            "id": "c708adba-82e0-4030-8827-13d3bbceeabc",
             "is_month_to_month": True,
             "metadata": [],
             "move_in_at": parse_datetime("2022-10-11T17:49:50.467Z"),
@@ -4433,7 +4528,7 @@ with UnifiedTo(
             "rent_amount": 974.0,
             "start_at": parse_datetime("2022-10-11T17:49:50.467Z"),
             "status": shared.PropertyLeaseStatus.ACTIVE,
-            "updated_at": parse_datetime("2024-01-23T16:58:35.713Z"),
+            "updated_at": parse_datetime("2024-01-23T20:51:06.593Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -4515,7 +4610,7 @@ with UnifiedTo(
             "currency": "USD",
             "description": "Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.",
             "house_rules": "No smoking. No parties or events.",
-            "id": "e6a89831-d9cb-42bb-8b8a-b94869db0bf0",
+            "id": "46a7ac1e-58ae-4e9b-8402-ef212548c34c",
             "image_urls": [
                 "https://picsum.photos/seed/cCdY57x3Vw/2822/2061",
                 "https://picsum.photos/seed/nH6zsBCr/1004/2259",
@@ -4532,7 +4627,7 @@ with UnifiedTo(
             "start_price_amount": 470.0,
             "timezone": "America/Los_Angeles",
             "type": shared.PropertyListingType.ROOM,
-            "updated_at": parse_datetime("2026-10-09T01:13:27.483Z"),
+            "updated_at": parse_datetime("2026-10-09T23:00:10.569Z"),
             "web_url": "https://oval-junior.info",
         },
         "connection_id": "<id>",
@@ -4586,14 +4681,14 @@ with UnifiedTo(
         "property_payment": {
             "created_at": parse_datetime("2021-04-12T17:20:54.352Z"),
             "currency": "USD",
-            "id": "c9839946-ee0b-4c9d-b0e6-315087bf5466",
+            "id": "e822899e-cc9d-47fb-aa9b-da85e4a355b4",
             "metadata": [],
             "method": shared.Method.DEBIT_CARD,
             "notes": "Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.",
             "paid_at": parse_datetime("2023-12-18T07:11:07.579Z"),
             "status": shared.PropertyPaymentStatus.OTHER,
             "total_amount": 4484.0,
-            "updated_at": parse_datetime("2021-12-21T12:28:54.046Z"),
+            "updated_at": parse_datetime("2021-12-21T15:13:26.082Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -4654,7 +4749,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Kristian",
-            "id": "0f4b042d-588e-4dc5-b232-8b8d474eefc4",
+            "id": "dd76e904-9938-4328-893a-2048e0fb6341",
             "last_name": "Howe",
             "max_rent_amount": 1113.0,
             "metadata": [],
@@ -4667,7 +4762,7 @@ with UnifiedTo(
                     "type": shared.PropertyTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2026-10-28T02:16:35.134Z"),
+            "updated_at": parse_datetime("2026-10-29T00:15:49.106Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -4729,7 +4824,7 @@ with UnifiedTo(
             "guest_email": "mariam.metz@hotmail.com",
             "guest_name": "Mariam Metz",
             "guests": 6.0,
-            "id": "5909ff51-ba84-4e52-bfcf-4e02961660ca",
+            "id": "d8d4c214-4e2b-4e8f-b0dc-198fdb486cba",
             "line_items": [
                 {
                     "amount": 1980.0,
@@ -4766,7 +4861,7 @@ with UnifiedTo(
             "start_at": parse_datetime("2022-09-25T17:17:08.838Z"),
             "status": shared.PropertyReservationStatus.PENDING,
             "total_amount": 2181.6,
-            "updated_at": parse_datetime("2022-11-19T20:36:39.692Z"),
+            "updated_at": parse_datetime("2022-11-19T22:55:10.472Z"),
             "web_url": "https://winged-lox.name/",
         },
         "connection_id": "<id>",
@@ -4828,7 +4923,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Sallie",
-            "id": "3cf1f6e2-b153-4601-8f3f-5863f5462c41",
+            "id": "23c0f57a-0368-4f67-af54-90d886db8a58",
             "last_name": "Daniel",
             "metadata": [],
             "move_in_at": parse_datetime("2022-12-15T17:17:10.101Z"),
@@ -4842,7 +4937,7 @@ with UnifiedTo(
                 },
             ],
             "type": shared.PropertyResidentType.CO_RESIDENT,
-            "updated_at": parse_datetime("2021-12-27T20:34:37.782Z"),
+            "updated_at": parse_datetime("2021-12-28T01:42:27.097Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -4925,13 +5020,13 @@ with UnifiedTo(
             ],
             "content": "Attonbitus comitatus auditor. Tergo nostrum deleo vomica comprehendo tertius summopere. Apparatus incidunt tabula pauci confido colo fugiat umquam perferendis amitto.",
             "created_at": parse_datetime("2022-10-17T11:17:07.682Z"),
-            "id": "a810578c-c0f7-4c2d-a42d-93bc3baec690",
+            "id": "09175424-5ff8-41a4-ab58-290e28cb4339",
             "is_public": True,
             "metadata": [],
             "private_feedback": "Patria stella magni.",
             "rating": 3.0,
             "source": "Airbnb",
-            "updated_at": parse_datetime("2026-03-17T17:01:10.852Z"),
+            "updated_at": parse_datetime("2026-03-18T11:30:47.580Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -4993,7 +5088,7 @@ with UnifiedTo(
             "currency": "USD",
             "description": "Conqueror optio vix fuga voveo.",
             "floor": "2",
-            "id": "dd782eee-c29f-4032-a9b5-a1d509e6095e",
+            "id": "05daa756-3b7f-4a55-837e-a2c9ad71c720",
             "image_urls": [],
             "is_available": False,
             "market_rent_amount": 3829.0,
@@ -5001,7 +5096,7 @@ with UnifiedTo(
             "name": "1946",
             "square_feet": 598.0,
             "status": shared.PropertyUnitStatus.UNAVAILABLE,
-            "updated_at": parse_datetime("2026-04-09T01:18:29.233Z"),
+            "updated_at": parse_datetime("2026-04-09T20:25:50.652Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -5053,20 +5148,20 @@ with UnifiedTo(
     res = unified_to.property.update_property_workorder(request={
         "property_workorder": {
             "category": "General",
-            "completed_at": parse_datetime("2021-12-10T19:04:27.237Z"),
+            "completed_at": parse_datetime("2021-12-11T00:57:39.691Z"),
             "cost_amount": 1363.0,
             "created_at": parse_datetime("2020-02-29T13:01:14.602Z"),
             "currency": "USD",
             "description": "Substantia confido accommodo verumtamen valetudo numquam.",
             "due_at": parse_datetime("2024-01-05T21:50:39.334Z"),
-            "id": "96ed4d4a-eb8d-44cf-8dd7-68e39338d562",
+            "id": "88473fb4-d874-4b26-82e8-b57222723bb3",
             "is_entry_permitted": False,
             "metadata": [],
             "name": "Broken dishwasher",
             "priority": shared.Priority.HIGH,
             "scheduled_at": parse_datetime("2024-01-02T03:43:37.840Z"),
             "status": shared.PropertyWorkorderStatus.COMPLETED,
-            "updated_at": parse_datetime("2020-11-27T00:35:42.330Z"),
+            "updated_at": parse_datetime("2020-11-27T03:03:10.244Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

@@ -81,6 +81,8 @@ class PropertyReservationTypedDict(TypedDict):
     r"""the amount already paid"""
     pets: NotRequired[float]
     r"""number of pets"""
+    rateplan_ids: NotRequired[List[str]]
+    r"""Property Rateplans the booked rooms are priced with"""
     raw: NotRequired[Dict[str, Any]]
     r"""raw data from the integration"""
     source: NotRequired[str]
@@ -172,6 +174,9 @@ class PropertyReservation(BaseModel):
     pets: Optional[float] = None
     r"""number of pets"""
 
+    rateplan_ids: Optional[List[str]] = None
+    r"""Property Rateplans the booked rooms are priced with"""
+
     raw: Optional[Dict[str, Any]] = None
     r"""raw data from the integration"""
 
@@ -236,6 +241,7 @@ class PropertyReservation(BaseModel):
                 "notes",
                 "paid_amount",
                 "pets",
+                "rateplan_ids",
                 "raw",
                 "source",
                 "start_at",

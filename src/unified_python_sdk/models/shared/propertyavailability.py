@@ -38,6 +38,8 @@ class PropertyAvailabilityTypedDict(TypedDict):
     r"""minimum length of stay, in nights, for arrivals in this period"""
     price_amount: NotRequired[float]
     r"""the nightly price"""
+    rateplan_id: NotRequired[str]
+    r"""pointer to the Property Rateplan this price and stay restriction belong to"""
     raw: NotRequired[Dict[str, Any]]
     r"""raw data from the integration"""
     reservation_ids: NotRequired[List[str]]
@@ -70,6 +72,9 @@ class PropertyAvailability(BaseModel):
 
     price_amount: Optional[float] = None
     r"""the nightly price"""
+
+    rateplan_id: Optional[str] = None
+    r"""pointer to the Property Rateplan this price and stay restriction belong to"""
 
     raw: Optional[Dict[str, Any]] = None
     r"""raw data from the integration"""
@@ -111,6 +116,7 @@ class PropertyAvailability(BaseModel):
                 "max_nights",
                 "min_nights",
                 "price_amount",
+                "rateplan_id",
                 "raw",
                 "reservation_ids",
                 "start_at",
