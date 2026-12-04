@@ -15,6 +15,9 @@ from .property_workspaceintegrationpatch_overriden_scopes import (
 from .property_workspaceintegrationpatch_permissions import (
     PropertyWorkspaceIntegrationPatchPermissions,
 )
+from .property_workspaceintegrationpatch_reviewed_permissions import (
+    PropertyWorkspaceIntegrationPatchReviewedPermissions,
+)
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
@@ -64,6 +67,10 @@ class WorkspaceIntegrationPatchTypedDict(TypedDict):
     r"""the unified permission scopes enabled for this integration; requested when an authorization URL omits `scopes`"""
     prompt_region: NotRequired[bool]
     refresh_url: NotRequired[str]
+    reviewed_permissions: NotRequired[
+        List[PropertyWorkspaceIntegrationPatchReviewedPermissions]
+    ]
+    r"""every permission the integration offered when `permissions` was last saved; permissions added since are new to this workspace"""
     secretsmanager_id: NotRequired[str]
     r"""the ID of the SecretsManager object"""
     secretsmanager_key: NotRequired[str]
@@ -117,6 +124,11 @@ class WorkspaceIntegrationPatch(BaseModel):
 
     refresh_url: Optional[str] = None
 
+    reviewed_permissions: Optional[
+        List[PropertyWorkspaceIntegrationPatchReviewedPermissions]
+    ] = None
+    r"""every permission the integration offered when `permissions` was last saved; permissions added since are new to this workspace"""
+
     secretsmanager_id: Optional[str] = None
     r"""the ID of the SecretsManager object"""
 
@@ -168,6 +180,7 @@ class WorkspaceIntegrationPatch(BaseModel):
                 "permissions",
                 "prompt_region",
                 "refresh_url",
+                "reviewed_permissions",
                 "secretsmanager_id",
                 "secretsmanager_key",
                 "success_redirect",

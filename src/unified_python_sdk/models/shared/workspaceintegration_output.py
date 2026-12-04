@@ -19,6 +19,9 @@ from .property_workspaceintegration_overriden_scopes import (
 from .property_workspaceintegration_permissions import (
     PropertyWorkspaceIntegrationPermissions,
 )
+from .property_workspaceintegration_reviewed_permissions import (
+    PropertyWorkspaceIntegrationReviewedPermissions,
+)
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
@@ -66,6 +69,10 @@ class WorkspaceIntegrationOutputTypedDict(TypedDict):
     r"""the unified permission scopes enabled for this integration; requested when an authorization URL omits `scopes`"""
     prompt_region: NotRequired[bool]
     refresh_url: NotRequired[str]
+    reviewed_permissions: NotRequired[
+        List[PropertyWorkspaceIntegrationReviewedPermissions]
+    ]
+    r"""every permission the integration offered when `permissions` was last saved; permissions added since are new to this workspace"""
     secretsmanager_id: NotRequired[str]
     r"""the ID of the SecretsManager object"""
     secretsmanager_key: NotRequired[str]
@@ -119,6 +126,11 @@ class WorkspaceIntegrationOutput(BaseModel):
 
     refresh_url: Optional[str] = None
 
+    reviewed_permissions: Optional[
+        List[PropertyWorkspaceIntegrationReviewedPermissions]
+    ] = None
+    r"""every permission the integration offered when `permissions` was last saved; permissions added since are new to this workspace"""
+
     secretsmanager_id: Optional[str] = None
     r"""the ID of the SecretsManager object"""
 
@@ -168,6 +180,7 @@ class WorkspaceIntegrationOutput(BaseModel):
                 "permissions",
                 "prompt_region",
                 "refresh_url",
+                "reviewed_permissions",
                 "secretsmanager_id",
                 "secretsmanager_key",
                 "success_redirect",
@@ -218,6 +231,10 @@ class WorkspaceIntegrationTypedDict(TypedDict):
     r"""the unified permission scopes enabled for this integration; requested when an authorization URL omits `scopes`"""
     prompt_region: NotRequired[bool]
     refresh_url: NotRequired[str]
+    reviewed_permissions: NotRequired[
+        List[PropertyWorkspaceIntegrationReviewedPermissions]
+    ]
+    r"""every permission the integration offered when `permissions` was last saved; permissions added since are new to this workspace"""
     secretsmanager_id: NotRequired[str]
     r"""the ID of the SecretsManager object"""
     secretsmanager_key: NotRequired[str]
@@ -271,6 +288,11 @@ class WorkspaceIntegration(BaseModel):
 
     refresh_url: Optional[str] = None
 
+    reviewed_permissions: Optional[
+        List[PropertyWorkspaceIntegrationReviewedPermissions]
+    ] = None
+    r"""every permission the integration offered when `permissions` was last saved; permissions added since are new to this workspace"""
+
     secretsmanager_id: Optional[str] = None
     r"""the ID of the SecretsManager object"""
 
@@ -320,6 +342,7 @@ class WorkspaceIntegration(BaseModel):
                 "permissions",
                 "prompt_region",
                 "refresh_url",
+                "reviewed_permissions",
                 "secretsmanager_id",
                 "secretsmanager_key",
                 "success_redirect",

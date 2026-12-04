@@ -3218,6 +3218,9 @@ if TYPE_CHECKING:
     from .property_workspaceintegration_permissions import (
         PropertyWorkspaceIntegrationPermissions,
     )
+    from .property_workspaceintegration_reviewed_permissions import (
+        PropertyWorkspaceIntegrationReviewedPermissions,
+    )
     from .property_workspaceintegrationpatch_auth import (
         PropertyWorkspaceIntegrationPatchAuth,
         PropertyWorkspaceIntegrationPatchAuthTypedDict,
@@ -3231,6 +3234,9 @@ if TYPE_CHECKING:
     )
     from .property_workspaceintegrationpatch_permissions import (
         PropertyWorkspaceIntegrationPatchPermissions,
+    )
+    from .property_workspaceintegrationpatch_reviewed_permissions import (
+        PropertyWorkspaceIntegrationPatchReviewedPermissions,
     )
     from .propertyattachment import PropertyAttachment, PropertyAttachmentTypedDict
     from .propertyavailability import (
@@ -6386,7 +6392,9 @@ __all__ = [
     "PropertyWorkspaceIntegrationPatchOverridenScopes",
     "PropertyWorkspaceIntegrationPatchOverridenScopesTypedDict",
     "PropertyWorkspaceIntegrationPatchPermissions",
+    "PropertyWorkspaceIntegrationPatchReviewedPermissions",
     "PropertyWorkspaceIntegrationPermissions",
+    "PropertyWorkspaceIntegrationReviewedPermissions",
     "Protocol",
     "Provider",
     "QmsAction",
@@ -9293,12 +9301,14 @@ _dynamic_imports: dict[str, str] = {
     "PropertyWorkspaceIntegrationOverridenScopes": ".property_workspaceintegration_overriden_scopes",
     "PropertyWorkspaceIntegrationOverridenScopesTypedDict": ".property_workspaceintegration_overriden_scopes",
     "PropertyWorkspaceIntegrationPermissions": ".property_workspaceintegration_permissions",
+    "PropertyWorkspaceIntegrationReviewedPermissions": ".property_workspaceintegration_reviewed_permissions",
     "PropertyWorkspaceIntegrationPatchAuth": ".property_workspaceintegrationpatch_auth",
     "PropertyWorkspaceIntegrationPatchAuthTypedDict": ".property_workspaceintegrationpatch_auth",
     "PropertyWorkspaceIntegrationPatchCategories": ".property_workspaceintegrationpatch_categories",
     "PropertyWorkspaceIntegrationPatchOverridenScopes": ".property_workspaceintegrationpatch_overriden_scopes",
     "PropertyWorkspaceIntegrationPatchOverridenScopesTypedDict": ".property_workspaceintegrationpatch_overriden_scopes",
     "PropertyWorkspaceIntegrationPatchPermissions": ".property_workspaceintegrationpatch_permissions",
+    "PropertyWorkspaceIntegrationPatchReviewedPermissions": ".property_workspaceintegrationpatch_reviewed_permissions",
     "PropertyAttachment": ".propertyattachment",
     "PropertyAttachmentTypedDict": ".propertyattachment",
     "PropertyAvailability": ".propertyavailability",

@@ -33,13 +33,13 @@ with UnifiedTo(
     res = unified_to.snapshot.create_compute_snapshot(request={
         "compute_snapshot": {
             "created_at": parse_datetime("2021-09-24T14:40:06.110Z"),
-            "id": "9c9afc96-9cf8-4e29-a78d-c0d539bc8a30",
+            "id": "a22af309-7505-4d0b-93f8-fece682ad6bf",
             "metadata": [],
             "name": "snap-cito",
             "size_mb": 169984.0,
             "status": shared.ComputeSnapshotStatus.DELETING,
             "type": shared.ComputeSnapshotType.DISK,
-            "updated_at": parse_datetime("2026-05-08T02:30:21.010Z"),
+            "updated_at": parse_datetime("2026-05-08T23:39:50.282Z"),
         },
         "connection_id": "<id>",
     })
@@ -183,13 +183,13 @@ with UnifiedTo(
     res = unified_to.snapshot.patch_compute_snapshot(request={
         "compute_snapshot": {
             "created_at": parse_datetime("2021-09-24T14:40:06.110Z"),
-            "id": "f3e6c8e1-0756-49d7-a3ee-9eb95ed70896",
+            "id": "4e54ea0c-0efb-44a4-8d66-3d685d12ccd8",
             "metadata": [],
             "name": "snap-cito",
             "size_mb": 169984.0,
             "status": shared.ComputeSnapshotStatus.DELETING,
             "type": shared.ComputeSnapshotType.DISK,
-            "updated_at": parse_datetime("2026-05-08T02:30:21.014Z"),
+            "updated_at": parse_datetime("2026-05-08T23:39:50.285Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -288,13 +288,13 @@ with UnifiedTo(
     res = unified_to.snapshot.update_compute_snapshot(request={
         "compute_snapshot": {
             "created_at": parse_datetime("2021-09-24T14:40:06.110Z"),
-            "id": "f3e6c8e1-0756-49d7-a3ee-9eb95ed70896",
+            "id": "4e54ea0c-0efb-44a4-8d66-3d685d12ccd8",
             "metadata": [],
             "name": "snap-cito",
             "size_mb": 169984.0,
             "status": shared.ComputeSnapshotStatus.DELETING,
             "type": shared.ComputeSnapshotType.DISK,
-            "updated_at": parse_datetime("2026-05-08T02:30:21.014Z"),
+            "updated_at": parse_datetime("2026-05-08T23:39:50.285Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
