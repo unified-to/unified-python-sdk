@@ -31,15 +31,15 @@ with UnifiedTo(
 
     res = unified_to.call.create_uc_call(request={
         "uc_call": {
-            "answer_at": parse_datetime("2025-06-08T12:03:32.426Z"),
+            "answer_at": parse_datetime("2025-06-09T02:35:42.763Z"),
             "contacts": [],
-            "conversation_identifier": "ba166ab6-d7ed-47b8-ac33-75ef28f5454e",
+            "conversation_identifier": "927f9edf-26ec-4a62-8bb1-1ec9093f01e0",
             "cost_amount": 2.7016,
             "created_at": parse_datetime("2023-04-22T19:05:34.882Z"),
             "currency": "USD",
             "duration_seconds": 2132.0,
-            "end_at": parse_datetime("2024-06-12T22:31:04.150Z"),
-            "id": "ba166ab6-d7ed-47b8-ac33-75ef28f5454e",
+            "end_at": parse_datetime("2024-06-13T06:18:52.845Z"),
+            "id": "927f9edf-26ec-4a62-8bb1-1ec9093f01e0",
             "is_private": False,
             "metadata": [
                 {
@@ -47,20 +47,20 @@ with UnifiedTo(
 
                     },
                     "format_": shared.UcMetadataFormat.PRICE,
-                    "id": "274c09af-d795-4c90-bbc1-9cec12347478",
+                    "id": "a2b96d56-e69b-4426-b24e-40ec5b5c5115",
                     "namespace": "custom",
                     "slug": "custom_field",
                     "value": "voluptatem",
                 },
             ],
-            "start_at": parse_datetime("2023-12-25T15:01:45.447Z"),
+            "start_at": parse_datetime("2023-12-25T19:38:34.187Z"),
             "status": shared.UcCallStatus.IN_PROGRESS,
             "telephone": {
                 "telephone": "(507) 787-3877",
                 "type": shared.PropertyUcCallTelephoneType.MOBILE,
             },
             "type": shared.UcCallType.INBOUND,
-            "updated_at": parse_datetime("2023-08-06T21:15:04.884Z"),
+            "updated_at": parse_datetime("2023-08-06T23:14:03.463Z"),
             "user_phone": "1-894-431-7163 x39343",
         },
         "connection_id": "<id>",
@@ -204,15 +204,15 @@ with UnifiedTo(
 
     res = unified_to.call.patch_uc_call(request={
         "uc_call": {
-            "answer_at": parse_datetime("2025-06-08T12:03:32.435Z"),
+            "answer_at": parse_datetime("2025-06-09T02:35:42.769Z"),
             "contacts": [],
-            "conversation_identifier": "f69b049f-de9b-4275-8aab-8a484219a79b",
+            "conversation_identifier": "8ab08258-0642-4cd1-9aa0-275f276873dd",
             "cost_amount": 2.7016,
             "created_at": parse_datetime("2023-04-22T19:05:34.882Z"),
             "currency": "USD",
             "duration_seconds": 2132.0,
-            "end_at": parse_datetime("2024-06-12T22:31:04.155Z"),
-            "id": "f69b049f-de9b-4275-8aab-8a484219a79b",
+            "end_at": parse_datetime("2024-06-13T06:18:52.848Z"),
+            "id": "8ab08258-0642-4cd1-9aa0-275f276873dd",
             "is_private": False,
             "metadata": [
                 {
@@ -220,20 +220,20 @@ with UnifiedTo(
 
                     },
                     "format_": shared.UcMetadataFormat.PRICE,
-                    "id": "b238e842-5eb8-41eb-986e-a5e770978734",
+                    "id": "f62a1679-aebf-4650-ae4c-e587471236f6",
                     "namespace": "custom",
                     "slug": "custom_field",
                     "value": "voluptatem",
                 },
             ],
-            "start_at": parse_datetime("2023-12-25T15:01:45.450Z"),
+            "start_at": parse_datetime("2023-12-25T19:38:34.189Z"),
             "status": shared.UcCallStatus.IN_PROGRESS,
             "telephone": {
                 "telephone": "(507) 787-3877",
                 "type": shared.PropertyUcCallTelephoneType.MOBILE,
             },
             "type": shared.UcCallType.INBOUND,
-            "updated_at": parse_datetime("2023-08-06T21:15:04.885Z"),
+            "updated_at": parse_datetime("2023-08-06T23:14:03.463Z"),
             "user_phone": "1-894-431-7163 x39343",
         },
         "connection_id": "<id>",
@@ -285,15 +285,15 @@ with UnifiedTo(
 
     res = unified_to.call.update_uc_call(request={
         "uc_call": {
-            "answer_at": parse_datetime("2025-06-08T12:03:32.435Z"),
+            "answer_at": parse_datetime("2025-06-09T02:35:42.769Z"),
             "contacts": [],
-            "conversation_identifier": "f69b049f-de9b-4275-8aab-8a484219a79b",
+            "conversation_identifier": "8ab08258-0642-4cd1-9aa0-275f276873dd",
             "cost_amount": 2.7016,
             "created_at": parse_datetime("2023-04-22T19:05:34.882Z"),
             "currency": "USD",
             "duration_seconds": 2132.0,
-            "end_at": parse_datetime("2024-06-12T22:31:04.155Z"),
-            "id": "f69b049f-de9b-4275-8aab-8a484219a79b",
+            "end_at": parse_datetime("2024-06-13T06:18:52.848Z"),
+            "id": "8ab08258-0642-4cd1-9aa0-275f276873dd",
             "is_private": False,
             "metadata": [
                 {
@@ -301,20 +301,20 @@ with UnifiedTo(
 
                     },
                     "format_": shared.UcMetadataFormat.PRICE,
-                    "id": "b238e842-5eb8-41eb-986e-a5e770978734",
+                    "id": "f62a1679-aebf-4650-ae4c-e587471236f6",
                     "namespace": "custom",
                     "slug": "custom_field",
                     "value": "voluptatem",
                 },
             ],
-            "start_at": parse_datetime("2023-12-25T15:01:45.450Z"),
+            "start_at": parse_datetime("2023-12-25T19:38:34.189Z"),
             "status": shared.UcCallStatus.IN_PROGRESS,
             "telephone": {
                 "telephone": "(507) 787-3877",
                 "type": shared.PropertyUcCallTelephoneType.MOBILE,
             },
             "type": shared.UcCallType.INBOUND,
-            "updated_at": parse_datetime("2023-08-06T21:15:04.885Z"),
+            "updated_at": parse_datetime("2023-08-06T23:14:03.463Z"),
             "user_phone": "1-894-431-7163 x39343",
         },
         "connection_id": "<id>",

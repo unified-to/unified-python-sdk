@@ -36,7 +36,7 @@ with UnifiedTo(
         "ats_scorecard": {
             "comment": "Aliquam.",
             "created_at": parse_datetime("2022-02-20T17:09:45.498Z"),
-            "id": "c93b067c-456c-44aa-b22e-522ba3a76527",
+            "id": "20f53980-689d-44d7-b074-7c4266f685d0",
             "metadata": [],
             "questions": [
                 {
@@ -50,7 +50,7 @@ with UnifiedTo(
                 },
             ],
             "recommendation": shared.Recommendation.STRONG_YES,
-            "updated_at": parse_datetime("2023-06-17T16:32:17.549Z"),
+            "updated_at": parse_datetime("2023-06-17T23:20:59.824Z"),
         },
         "connection_id": "<id>",
     })
@@ -288,7 +288,7 @@ with UnifiedTo(
         "ats_scorecard": {
             "comment": "Aliquam.",
             "created_at": parse_datetime("2022-02-20T17:09:45.498Z"),
-            "id": "5351bc1e-1c64-412f-bf2c-360ec4d216c2",
+            "id": "cdab7ac9-6636-447a-b3e1-147a5b054b12",
             "metadata": [],
             "questions": [
                 {
@@ -302,7 +302,7 @@ with UnifiedTo(
                 },
             ],
             "recommendation": shared.Recommendation.STRONG_YES,
-            "updated_at": parse_datetime("2023-06-17T16:32:17.551Z"),
+            "updated_at": parse_datetime("2023-06-17T23:20:59.825Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -402,7 +402,7 @@ with UnifiedTo(
         "ats_scorecard": {
             "comment": "Aliquam.",
             "created_at": parse_datetime("2022-02-20T17:09:45.498Z"),
-            "id": "5351bc1e-1c64-412f-bf2c-360ec4d216c2",
+            "id": "cdab7ac9-6636-447a-b3e1-147a5b054b12",
             "metadata": [],
             "questions": [
                 {
@@ -416,7 +416,7 @@ with UnifiedTo(
                 },
             ],
             "recommendation": shared.Recommendation.STRONG_YES,
-            "updated_at": parse_datetime("2023-06-17T16:32:17.551Z"),
+            "updated_at": parse_datetime("2023-06-17T23:20:59.825Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
