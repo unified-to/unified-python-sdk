@@ -27,6 +27,27 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class Platform(str, Enum, metaclass=utils.OpenEnumMeta):
+    r"""The social network the post is published on"""
+
+    BLUESKY = "BLUESKY"
+    FACEBOOK = "FACEBOOK"
+    GOOGLE_BUSINESS = "GOOGLE_BUSINESS"
+    INSTAGRAM = "INSTAGRAM"
+    LINKEDIN = "LINKEDIN"
+    MASTODON = "MASTODON"
+    PINTEREST = "PINTEREST"
+    REDDIT = "REDDIT"
+    SNAPCHAT = "SNAPCHAT"
+    TELEGRAM = "TELEGRAM"
+    THREADS = "THREADS"
+    TIKTOK = "TIKTOK"
+    TUMBLR = "TUMBLR"
+    TWITTER = "TWITTER"
+    YOUTUBE = "YOUTUBE"
+    OTHER = "OTHER"
+
+
 class SocialPostStatus(str, Enum, metaclass=utils.OpenEnumMeta):
     r"""Publication status of the post"""
 
@@ -36,6 +57,7 @@ class SocialPostStatus(str, Enum, metaclass=utils.OpenEnumMeta):
     REJECTED = "REJECTED"
     PROCESSING = "PROCESSING"
     DELETED = "DELETED"
+    FAILED = "FAILED"
     OTHER = "OTHER"
 
 
@@ -50,6 +72,19 @@ class SocialPostType(str, Enum, metaclass=utils.OpenEnumMeta):
     OFFER = "OFFER"
     ALERT = "ALERT"
     STORY = "STORY"
+    REEL = "REEL"
+    SHORT = "SHORT"
+    CAROUSEL = "CAROUSEL"
+    OTHER = "OTHER"
+
+
+class SocialPostVisibility(str, Enum, metaclass=utils.OpenEnumMeta):
+    r"""Who can see the post"""
+
+    PUBLIC = "PUBLIC"
+    UNLISTED = "UNLISTED"
+    PRIVATE = "PRIVATE"
+    FOLLOWERS = "FOLLOWERS"
     OTHER = "OTHER"
 
 
@@ -60,8 +95,14 @@ class SocialPostTypedDict(TypedDict):
     r"""Call-to-action button on the post"""
     created_at: NotRequired[datetime]
     r"""When the post was created (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+    error_message: NotRequired[str]
+    r"""Why publishing failed, when status is FAILED"""
+    first_comment: NotRequired[str]
+    r"""Comment the network posts on the post right after publishing"""
     id: NotRequired[str]
     r"""Unique identifier for the post"""
+    is_ai_generated: NotRequired[bool]
+    r"""Whether the post is labelled as AI-generated content"""
     language: NotRequired[str]
     r"""Language code of the post content"""
     media: NotRequired[List[SocialMediaTypedDict]]
@@ -71,8 +112,12 @@ class SocialPostTypedDict(TypedDict):
     r"""Engagement metrics for the post"""
     parent_id: NotRequired[str]
     r"""The post this one replies to or references"""
+    platform: NotRequired[Platform]
+    r"""The social network the post is published on"""
     profile_id: NotRequired[str]
     r"""The social profile (page/handle/listing) that owns this post"""
+    published_at: NotRequired[datetime]
+    r"""When the post was published on the network (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     raw: NotRequired[Dict[str, Any]]
     r"""Raw data from integration"""
     scheduled_at: NotRequired[datetime]
@@ -87,6 +132,8 @@ class SocialPostTypedDict(TypedDict):
     r"""When the post was last updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     url: NotRequired[str]
     r"""Public permalink to the post"""
+    visibility: NotRequired[SocialPostVisibility]
+    r"""Who can see the post"""
 
 
 class SocialPost(BaseModel):
@@ -99,8 +146,17 @@ class SocialPost(BaseModel):
     created_at: Optional[datetime] = None
     r"""When the post was created (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
+    error_message: Optional[str] = None
+    r"""Why publishing failed, when status is FAILED"""
+
+    first_comment: Optional[str] = None
+    r"""Comment the network posts on the post right after publishing"""
+
     id: Optional[str] = None
     r"""Unique identifier for the post"""
+
+    is_ai_generated: Optional[bool] = None
+    r"""Whether the post is labelled as AI-generated content"""
 
     language: Optional[str] = None
     r"""Language code of the post content"""
@@ -116,8 +172,14 @@ class SocialPost(BaseModel):
     parent_id: Optional[str] = None
     r"""The post this one replies to or references"""
 
+    platform: Optional[Platform] = None
+    r"""The social network the post is published on"""
+
     profile_id: Optional[str] = None
     r"""The social profile (page/handle/listing) that owns this post"""
+
+    published_at: Optional[datetime] = None
+    r"""When the post was published on the network (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     raw: Optional[Dict[str, Any]] = None
     r"""Raw data from integration"""
@@ -140,6 +202,18 @@ class SocialPost(BaseModel):
     url: Optional[str] = None
     r"""Public permalink to the post"""
 
+    visibility: Optional[SocialPostVisibility] = None
+    r"""Who can see the post"""
+
+    @field_serializer("platform")
+    def serialize_platform(self, value):
+        if isinstance(value, str):
+            try:
+                return shared.Platform(value)
+            except ValueError:
+                return value
+        return value
+
     @field_serializer("status")
     def serialize_status(self, value):
         if isinstance(value, str):
@@ -158,6 +232,15 @@ class SocialPost(BaseModel):
                 return value
         return value
 
+    @field_serializer("visibility")
+    def serialize_visibility(self, value):
+        if isinstance(value, str):
+            try:
+                return shared.SocialPostVisibility(value)
+            except ValueError:
+                return value
+        return value
+
     @model_serializer(mode="wrap")
     def _serialize_model_with_info(self, handler, info):
         return serialize_with_info(self.serialize_model, handler, info)
@@ -168,13 +251,18 @@ class SocialPost(BaseModel):
                 "body",
                 "call_to_action",
                 "created_at",
+                "error_message",
+                "first_comment",
                 "id",
+                "is_ai_generated",
                 "language",
                 "media",
                 "metadata",
                 "metrics",
                 "parent_id",
+                "platform",
                 "profile_id",
+                "published_at",
                 "raw",
                 "scheduled_at",
                 "status",
@@ -182,6 +270,7 @@ class SocialPost(BaseModel):
                 "type",
                 "updated_at",
                 "url",
+                "visibility",
             ]
         )
         exclude_none = current_exclude_none()

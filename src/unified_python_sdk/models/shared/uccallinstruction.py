@@ -46,6 +46,8 @@ class UcCallInstructionTypedDict(TypedDict):
     r"""DIAL: how long to ring before giving up"""
     user_phone: NotRequired[str]
     r"""DIAL: caller ID on the dialed leg (defaults to the call's user_phone)"""
+    voice: NotRequired[str]
+    r"""SAY: integration voice name (e.g. Polly.Joanna, Mariana), passed to the integration as-is"""
 
 
 class UcCallInstruction(BaseModel):
@@ -75,6 +77,9 @@ class UcCallInstruction(BaseModel):
     user_phone: Optional[str] = None
     r"""DIAL: caller ID on the dialed leg (defaults to the call's user_phone)"""
 
+    voice: Optional[str] = None
+    r"""SAY: integration voice name (e.g. Polly.Joanna, Mariana), passed to the integration as-is"""
+
     @field_serializer("type")
     def serialize_type(self, value):
         if isinstance(value, str):
@@ -99,6 +104,7 @@ class UcCallInstruction(BaseModel):
                 "text",
                 "timeout_seconds",
                 "user_phone",
+                "voice",
             ]
         )
         exclude_none = current_exclude_none()

@@ -33,6 +33,10 @@ class SocialCommentTypedDict(TypedDict):
     r"""When the comment was posted (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     id: NotRequired[str]
     r"""Unique identifier for the comment"""
+    is_deleted: NotRequired[bool]
+    r"""True if the comment was deleted but is still reported by the network"""
+    is_from_profile: NotRequired[bool]
+    r"""True if the connected social profile wrote the comment"""
     is_hidden: NotRequired[bool]
     r"""True if the comment is hidden or held for moderation"""
     metrics: NotRequired[PropertySocialCommentMetricsTypedDict]
@@ -70,6 +74,12 @@ class SocialComment(BaseModel):
     id: Optional[str] = None
     r"""Unique identifier for the comment"""
 
+    is_deleted: Optional[bool] = None
+    r"""True if the comment was deleted but is still reported by the network"""
+
+    is_from_profile: Optional[bool] = None
+    r"""True if the connected social profile wrote the comment"""
+
     is_hidden: Optional[bool] = None
     r"""True if the comment is hidden or held for moderation"""
 
@@ -104,6 +114,8 @@ class SocialComment(BaseModel):
                 "content",
                 "created_at",
                 "id",
+                "is_deleted",
+                "is_from_profile",
                 "is_hidden",
                 "metrics",
                 "parent_id",

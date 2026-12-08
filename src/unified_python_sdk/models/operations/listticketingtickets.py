@@ -40,6 +40,7 @@ class ListTicketingTicketsQueryParamFields(str, Enum):
     ATTACHMENT_IDS = "attachment_ids"
     DUE_AT = "due_at"
     METADATA = "metadata"
+    ORIGINAL_STATUS = "original_status"
     RAW = "raw"
 
 

@@ -391,6 +391,8 @@ if TYPE_CHECKING:
     from .analyticssession import AnalyticsSession, AnalyticsSessionTypedDict
     from .analyticsvisitor import AnalyticsVisitor, AnalyticsVisitorTypedDict, Gender
     from .apicall import APICall, APICallType, APICallTypedDict, AuthMethod
+    from .apicallusage import APICallUsage, APICallUsageTypedDict
+    from .apicallusagerow import APICallUsageRow, APICallUsageRowTypedDict
     from .assessmentaddress import AssessmentAddress, AssessmentAddressTypedDict
     from .assessmentattribute import (
         AssessmentAttribute,
@@ -1352,6 +1354,16 @@ if TYPE_CHECKING:
     from .healthcarepatientcontact import (
         HealthcarePatientContact,
         HealthcarePatientContactTypedDict,
+    )
+    from .healthcarepatientrecord import (
+        HealthcarePatientRecord,
+        HealthcarePatientRecordTypedDict,
+    )
+    from .healthcarepatientrecordissue import (
+        HealthcarePatientRecordIssue,
+        HealthcarePatientRecordIssueObjectType,
+        HealthcarePatientRecordIssueType,
+        HealthcarePatientRecordIssueTypedDict,
     )
     from .healthcarepractitioner import (
         HealthcarePractitioner,
@@ -2450,6 +2462,11 @@ if TYPE_CHECKING:
         PropertyAnalyticsVisitorMetadata,
         PropertyAnalyticsVisitorMetadataTypedDict,
     )
+    from .property_apicallusage_group_by import PropertyAPICallUsageGroupBy
+    from .property_apicallusage_totals import (
+        PropertyAPICallUsageTotals,
+        PropertyAPICallUsageTotalsTypedDict,
+    )
     from .property_atsactivity_from import (
         PropertyAtsActivityFrom,
         PropertyAtsActivityFromType,
@@ -2976,6 +2993,16 @@ if TYPE_CHECKING:
     from .property_healthcarepatientcontact_address import (
         PropertyHealthcarePatientContactAddress,
         PropertyHealthcarePatientContactAddressTypedDict,
+    )
+    from .property_healthcarepatientrecord_patient import (
+        PropertyHealthcarePatientRecordPatient,
+        PropertyHealthcarePatientRecordPatientGender,
+        PropertyHealthcarePatientRecordPatientMaritalStatus,
+        PropertyHealthcarePatientRecordPatientTypedDict,
+    )
+    from .property_healthcarepatientrecord_patient_address import (
+        PropertyHealthcarePatientRecordPatientAddress,
+        PropertyHealthcarePatientRecordPatientAddressTypedDict,
     )
     from .property_healthcarepractitioner_address import (
         PropertyHealthcarePractitionerAddress,
@@ -3551,12 +3578,18 @@ if TYPE_CHECKING:
         SocialMetadataValueTypedDict,
     )
     from .socialpost import (
+        Platform,
         SocialPost,
         SocialPostStatus,
         SocialPostType,
         SocialPostTypedDict,
+        SocialPostVisibility,
     )
-    from .socialprofile import SocialProfile, SocialProfileTypedDict
+    from .socialprofile import (
+        SocialProfile,
+        SocialProfilePlatform,
+        SocialProfileTypedDict,
+    )
     from .socialreview import SocialReview, SocialReviewTypedDict
     from .storagefile import StorageFile, StorageFileType, StorageFileTypedDict
     from .storagemetadata import (
@@ -3899,6 +3932,10 @@ __all__ = [
     "APICall",
     "APICallType",
     "APICallTypedDict",
+    "APICallUsage",
+    "APICallUsageRow",
+    "APICallUsageRowTypedDict",
+    "APICallUsageTypedDict",
     "APITypedDict",
     "AccountType",
     "AccountingAccount",
@@ -5014,6 +5051,12 @@ __all__ = [
     "HealthcarePatientContact",
     "HealthcarePatientContactTypedDict",
     "HealthcarePatientGender",
+    "HealthcarePatientRecord",
+    "HealthcarePatientRecordIssue",
+    "HealthcarePatientRecordIssueObjectType",
+    "HealthcarePatientRecordIssueType",
+    "HealthcarePatientRecordIssueTypedDict",
+    "HealthcarePatientRecordTypedDict",
     "HealthcarePatientTypedDict",
     "HealthcarePractitioner",
     "HealthcarePractitionerGender",
@@ -5572,6 +5615,7 @@ __all__ = [
     "PersonSource",
     "PersonSourceTypedDict",
     "PersonTypedDict",
+    "Platform",
     "PlatformMetadata",
     "PlatformMetadataTypedDict",
     "PlmAffectedItem",
@@ -5654,6 +5698,9 @@ __all__ = [
     "PrintingTemplateTypedDict",
     "Priority",
     "ProfileGender",
+    "PropertyAPICallUsageGroupBy",
+    "PropertyAPICallUsageTotals",
+    "PropertyAPICallUsageTotalsTypedDict",
     "PropertyAccountingAgedRowContact",
     "PropertyAccountingAgedRowContactTypedDict",
     "PropertyAccountingAgedRowTransaction",
@@ -6207,6 +6254,12 @@ __all__ = [
     "PropertyHealthcarePatientAddressTypedDict",
     "PropertyHealthcarePatientContactAddress",
     "PropertyHealthcarePatientContactAddressTypedDict",
+    "PropertyHealthcarePatientRecordPatient",
+    "PropertyHealthcarePatientRecordPatientAddress",
+    "PropertyHealthcarePatientRecordPatientAddressTypedDict",
+    "PropertyHealthcarePatientRecordPatientGender",
+    "PropertyHealthcarePatientRecordPatientMaritalStatus",
+    "PropertyHealthcarePatientRecordPatientTypedDict",
     "PropertyHealthcarePractitionerAddress",
     "PropertyHealthcarePractitionerAddressTypedDict",
     "PropertyHrisAttendanceAddress",
@@ -6625,7 +6678,9 @@ __all__ = [
     "SocialPostStatus",
     "SocialPostType",
     "SocialPostTypedDict",
+    "SocialPostVisibility",
     "SocialProfile",
+    "SocialProfilePlatform",
     "SocialProfileTypedDict",
     "SocialReview",
     "SocialReviewTypedDict",
@@ -7210,6 +7265,10 @@ _dynamic_imports: dict[str, str] = {
     "APICallType": ".apicall",
     "APICallTypedDict": ".apicall",
     "AuthMethod": ".apicall",
+    "APICallUsage": ".apicallusage",
+    "APICallUsageTypedDict": ".apicallusage",
+    "APICallUsageRow": ".apicallusagerow",
+    "APICallUsageRowTypedDict": ".apicallusagerow",
     "AssessmentAddress": ".assessmentaddress",
     "AssessmentAddressTypedDict": ".assessmentaddress",
     "AssessmentAttribute": ".assessmentattribute",
@@ -8061,6 +8120,12 @@ _dynamic_imports: dict[str, str] = {
     "MaritalStatus": ".healthcarepatient",
     "HealthcarePatientContact": ".healthcarepatientcontact",
     "HealthcarePatientContactTypedDict": ".healthcarepatientcontact",
+    "HealthcarePatientRecord": ".healthcarepatientrecord",
+    "HealthcarePatientRecordTypedDict": ".healthcarepatientrecord",
+    "HealthcarePatientRecordIssue": ".healthcarepatientrecordissue",
+    "HealthcarePatientRecordIssueObjectType": ".healthcarepatientrecordissue",
+    "HealthcarePatientRecordIssueType": ".healthcarepatientrecordissue",
+    "HealthcarePatientRecordIssueTypedDict": ".healthcarepatientrecordissue",
     "HealthcarePractitioner": ".healthcarepractitioner",
     "HealthcarePractitionerGender": ".healthcarepractitioner",
     "HealthcarePractitionerTypedDict": ".healthcarepractitioner",
@@ -8899,6 +8964,9 @@ _dynamic_imports: dict[str, str] = {
     "PropertyAnalyticsEventMetadataTypedDict": ".property_analyticsevent_metadata",
     "PropertyAnalyticsVisitorMetadata": ".property_analyticsvisitor_metadata",
     "PropertyAnalyticsVisitorMetadataTypedDict": ".property_analyticsvisitor_metadata",
+    "PropertyAPICallUsageGroupBy": ".property_apicallusage_group_by",
+    "PropertyAPICallUsageTotals": ".property_apicallusage_totals",
+    "PropertyAPICallUsageTotalsTypedDict": ".property_apicallusage_totals",
     "PropertyAtsActivityFrom": ".property_atsactivity_from",
     "PropertyAtsActivityFromType": ".property_atsactivity_from",
     "PropertyAtsActivityFromTypedDict": ".property_atsactivity_from",
@@ -9170,6 +9238,12 @@ _dynamic_imports: dict[str, str] = {
     "PropertyHealthcarePatientAddressTypedDict": ".property_healthcarepatient_address",
     "PropertyHealthcarePatientContactAddress": ".property_healthcarepatientcontact_address",
     "PropertyHealthcarePatientContactAddressTypedDict": ".property_healthcarepatientcontact_address",
+    "PropertyHealthcarePatientRecordPatient": ".property_healthcarepatientrecord_patient",
+    "PropertyHealthcarePatientRecordPatientGender": ".property_healthcarepatientrecord_patient",
+    "PropertyHealthcarePatientRecordPatientMaritalStatus": ".property_healthcarepatientrecord_patient",
+    "PropertyHealthcarePatientRecordPatientTypedDict": ".property_healthcarepatientrecord_patient",
+    "PropertyHealthcarePatientRecordPatientAddress": ".property_healthcarepatientrecord_patient_address",
+    "PropertyHealthcarePatientRecordPatientAddressTypedDict": ".property_healthcarepatientrecord_patient_address",
     "PropertyHealthcarePractitionerAddress": ".property_healthcarepractitioner_address",
     "PropertyHealthcarePractitionerAddressTypedDict": ".property_healthcarepractitioner_address",
     "PropertyHrisAttendanceAddress": ".property_hrisattendance_address",
@@ -9595,11 +9669,14 @@ _dynamic_imports: dict[str, str] = {
     "SocialMetadataTypedDict": ".socialmetadata",
     "SocialMetadataValue": ".socialmetadata",
     "SocialMetadataValueTypedDict": ".socialmetadata",
+    "Platform": ".socialpost",
     "SocialPost": ".socialpost",
     "SocialPostStatus": ".socialpost",
     "SocialPostType": ".socialpost",
     "SocialPostTypedDict": ".socialpost",
+    "SocialPostVisibility": ".socialpost",
     "SocialProfile": ".socialprofile",
+    "SocialProfilePlatform": ".socialprofile",
     "SocialProfileTypedDict": ".socialprofile",
     "SocialReview": ".socialreview",
     "SocialReviewTypedDict": ".socialreview",

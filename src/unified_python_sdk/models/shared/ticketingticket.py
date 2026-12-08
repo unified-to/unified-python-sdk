@@ -39,6 +39,8 @@ class TicketingTicketTypedDict(TypedDict):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     id: NotRequired[str]
     metadata: NotRequired[List[TicketingMetadataTypedDict]]
+    original_status: NotRequired[str]
+    r"""The integration's original status, e.g. a custom workflow status"""
     priority: NotRequired[str]
     raw: NotRequired[Dict[str, Any]]
     source: NotRequired[str]
@@ -80,6 +82,9 @@ class TicketingTicket(BaseModel):
     id: Optional[str] = None
 
     metadata: Optional[List[TicketingMetadata]] = None
+
+    original_status: Optional[str] = None
+    r"""The integration's original status, e.g. a custom workflow status"""
 
     priority: Optional[str] = None
 
@@ -131,6 +136,7 @@ class TicketingTicket(BaseModel):
                 "due_at",
                 "id",
                 "metadata",
+                "original_status",
                 "priority",
                 "raw",
                 "source",

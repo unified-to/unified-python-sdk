@@ -131,9 +131,13 @@ class HrisEmployeeTypedDict(TypedDict):
     r"""does the user/employee have multi-factor authentication enabled"""
     hired_at: NotRequired[datetime]
     r"""The employee's start date (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+    i9_verified_at: NotRequired[datetime]
+    r"""when the employee's US Form I-9 was verified (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     id: NotRequired[str]
     image_url: NotRequired[str]
     r"""This link expires after 1 hour."""
+    is_i9_verified: NotRequired[bool]
+    r"""whether the employee's US Form I-9 (employment eligibility) has been verified"""
     job_id: NotRequired[str]
     r"""the hris_job (position) this employee holds; their primary job when they hold more than one"""
     language_locale: NotRequired[str]
@@ -236,10 +240,16 @@ class HrisEmployee(BaseModel):
     hired_at: Optional[datetime] = None
     r"""The employee's start date (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
+    i9_verified_at: Optional[datetime] = None
+    r"""when the employee's US Form I-9 was verified (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+
     id: Optional[str] = None
 
     image_url: Optional[str] = None
     r"""This link expires after 1 hour."""
+
+    is_i9_verified: Optional[bool] = None
+    r"""whether the employee's US Form I-9 (employment eligibility) has been verified"""
 
     job_id: Optional[str] = None
     r"""the hris_job (position) this employee holds; their primary job when they hold more than one"""
@@ -406,8 +416,10 @@ class HrisEmployee(BaseModel):
                 "groups",
                 "has_mfa",
                 "hired_at",
+                "i9_verified_at",
                 "id",
                 "image_url",
+                "is_i9_verified",
                 "job_id",
                 "language_locale",
                 "last_name",

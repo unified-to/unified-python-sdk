@@ -11,9 +11,12 @@ from .property_socialprofile_metrics import (
 )
 from .socialmetadata import SocialMetadata, SocialMetadataTypedDict
 from datetime import datetime
-from pydantic import model_serializer
+from enum import Enum
+from pydantic import field_serializer, model_serializer
 from typing import Any, Dict, List, Optional
 from typing_extensions import NotRequired, TypedDict
+from unified_python_sdk import utils
+from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -21,6 +24,27 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class SocialProfilePlatform(str, Enum, metaclass=utils.OpenEnumMeta):
+    r"""The social network the profile belongs to"""
+
+    BLUESKY = "BLUESKY"
+    FACEBOOK = "FACEBOOK"
+    GOOGLE_BUSINESS = "GOOGLE_BUSINESS"
+    INSTAGRAM = "INSTAGRAM"
+    LINKEDIN = "LINKEDIN"
+    MASTODON = "MASTODON"
+    PINTEREST = "PINTEREST"
+    REDDIT = "REDDIT"
+    SNAPCHAT = "SNAPCHAT"
+    TELEGRAM = "TELEGRAM"
+    THREADS = "THREADS"
+    TIKTOK = "TIKTOK"
+    TUMBLR = "TUMBLR"
+    TWITTER = "TWITTER"
+    YOUTUBE = "YOUTUBE"
+    OTHER = "OTHER"
 
 
 class SocialProfileTypedDict(TypedDict):
@@ -51,6 +75,8 @@ class SocialProfileTypedDict(TypedDict):
     r"""Parent profile id when profiles are nested (e.g. account → location)"""
     phone: NotRequired[str]
     r"""Contact phone number"""
+    platform: NotRequired[SocialProfilePlatform]
+    r"""The social network the profile belongs to"""
     raw: NotRequired[Dict[str, Any]]
     r"""Raw data from integration"""
     updated_at: NotRequired[datetime]
@@ -105,6 +131,9 @@ class SocialProfile(BaseModel):
     phone: Optional[str] = None
     r"""Contact phone number"""
 
+    platform: Optional[SocialProfilePlatform] = None
+    r"""The social network the profile belongs to"""
+
     raw: Optional[Dict[str, Any]] = None
     r"""Raw data from integration"""
 
@@ -119,6 +148,15 @@ class SocialProfile(BaseModel):
 
     website_url: Optional[str] = None
     r"""External website linked from the profile"""
+
+    @field_serializer("platform")
+    def serialize_platform(self, value):
+        if isinstance(value, str):
+            try:
+                return shared.SocialProfilePlatform(value)
+            except ValueError:
+                return value
+        return value
 
     @model_serializer(mode="wrap")
     def _serialize_model_with_info(self, handler, info):
@@ -141,6 +179,7 @@ class SocialProfile(BaseModel):
                 "name",
                 "parent_id",
                 "phone",
+                "platform",
                 "raw",
                 "updated_at",
                 "url",

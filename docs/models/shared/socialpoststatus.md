@@ -23,4 +23,5 @@ value = SocialPostStatus.DRAFT
 | `REJECTED`   | REJECTED     |
 | `PROCESSING` | PROCESSING   |
 | `DELETED`    | DELETED      |
+| `FAILED`     | FAILED       |
 | `OTHER`      | OTHER        |

@@ -2335,6 +2335,13 @@ if TYPE_CHECKING:
         GetHealthcarePatientResponse,
         GetHealthcarePatientResponseTypedDict,
     )
+    from .gethealthcarepatientrecord import (
+        GetHealthcarePatientRecordQueryParamFields,
+        GetHealthcarePatientRecordRequest,
+        GetHealthcarePatientRecordRequestTypedDict,
+        GetHealthcarePatientRecordResponse,
+        GetHealthcarePatientRecordResponseTypedDict,
+    )
     from .gethealthcarepractitioner import (
         GetHealthcarePractitionerQueryParamFields,
         GetHealthcarePractitionerRequest,
@@ -5064,6 +5071,12 @@ if TYPE_CHECKING:
         ListUnifiedApicallsRequestTypedDict,
         ListUnifiedApicallsResponse,
         ListUnifiedApicallsResponseTypedDict,
+    )
+    from .listunifiedapicallusages import (
+        ListUnifiedApicallusagesRequest,
+        ListUnifiedApicallusagesRequestTypedDict,
+        ListUnifiedApicallusagesResponse,
+        ListUnifiedApicallusagesResponseTypedDict,
     )
     from .listunifiedconnections import (
         Categories,
@@ -10402,6 +10415,11 @@ __all__ = [
     "GetHealthcareObservationResponse",
     "GetHealthcareObservationResponseTypedDict",
     "GetHealthcarePatientQueryParamFields",
+    "GetHealthcarePatientRecordQueryParamFields",
+    "GetHealthcarePatientRecordRequest",
+    "GetHealthcarePatientRecordRequestTypedDict",
+    "GetHealthcarePatientRecordResponse",
+    "GetHealthcarePatientRecordResponseTypedDict",
     "GetHealthcarePatientRequest",
     "GetHealthcarePatientRequestTypedDict",
     "GetHealthcarePatientResponse",
@@ -12348,6 +12366,10 @@ __all__ = [
     "ListUnifiedApicallsRequestTypedDict",
     "ListUnifiedApicallsResponse",
     "ListUnifiedApicallsResponseTypedDict",
+    "ListUnifiedApicallusagesRequest",
+    "ListUnifiedApicallusagesRequestTypedDict",
+    "ListUnifiedApicallusagesResponse",
+    "ListUnifiedApicallusagesResponseTypedDict",
     "ListUnifiedConnectionsQueryParamFields",
     "ListUnifiedConnectionsRequest",
     "ListUnifiedConnectionsRequestTypedDict",
@@ -16580,6 +16602,11 @@ _dynamic_imports: dict[str, str] = {
     "GetHealthcarePatientRequestTypedDict": ".gethealthcarepatient",
     "GetHealthcarePatientResponse": ".gethealthcarepatient",
     "GetHealthcarePatientResponseTypedDict": ".gethealthcarepatient",
+    "GetHealthcarePatientRecordQueryParamFields": ".gethealthcarepatientrecord",
+    "GetHealthcarePatientRecordRequest": ".gethealthcarepatientrecord",
+    "GetHealthcarePatientRecordRequestTypedDict": ".gethealthcarepatientrecord",
+    "GetHealthcarePatientRecordResponse": ".gethealthcarepatientrecord",
+    "GetHealthcarePatientRecordResponseTypedDict": ".gethealthcarepatientrecord",
     "GetHealthcarePractitionerQueryParamFields": ".gethealthcarepractitioner",
     "GetHealthcarePractitionerRequest": ".gethealthcarepractitioner",
     "GetHealthcarePractitionerRequestTypedDict": ".gethealthcarepractitioner",
@@ -18522,6 +18549,10 @@ _dynamic_imports: dict[str, str] = {
     "ListUnifiedApicallsRequestTypedDict": ".listunifiedapicalls",
     "ListUnifiedApicallsResponse": ".listunifiedapicalls",
     "ListUnifiedApicallsResponseTypedDict": ".listunifiedapicalls",
+    "ListUnifiedApicallusagesRequest": ".listunifiedapicallusages",
+    "ListUnifiedApicallusagesRequestTypedDict": ".listunifiedapicallusages",
+    "ListUnifiedApicallusagesResponse": ".listunifiedapicallusages",
+    "ListUnifiedApicallusagesResponseTypedDict": ".listunifiedapicallusages",
     "Categories": ".listunifiedconnections",
     "ListUnifiedConnectionsQueryParamFields": ".listunifiedconnections",
     "ListUnifiedConnectionsRequest": ".listunifiedconnections",

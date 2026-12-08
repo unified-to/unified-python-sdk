@@ -21,6 +21,7 @@
 * [get_healthcare_medication](#get_healthcare_medication) - Retrieve a medication
 * [get_healthcare_observation](#get_healthcare_observation) - Retrieve an observation
 * [get_healthcare_patient](#get_healthcare_patient) - Retrieve a patient
+* [get_healthcare_patient_record](#get_healthcare_patient_record) - Retrieve a patient's record
 * [get_healthcare_practitioner](#get_healthcare_practitioner) - Retrieve a practitioner
 * [get_healthcare_procedure](#get_healthcare_procedure) - Retrieve a procedure
 * [get_healthcare_report](#get_healthcare_report) - Retrieve a report
@@ -72,7 +73,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-04-11T08:16:20.874Z"),
             "description": "cubicularis caput viriliter",
             "end_at": parse_datetime("2023-12-12T13:04:41.451Z"),
-            "id": "8fc57b35-2f08-405a-8c63-9d3ab0dde442",
+            "id": "ba3e8175-ab0d-4b1a-b934-d7b4f2475f0f",
             "is_virtual": True,
             "meeting_url": "https://cautious-cannon.com/",
             "metadata": [],
@@ -88,7 +89,7 @@ with UnifiedTo(
             "slot_ids": [],
             "start_at": parse_datetime("2023-12-12T12:34:41.451Z"),
             "status": shared.HealthcareAppointmentStatus.BOOKED,
-            "updated_at": parse_datetime("2026-11-05T05:09:08.075Z"),
+            "updated_at": parse_datetime("2026-11-08T03:30:47.139Z"),
         },
         "connection_id": "<id>",
     })
@@ -149,13 +150,15 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-07-16T04:00:25.853Z"),
             "document_url": "https://noxious-abacus.biz/",
             "filename": "quip.eot",
-            "id": "99c0692e-766c-4a91-8bcd-a7d010067482",
+            "id": "04bd3400-1152-40eb-8d1e-f0134db03be8",
+            "is_ai_generated": False,
+            "is_draft": False,
             "metadata": [],
             "mime_type": "application/pdf",
             "name": "History and physical",
             "status": shared.HealthcareDocumentStatus.SUPERSEDED,
             "type": shared.HealthcareDocumentType.CONSULTATION_NOTE,
-            "updated_at": parse_datetime("2025-01-15T17:54:19.112Z"),
+            "updated_at": parse_datetime("2025-01-17T01:51:29.259Z"),
         },
         "connection_id": "<id>",
     })
@@ -237,15 +240,15 @@ with UnifiedTo(
                 },
             ],
             "created_at": parse_datetime("2022-12-06T21:34:04.293Z"),
-            "id": "298dd8b0-f82c-4fd1-a217-b03714efb01b",
+            "id": "bdc05e63-7efa-4af4-afbd-d38dd56712dc",
             "interpretation": shared.Interpretation.CRITICAL_HIGH,
-            "issued_at": parse_datetime("2025-06-08T15:24:19.558Z"),
+            "issued_at": parse_datetime("2025-06-10T12:31:25.703Z"),
             "metadata": [],
             "name": "Blood pressure panel",
-            "observed_at": parse_datetime("2025-02-13T19:57:31.205Z"),
+            "observed_at": parse_datetime("2025-02-15T11:24:51.092Z"),
             "status": shared.HealthcareObservationStatus.CORRECTED,
             "type": shared.HealthcareObservationType.VITAL_SIGNS,
-            "updated_at": parse_datetime("2026-05-01T13:14:21.970Z"),
+            "updated_at": parse_datetime("2026-05-04T02:28:55.759Z"),
         },
         "connection_id": "<id>",
     })
@@ -302,7 +305,7 @@ with UnifiedTo(
                 "postal_code": "99263-6004",
                 "region": "New Jersey",
             },
-            "birthdate": "1942-01-03",
+            "birthdate": "1942-01-06",
             "contacts": [
                 {
                     "emails": [],
@@ -325,7 +328,7 @@ with UnifiedTo(
             ],
             "first_name": "Monroe",
             "gender": shared.HealthcarePatientGender.FEMALE,
-            "id": "31dc40ca-13dd-4e48-be10-5d7978771e6f",
+            "id": "4d6900f1-ae00-47b0-b992-6c4136ae8036",
             "identifiers": [
                 {
                     "type": shared.HealthcareIdentifierType.MRN,
@@ -345,7 +348,7 @@ with UnifiedTo(
                     "type": shared.HealthcareTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2026-08-04T01:57:10.332Z"),
+            "updated_at": parse_datetime("2026-08-06T21:30:55.319Z"),
         },
         "connection_id": "<id>",
     })
@@ -978,6 +981,53 @@ with UnifiedTo(
 ### Response
 
 **[operations.GetHealthcarePatientResponse](../../models/operations/gethealthcarepatientresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## get_healthcare_patient_record
+
+Returns the patient and their encounters, conditions, allergies, medications, observations, immunizations, documents, procedures, reports, care plans, goals, coverages and appointments in one response. Each object type is read with its own list endpoint (`patient_id` filter), which is billed and logged as a separate API call; this endpoint adds no call of its own. Each object type is read up to 500 items, in at most 10 pages. An object type that the integration doesn't support, that the connection may not read, that was cut off or that failed is listed in `issues` instead of failing the request. `updated_gte`, `start_gte` and `end_lt` only filter the object types whose integration supports that filter on its list endpoint; the other object types are returned unfiltered.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="getHealthcarePatientRecord" method="get" path="/healthcare/{connection_id}/patient/{id}/record" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.healthcare.get_healthcare_patient_record(request={
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.healthcare_patient_record is not None
+
+    # Handle response
+    print(res.healthcare_patient_record)
+
+```
+
+### Parameters
+
+| Parameter                                                                                                    | Type                                                                                                         | Required                                                                                                     | Description                                                                                                  |
+| ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------ |
+| `request`                                                                                                    | [operations.GetHealthcarePatientRecordRequest](../../models/operations/gethealthcarepatientrecordrequest.md) | :heavy_check_mark:                                                                                           | The request object to use for the request.                                                                   |
+| `retries`                                                                                                    | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                             | :heavy_minus_sign:                                                                                           | Configuration to override the default retry behavior of the client.                                          |
+
+### Response
+
+**[operations.GetHealthcarePatientRecordResponse](../../models/operations/gethealthcarepatientrecordresponse.md)**
 
 ### Errors
 
@@ -1979,7 +2029,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-04-11T08:16:20.874Z"),
             "description": "cubicularis caput viriliter",
             "end_at": parse_datetime("2023-12-12T13:04:41.451Z"),
-            "id": "07547c76-0ad9-4cfb-9c38-e6dca63e08eb",
+            "id": "628ffacf-666c-4da1-90fe-903ad86e9bce",
             "is_virtual": True,
             "meeting_url": "https://cautious-cannon.com/",
             "metadata": [],
@@ -1995,7 +2045,7 @@ with UnifiedTo(
             "slot_ids": [],
             "start_at": parse_datetime("2023-12-12T12:34:41.451Z"),
             "status": shared.HealthcareAppointmentStatus.BOOKED,
-            "updated_at": parse_datetime("2026-11-05T05:09:08.085Z"),
+            "updated_at": parse_datetime("2026-11-08T03:30:47.148Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2053,7 +2103,7 @@ with UnifiedTo(
                 "postal_code": "99263-6004",
                 "region": "New Jersey",
             },
-            "birthdate": "1942-01-03",
+            "birthdate": "1942-01-06",
             "contacts": [
                 {
                     "emails": [],
@@ -2076,7 +2126,7 @@ with UnifiedTo(
             ],
             "first_name": "Monroe",
             "gender": shared.HealthcarePatientGender.FEMALE,
-            "id": "2ea8298e-f504-4612-b9e1-5f0b0c75718b",
+            "id": "fd9fd6f6-d380-4ba3-be85-7fec766ed007",
             "identifiers": [
                 {
                     "type": shared.HealthcareIdentifierType.MRN,
@@ -2096,7 +2146,7 @@ with UnifiedTo(
                     "type": shared.HealthcareTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2026-08-04T01:57:10.345Z"),
+            "updated_at": parse_datetime("2026-08-06T21:30:55.335Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2197,7 +2247,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-04-11T08:16:20.874Z"),
             "description": "cubicularis caput viriliter",
             "end_at": parse_datetime("2023-12-12T13:04:41.451Z"),
-            "id": "07547c76-0ad9-4cfb-9c38-e6dca63e08eb",
+            "id": "628ffacf-666c-4da1-90fe-903ad86e9bce",
             "is_virtual": True,
             "meeting_url": "https://cautious-cannon.com/",
             "metadata": [],
@@ -2213,7 +2263,7 @@ with UnifiedTo(
             "slot_ids": [],
             "start_at": parse_datetime("2023-12-12T12:34:41.451Z"),
             "status": shared.HealthcareAppointmentStatus.BOOKED,
-            "updated_at": parse_datetime("2026-11-05T05:09:08.085Z"),
+            "updated_at": parse_datetime("2026-11-08T03:30:47.148Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2271,7 +2321,7 @@ with UnifiedTo(
                 "postal_code": "99263-6004",
                 "region": "New Jersey",
             },
-            "birthdate": "1942-01-03",
+            "birthdate": "1942-01-06",
             "contacts": [
                 {
                     "emails": [],
@@ -2294,7 +2344,7 @@ with UnifiedTo(
             ],
             "first_name": "Monroe",
             "gender": shared.HealthcarePatientGender.FEMALE,
-            "id": "2ea8298e-f504-4612-b9e1-5f0b0c75718b",
+            "id": "fd9fd6f6-d380-4ba3-be85-7fec766ed007",
             "identifiers": [
                 {
                     "type": shared.HealthcareIdentifierType.MRN,
@@ -2314,7 +2364,7 @@ with UnifiedTo(
                     "type": shared.HealthcareTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2026-08-04T01:57:10.345Z"),
+            "updated_at": parse_datetime("2026-08-06T21:30:55.335Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

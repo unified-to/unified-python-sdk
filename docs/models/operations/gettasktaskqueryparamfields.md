@@ -40,4 +40,5 @@ value = GetTaskTaskQueryParamFields.ID
 | `TIME_SPENT_UNIT`   | time_spent_unit     |
 | `PROGRESS`          | progress            |
 | `STORY_POINTS`      | story_points        |
+| `ORIGINAL_STATUS`   | original_status     |
 | `RAW`               | raw                 |

@@ -19,6 +19,7 @@
 * [get_unified_webhook](#get_unified_webhook) - Retrieve webhook by its ID
 * [get_unified_workspaceintegration](#get_unified_workspaceintegration) - Retrieve workspace integration
 * [list_unified_apicalls](#list_unified_apicalls) - Returns API Calls
+* [list_unified_apicallusages](#list_unified_apicallusages) - Returns API call usage (billable, non-billable and total calls) grouped by environment and/or day
 * [list_unified_connections](#list_unified_connections) - List all connections
 * [list_unified_environments](#list_unified_environments) - Returns all environments
 * [list_unified_integration_workspaces](#list_unified_integration_workspaces) - Returns all activated integrations in a workspace
@@ -744,6 +745,53 @@ with UnifiedTo(
 ### Response
 
 **[operations.ListUnifiedApicallsResponse](../../models/operations/listunifiedapicallsresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## list_unified_apicallusages
+
+Counts the API calls of your workspace between two dates, for one environment or for every environment the API key can access. Use it to see, or bill for, the usage of each environment. Dates are counted as whole UTC days, and the response shows the days used (gte and lte). The range is limited to 92 days.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="listUnifiedApicallusages" method="get" path="/unified/apicallusage" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.unified.list_unified_apicallusages(request={
+        "gte": "<value>",
+        "lte": "<value>",
+    })
+
+    assert res.api_call_usage is not None
+
+    # Handle response
+    print(res.api_call_usage)
+
+```
+
+### Parameters
+
+| Parameter                                                                                                | Type                                                                                                     | Required                                                                                                 | Description                                                                                              |
+| -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                | [operations.ListUnifiedApicallusagesRequest](../../models/operations/listunifiedapicallusagesrequest.md) | :heavy_check_mark:                                                                                       | The request object to use for the request.                                                               |
+| `retries`                                                                                                | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                         | :heavy_minus_sign:                                                                                       | Configuration to override the default retry behavior of the client.                                      |
+
+### Response
+
+**[operations.ListUnifiedApicallusagesResponse](../../models/operations/listunifiedapicallusagesresponse.md)**
 
 ### Errors
 

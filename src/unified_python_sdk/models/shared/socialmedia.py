@@ -22,6 +22,7 @@ class SocialMediaType(str, Enum, metaclass=utils.OpenEnumMeta):
     PHOTO = "PHOTO"
     VIDEO = "VIDEO"
     GIF = "GIF"
+    DOCUMENT = "DOCUMENT"
     OTHER = "OTHER"
 
 
@@ -36,6 +37,8 @@ class SocialMediaTypedDict(TypedDict):
     r"""Provider media id, when the media is individually addressable"""
     position: NotRequired[float]
     r"""Ordering of the media within the post; 1 is the first"""
+    thumbnail_url: NotRequired[str]
+    r"""Thumbnail or cover image URL for video media"""
     type: NotRequired[SocialMediaType]
     r"""Type of media"""
     width: NotRequired[float]
@@ -58,6 +61,9 @@ class SocialMedia(BaseModel):
     position: Optional[float] = None
     r"""Ordering of the media within the post; 1 is the first"""
 
+    thumbnail_url: Optional[str] = None
+    r"""Thumbnail or cover image URL for video media"""
+
     type: Optional[SocialMediaType] = None
     r"""Type of media"""
 
@@ -78,7 +84,9 @@ class SocialMedia(BaseModel):
         return serialize_with_info(self.serialize_model, handler, info)
 
     def serialize_model(self, handler):
-        optional_fields = set(["alt", "height", "id", "position", "type", "width"])
+        optional_fields = set(
+            ["alt", "height", "id", "position", "thumbnail_url", "type", "width"]
+        )
         exclude_none = current_exclude_none()
         skip_filtered = exclude_none is False or current_filtered_dump()
         serialized = handler(self)

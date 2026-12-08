@@ -34,6 +34,8 @@ class GetSocialCommentQueryParamFields(str, Enum):
     CONTENT = "content"
     URL = "url"
     IS_HIDDEN = "is_hidden"
+    IS_DELETED = "is_deleted"
+    IS_FROM_PROFILE = "is_from_profile"
     METRICS = "metrics"
     RAW = "raw"
 

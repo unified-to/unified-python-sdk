@@ -37,6 +37,12 @@ class ListSocialPostsQueryParamFields(str, Enum):
     SCHEDULED_AT = "scheduled_at"
     CALL_TO_ACTION = "call_to_action"
     METRICS = "metrics"
+    PLATFORM = "platform"
+    PUBLISHED_AT = "published_at"
+    ERROR_MESSAGE = "error_message"
+    FIRST_COMMENT = "first_comment"
+    VISIBILITY = "visibility"
+    IS_AI_GENERATED = "is_ai_generated"
     METADATA = "metadata"
     RAW = "raw"
 
@@ -44,6 +50,8 @@ class ListSocialPostsQueryParamFields(str, Enum):
 class ListSocialPostsRequestTypedDict(TypedDict):
     connection_id: str
     r"""ID of the connection"""
+    end_lt: NotRequired[str]
+    r"""Posts published (or scheduled to publish) before this time (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     fields: NotRequired[List[ListSocialPostsQueryParamFields]]
     r"""Fields to return"""
     limit: NotRequired[float]
@@ -56,6 +64,10 @@ class ListSocialPostsRequestTypedDict(TypedDict):
     raw: NotRequired[str]
     r"""Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&zoo=bar -> raw=foo%3Dbar%26zoo%3Dbar"""
     sort: NotRequired[str]
+    start_gte: NotRequired[str]
+    r"""Posts published (or scheduled to publish) at or after this time (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+    status: NotRequired[str]
+    type: NotRequired[str]
     updated_gte: NotRequired[str]
     r"""Return only results whose updated date is equal or greater to this value (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
@@ -65,6 +77,12 @@ class ListSocialPostsRequest(BaseModel):
         str, FieldMetadata(path=PathParamMetadata(style="simple", explode=False))
     ]
     r"""ID of the connection"""
+
+    end_lt: Annotated[
+        Optional[str],
+        FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
+    ] = None
+    r"""Posts published (or scheduled to publish) before this time (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     fields: Annotated[
         Optional[List[ListSocialPostsQueryParamFields]],
@@ -110,6 +128,22 @@ class ListSocialPostsRequest(BaseModel):
         FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
     ] = None
 
+    start_gte: Annotated[
+        Optional[str],
+        FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
+    ] = None
+    r"""Posts published (or scheduled to publish) at or after this time (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+
+    status: Annotated[
+        Optional[str],
+        FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
+    ] = None
+
+    type: Annotated[
+        Optional[str],
+        FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
+    ] = None
+
     updated_gte: Annotated[
         Optional[str],
         FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
@@ -123,6 +157,7 @@ class ListSocialPostsRequest(BaseModel):
     def serialize_model(self, handler):
         optional_fields = set(
             [
+                "end_lt",
                 "fields",
                 "limit",
                 "offset",
@@ -131,6 +166,9 @@ class ListSocialPostsRequest(BaseModel):
                 "query",
                 "raw",
                 "sort",
+                "start_gte",
+                "status",
+                "type",
                 "updated_gte",
             ]
         )

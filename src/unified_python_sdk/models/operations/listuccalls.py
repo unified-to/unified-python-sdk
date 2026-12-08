@@ -45,6 +45,10 @@ class ListUcCallsQueryParamFields(str, Enum):
     CURRENCY = "currency"
     PARENT_ID = "parent_id"
     INSTRUCTIONS = "instructions"
+    QUEUE_IDENTIFIER = "queue_identifier"
+    DISPOSITION = "disposition"
+    NOTES = "notes"
+    TAGS = "tags"
 
 
 class ListUcCallsRequestTypedDict(TypedDict):
@@ -66,6 +70,7 @@ class ListUcCallsRequestTypedDict(TypedDict):
     sort: NotRequired[str]
     start_gte: NotRequired[str]
     r"""The start date to filter by (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+    status: NotRequired[str]
     updated_gte: NotRequired[str]
     r"""Return only results whose updated date is equal or greater to this value (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     user_id: NotRequired[str]
@@ -134,6 +139,11 @@ class ListUcCallsRequest(BaseModel):
     ] = None
     r"""The start date to filter by (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
+    status: Annotated[
+        Optional[str],
+        FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
+    ] = None
+
     updated_gte: Annotated[
         Optional[str],
         FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
@@ -163,6 +173,7 @@ class ListUcCallsRequest(BaseModel):
                 "raw",
                 "sort",
                 "start_gte",
+                "status",
                 "updated_gte",
                 "user_id",
             ]

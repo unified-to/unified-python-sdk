@@ -61,6 +61,10 @@ class HealthcareDocumentTypedDict(TypedDict):
     r"""File name of the document"""
     id: NotRequired[str]
     r"""Unique identifier for the document"""
+    is_ai_generated: NotRequired[bool]
+    r"""Whether the document was written by an AI or automated system rather than a person"""
+    is_draft: NotRequired[bool]
+    r"""Whether the document is an unsigned draft awaiting clinician review and sign-off (e.g. FHIR docStatus preliminary)"""
     metadata: NotRequired[List[HealthcareMetadataTypedDict]]
     r"""Custom field values"""
     mime_type: NotRequired[str]
@@ -75,6 +79,8 @@ class HealthcareDocumentTypedDict(TypedDict):
     r"""Raw data from integration"""
     status: NotRequired[HealthcareDocumentStatus]
     r"""Status of the document"""
+    text: NotRequired[str]
+    r"""Plain-text content of the document; on create, may be sent instead of document_data where text notes are accepted"""
     type: NotRequired[HealthcareDocumentType]
     r"""Unified, normalized kind of clinical document (OTHER when unmappable)"""
     updated_at: NotRequired[datetime]
@@ -106,6 +112,12 @@ class HealthcareDocument(BaseModel):
     id: Optional[str] = None
     r"""Unique identifier for the document"""
 
+    is_ai_generated: Optional[bool] = None
+    r"""Whether the document was written by an AI or automated system rather than a person"""
+
+    is_draft: Optional[bool] = None
+    r"""Whether the document is an unsigned draft awaiting clinician review and sign-off (e.g. FHIR docStatus preliminary)"""
+
     metadata: Optional[List[HealthcareMetadata]] = None
     r"""Custom field values"""
 
@@ -126,6 +138,9 @@ class HealthcareDocument(BaseModel):
 
     status: Optional[HealthcareDocumentStatus] = None
     r"""Status of the document"""
+
+    text: Optional[str] = None
+    r"""Plain-text content of the document; on create, may be sent instead of document_data where text notes are accepted"""
 
     type: Optional[HealthcareDocumentType] = None
     r"""Unified, normalized kind of clinical document (OTHER when unmappable)"""
@@ -166,6 +181,8 @@ class HealthcareDocument(BaseModel):
                 "encounter_id",
                 "filename",
                 "id",
+                "is_ai_generated",
+                "is_draft",
                 "metadata",
                 "mime_type",
                 "name",
@@ -173,6 +190,7 @@ class HealthcareDocument(BaseModel):
                 "practitioner_id",
                 "raw",
                 "status",
+                "text",
                 "type",
                 "updated_at",
             ]

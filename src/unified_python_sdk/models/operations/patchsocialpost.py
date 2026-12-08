@@ -38,6 +38,12 @@ class PatchSocialPostQueryParamFields(str, Enum):
     SCHEDULED_AT = "scheduled_at"
     CALL_TO_ACTION = "call_to_action"
     METRICS = "metrics"
+    PLATFORM = "platform"
+    PUBLISHED_AT = "published_at"
+    ERROR_MESSAGE = "error_message"
+    FIRST_COMMENT = "first_comment"
+    VISIBILITY = "visibility"
+    IS_AI_GENERATED = "is_ai_generated"
     METADATA = "metadata"
     RAW = "raw"
 

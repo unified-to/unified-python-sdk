@@ -57,6 +57,8 @@ class UcCallTypedDict(TypedDict):
     r"""The date that this call object was created (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     currency: NotRequired[str]
     r"""ISO 4217 currency of cost_amount"""
+    disposition: NotRequired[str]
+    r"""The vendor disposition / wrap-up code set on the call"""
     duration_seconds: NotRequired[float]
     r"""Call length in seconds"""
     end_at: NotRequired[datetime]
@@ -67,14 +69,20 @@ class UcCallTypedDict(TypedDict):
     r"""Write-only: what the call does once answered (create/update only; never returned)"""
     is_private: NotRequired[bool]
     metadata: NotRequired[List[UcMetadataTypedDict]]
+    notes: NotRequired[str]
+    r"""Agent notes on the call (wrap-up or disposition notes)"""
     parent_id: NotRequired[str]
     r"""The parent call (leg) that this call belongs to"""
+    queue_identifier: NotRequired[str]
+    r"""The vendor queue, skill, campaign or dialing list the call was routed through or placed into"""
     raw: NotRequired[Dict[str, Any]]
     r"""The raw data returned by the integration for this call"""
     start_at: NotRequired[datetime]
     r"""The start time of the call (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     status: NotRequired[UcCallStatus]
     r"""The current or final status of the call"""
+    tags: NotRequired[List[str]]
+    r"""Tags set on the call"""
     telephone: NotRequired[PropertyUcCallTelephoneTypedDict]
     r"""The telephone number called"""
     type: NotRequired[UcCallType]
@@ -107,6 +115,9 @@ class UcCall(BaseModel):
     currency: Optional[str] = None
     r"""ISO 4217 currency of cost_amount"""
 
+    disposition: Optional[str] = None
+    r"""The vendor disposition / wrap-up code set on the call"""
+
     duration_seconds: Optional[float] = None
     r"""Call length in seconds"""
 
@@ -123,8 +134,14 @@ class UcCall(BaseModel):
 
     metadata: Optional[List[UcMetadata]] = None
 
+    notes: Optional[str] = None
+    r"""Agent notes on the call (wrap-up or disposition notes)"""
+
     parent_id: Optional[str] = None
     r"""The parent call (leg) that this call belongs to"""
+
+    queue_identifier: Optional[str] = None
+    r"""The vendor queue, skill, campaign or dialing list the call was routed through or placed into"""
 
     raw: Optional[Dict[str, Any]] = None
     r"""The raw data returned by the integration for this call"""
@@ -134,6 +151,9 @@ class UcCall(BaseModel):
 
     status: Optional[UcCallStatus] = None
     r"""The current or final status of the call"""
+
+    tags: Optional[List[str]] = None
+    r"""Tags set on the call"""
 
     telephone: Optional[PropertyUcCallTelephone] = None
     r"""The telephone number called"""
@@ -182,16 +202,20 @@ class UcCall(BaseModel):
                 "cost_amount",
                 "created_at",
                 "currency",
+                "disposition",
                 "duration_seconds",
                 "end_at",
                 "id",
                 "instructions",
                 "is_private",
                 "metadata",
+                "notes",
                 "parent_id",
+                "queue_identifier",
                 "raw",
                 "start_at",
                 "status",
+                "tags",
                 "telephone",
                 "type",
                 "updated_at",

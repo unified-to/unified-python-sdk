@@ -46,6 +46,8 @@ class TaskTaskTypedDict(TypedDict):
     name: NotRequired[str]
     r"""The task's title"""
     notes: NotRequired[str]
+    original_status: NotRequired[str]
+    r"""The integration's original status, e.g. a custom workflow status"""
     parent_id: NotRequired[str]
     priority: NotRequired[str]
     progress: NotRequired[float]
@@ -102,6 +104,9 @@ class TaskTask(BaseModel):
     r"""The task's title"""
 
     notes: Optional[str] = None
+
+    original_status: Optional[str] = None
+    r"""The integration's original status, e.g. a custom workflow status"""
 
     parent_id: Optional[str] = None
 
@@ -166,6 +171,7 @@ class TaskTask(BaseModel):
                 "metadata",
                 "name",
                 "notes",
+                "original_status",
                 "parent_id",
                 "priority",
                 "progress",
