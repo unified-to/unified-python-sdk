@@ -65,6 +65,13 @@ class FhirImmunizationResourceType(str, Enum, metaclass=utils.OpenEnumMeta):
     OPERATION_OUTCOME = "OperationOutcome"
     CAPABILITY_STATEMENT = "CapabilityStatement"
     DIAGNOSTIC_REPORT = "DiagnosticReport"
+    DOCUMENT_REFERENCE = "DocumentReference"
+    PROCEDURE = "Procedure"
+    CARE_PLAN = "CarePlan"
+    GOAL = "Goal"
+    COVERAGE = "Coverage"
+    APPOINTMENT = "Appointment"
+    LOCATION = "Location"
 
 
 class FhirImmunizationStatus(str, Enum, metaclass=utils.OpenEnumMeta):

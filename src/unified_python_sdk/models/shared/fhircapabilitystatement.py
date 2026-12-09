@@ -50,6 +50,13 @@ class FhirCapabilityStatementResourceType(str, Enum, metaclass=utils.OpenEnumMet
     OPERATION_OUTCOME = "OperationOutcome"
     CAPABILITY_STATEMENT = "CapabilityStatement"
     DIAGNOSTIC_REPORT = "DiagnosticReport"
+    DOCUMENT_REFERENCE = "DocumentReference"
+    PROCEDURE = "Procedure"
+    CARE_PLAN = "CarePlan"
+    GOAL = "Goal"
+    COVERAGE = "Coverage"
+    APPOINTMENT = "Appointment"
+    LOCATION = "Location"
 
 
 class FhirCapabilityStatementStatus(str, Enum, metaclass=utils.OpenEnumMeta):

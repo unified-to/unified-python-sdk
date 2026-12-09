@@ -1056,6 +1056,16 @@ if TYPE_CHECKING:
         FhirAllergyIntoleranceReactionTypedDict,
     )
     from .fhirannotation import FhirAnnotation, FhirAnnotationTypedDict
+    from .fhirappointment import (
+        FhirAppointment,
+        FhirAppointmentResourceType,
+        FhirAppointmentStatus,
+        FhirAppointmentTypedDict,
+    )
+    from .fhirappointmentparticipant import (
+        FhirAppointmentParticipant,
+        FhirAppointmentParticipantTypedDict,
+    )
     from .fhirattachment import FhirAttachment, FhirAttachmentTypedDict
     from .fhirbundle import (
         FhirBundle,
@@ -1086,6 +1096,10 @@ if TYPE_CHECKING:
         FhirCapabilityStatementInteraction,
         FhirCapabilityStatementInteractionTypedDict,
     )
+    from .fhircapabilitystatementoperation import (
+        FhirCapabilityStatementOperation,
+        FhirCapabilityStatementOperationTypedDict,
+    )
     from .fhircapabilitystatementresource import (
         FhirCapabilityStatementResource,
         FhirCapabilityStatementResourceTypedDict,
@@ -1100,6 +1114,12 @@ if TYPE_CHECKING:
         FhirCapabilityStatementSearchParamType,
         FhirCapabilityStatementSearchParamTypedDict,
     )
+    from .fhircareplan import (
+        FhirCarePlan,
+        FhirCarePlanResourceType,
+        FhirCarePlanStatus,
+        FhirCarePlanTypedDict,
+    )
     from .fhircodeableconcept import FhirCodeableConcept, FhirCodeableConceptTypedDict
     from .fhircoding import FhirCoding, FhirCodingTypedDict
     from .fhircondition import (
@@ -1108,11 +1128,29 @@ if TYPE_CHECKING:
         FhirConditionTypedDict,
     )
     from .fhircontactpoint import FhirContactPoint, FhirContactPointTypedDict
+    from .fhircoverage import (
+        FhirCoverage,
+        FhirCoverageResourceType,
+        FhirCoverageStatus,
+        FhirCoverageTypedDict,
+    )
+    from .fhircoverageclass import FhirCoverageClass, FhirCoverageClassTypedDict
     from .fhirdiagnosticreport import (
         FhirDiagnosticReport,
         FhirDiagnosticReportResourceType,
         FhirDiagnosticReportStatus,
         FhirDiagnosticReportTypedDict,
+    )
+    from .fhirdocumentreference import (
+        DocStatus,
+        FhirDocumentReference,
+        FhirDocumentReferenceResourceType,
+        FhirDocumentReferenceStatus,
+        FhirDocumentReferenceTypedDict,
+    )
+    from .fhirdocumentreferencecontent import (
+        FhirDocumentReferenceContent,
+        FhirDocumentReferenceContentTypedDict,
     )
     from .fhirdosage import FhirDosage, FhirDosageTypedDict
     from .fhirdoseandrate import FhirDoseAndRate, FhirDoseAndRateTypedDict
@@ -1135,6 +1173,13 @@ if TYPE_CHECKING:
         FhirEncounterParticipantTypedDict,
     )
     from .fhirextension import FhirExtension, FhirExtensionTypedDict
+    from .fhirgoal import (
+        FhirGoal,
+        FhirGoalResourceType,
+        FhirGoalTypedDict,
+        LifecycleStatus,
+    )
+    from .fhirgoaltarget import FhirGoalTarget, FhirGoalTargetTypedDict
     from .fhirhumanname import FhirHumanName, FhirHumanNameTypedDict
     from .fhiridentifier import FhirIdentifier, FhirIdentifierTypedDict
     from .fhirimmunization import (
@@ -1146,6 +1191,12 @@ if TYPE_CHECKING:
     from .fhirimmunizationperformer import (
         FhirImmunizationPerformer,
         FhirImmunizationPerformerTypedDict,
+    )
+    from .fhirlocation import (
+        FhirLocation,
+        FhirLocationResourceType,
+        FhirLocationStatus,
+        FhirLocationTypedDict,
     )
     from .fhirmedicationrequest import (
         FhirMedicationRequest,
@@ -1187,6 +1238,16 @@ if TYPE_CHECKING:
     from .fhirpractitionerqualification import (
         FhirPractitionerQualification,
         FhirPractitionerQualificationTypedDict,
+    )
+    from .fhirprocedure import (
+        FhirProcedure,
+        FhirProcedureResourceType,
+        FhirProcedureStatus,
+        FhirProcedureTypedDict,
+    )
+    from .fhirprocedureperformer import (
+        FhirProcedurePerformer,
+        FhirProcedurePerformerTypedDict,
     )
     from .fhirreference import FhirReference, FhirReferenceTypedDict
     from .fhirsubextension import FhirSubExtension, FhirSubExtensionTypedDict
@@ -2741,6 +2802,34 @@ if TYPE_CHECKING:
         PropertyFhirAllergyIntoleranceRecorder,
         PropertyFhirAllergyIntoleranceRecorderTypedDict,
     )
+    from .property_fhirappointment_cancelationreason import (
+        PropertyFhirAppointmentCancelationReason,
+        PropertyFhirAppointmentCancelationReasonTypedDict,
+    )
+    from .property_fhirappointment_end import (
+        PropertyFhirAppointmentEnd,
+        PropertyFhirAppointmentEndTypedDict,
+    )
+    from .property_fhirappointment_meta import (
+        PropertyFhirAppointmentMeta,
+        PropertyFhirAppointmentMetaTypedDict,
+    )
+    from .property_fhirappointment_start import (
+        PropertyFhirAppointmentStart,
+        PropertyFhirAppointmentStartTypedDict,
+    )
+    from .property_fhirappointment_status import (
+        PropertyFhirAppointmentStatus,
+        PropertyFhirAppointmentStatusTypedDict,
+    )
+    from .property_fhirappointmentparticipant_actor import (
+        PropertyFhirAppointmentParticipantActor,
+        PropertyFhirAppointmentParticipantActorTypedDict,
+    )
+    from .property_fhirappointmentparticipant_status import (
+        PropertyFhirAppointmentParticipantStatus,
+        PropertyFhirAppointmentParticipantStatusTypedDict,
+    )
     from .property_fhirbundleentry_search import (
         PropertyFhirBundleEntrySearch,
         PropertyFhirBundleEntrySearchMode,
@@ -2757,6 +2846,26 @@ if TYPE_CHECKING:
     from .property_fhircapabilitystatementrest_security import (
         PropertyFhirCapabilityStatementRestSecurity,
         PropertyFhirCapabilityStatementRestSecurityTypedDict,
+    )
+    from .property_fhircareplan_encounter import (
+        PropertyFhirCarePlanEncounter,
+        PropertyFhirCarePlanEncounterTypedDict,
+    )
+    from .property_fhircareplan_intent import (
+        PropertyFhirCarePlanIntent,
+        PropertyFhirCarePlanIntentTypedDict,
+    )
+    from .property_fhircareplan_meta import (
+        PropertyFhirCarePlanMeta,
+        PropertyFhirCarePlanMetaTypedDict,
+    )
+    from .property_fhircareplan_period import (
+        PropertyFhirCarePlanPeriod,
+        PropertyFhirCarePlanPeriodTypedDict,
+    )
+    from .property_fhircareplan_subject import (
+        PropertyFhirCarePlanSubject,
+        PropertyFhirCarePlanSubjectTypedDict,
     )
     from .property_fhircondition_clinicalstatus import (
         PropertyFhirConditionClinicalStatus,
@@ -2782,6 +2891,42 @@ if TYPE_CHECKING:
         PropertyFhirConditionSubject,
         PropertyFhirConditionSubjectTypedDict,
     )
+    from .property_fhircoverage_beneficiary import (
+        PropertyFhirCoverageBeneficiary,
+        PropertyFhirCoverageBeneficiaryTypedDict,
+    )
+    from .property_fhircoverage_meta import (
+        PropertyFhirCoverageMeta,
+        PropertyFhirCoverageMetaTypedDict,
+    )
+    from .property_fhircoverage_period import (
+        PropertyFhirCoveragePeriod,
+        PropertyFhirCoveragePeriodTypedDict,
+    )
+    from .property_fhircoverage_relationship import (
+        PropertyFhirCoverageRelationship,
+        PropertyFhirCoverageRelationshipTypedDict,
+    )
+    from .property_fhircoverage_status import (
+        PropertyFhirCoverageStatus,
+        PropertyFhirCoverageStatusTypedDict,
+    )
+    from .property_fhircoverage_subscriber import (
+        PropertyFhirCoverageSubscriber,
+        PropertyFhirCoverageSubscriberTypedDict,
+    )
+    from .property_fhircoverage_type import (
+        PropertyFhirCoverageType,
+        PropertyFhirCoverageTypeTypedDict,
+    )
+    from .property_fhircoverageclass_type import (
+        PropertyFhirCoverageClassType,
+        PropertyFhirCoverageClassTypeTypedDict,
+    )
+    from .property_fhircoverageclass_value import (
+        PropertyFhirCoverageClassValue,
+        PropertyFhirCoverageClassValueTypedDict,
+    )
     from .property_fhirdiagnosticreport_code import (
         PropertyFhirDiagnosticReportCode,
         PropertyFhirDiagnosticReportCodeTypedDict,
@@ -2797,6 +2942,30 @@ if TYPE_CHECKING:
     from .property_fhirdiagnosticreport_subject import (
         PropertyFhirDiagnosticReportSubject,
         PropertyFhirDiagnosticReportSubjectTypedDict,
+    )
+    from .property_fhirdocumentreference_context import (
+        PropertyFhirDocumentReferenceContext,
+        PropertyFhirDocumentReferenceContextTypedDict,
+    )
+    from .property_fhirdocumentreference_meta import (
+        PropertyFhirDocumentReferenceMeta,
+        PropertyFhirDocumentReferenceMetaTypedDict,
+    )
+    from .property_fhirdocumentreference_status import (
+        PropertyFhirDocumentReferenceStatus,
+        PropertyFhirDocumentReferenceStatusTypedDict,
+    )
+    from .property_fhirdocumentreference_subject import (
+        PropertyFhirDocumentReferenceSubject,
+        PropertyFhirDocumentReferenceSubjectTypedDict,
+    )
+    from .property_fhirdocumentreference_type import (
+        PropertyFhirDocumentReferenceType,
+        PropertyFhirDocumentReferenceTypeTypedDict,
+    )
+    from .property_fhirdocumentreferencecontent_attachment import (
+        PropertyFhirDocumentReferenceContentAttachment,
+        PropertyFhirDocumentReferenceContentAttachmentTypedDict,
     )
     from .property_fhirdosage_route import (
         PropertyFhirDosageRoute,
@@ -2838,6 +3007,30 @@ if TYPE_CHECKING:
         PropertyFhirExtensionValueCoding,
         PropertyFhirExtensionValueCodingTypedDict,
     )
+    from .property_fhirgoal_achievementstatus import (
+        PropertyFhirGoalAchievementStatus,
+        PropertyFhirGoalAchievementStatusTypedDict,
+    )
+    from .property_fhirgoal_description import (
+        PropertyFhirGoalDescription,
+        PropertyFhirGoalDescriptionTypedDict,
+    )
+    from .property_fhirgoal_expressedby import (
+        PropertyFhirGoalExpressedBy,
+        PropertyFhirGoalExpressedByTypedDict,
+    )
+    from .property_fhirgoal_lifecyclestatus import (
+        PropertyFhirGoalLifecycleStatus,
+        PropertyFhirGoalLifecycleStatusTypedDict,
+    )
+    from .property_fhirgoal_meta import (
+        PropertyFhirGoalMeta,
+        PropertyFhirGoalMetaTypedDict,
+    )
+    from .property_fhirgoal_subject import (
+        PropertyFhirGoalSubject,
+        PropertyFhirGoalSubjectTypedDict,
+    )
     from .property_fhiridentifier_type import (
         PropertyFhirIdentifierType,
         PropertyFhirIdentifierTypeTypedDict,
@@ -2873,6 +3066,26 @@ if TYPE_CHECKING:
     from .property_fhirimmunizationperformer_actor import (
         PropertyFhirImmunizationPerformerActor,
         PropertyFhirImmunizationPerformerActorTypedDict,
+    )
+    from .property_fhirlocation_address import (
+        PropertyFhirLocationAddress,
+        PropertyFhirLocationAddressTypedDict,
+    )
+    from .property_fhirlocation_managingorganization import (
+        PropertyFhirLocationManagingOrganization,
+        PropertyFhirLocationManagingOrganizationTypedDict,
+    )
+    from .property_fhirlocation_meta import (
+        PropertyFhirLocationMeta,
+        PropertyFhirLocationMetaTypedDict,
+    )
+    from .property_fhirlocation_partof import (
+        PropertyFhirLocationPartOf,
+        PropertyFhirLocationPartOfTypedDict,
+    )
+    from .property_fhirlocation_position import (
+        PropertyFhirLocationPosition,
+        PropertyFhirLocationPositionTypedDict,
     )
     from .property_fhirmedicationrequest_dispenserequest import (
         PropertyFhirMedicationRequestDispenseRequest,
@@ -2973,6 +3186,34 @@ if TYPE_CHECKING:
     from .property_fhirpractitionerqualification_code import (
         PropertyFhirPractitionerQualificationCode,
         PropertyFhirPractitionerQualificationCodeTypedDict,
+    )
+    from .property_fhirprocedure_code import (
+        PropertyFhirProcedureCode,
+        PropertyFhirProcedureCodeTypedDict,
+    )
+    from .property_fhirprocedure_encounter import (
+        PropertyFhirProcedureEncounter,
+        PropertyFhirProcedureEncounterTypedDict,
+    )
+    from .property_fhirprocedure_location import (
+        PropertyFhirProcedureLocation,
+        PropertyFhirProcedureLocationTypedDict,
+    )
+    from .property_fhirprocedure_meta import (
+        PropertyFhirProcedureMeta,
+        PropertyFhirProcedureMetaTypedDict,
+    )
+    from .property_fhirprocedure_performedperiod import (
+        PropertyFhirProcedurePerformedPeriod,
+        PropertyFhirProcedurePerformedPeriodTypedDict,
+    )
+    from .property_fhirprocedure_subject import (
+        PropertyFhirProcedureSubject,
+        PropertyFhirProcedureSubjectTypedDict,
+    )
+    from .property_fhirprocedureperformer_actor import (
+        PropertyFhirProcedurePerformerActor,
+        PropertyFhirProcedurePerformerActorTypedDict,
     )
     from .property_fhirsubextension_valuecoding import (
         PropertyFhirSubExtensionValueCoding,
@@ -4761,6 +5002,7 @@ __all__ = [
     "DmsVehiclesaleTypedDict",
     "DmsVehiclesaleVehicle",
     "DmsVehiclesaleVehicleTypedDict",
+    "DocStatus",
     "DurationType",
     "DutiesPaidBy",
     "EffectiveStatus",
@@ -4798,6 +5040,12 @@ __all__ = [
     "FhirAllergyIntoleranceTypedDict",
     "FhirAnnotation",
     "FhirAnnotationTypedDict",
+    "FhirAppointment",
+    "FhirAppointmentParticipant",
+    "FhirAppointmentParticipantTypedDict",
+    "FhirAppointmentResourceType",
+    "FhirAppointmentStatus",
+    "FhirAppointmentTypedDict",
     "FhirAttachment",
     "FhirAttachmentTypedDict",
     "FhirBundle",
@@ -4815,6 +5063,8 @@ __all__ = [
     "FhirCapabilityStatement",
     "FhirCapabilityStatementInteraction",
     "FhirCapabilityStatementInteractionTypedDict",
+    "FhirCapabilityStatementOperation",
+    "FhirCapabilityStatementOperationTypedDict",
     "FhirCapabilityStatementResource",
     "FhirCapabilityStatementResourceType",
     "FhirCapabilityStatementResourceTypedDict",
@@ -4825,6 +5075,10 @@ __all__ = [
     "FhirCapabilityStatementSearchParamTypedDict",
     "FhirCapabilityStatementStatus",
     "FhirCapabilityStatementTypedDict",
+    "FhirCarePlan",
+    "FhirCarePlanResourceType",
+    "FhirCarePlanStatus",
+    "FhirCarePlanTypedDict",
     "FhirCodeableConcept",
     "FhirCodeableConceptTypedDict",
     "FhirCoding",
@@ -4834,10 +5088,22 @@ __all__ = [
     "FhirConditionTypedDict",
     "FhirContactPoint",
     "FhirContactPointTypedDict",
+    "FhirCoverage",
+    "FhirCoverageClass",
+    "FhirCoverageClassTypedDict",
+    "FhirCoverageResourceType",
+    "FhirCoverageStatus",
+    "FhirCoverageTypedDict",
     "FhirDiagnosticReport",
     "FhirDiagnosticReportResourceType",
     "FhirDiagnosticReportStatus",
     "FhirDiagnosticReportTypedDict",
+    "FhirDocumentReference",
+    "FhirDocumentReferenceContent",
+    "FhirDocumentReferenceContentTypedDict",
+    "FhirDocumentReferenceResourceType",
+    "FhirDocumentReferenceStatus",
+    "FhirDocumentReferenceTypedDict",
     "FhirDosage",
     "FhirDosageTypedDict",
     "FhirDoseAndRate",
@@ -4854,6 +5120,11 @@ __all__ = [
     "FhirEncounterTypedDict",
     "FhirExtension",
     "FhirExtensionTypedDict",
+    "FhirGoal",
+    "FhirGoalResourceType",
+    "FhirGoalTarget",
+    "FhirGoalTargetTypedDict",
+    "FhirGoalTypedDict",
     "FhirHumanName",
     "FhirHumanNameTypedDict",
     "FhirIdentifier",
@@ -4864,6 +5135,10 @@ __all__ = [
     "FhirImmunizationResourceType",
     "FhirImmunizationStatus",
     "FhirImmunizationTypedDict",
+    "FhirLocation",
+    "FhirLocationResourceType",
+    "FhirLocationStatus",
+    "FhirLocationTypedDict",
     "FhirMedicationRequest",
     "FhirMedicationRequestResourceType",
     "FhirMedicationRequestStatus",
@@ -4890,6 +5165,12 @@ __all__ = [
     "FhirPractitionerQualificationTypedDict",
     "FhirPractitionerResourceType",
     "FhirPractitionerTypedDict",
+    "FhirProcedure",
+    "FhirProcedurePerformer",
+    "FhirProcedurePerformerTypedDict",
+    "FhirProcedureResourceType",
+    "FhirProcedureStatus",
+    "FhirProcedureTypedDict",
     "FhirReference",
     "FhirReferenceTypedDict",
     "FhirSubExtension",
@@ -5252,6 +5533,7 @@ __all__ = [
     "LegalTimeentry",
     "LegalTimeentryTypedDict",
     "Level",
+    "LifecycleStatus",
     "ListAccountID",
     "ListAdID",
     "ListAgentID",
@@ -6125,6 +6407,20 @@ __all__ = [
     "PropertyFhirAllergyIntolerancePatientTypedDict",
     "PropertyFhirAllergyIntoleranceRecorder",
     "PropertyFhirAllergyIntoleranceRecorderTypedDict",
+    "PropertyFhirAppointmentCancelationReason",
+    "PropertyFhirAppointmentCancelationReasonTypedDict",
+    "PropertyFhirAppointmentEnd",
+    "PropertyFhirAppointmentEndTypedDict",
+    "PropertyFhirAppointmentMeta",
+    "PropertyFhirAppointmentMetaTypedDict",
+    "PropertyFhirAppointmentParticipantActor",
+    "PropertyFhirAppointmentParticipantActorTypedDict",
+    "PropertyFhirAppointmentParticipantStatus",
+    "PropertyFhirAppointmentParticipantStatusTypedDict",
+    "PropertyFhirAppointmentStart",
+    "PropertyFhirAppointmentStartTypedDict",
+    "PropertyFhirAppointmentStatus",
+    "PropertyFhirAppointmentStatusTypedDict",
     "PropertyFhirBundleEntrySearch",
     "PropertyFhirBundleEntrySearchMode",
     "PropertyFhirBundleEntrySearchTypedDict",
@@ -6134,6 +6430,16 @@ __all__ = [
     "PropertyFhirCapabilityStatementRestSecurityTypedDict",
     "PropertyFhirCapabilityStatementSoftware",
     "PropertyFhirCapabilityStatementSoftwareTypedDict",
+    "PropertyFhirCarePlanEncounter",
+    "PropertyFhirCarePlanEncounterTypedDict",
+    "PropertyFhirCarePlanIntent",
+    "PropertyFhirCarePlanIntentTypedDict",
+    "PropertyFhirCarePlanMeta",
+    "PropertyFhirCarePlanMetaTypedDict",
+    "PropertyFhirCarePlanPeriod",
+    "PropertyFhirCarePlanPeriodTypedDict",
+    "PropertyFhirCarePlanSubject",
+    "PropertyFhirCarePlanSubjectTypedDict",
     "PropertyFhirConditionClinicalStatus",
     "PropertyFhirConditionClinicalStatusTypedDict",
     "PropertyFhirConditionCode",
@@ -6146,6 +6452,24 @@ __all__ = [
     "PropertyFhirConditionRecorderTypedDict",
     "PropertyFhirConditionSubject",
     "PropertyFhirConditionSubjectTypedDict",
+    "PropertyFhirCoverageBeneficiary",
+    "PropertyFhirCoverageBeneficiaryTypedDict",
+    "PropertyFhirCoverageClassType",
+    "PropertyFhirCoverageClassTypeTypedDict",
+    "PropertyFhirCoverageClassValue",
+    "PropertyFhirCoverageClassValueTypedDict",
+    "PropertyFhirCoverageMeta",
+    "PropertyFhirCoverageMetaTypedDict",
+    "PropertyFhirCoveragePeriod",
+    "PropertyFhirCoveragePeriodTypedDict",
+    "PropertyFhirCoverageRelationship",
+    "PropertyFhirCoverageRelationshipTypedDict",
+    "PropertyFhirCoverageStatus",
+    "PropertyFhirCoverageStatusTypedDict",
+    "PropertyFhirCoverageSubscriber",
+    "PropertyFhirCoverageSubscriberTypedDict",
+    "PropertyFhirCoverageType",
+    "PropertyFhirCoverageTypeTypedDict",
     "PropertyFhirDiagnosticReportCode",
     "PropertyFhirDiagnosticReportCodeTypedDict",
     "PropertyFhirDiagnosticReportEncounter",
@@ -6154,6 +6478,18 @@ __all__ = [
     "PropertyFhirDiagnosticReportMetaTypedDict",
     "PropertyFhirDiagnosticReportSubject",
     "PropertyFhirDiagnosticReportSubjectTypedDict",
+    "PropertyFhirDocumentReferenceContentAttachment",
+    "PropertyFhirDocumentReferenceContentAttachmentTypedDict",
+    "PropertyFhirDocumentReferenceContext",
+    "PropertyFhirDocumentReferenceContextTypedDict",
+    "PropertyFhirDocumentReferenceMeta",
+    "PropertyFhirDocumentReferenceMetaTypedDict",
+    "PropertyFhirDocumentReferenceStatus",
+    "PropertyFhirDocumentReferenceStatusTypedDict",
+    "PropertyFhirDocumentReferenceSubject",
+    "PropertyFhirDocumentReferenceSubjectTypedDict",
+    "PropertyFhirDocumentReferenceType",
+    "PropertyFhirDocumentReferenceTypeTypedDict",
     "PropertyFhirDosageRoute",
     "PropertyFhirDosageRouteTypedDict",
     "PropertyFhirDoseAndRateDoseQuantity",
@@ -6174,6 +6510,18 @@ __all__ = [
     "PropertyFhirEncounterSubjectTypedDict",
     "PropertyFhirExtensionValueCoding",
     "PropertyFhirExtensionValueCodingTypedDict",
+    "PropertyFhirGoalAchievementStatus",
+    "PropertyFhirGoalAchievementStatusTypedDict",
+    "PropertyFhirGoalDescription",
+    "PropertyFhirGoalDescriptionTypedDict",
+    "PropertyFhirGoalExpressedBy",
+    "PropertyFhirGoalExpressedByTypedDict",
+    "PropertyFhirGoalLifecycleStatus",
+    "PropertyFhirGoalLifecycleStatusTypedDict",
+    "PropertyFhirGoalMeta",
+    "PropertyFhirGoalMetaTypedDict",
+    "PropertyFhirGoalSubject",
+    "PropertyFhirGoalSubjectTypedDict",
     "PropertyFhirIdentifierType",
     "PropertyFhirIdentifierTypeTypedDict",
     "PropertyFhirImmunizationEncounter",
@@ -6192,6 +6540,16 @@ __all__ = [
     "PropertyFhirImmunizationStatusTypedDict",
     "PropertyFhirImmunizationVaccineCode",
     "PropertyFhirImmunizationVaccineCodeTypedDict",
+    "PropertyFhirLocationAddress",
+    "PropertyFhirLocationAddressTypedDict",
+    "PropertyFhirLocationManagingOrganization",
+    "PropertyFhirLocationManagingOrganizationTypedDict",
+    "PropertyFhirLocationMeta",
+    "PropertyFhirLocationMetaTypedDict",
+    "PropertyFhirLocationPartOf",
+    "PropertyFhirLocationPartOfTypedDict",
+    "PropertyFhirLocationPosition",
+    "PropertyFhirLocationPositionTypedDict",
     "PropertyFhirMedicationRequestDispenseRequest",
     "PropertyFhirMedicationRequestDispenseRequestTypedDict",
     "PropertyFhirMedicationRequestDispenseRequestValidityPeriod",
@@ -6242,6 +6600,20 @@ __all__ = [
     "PropertyFhirPractitionerMetaTypedDict",
     "PropertyFhirPractitionerQualificationCode",
     "PropertyFhirPractitionerQualificationCodeTypedDict",
+    "PropertyFhirProcedureCode",
+    "PropertyFhirProcedureCodeTypedDict",
+    "PropertyFhirProcedureEncounter",
+    "PropertyFhirProcedureEncounterTypedDict",
+    "PropertyFhirProcedureLocation",
+    "PropertyFhirProcedureLocationTypedDict",
+    "PropertyFhirProcedureMeta",
+    "PropertyFhirProcedureMetaTypedDict",
+    "PropertyFhirProcedurePerformedPeriod",
+    "PropertyFhirProcedurePerformedPeriodTypedDict",
+    "PropertyFhirProcedurePerformerActor",
+    "PropertyFhirProcedurePerformerActorTypedDict",
+    "PropertyFhirProcedureSubject",
+    "PropertyFhirProcedureSubjectTypedDict",
     "PropertyFhirSubExtensionValueCoding",
     "PropertyFhirSubExtensionValueCodingTypedDict",
     "PropertyGuest",
@@ -7871,6 +8243,12 @@ _dynamic_imports: dict[str, str] = {
     "FhirAllergyIntoleranceReactionTypedDict": ".fhirallergyintolerancereaction",
     "FhirAnnotation": ".fhirannotation",
     "FhirAnnotationTypedDict": ".fhirannotation",
+    "FhirAppointment": ".fhirappointment",
+    "FhirAppointmentResourceType": ".fhirappointment",
+    "FhirAppointmentStatus": ".fhirappointment",
+    "FhirAppointmentTypedDict": ".fhirappointment",
+    "FhirAppointmentParticipant": ".fhirappointmentparticipant",
+    "FhirAppointmentParticipantTypedDict": ".fhirappointmentparticipant",
     "FhirAttachment": ".fhirattachment",
     "FhirAttachmentTypedDict": ".fhirattachment",
     "FhirBundle": ".fhirbundle",
@@ -7896,6 +8274,8 @@ _dynamic_imports: dict[str, str] = {
     "Code": ".fhircapabilitystatementinteraction",
     "FhirCapabilityStatementInteraction": ".fhircapabilitystatementinteraction",
     "FhirCapabilityStatementInteractionTypedDict": ".fhircapabilitystatementinteraction",
+    "FhirCapabilityStatementOperation": ".fhircapabilitystatementoperation",
+    "FhirCapabilityStatementOperationTypedDict": ".fhircapabilitystatementoperation",
     "FhirCapabilityStatementResource": ".fhircapabilitystatementresource",
     "FhirCapabilityStatementResourceTypedDict": ".fhircapabilitystatementresource",
     "FhirCapabilityStatementRest": ".fhircapabilitystatementrest",
@@ -7904,6 +8284,10 @@ _dynamic_imports: dict[str, str] = {
     "FhirCapabilityStatementSearchParam": ".fhircapabilitystatementsearchparam",
     "FhirCapabilityStatementSearchParamType": ".fhircapabilitystatementsearchparam",
     "FhirCapabilityStatementSearchParamTypedDict": ".fhircapabilitystatementsearchparam",
+    "FhirCarePlan": ".fhircareplan",
+    "FhirCarePlanResourceType": ".fhircareplan",
+    "FhirCarePlanStatus": ".fhircareplan",
+    "FhirCarePlanTypedDict": ".fhircareplan",
     "FhirCodeableConcept": ".fhircodeableconcept",
     "FhirCodeableConceptTypedDict": ".fhircodeableconcept",
     "FhirCoding": ".fhircoding",
@@ -7913,10 +8297,23 @@ _dynamic_imports: dict[str, str] = {
     "FhirConditionTypedDict": ".fhircondition",
     "FhirContactPoint": ".fhircontactpoint",
     "FhirContactPointTypedDict": ".fhircontactpoint",
+    "FhirCoverage": ".fhircoverage",
+    "FhirCoverageResourceType": ".fhircoverage",
+    "FhirCoverageStatus": ".fhircoverage",
+    "FhirCoverageTypedDict": ".fhircoverage",
+    "FhirCoverageClass": ".fhircoverageclass",
+    "FhirCoverageClassTypedDict": ".fhircoverageclass",
     "FhirDiagnosticReport": ".fhirdiagnosticreport",
     "FhirDiagnosticReportResourceType": ".fhirdiagnosticreport",
     "FhirDiagnosticReportStatus": ".fhirdiagnosticreport",
     "FhirDiagnosticReportTypedDict": ".fhirdiagnosticreport",
+    "DocStatus": ".fhirdocumentreference",
+    "FhirDocumentReference": ".fhirdocumentreference",
+    "FhirDocumentReferenceResourceType": ".fhirdocumentreference",
+    "FhirDocumentReferenceStatus": ".fhirdocumentreference",
+    "FhirDocumentReferenceTypedDict": ".fhirdocumentreference",
+    "FhirDocumentReferenceContent": ".fhirdocumentreferencecontent",
+    "FhirDocumentReferenceContentTypedDict": ".fhirdocumentreferencecontent",
     "FhirDosage": ".fhirdosage",
     "FhirDosageTypedDict": ".fhirdosage",
     "FhirDoseAndRate": ".fhirdoseandrate",
@@ -7933,6 +8330,12 @@ _dynamic_imports: dict[str, str] = {
     "FhirEncounterParticipantTypedDict": ".fhirencounterparticipant",
     "FhirExtension": ".fhirextension",
     "FhirExtensionTypedDict": ".fhirextension",
+    "FhirGoal": ".fhirgoal",
+    "FhirGoalResourceType": ".fhirgoal",
+    "FhirGoalTypedDict": ".fhirgoal",
+    "LifecycleStatus": ".fhirgoal",
+    "FhirGoalTarget": ".fhirgoaltarget",
+    "FhirGoalTargetTypedDict": ".fhirgoaltarget",
     "FhirHumanName": ".fhirhumanname",
     "FhirHumanNameTypedDict": ".fhirhumanname",
     "FhirIdentifier": ".fhiridentifier",
@@ -7943,6 +8346,10 @@ _dynamic_imports: dict[str, str] = {
     "FhirImmunizationTypedDict": ".fhirimmunization",
     "FhirImmunizationPerformer": ".fhirimmunizationperformer",
     "FhirImmunizationPerformerTypedDict": ".fhirimmunizationperformer",
+    "FhirLocation": ".fhirlocation",
+    "FhirLocationResourceType": ".fhirlocation",
+    "FhirLocationStatus": ".fhirlocation",
+    "FhirLocationTypedDict": ".fhirlocation",
     "FhirMedicationRequest": ".fhirmedicationrequest",
     "FhirMedicationRequestResourceType": ".fhirmedicationrequest",
     "FhirMedicationRequestStatus": ".fhirmedicationrequest",
@@ -7969,6 +8376,12 @@ _dynamic_imports: dict[str, str] = {
     "FhirPractitionerTypedDict": ".fhirpractitioner",
     "FhirPractitionerQualification": ".fhirpractitionerqualification",
     "FhirPractitionerQualificationTypedDict": ".fhirpractitionerqualification",
+    "FhirProcedure": ".fhirprocedure",
+    "FhirProcedureResourceType": ".fhirprocedure",
+    "FhirProcedureStatus": ".fhirprocedure",
+    "FhirProcedureTypedDict": ".fhirprocedure",
+    "FhirProcedurePerformer": ".fhirprocedureperformer",
+    "FhirProcedurePerformerTypedDict": ".fhirprocedureperformer",
     "FhirReference": ".fhirreference",
     "FhirReferenceTypedDict": ".fhirreference",
     "FhirSubExtension": ".fhirsubextension",
@@ -9111,6 +9524,20 @@ _dynamic_imports: dict[str, str] = {
     "PropertyFhirAllergyIntolerancePatientTypedDict": ".property_fhirallergyintolerance_patient",
     "PropertyFhirAllergyIntoleranceRecorder": ".property_fhirallergyintolerance_recorder",
     "PropertyFhirAllergyIntoleranceRecorderTypedDict": ".property_fhirallergyintolerance_recorder",
+    "PropertyFhirAppointmentCancelationReason": ".property_fhirappointment_cancelationreason",
+    "PropertyFhirAppointmentCancelationReasonTypedDict": ".property_fhirappointment_cancelationreason",
+    "PropertyFhirAppointmentEnd": ".property_fhirappointment_end",
+    "PropertyFhirAppointmentEndTypedDict": ".property_fhirappointment_end",
+    "PropertyFhirAppointmentMeta": ".property_fhirappointment_meta",
+    "PropertyFhirAppointmentMetaTypedDict": ".property_fhirappointment_meta",
+    "PropertyFhirAppointmentStart": ".property_fhirappointment_start",
+    "PropertyFhirAppointmentStartTypedDict": ".property_fhirappointment_start",
+    "PropertyFhirAppointmentStatus": ".property_fhirappointment_status",
+    "PropertyFhirAppointmentStatusTypedDict": ".property_fhirappointment_status",
+    "PropertyFhirAppointmentParticipantActor": ".property_fhirappointmentparticipant_actor",
+    "PropertyFhirAppointmentParticipantActorTypedDict": ".property_fhirappointmentparticipant_actor",
+    "PropertyFhirAppointmentParticipantStatus": ".property_fhirappointmentparticipant_status",
+    "PropertyFhirAppointmentParticipantStatusTypedDict": ".property_fhirappointmentparticipant_status",
     "PropertyFhirBundleEntrySearch": ".property_fhirbundleentry_search",
     "PropertyFhirBundleEntrySearchMode": ".property_fhirbundleentry_search",
     "PropertyFhirBundleEntrySearchTypedDict": ".property_fhirbundleentry_search",
@@ -9120,6 +9547,16 @@ _dynamic_imports: dict[str, str] = {
     "PropertyFhirCapabilityStatementSoftwareTypedDict": ".property_fhircapabilitystatement_software",
     "PropertyFhirCapabilityStatementRestSecurity": ".property_fhircapabilitystatementrest_security",
     "PropertyFhirCapabilityStatementRestSecurityTypedDict": ".property_fhircapabilitystatementrest_security",
+    "PropertyFhirCarePlanEncounter": ".property_fhircareplan_encounter",
+    "PropertyFhirCarePlanEncounterTypedDict": ".property_fhircareplan_encounter",
+    "PropertyFhirCarePlanIntent": ".property_fhircareplan_intent",
+    "PropertyFhirCarePlanIntentTypedDict": ".property_fhircareplan_intent",
+    "PropertyFhirCarePlanMeta": ".property_fhircareplan_meta",
+    "PropertyFhirCarePlanMetaTypedDict": ".property_fhircareplan_meta",
+    "PropertyFhirCarePlanPeriod": ".property_fhircareplan_period",
+    "PropertyFhirCarePlanPeriodTypedDict": ".property_fhircareplan_period",
+    "PropertyFhirCarePlanSubject": ".property_fhircareplan_subject",
+    "PropertyFhirCarePlanSubjectTypedDict": ".property_fhircareplan_subject",
     "PropertyFhirConditionClinicalStatus": ".property_fhircondition_clinicalstatus",
     "PropertyFhirConditionClinicalStatusTypedDict": ".property_fhircondition_clinicalstatus",
     "PropertyFhirConditionCode": ".property_fhircondition_code",
@@ -9132,6 +9569,24 @@ _dynamic_imports: dict[str, str] = {
     "PropertyFhirConditionRecorderTypedDict": ".property_fhircondition_recorder",
     "PropertyFhirConditionSubject": ".property_fhircondition_subject",
     "PropertyFhirConditionSubjectTypedDict": ".property_fhircondition_subject",
+    "PropertyFhirCoverageBeneficiary": ".property_fhircoverage_beneficiary",
+    "PropertyFhirCoverageBeneficiaryTypedDict": ".property_fhircoverage_beneficiary",
+    "PropertyFhirCoverageMeta": ".property_fhircoverage_meta",
+    "PropertyFhirCoverageMetaTypedDict": ".property_fhircoverage_meta",
+    "PropertyFhirCoveragePeriod": ".property_fhircoverage_period",
+    "PropertyFhirCoveragePeriodTypedDict": ".property_fhircoverage_period",
+    "PropertyFhirCoverageRelationship": ".property_fhircoverage_relationship",
+    "PropertyFhirCoverageRelationshipTypedDict": ".property_fhircoverage_relationship",
+    "PropertyFhirCoverageStatus": ".property_fhircoverage_status",
+    "PropertyFhirCoverageStatusTypedDict": ".property_fhircoverage_status",
+    "PropertyFhirCoverageSubscriber": ".property_fhircoverage_subscriber",
+    "PropertyFhirCoverageSubscriberTypedDict": ".property_fhircoverage_subscriber",
+    "PropertyFhirCoverageType": ".property_fhircoverage_type",
+    "PropertyFhirCoverageTypeTypedDict": ".property_fhircoverage_type",
+    "PropertyFhirCoverageClassType": ".property_fhircoverageclass_type",
+    "PropertyFhirCoverageClassTypeTypedDict": ".property_fhircoverageclass_type",
+    "PropertyFhirCoverageClassValue": ".property_fhircoverageclass_value",
+    "PropertyFhirCoverageClassValueTypedDict": ".property_fhircoverageclass_value",
     "PropertyFhirDiagnosticReportCode": ".property_fhirdiagnosticreport_code",
     "PropertyFhirDiagnosticReportCodeTypedDict": ".property_fhirdiagnosticreport_code",
     "PropertyFhirDiagnosticReportEncounter": ".property_fhirdiagnosticreport_encounter",
@@ -9140,6 +9595,18 @@ _dynamic_imports: dict[str, str] = {
     "PropertyFhirDiagnosticReportMetaTypedDict": ".property_fhirdiagnosticreport_meta",
     "PropertyFhirDiagnosticReportSubject": ".property_fhirdiagnosticreport_subject",
     "PropertyFhirDiagnosticReportSubjectTypedDict": ".property_fhirdiagnosticreport_subject",
+    "PropertyFhirDocumentReferenceContext": ".property_fhirdocumentreference_context",
+    "PropertyFhirDocumentReferenceContextTypedDict": ".property_fhirdocumentreference_context",
+    "PropertyFhirDocumentReferenceMeta": ".property_fhirdocumentreference_meta",
+    "PropertyFhirDocumentReferenceMetaTypedDict": ".property_fhirdocumentreference_meta",
+    "PropertyFhirDocumentReferenceStatus": ".property_fhirdocumentreference_status",
+    "PropertyFhirDocumentReferenceStatusTypedDict": ".property_fhirdocumentreference_status",
+    "PropertyFhirDocumentReferenceSubject": ".property_fhirdocumentreference_subject",
+    "PropertyFhirDocumentReferenceSubjectTypedDict": ".property_fhirdocumentreference_subject",
+    "PropertyFhirDocumentReferenceType": ".property_fhirdocumentreference_type",
+    "PropertyFhirDocumentReferenceTypeTypedDict": ".property_fhirdocumentreference_type",
+    "PropertyFhirDocumentReferenceContentAttachment": ".property_fhirdocumentreferencecontent_attachment",
+    "PropertyFhirDocumentReferenceContentAttachmentTypedDict": ".property_fhirdocumentreferencecontent_attachment",
     "PropertyFhirDosageRoute": ".property_fhirdosage_route",
     "PropertyFhirDosageRouteTypedDict": ".property_fhirdosage_route",
     "PropertyFhirDoseAndRateDoseQuantity": ".property_fhirdoseandrate_dosequantity",
@@ -9160,6 +9627,18 @@ _dynamic_imports: dict[str, str] = {
     "PropertyFhirEncounterParticipantIndividualTypedDict": ".property_fhirencounterparticipant_individual",
     "PropertyFhirExtensionValueCoding": ".property_fhirextension_valuecoding",
     "PropertyFhirExtensionValueCodingTypedDict": ".property_fhirextension_valuecoding",
+    "PropertyFhirGoalAchievementStatus": ".property_fhirgoal_achievementstatus",
+    "PropertyFhirGoalAchievementStatusTypedDict": ".property_fhirgoal_achievementstatus",
+    "PropertyFhirGoalDescription": ".property_fhirgoal_description",
+    "PropertyFhirGoalDescriptionTypedDict": ".property_fhirgoal_description",
+    "PropertyFhirGoalExpressedBy": ".property_fhirgoal_expressedby",
+    "PropertyFhirGoalExpressedByTypedDict": ".property_fhirgoal_expressedby",
+    "PropertyFhirGoalLifecycleStatus": ".property_fhirgoal_lifecyclestatus",
+    "PropertyFhirGoalLifecycleStatusTypedDict": ".property_fhirgoal_lifecyclestatus",
+    "PropertyFhirGoalMeta": ".property_fhirgoal_meta",
+    "PropertyFhirGoalMetaTypedDict": ".property_fhirgoal_meta",
+    "PropertyFhirGoalSubject": ".property_fhirgoal_subject",
+    "PropertyFhirGoalSubjectTypedDict": ".property_fhirgoal_subject",
     "PropertyFhirIdentifierType": ".property_fhiridentifier_type",
     "PropertyFhirIdentifierTypeTypedDict": ".property_fhiridentifier_type",
     "PropertyFhirImmunizationEncounter": ".property_fhirimmunization_encounter",
@@ -9178,6 +9657,16 @@ _dynamic_imports: dict[str, str] = {
     "PropertyFhirImmunizationVaccineCodeTypedDict": ".property_fhirimmunization_vaccinecode",
     "PropertyFhirImmunizationPerformerActor": ".property_fhirimmunizationperformer_actor",
     "PropertyFhirImmunizationPerformerActorTypedDict": ".property_fhirimmunizationperformer_actor",
+    "PropertyFhirLocationAddress": ".property_fhirlocation_address",
+    "PropertyFhirLocationAddressTypedDict": ".property_fhirlocation_address",
+    "PropertyFhirLocationManagingOrganization": ".property_fhirlocation_managingorganization",
+    "PropertyFhirLocationManagingOrganizationTypedDict": ".property_fhirlocation_managingorganization",
+    "PropertyFhirLocationMeta": ".property_fhirlocation_meta",
+    "PropertyFhirLocationMetaTypedDict": ".property_fhirlocation_meta",
+    "PropertyFhirLocationPartOf": ".property_fhirlocation_partof",
+    "PropertyFhirLocationPartOfTypedDict": ".property_fhirlocation_partof",
+    "PropertyFhirLocationPosition": ".property_fhirlocation_position",
+    "PropertyFhirLocationPositionTypedDict": ".property_fhirlocation_position",
     "PropertyFhirMedicationRequestDispenseRequest": ".property_fhirmedicationrequest_dispenserequest",
     "PropertyFhirMedicationRequestDispenseRequestTypedDict": ".property_fhirmedicationrequest_dispenserequest",
     "PropertyFhirMedicationRequestDispenseRequestValidityPeriod": ".property_fhirmedicationrequest_dispenserequest_validityperiod",
@@ -9228,6 +9717,20 @@ _dynamic_imports: dict[str, str] = {
     "PropertyFhirPractitionerMetaTypedDict": ".property_fhirpractitioner_meta",
     "PropertyFhirPractitionerQualificationCode": ".property_fhirpractitionerqualification_code",
     "PropertyFhirPractitionerQualificationCodeTypedDict": ".property_fhirpractitionerqualification_code",
+    "PropertyFhirProcedureCode": ".property_fhirprocedure_code",
+    "PropertyFhirProcedureCodeTypedDict": ".property_fhirprocedure_code",
+    "PropertyFhirProcedureEncounter": ".property_fhirprocedure_encounter",
+    "PropertyFhirProcedureEncounterTypedDict": ".property_fhirprocedure_encounter",
+    "PropertyFhirProcedureLocation": ".property_fhirprocedure_location",
+    "PropertyFhirProcedureLocationTypedDict": ".property_fhirprocedure_location",
+    "PropertyFhirProcedureMeta": ".property_fhirprocedure_meta",
+    "PropertyFhirProcedureMetaTypedDict": ".property_fhirprocedure_meta",
+    "PropertyFhirProcedurePerformedPeriod": ".property_fhirprocedure_performedperiod",
+    "PropertyFhirProcedurePerformedPeriodTypedDict": ".property_fhirprocedure_performedperiod",
+    "PropertyFhirProcedureSubject": ".property_fhirprocedure_subject",
+    "PropertyFhirProcedureSubjectTypedDict": ".property_fhirprocedure_subject",
+    "PropertyFhirProcedurePerformerActor": ".property_fhirprocedureperformer_actor",
+    "PropertyFhirProcedurePerformerActorTypedDict": ".property_fhirprocedureperformer_actor",
     "PropertyFhirSubExtensionValueCoding": ".property_fhirsubextension_valuecoding",
     "PropertyFhirSubExtensionValueCodingTypedDict": ".property_fhirsubextension_valuecoding",
     "PropertyHealthcareLocationAddress": ".property_healthcarelocation_address",

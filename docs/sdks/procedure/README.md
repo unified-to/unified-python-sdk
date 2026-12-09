@@ -4,8 +4,57 @@
 
 ### Available Operations
 
+* [get_fhir_procedure](#get_fhir_procedure) - Read a Procedure
 * [get_healthcare_procedure](#get_healthcare_procedure) - Retrieve a procedure
+* [list_fhir_procedures](#list_fhir_procedures) - Search Procedure resources
 * [list_healthcare_procedures](#list_healthcare_procedures) - List all procedures
+
+## get_fhir_procedure
+
+Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="getFhirProcedure" method="get" path="/fhir/{connection_id}/Procedure/{id}" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.procedure.get_fhir_procedure(request={
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.fhir_procedure is not None
+
+    # Handle response
+    print(res.fhir_procedure)
+
+```
+
+### Parameters
+
+| Parameter                                                                                | Type                                                                                     | Required                                                                                 | Description                                                                              |
+| ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| `request`                                                                                | [operations.GetFhirProcedureRequest](../../models/operations/getfhirprocedurerequest.md) | :heavy_check_mark:                                                                       | The request object to use for the request.                                               |
+| `retries`                                                                                | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                         | :heavy_minus_sign:                                                                       | Configuration to override the default retry behavior of the client.                      |
+
+### Response
+
+**[operations.GetFhirProcedureResponse](../../models/operations/getfhirprocedureresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
 
 ## get_healthcare_procedure
 
@@ -47,6 +96,52 @@ with UnifiedTo(
 ### Response
 
 **[operations.GetHealthcareProcedureResponse](../../models/operations/gethealthcareprocedureresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## list_fhir_procedures
+
+Returns a searchset Bundle; follow its next link for more pages. Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="listFhirProcedures" method="get" path="/fhir/{connection_id}/Procedure" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.procedure.list_fhir_procedures(request={
+        "connection_id": "<id>",
+    })
+
+    assert res.fhir_bundle is not None
+
+    # Handle response
+    print(res.fhir_bundle)
+
+```
+
+### Parameters
+
+| Parameter                                                                                    | Type                                                                                         | Required                                                                                     | Description                                                                                  |
+| -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `request`                                                                                    | [operations.ListFhirProceduresRequest](../../models/operations/listfhirproceduresrequest.md) | :heavy_check_mark:                                                                           | The request object to use for the request.                                                   |
+| `retries`                                                                                    | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                             | :heavy_minus_sign:                                                                           | Configuration to override the default retry behavior of the client.                          |
+
+### Response
+
+**[operations.ListFhirProceduresResponse](../../models/operations/listfhirproceduresresponse.md)**
 
 ### Errors
 

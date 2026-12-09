@@ -17,23 +17,25 @@ from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
 class PropertyFhirBundleEntrySearchMode(str, Enum, metaclass=utils.OpenEnumMeta):
-    r"""match"""
+    r"""match | include | outcome"""
 
     MATCH = "match"
+    INCLUDE = "include"
+    OUTCOME = "outcome"
 
 
 class PropertyFhirBundleEntrySearchTypedDict(TypedDict):
     r"""Search related information"""
 
     mode: NotRequired[PropertyFhirBundleEntrySearchMode]
-    r"""match"""
+    r"""match | include | outcome"""
 
 
 class PropertyFhirBundleEntrySearch(BaseModel):
     r"""Search related information"""
 
     mode: Optional[PropertyFhirBundleEntrySearchMode] = None
-    r"""match"""
+    r"""match | include | outcome"""
 
     @field_serializer("mode")
     def serialize_mode(self, value):

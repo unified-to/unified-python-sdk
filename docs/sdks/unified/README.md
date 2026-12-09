@@ -19,7 +19,7 @@
 * [get_unified_webhook](#get_unified_webhook) - Retrieve webhook by its ID
 * [get_unified_workspaceintegration](#get_unified_workspaceintegration) - Retrieve workspace integration
 * [list_unified_apicalls](#list_unified_apicalls) - Returns API Calls
-* [list_unified_apicallusages](#list_unified_apicallusages) - Returns API call usage (billable, non-billable and total calls) grouped by environment and/or day
+* [list_unified_apicallusages](#list_unified_apicallusages) - Returns API call usage
 * [list_unified_connections](#list_unified_connections) - List all connections
 * [list_unified_environments](#list_unified_environments) - Returns all environments
 * [list_unified_integration_workspaces](#list_unified_integration_workspaces) - Returns all activated integrations in a workspace
@@ -754,7 +754,7 @@ with UnifiedTo(
 
 ## list_unified_apicallusages
 
-Counts the API calls of your workspace between two dates, for one environment or for every environment the API key can access. Use it to see, or bill for, the usage of each environment. Dates are counted as whole UTC days, and the response shows the days used (gte and lte). The range is limited to 92 days.
+Counts the API calls of your workspace (billable, non-billable and total) between two dates, grouped by environment, by day or by both, for one environment or for every environment the API key can access. Use it to see, or bill for, the usage of each environment. Dates are counted as whole UTC days, and the response shows the days used (gte and lte). The range is limited to 92 days.
 
 ### Example Usage
 

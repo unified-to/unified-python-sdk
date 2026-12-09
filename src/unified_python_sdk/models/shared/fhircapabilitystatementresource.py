@@ -5,6 +5,10 @@ from .fhircapabilitystatementinteraction import (
     FhirCapabilityStatementInteraction,
     FhirCapabilityStatementInteractionTypedDict,
 )
+from .fhircapabilitystatementoperation import (
+    FhirCapabilityStatementOperation,
+    FhirCapabilityStatementOperationTypedDict,
+)
 from .fhircapabilitystatementsearchparam import (
     FhirCapabilityStatementSearchParam,
     FhirCapabilityStatementSearchParamTypedDict,
@@ -27,6 +31,8 @@ class FhirCapabilityStatementResourceTypedDict(TypedDict):
     r"""A resource type that is supported"""
     interaction: NotRequired[List[FhirCapabilityStatementInteractionTypedDict]]
     r"""What operations are supported?"""
+    operation: NotRequired[List[FhirCapabilityStatementOperationTypedDict]]
+    r"""Definition of a resource operation"""
     search_param: NotRequired[List[FhirCapabilityStatementSearchParamTypedDict]]
     r"""Search parameters supported by implementation"""
 
@@ -37,6 +43,9 @@ class FhirCapabilityStatementResource(BaseModel):
 
     interaction: Optional[List[FhirCapabilityStatementInteraction]] = None
     r"""What operations are supported?"""
+
+    operation: Optional[List[FhirCapabilityStatementOperation]] = None
+    r"""Definition of a resource operation"""
 
     search_param: Annotated[
         Optional[List[FhirCapabilityStatementSearchParam]],
@@ -49,7 +58,7 @@ class FhirCapabilityStatementResource(BaseModel):
         return serialize_with_info(self.serialize_model, handler, info)
 
     def serialize_model(self, handler):
-        optional_fields = set(["interaction", "searchParam"])
+        optional_fields = set(["interaction", "operation", "searchParam"])
         exclude_none = current_exclude_none()
         skip_filtered = exclude_none is False or current_filtered_dump()
         serialized = handler(self)

@@ -93,6 +93,7 @@ if TYPE_CHECKING:
     from unified_python_sdk.diagnosticreport import Diagnosticreport
     from unified_python_sdk.dms import Dms
     from unified_python_sdk.document import Document
+    from unified_python_sdk.documentreference import Documentreference
     from unified_python_sdk.domain import Domain
     from unified_python_sdk.earning import Earning
     from unified_python_sdk.embedding import Embedding
@@ -392,14 +393,19 @@ class UnifiedTo(BaseSDK):
     person: "Person"
     fhir: "Fhir"
     allergyintolerance: "Allergyintolerance"
+    careplan: "Careplan"
     condition: "Condition"
+    coverage: "Coverage"
     diagnosticreport: "Diagnosticreport"
+    documentreference: "Documentreference"
     encounter: "Encounter"
+    goal: "Goal"
     immunization: "Immunization"
     medicationrequest: "Medicationrequest"
     observation: "Observation"
     patient: "Patient"
     practitioner: "Practitioner"
+    procedure: "Procedure"
     metadata: "Metadata"
     forms: "Forms"
     form: "Form"
@@ -414,11 +420,7 @@ class UnifiedTo(BaseSDK):
     task: "Task"
     healthcare: "Healthcare"
     allergy: "Allergy"
-    careplan: "Careplan"
-    coverage: "Coverage"
-    goal: "Goal"
     medication: "Medication"
-    procedure: "Procedure"
     slot: "Slot"
     hris: "Hris"
     attendance: "Attendance"
@@ -653,9 +655,16 @@ class UnifiedTo(BaseSDK):
             "unified_python_sdk.allergyintolerance",
             "Allergyintolerance",
         ),
+        "careplan": ("unified_python_sdk.careplan", "Careplan"),
         "condition": ("unified_python_sdk.condition", "Condition"),
+        "coverage": ("unified_python_sdk.coverage", "Coverage"),
         "diagnosticreport": ("unified_python_sdk.diagnosticreport", "Diagnosticreport"),
+        "documentreference": (
+            "unified_python_sdk.documentreference",
+            "Documentreference",
+        ),
         "encounter": ("unified_python_sdk.encounter", "Encounter"),
+        "goal": ("unified_python_sdk.goal", "Goal"),
         "immunization": ("unified_python_sdk.immunization", "Immunization"),
         "medicationrequest": (
             "unified_python_sdk.medicationrequest",
@@ -664,6 +673,7 @@ class UnifiedTo(BaseSDK):
         "observation": ("unified_python_sdk.observation", "Observation"),
         "patient": ("unified_python_sdk.patient", "Patient"),
         "practitioner": ("unified_python_sdk.practitioner", "Practitioner"),
+        "procedure": ("unified_python_sdk.procedure", "Procedure"),
         "metadata": ("unified_python_sdk.metadata", "Metadata"),
         "forms": ("unified_python_sdk.forms", "Forms"),
         "form": ("unified_python_sdk.form", "Form"),
@@ -678,11 +688,7 @@ class UnifiedTo(BaseSDK):
         "task": ("unified_python_sdk.task", "Task"),
         "healthcare": ("unified_python_sdk.healthcare", "Healthcare"),
         "allergy": ("unified_python_sdk.allergy", "Allergy"),
-        "careplan": ("unified_python_sdk.careplan", "Careplan"),
-        "coverage": ("unified_python_sdk.coverage", "Coverage"),
-        "goal": ("unified_python_sdk.goal", "Goal"),
         "medication": ("unified_python_sdk.medication", "Medication"),
-        "procedure": ("unified_python_sdk.procedure", "Procedure"),
         "slot": ("unified_python_sdk.slot", "Slot"),
         "hris": ("unified_python_sdk.hris", "Hris"),
         "attendance": ("unified_python_sdk.attendance", "Attendance"),

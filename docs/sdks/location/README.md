@@ -9,11 +9,13 @@
 * [get_calendar_location](#get_calendar_location) - Retrieve a location
 * [get_clubs_location](#get_clubs_location) - Retrieve a location
 * [get_commerce_location](#get_commerce_location) - Retrieve a location
+* [get_fhir_location](#get_fhir_location) - Read a Location
 * [get_healthcare_location](#get_healthcare_location) - Retrieve a location
 * [get_hris_location](#get_hris_location) - Retrieve a location
 * [list_calendar_locations](#list_calendar_locations) - List all locations
 * [list_clubs_locations](#list_clubs_locations) - List all locations
 * [list_commerce_locations](#list_commerce_locations) - List all locations
+* [list_fhir_locations](#list_fhir_locations) - Search Location resources
 * [list_healthcare_locations](#list_healthcare_locations) - List all locations
 * [list_hris_locations](#list_hris_locations) - List all locations
 * [patch_commerce_location](#patch_commerce_location) - Update a location
@@ -56,7 +58,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-12-29T04:15:21.195Z"),
             "currency": "WST",
             "description": "Vulgaris cruciamentum hic numquam tutamen.",
-            "id": "a3b801bd-1d61-4d64-b716-6f32b608248f",
+            "id": "6fab9a12-1959-48c7-bcf3-9a59a1bdcc22",
             "image_url": "https://picsum.photos/seed/3ZlSMHUYq/1895/67",
             "is_active": False,
             "language_locale": "cibus",
@@ -67,10 +69,10 @@ with UnifiedTo(
                 {
                     "alt": "Amoveo cinis demulceo tutamen.",
                     "height": 283.0,
-                    "id": "d25b5190-9322-4746-8cd8-e76371f57275",
+                    "id": "bb18e95e-2098-4eb9-b0ef-7ce92295c559",
                     "metadata": [
                         {
-                            "id": "75abbf80-c29c-41d9-9060-8d27e25b0049",
+                            "id": "5fdb6cfb-28c5-4d8b-a11a-66cc212deb3e",
                             "slug": "taedium",
                             "value": "censura",
                         },
@@ -96,7 +98,7 @@ with UnifiedTo(
                     "type": shared.CommerceTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2024-05-07T05:57:11.224Z"),
+            "updated_at": parse_datetime("2024-05-07T13:32:17.960Z"),
             "web_url": "https://formal-declaration.info/",
         },
         "connection_id": "<id>",
@@ -159,7 +161,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2021-07-18T10:32:01.414Z"),
             "currency": "ALL",
             "description": "Accendo sophismata verus.",
-            "id": "cb5fd0a4-e450-4ce2-b548-7003d48a90d7",
+            "id": "dcbb1457-941a-4b09-a4dc-32b3ed4f1516",
             "is_active": False,
             "is_hq": True,
             "language_locale": "it",
@@ -180,7 +182,7 @@ with UnifiedTo(
                 },
             ],
             "timezone": "America/Toronto",
-            "updated_at": parse_datetime("2023-07-08T15:49:26.540Z"),
+            "updated_at": parse_datetime("2023-07-08T23:53:41.793Z"),
         },
         "connection_id": "<id>",
     })
@@ -343,6 +345,53 @@ with UnifiedTo(
 ### Response
 
 **[operations.GetCommerceLocationResponse](../../models/operations/getcommercelocationresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## get_fhir_location
+
+Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="getFhirLocation" method="get" path="/fhir/{connection_id}/Location/{id}" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.location.get_fhir_location(request={
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.fhir_location is not None
+
+    # Handle response
+    print(res.fhir_location)
+
+```
+
+### Parameters
+
+| Parameter                                                                              | Type                                                                                   | Required                                                                               | Description                                                                            |
+| -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| `request`                                                                              | [operations.GetFhirLocationRequest](../../models/operations/getfhirlocationrequest.md) | :heavy_check_mark:                                                                     | The request object to use for the request.                                             |
+| `retries`                                                                              | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                       | :heavy_minus_sign:                                                                     | Configuration to override the default retry behavior of the client.                    |
+
+### Response
+
+**[operations.GetFhirLocationResponse](../../models/operations/getfhirlocationresponse.md)**
 
 ### Errors
 
@@ -582,6 +631,52 @@ with UnifiedTo(
 | --------------- | --------------- | --------------- |
 | errors.SDKError | 4XX, 5XX        | \*/\*           |
 
+## list_fhir_locations
+
+Returns a searchset Bundle; follow its next link for more pages. Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="listFhirLocations" method="get" path="/fhir/{connection_id}/Location" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.location.list_fhir_locations(request={
+        "connection_id": "<id>",
+    })
+
+    assert res.fhir_bundle is not None
+
+    # Handle response
+    print(res.fhir_bundle)
+
+```
+
+### Parameters
+
+| Parameter                                                                                  | Type                                                                                       | Required                                                                                   | Description                                                                                |
+| ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
+| `request`                                                                                  | [operations.ListFhirLocationsRequest](../../models/operations/listfhirlocationsrequest.md) | :heavy_check_mark:                                                                         | The request object to use for the request.                                                 |
+| `retries`                                                                                  | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                           | :heavy_minus_sign:                                                                         | Configuration to override the default retry behavior of the client.                        |
+
+### Response
+
+**[operations.ListFhirLocationsResponse](../../models/operations/listfhirlocationsresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
 ## list_healthcare_locations
 
 Returns a list of HealthcareLocations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
@@ -707,7 +802,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-12-29T04:15:21.195Z"),
             "currency": "WST",
             "description": "Vulgaris cruciamentum hic numquam tutamen.",
-            "id": "75f6c961-ce9b-4c06-8581-cb5a66449068",
+            "id": "a459ef67-3705-4b7d-b38d-aa77a08ec2b3",
             "image_url": "https://picsum.photos/seed/3ZlSMHUYq/1895/67",
             "is_active": False,
             "language_locale": "cibus",
@@ -718,10 +813,10 @@ with UnifiedTo(
                 {
                     "alt": "Amoveo cinis demulceo tutamen.",
                     "height": 283.0,
-                    "id": "09851494-8989-4504-8eae-077a6ffef09b",
+                    "id": "34222846-db77-4cc5-a97d-c4805e87e34a",
                     "metadata": [
                         {
-                            "id": "ba91f110-42d0-4db8-89f5-be5b7d7bc909",
+                            "id": "8b0aa7e2-3734-4ad8-8eed-56d22a517ce6",
                             "slug": "taedium",
                             "value": "censura",
                         },
@@ -747,7 +842,7 @@ with UnifiedTo(
                     "type": shared.CommerceTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2024-05-07T05:57:11.229Z"),
+            "updated_at": parse_datetime("2024-05-07T13:32:17.966Z"),
             "web_url": "https://formal-declaration.info/",
         },
         "connection_id": "<id>",
@@ -811,7 +906,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2021-07-18T10:32:01.414Z"),
             "currency": "ALL",
             "description": "Accendo sophismata verus.",
-            "id": "1ff3543b-ff8c-4aa9-8144-bfd709dbc732",
+            "id": "63c87af2-637e-4774-a980-f2d95dbf42c2",
             "is_active": False,
             "is_hq": True,
             "language_locale": "it",
@@ -832,7 +927,7 @@ with UnifiedTo(
                 },
             ],
             "timezone": "America/Toronto",
-            "updated_at": parse_datetime("2023-07-08T15:49:26.543Z"),
+            "updated_at": parse_datetime("2023-07-08T23:53:41.798Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -989,7 +1084,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-12-29T04:15:21.195Z"),
             "currency": "WST",
             "description": "Vulgaris cruciamentum hic numquam tutamen.",
-            "id": "75f6c961-ce9b-4c06-8581-cb5a66449068",
+            "id": "a459ef67-3705-4b7d-b38d-aa77a08ec2b3",
             "image_url": "https://picsum.photos/seed/3ZlSMHUYq/1895/67",
             "is_active": False,
             "language_locale": "cibus",
@@ -1000,10 +1095,10 @@ with UnifiedTo(
                 {
                     "alt": "Amoveo cinis demulceo tutamen.",
                     "height": 283.0,
-                    "id": "09851494-8989-4504-8eae-077a6ffef09b",
+                    "id": "34222846-db77-4cc5-a97d-c4805e87e34a",
                     "metadata": [
                         {
-                            "id": "ba91f110-42d0-4db8-89f5-be5b7d7bc909",
+                            "id": "8b0aa7e2-3734-4ad8-8eed-56d22a517ce6",
                             "slug": "taedium",
                             "value": "censura",
                         },
@@ -1029,7 +1124,7 @@ with UnifiedTo(
                     "type": shared.CommerceTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2024-05-07T05:57:11.229Z"),
+            "updated_at": parse_datetime("2024-05-07T13:32:17.966Z"),
             "web_url": "https://formal-declaration.info/",
         },
         "connection_id": "<id>",
@@ -1093,7 +1188,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2021-07-18T10:32:01.414Z"),
             "currency": "ALL",
             "description": "Accendo sophismata verus.",
-            "id": "1ff3543b-ff8c-4aa9-8144-bfd709dbc732",
+            "id": "63c87af2-637e-4774-a980-f2d95dbf42c2",
             "is_active": False,
             "is_hq": True,
             "language_locale": "it",
@@ -1114,7 +1209,7 @@ with UnifiedTo(
                 },
             ],
             "timezone": "America/Toronto",
-            "updated_at": parse_datetime("2023-07-08T15:49:26.543Z"),
+            "updated_at": parse_datetime("2023-07-08T23:53:41.798Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

@@ -7,8 +7,10 @@
 * [create_dms_appointment](#create_dms_appointment) - Create an appointment
 * [create_healthcare_appointment](#create_healthcare_appointment) - Create an appointment
 * [get_dms_appointment](#get_dms_appointment) - Retrieve an appointment
+* [get_fhir_appointment](#get_fhir_appointment) - Read a Appointment
 * [get_healthcare_appointment](#get_healthcare_appointment) - Retrieve an appointment
 * [list_dms_appointments](#list_dms_appointments) - List all appointments
+* [list_fhir_appointments](#list_fhir_appointments) - Search Appointment resources
 * [list_healthcare_appointments](#list_healthcare_appointments) - List all appointments
 * [patch_dms_appointment](#patch_dms_appointment) - Update an appointment
 * [patch_healthcare_appointment](#patch_healthcare_appointment) - Update an appointment
@@ -39,37 +41,37 @@ with UnifiedTo(
     res = unified_to.appointment.create_dms_appointment(request={
         "dms_appointment": {
             "created_at": parse_datetime("2023-10-16T02:56:45.127Z"),
-            "end_at": parse_datetime("2026-05-17T02:56:05.448Z"),
-            "id": "0dfb0d51-c692-4274-aafe-5e7a70008568",
+            "end_at": parse_datetime("2026-05-17T21:03:20.531Z"),
+            "id": "eded243d-b811-4223-9b8b-7726969cf91d",
             "metadata": [],
             "notes": "Soluta conitor timidus confero.",
             "number": "A541909",
             "services": [
                 {
-                    "id": "3d648f0b-7334-4934-b879-baedfe86b9aa",
+                    "id": "a9be24b1-1bb9-492b-8d3c-d0e2989563c8",
                     "name": "Customer concern",
                     "pay_type": shared.PayType.WARRANTY,
                     "technician_user_ids": [],
                 },
                 {
                     "complaint": "Check engine light on",
-                    "id": "2e5ded44-7856-43eb-ae54-e6e103e5b613",
+                    "id": "c57d86f4-2a54-486f-b057-0c3634950595",
                     "name": "Customer concern",
                     "pay_type": shared.PayType.CUSTOMER,
                     "technician_user_ids": [],
                 },
                 {
                     "complaint": "Due for service",
-                    "id": "bfea050d-20c2-43a6-9ee4-6b5dff397632",
+                    "id": "b33a6c7e-4904-4806-b9f2-7d9ca0f334f7",
                     "name": "Customer concern",
                     "pay_type": shared.PayType.CUSTOMER,
                     "technician_user_ids": [],
                 },
             ],
-            "start_at": parse_datetime("2026-05-16T19:56:05.448Z"),
+            "start_at": parse_datetime("2026-05-17T14:03:20.531Z"),
             "status": shared.DmsAppointmentStatus.CANCELLED,
             "transport_type": shared.TransportType.LOANER,
-            "updated_at": parse_datetime("2025-04-11T21:07:08.815Z"),
+            "updated_at": parse_datetime("2025-04-12T07:33:36.768Z"),
         },
         "connection_id": "<id>",
     })
@@ -122,7 +124,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-04-11T08:16:20.874Z"),
             "description": "cubicularis caput viriliter",
             "end_at": parse_datetime("2023-12-12T13:04:41.451Z"),
-            "id": "ba3e8175-ab0d-4b1a-b934-d7b4f2475f0f",
+            "id": "ac292b00-00db-4347-99a5-d1524cf1505c",
             "is_virtual": True,
             "meeting_url": "https://cautious-cannon.com/",
             "metadata": [],
@@ -138,7 +140,7 @@ with UnifiedTo(
             "slot_ids": [],
             "start_at": parse_datetime("2023-12-12T12:34:41.451Z"),
             "status": shared.HealthcareAppointmentStatus.BOOKED,
-            "updated_at": parse_datetime("2026-11-08T03:30:47.139Z"),
+            "updated_at": parse_datetime("2026-11-09T01:04:50.620Z"),
         },
         "connection_id": "<id>",
     })
@@ -207,6 +209,53 @@ with UnifiedTo(
 ### Response
 
 **[operations.GetDmsAppointmentResponse](../../models/operations/getdmsappointmentresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## get_fhir_appointment
+
+Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="getFhirAppointment" method="get" path="/fhir/{connection_id}/Appointment/{id}" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.appointment.get_fhir_appointment(request={
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.fhir_appointment is not None
+
+    # Handle response
+    print(res.fhir_appointment)
+
+```
+
+### Parameters
+
+| Parameter                                                                                    | Type                                                                                         | Required                                                                                     | Description                                                                                  |
+| -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `request`                                                                                    | [operations.GetFhirAppointmentRequest](../../models/operations/getfhirappointmentrequest.md) | :heavy_check_mark:                                                                           | The request object to use for the request.                                                   |
+| `retries`                                                                                    | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                             | :heavy_minus_sign:                                                                           | Configuration to override the default retry behavior of the client.                          |
+
+### Response
+
+**[operations.GetFhirAppointmentResponse](../../models/operations/getfhirappointmentresponse.md)**
 
 ### Errors
 
@@ -307,6 +356,52 @@ with UnifiedTo(
 | --------------- | --------------- | --------------- |
 | errors.SDKError | 4XX, 5XX        | \*/\*           |
 
+## list_fhir_appointments
+
+Returns a searchset Bundle; follow its next link for more pages. Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="listFhirAppointments" method="get" path="/fhir/{connection_id}/Appointment" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.appointment.list_fhir_appointments(request={
+        "connection_id": "<id>",
+    })
+
+    assert res.fhir_bundle is not None
+
+    # Handle response
+    print(res.fhir_bundle)
+
+```
+
+### Parameters
+
+| Parameter                                                                                        | Type                                                                                             | Required                                                                                         | Description                                                                                      |
+| ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| `request`                                                                                        | [operations.ListFhirAppointmentsRequest](../../models/operations/listfhirappointmentsrequest.md) | :heavy_check_mark:                                                                               | The request object to use for the request.                                                       |
+| `retries`                                                                                        | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                 | :heavy_minus_sign:                                                                               | Configuration to override the default retry behavior of the client.                              |
+
+### Response
+
+**[operations.ListFhirAppointmentsResponse](../../models/operations/listfhirappointmentsresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
 ## list_healthcare_appointments
 
 Returns a list of HealthcareAppointments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
@@ -375,37 +470,37 @@ with UnifiedTo(
     res = unified_to.appointment.patch_dms_appointment(request={
         "dms_appointment": {
             "created_at": parse_datetime("2023-10-16T02:56:45.127Z"),
-            "end_at": parse_datetime("2026-05-17T02:56:05.458Z"),
-            "id": "c72cbe4b-e130-489d-adbe-ba9b25f62881",
+            "end_at": parse_datetime("2026-05-17T21:03:20.547Z"),
+            "id": "5a0d4c6e-e5a0-4b5b-8d32-5660a4d9a612",
             "metadata": [],
             "notes": "Soluta conitor timidus confero.",
             "number": "A541909",
             "services": [
                 {
-                    "id": "afee3b95-1ac2-4b5d-b411-1f9089bbf6de",
+                    "id": "b2a6746f-ecba-44bb-8ba7-eef6acb79e4f",
                     "name": "Customer concern",
                     "pay_type": shared.PayType.WARRANTY,
                     "technician_user_ids": [],
                 },
                 {
                     "complaint": "Check engine light on",
-                    "id": "abe7006f-54cf-4e3f-9354-6f959d257f96",
+                    "id": "99c305a0-2dfb-482c-90a3-c2cca62776c6",
                     "name": "Customer concern",
                     "pay_type": shared.PayType.CUSTOMER,
                     "technician_user_ids": [],
                 },
                 {
                     "complaint": "Due for service",
-                    "id": "48d1b8e3-fc27-40c3-a5c9-812175ca3f53",
+                    "id": "b93b192e-0688-4c13-83fe-61e1d3e33f76",
                     "name": "Customer concern",
                     "pay_type": shared.PayType.CUSTOMER,
                     "technician_user_ids": [],
                 },
             ],
-            "start_at": parse_datetime("2026-05-16T19:56:05.458Z"),
+            "start_at": parse_datetime("2026-05-17T14:03:20.547Z"),
             "status": shared.DmsAppointmentStatus.CANCELLED,
             "transport_type": shared.TransportType.LOANER,
-            "updated_at": parse_datetime("2025-04-11T21:07:08.821Z"),
+            "updated_at": parse_datetime("2025-04-12T07:33:36.777Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -459,7 +554,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-04-11T08:16:20.874Z"),
             "description": "cubicularis caput viriliter",
             "end_at": parse_datetime("2023-12-12T13:04:41.451Z"),
-            "id": "628ffacf-666c-4da1-90fe-903ad86e9bce",
+            "id": "7b8bb0ea-9833-4195-ae9f-292b34d4d940",
             "is_virtual": True,
             "meeting_url": "https://cautious-cannon.com/",
             "metadata": [],
@@ -475,7 +570,7 @@ with UnifiedTo(
             "slot_ids": [],
             "start_at": parse_datetime("2023-12-12T12:34:41.451Z"),
             "status": shared.HealthcareAppointmentStatus.BOOKED,
-            "updated_at": parse_datetime("2026-11-08T03:30:47.148Z"),
+            "updated_at": parse_datetime("2026-11-09T01:04:50.634Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -621,37 +716,37 @@ with UnifiedTo(
     res = unified_to.appointment.update_dms_appointment(request={
         "dms_appointment": {
             "created_at": parse_datetime("2023-10-16T02:56:45.127Z"),
-            "end_at": parse_datetime("2026-05-17T02:56:05.458Z"),
-            "id": "c72cbe4b-e130-489d-adbe-ba9b25f62881",
+            "end_at": parse_datetime("2026-05-17T21:03:20.547Z"),
+            "id": "5a0d4c6e-e5a0-4b5b-8d32-5660a4d9a612",
             "metadata": [],
             "notes": "Soluta conitor timidus confero.",
             "number": "A541909",
             "services": [
                 {
-                    "id": "afee3b95-1ac2-4b5d-b411-1f9089bbf6de",
+                    "id": "b2a6746f-ecba-44bb-8ba7-eef6acb79e4f",
                     "name": "Customer concern",
                     "pay_type": shared.PayType.WARRANTY,
                     "technician_user_ids": [],
                 },
                 {
                     "complaint": "Check engine light on",
-                    "id": "abe7006f-54cf-4e3f-9354-6f959d257f96",
+                    "id": "99c305a0-2dfb-482c-90a3-c2cca62776c6",
                     "name": "Customer concern",
                     "pay_type": shared.PayType.CUSTOMER,
                     "technician_user_ids": [],
                 },
                 {
                     "complaint": "Due for service",
-                    "id": "48d1b8e3-fc27-40c3-a5c9-812175ca3f53",
+                    "id": "b93b192e-0688-4c13-83fe-61e1d3e33f76",
                     "name": "Customer concern",
                     "pay_type": shared.PayType.CUSTOMER,
                     "technician_user_ids": [],
                 },
             ],
-            "start_at": parse_datetime("2026-05-16T19:56:05.458Z"),
+            "start_at": parse_datetime("2026-05-17T14:03:20.547Z"),
             "status": shared.DmsAppointmentStatus.CANCELLED,
             "transport_type": shared.TransportType.LOANER,
-            "updated_at": parse_datetime("2025-04-11T21:07:08.821Z"),
+            "updated_at": parse_datetime("2025-04-12T07:33:36.777Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -705,7 +800,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-04-11T08:16:20.874Z"),
             "description": "cubicularis caput viriliter",
             "end_at": parse_datetime("2023-12-12T13:04:41.451Z"),
-            "id": "628ffacf-666c-4da1-90fe-903ad86e9bce",
+            "id": "7b8bb0ea-9833-4195-ae9f-292b34d4d940",
             "is_virtual": True,
             "meeting_url": "https://cautious-cannon.com/",
             "metadata": [],
@@ -721,7 +816,7 @@ with UnifiedTo(
             "slot_ids": [],
             "start_at": parse_datetime("2023-12-12T12:34:41.451Z"),
             "status": shared.HealthcareAppointmentStatus.BOOKED,
-            "updated_at": parse_datetime("2026-11-08T03:30:47.148Z"),
+            "updated_at": parse_datetime("2026-11-09T01:04:50.634Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

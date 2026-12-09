@@ -386,9 +386,9 @@ class Apicall(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> operations.ListUnifiedApicallusagesResponse:
-        r"""Returns API call usage (billable, non-billable and total calls) grouped by environment and/or day
+        r"""Returns API call usage
 
-        Counts the API calls of your workspace between two dates, for one environment or for every environment the API key can access. Use it to see, or bill for, the usage of each environment. Dates are counted as whole UTC days, and the response shows the days used (gte and lte). The range is limited to 92 days.
+        Counts the API calls of your workspace (billable, non-billable and total) between two dates, grouped by environment, by day or by both, for one environment or for every environment the API key can access. Use it to see, or bill for, the usage of each environment. Dates are counted as whole UTC days, and the response shows the days used (gte and lte). The range is limited to 92 days.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -482,9 +482,9 @@ class Apicall(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> operations.ListUnifiedApicallusagesResponse:
-        r"""Returns API call usage (billable, non-billable and total calls) grouped by environment and/or day
+        r"""Returns API call usage
 
-        Counts the API calls of your workspace between two dates, for one environment or for every environment the API key can access. Use it to see, or bill for, the usage of each environment. Dates are counted as whole UTC days, and the response shows the days used (gte and lte). The range is limited to 92 days.
+        Counts the API calls of your workspace (billable, non-billable and total) between two dates, grouped by environment, by day or by both, for one environment or for every environment the API key can access. Use it to see, or bill for, the usage of each environment. Dates are counted as whole UTC days, and the response shows the days used (gte and lte). The range is limited to 92 days.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

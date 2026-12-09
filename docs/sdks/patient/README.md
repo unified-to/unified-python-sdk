@@ -6,8 +6,9 @@
 
 * [create_healthcare_patient](#create_healthcare_patient) - Create a patient
 * [get_fhir_patient](#get_fhir_patient) - Read a Patient
+* [get_fhir_patient_dollar_everything](#get_fhir_patient_dollar_everything) - Get patient everything
 * [get_healthcare_patient](#get_healthcare_patient) - Retrieve a patient
-* [get_healthcare_patient_record](#get_healthcare_patient_record) - Retrieve a patient's record
+* [get_healthcare_patient_record](#get_healthcare_patient_record) - Retrieve a patient record
 * [list_fhir_patients](#list_fhir_patients) - Search Patient resources
 * [list_healthcare_patients](#list_healthcare_patients) - List all patients
 * [patch_healthcare_patient](#patch_healthcare_patient) - Update a patient
@@ -41,7 +42,7 @@ with UnifiedTo(
                 "postal_code": "99263-6004",
                 "region": "New Jersey",
             },
-            "birthdate": "1942-01-06",
+            "birthdate": "1942-01-07",
             "contacts": [
                 {
                     "emails": [],
@@ -64,7 +65,7 @@ with UnifiedTo(
             ],
             "first_name": "Monroe",
             "gender": shared.HealthcarePatientGender.FEMALE,
-            "id": "4d6900f1-ae00-47b0-b992-6c4136ae8036",
+            "id": "2cbf7503-339e-4388-86ef-4540269a8eb2",
             "identifiers": [
                 {
                     "type": shared.HealthcareIdentifierType.MRN,
@@ -84,7 +85,7 @@ with UnifiedTo(
                     "type": shared.HealthcareTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2026-08-06T21:30:55.319Z"),
+            "updated_at": parse_datetime("2026-08-07T18:13:30.794Z"),
         },
         "connection_id": "<id>",
     })
@@ -153,6 +154,53 @@ with UnifiedTo(
 ### Response
 
 **[operations.GetFhirPatientResponse](../../models/operations/getfhirpatientresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## get_fhir_patient_dollar_everything
+
+The Patient and every resource in its compartment this connection's integration can search by patient, plus the Practitioners they reference, in one searchset Bundle (Patient: search.mode match, the rest: include). Each resource type is searched like the search route (and billed and logged as such), at most 500 resources per type. A resource type that was capped, failed or could not be filtered as asked is reported in an OperationOutcome entry (search.mode outcome) instead of failing the call. Responses use the application/fhir+json media type; errors are OperationOutcome resources. Read-only (FHIR R4 4.0.1).
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="getFhirPatient$everything" method="get" path="/fhir/{connection_id}/Patient/{id}/$everything" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.patient.get_fhir_patient_dollar_everything(request={
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.fhir_bundle is not None
+
+    # Handle response
+    print(res.fhir_bundle)
+
+```
+
+### Parameters
+
+| Parameter                                                                                                            | Type                                                                                                                 | Required                                                                                                             | Description                                                                                                          |
+| -------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                            | [operations.GetFhirPatientDollarEverythingRequest](../../models/operations/getfhirpatientdollareverythingrequest.md) | :heavy_check_mark:                                                                                                   | The request object to use for the request.                                                                           |
+| `retries`                                                                                                            | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                                     | :heavy_minus_sign:                                                                                                   | Configuration to override the default retry behavior of the client.                                                  |
+
+### Response
+
+**[operations.GetFhirPatientDollarEverythingResponse](../../models/operations/getfhirpatientdollareverythingresponse.md)**
 
 ### Errors
 
@@ -374,7 +422,7 @@ with UnifiedTo(
                 "postal_code": "99263-6004",
                 "region": "New Jersey",
             },
-            "birthdate": "1942-01-06",
+            "birthdate": "1942-01-07",
             "contacts": [
                 {
                     "emails": [],
@@ -397,7 +445,7 @@ with UnifiedTo(
             ],
             "first_name": "Monroe",
             "gender": shared.HealthcarePatientGender.FEMALE,
-            "id": "fd9fd6f6-d380-4ba3-be85-7fec766ed007",
+            "id": "f7a75a1d-6023-4fcb-b059-080206f4d81f",
             "identifiers": [
                 {
                     "type": shared.HealthcareIdentifierType.MRN,
@@ -417,7 +465,7 @@ with UnifiedTo(
                     "type": shared.HealthcareTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2026-08-06T21:30:55.335Z"),
+            "updated_at": parse_datetime("2026-08-07T18:13:30.815Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -475,7 +523,7 @@ with UnifiedTo(
                 "postal_code": "99263-6004",
                 "region": "New Jersey",
             },
-            "birthdate": "1942-01-06",
+            "birthdate": "1942-01-07",
             "contacts": [
                 {
                     "emails": [],
@@ -498,7 +546,7 @@ with UnifiedTo(
             ],
             "first_name": "Monroe",
             "gender": shared.HealthcarePatientGender.FEMALE,
-            "id": "fd9fd6f6-d380-4ba3-be85-7fec766ed007",
+            "id": "f7a75a1d-6023-4fcb-b059-080206f4d81f",
             "identifiers": [
                 {
                     "type": shared.HealthcareIdentifierType.MRN,
@@ -518,7 +566,7 @@ with UnifiedTo(
                     "type": shared.HealthcareTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2026-08-06T21:30:55.335Z"),
+            "updated_at": parse_datetime("2026-08-07T18:13:30.815Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

@@ -1,6 +1,6 @@
 # PropertyFhirBundleEntrySearchMode
 
-match
+match | include | outcome
 
 ## Example Usage
 
@@ -15,6 +15,8 @@ value = PropertyFhirBundleEntrySearchMode.MATCH
 
 ## Values
 
-| Name    | Value   |
-| ------- | ------- |
-| `MATCH` | match   |
+| Name      | Value     |
+| --------- | --------- |
+| `MATCH`   | match     |
+| `INCLUDE` | include   |
+| `OUTCOME` | outcome   |
