@@ -3,10 +3,10 @@
 import importlib.metadata
 
 __title__: str = "Unified-python-sdk"
-__version__: str = "0.61.38"
+__version__: str = "0.61.39"
 __openapi_doc_version__: str = "1.0"
-__gen_version__: str = "2.969.7"
-__user_agent__: str = "speakeasy-sdk/python 0.61.38 2.969.7 1.0 Unified-python-sdk"
+__gen_version__: str = "2.970.2"
+__user_agent__: str = "speakeasy-sdk/python 0.61.39 2.970.2 1.0 Unified-python-sdk"
 
 try:
     if __package__ is not None:

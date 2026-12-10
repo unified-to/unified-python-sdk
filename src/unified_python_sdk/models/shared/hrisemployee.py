@@ -11,6 +11,7 @@ from .hrisgroup import HrisGroup, HrisGroupTypedDict
 from .hrislocation import HrisLocation, HrisLocationTypedDict
 from .hrismetadata import HrisMetadata, HrisMetadataTypedDict
 from .hristelephone import HrisTelephone, HrisTelephoneTypedDict
+from .hrisvisa import HrisVisa, HrisVisaTypedDict
 from .property_hrisemployee_address import (
     PropertyHrisEmployeeAddress,
     PropertyHrisEmployeeAddressTypedDict,
@@ -183,6 +184,8 @@ class HrisEmployeeTypedDict(TypedDict):
     title: NotRequired[str]
     updated_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+    visas: NotRequired[List[HrisVisaTypedDict]]
+    r"""the employee's visas and work permits"""
 
 
 class HrisEmployee(BaseModel):
@@ -326,6 +329,9 @@ class HrisEmployee(BaseModel):
     updated_at: Optional[datetime] = None
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
+    visas: Optional[List[HrisVisa]] = None
+    r"""the employee's visas and work permits"""
+
     @field_serializer("employment_status")
     def serialize_employment_status(self, value):
         if isinstance(value, str):
@@ -450,6 +456,7 @@ class HrisEmployee(BaseModel):
                 "timezone",
                 "title",
                 "updated_at",
+                "visas",
             ]
         )
         exclude_none = current_exclude_none()

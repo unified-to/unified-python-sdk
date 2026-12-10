@@ -1,9 +1,9 @@
-speakeasyVersion: 1.813.4
+speakeasyVersion: 1.814.2
 sources:
     my-source:
         sourceNamespace: my-source
-        sourceRevisionDigest: sha256:1410a6cf59ad4c4a78d3f6e105adc152850ff68595459751fca45dfd5ea3bc11
-        sourceBlobDigest: sha256:3e453a43c52dbd0e7f07c1516bfaf3d393983b9cecde979846787334e2860055
+        sourceRevisionDigest: sha256:8b7665c888795eac15b57cfacaae668f4b11660fa55fad707e32cc3611945741
+        sourceBlobDigest: sha256:b46b20d53eac1609099cb88c57d4e5be320b85bfd8fc72bcb982fc0b2efe225d
         tags:
             - latest
             - "1.0"
@@ -11,10 +11,10 @@ targets:
     python-target:
         source: my-source
         sourceNamespace: my-source
-        sourceRevisionDigest: sha256:1410a6cf59ad4c4a78d3f6e105adc152850ff68595459751fca45dfd5ea3bc11
-        sourceBlobDigest: sha256:3e453a43c52dbd0e7f07c1516bfaf3d393983b9cecde979846787334e2860055
+        sourceRevisionDigest: sha256:8b7665c888795eac15b57cfacaae668f4b11660fa55fad707e32cc3611945741
+        sourceBlobDigest: sha256:b46b20d53eac1609099cb88c57d4e5be320b85bfd8fc72bcb982fc0b2efe225d
         codeSamplesNamespace: my-source-python-code-samples
-        codeSamplesRevisionDigest: sha256:4d4fd273e3330fb5eb2ba5e30f7c34fb12ca87b85762e7d80fb9712667b80f8c
+        codeSamplesRevisionDigest: sha256:aad4faa1def7e95c6bec7972f36e7db036afe60e2b650dab743879d6da019fcb
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest

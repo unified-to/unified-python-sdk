@@ -1583,6 +1583,7 @@ if TYPE_CHECKING:
         HrisTimeoffTypedDict,
     )
     from .hristimeshift import HrisTimeshift, HrisTimeshiftTypedDict
+    from .hrisvisa import HrisVisa, HrisVisaStatus, HrisVisaType, HrisVisaTypedDict
     from .integration import (
         API,
         APITypedDict,
@@ -5452,6 +5453,10 @@ __all__ = [
     "HrisTimeoffTypedDict",
     "HrisTimeshift",
     "HrisTimeshiftTypedDict",
+    "HrisVisa",
+    "HrisVisaStatus",
+    "HrisVisaType",
+    "HrisVisaTypedDict",
     "Integration",
     "Integration1",
     "Integration1TypedDict",
@@ -8670,6 +8675,10 @@ _dynamic_imports: dict[str, str] = {
     "HrisTimeoffTypedDict": ".hristimeoff",
     "HrisTimeshift": ".hristimeshift",
     "HrisTimeshiftTypedDict": ".hristimeshift",
+    "HrisVisa": ".hrisvisa",
+    "HrisVisaStatus": ".hrisvisa",
+    "HrisVisaType": ".hrisvisa",
+    "HrisVisaTypedDict": ".hrisvisa",
     "API": ".integration",
     "APITypedDict": ".integration",
     "Integration": ".integration",

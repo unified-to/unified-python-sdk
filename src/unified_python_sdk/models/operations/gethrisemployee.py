@@ -74,6 +74,7 @@ class GetHrisEmployeeQueryParamFields(str, Enum):
     EMPLOYMENT_STATUS_REASON = "employment_status_reason"
     IS_I9_VERIFIED = "is_i9_verified"
     I9_VERIFIED_AT = "i9_verified_at"
+    VISAS = "visas"
     RAW = "raw"
     UNIFIED_PERSON_IDS = "__unified_person_ids"
 

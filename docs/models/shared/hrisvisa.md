@@ -1,0 +1,15 @@
+# HrisVisa
+
+
+## Fields
+
+| Field                                                                    | Type                                                                     | Required                                                                 | Description                                                              |
+| ------------------------------------------------------------------------ | ------------------------------------------------------------------------ | ------------------------------------------------------------------------ | ------------------------------------------------------------------------ |
+| `country_code`                                                           | *Optional[str]*                                                          | :heavy_minus_sign:                                                       | issuing country, ISO 3166-1 alpha-2                                      |
+| `expires_at`                                                             | [date](https://docs.python.org/3/library/datetime.html#date-objects)     | :heavy_minus_sign:                                                       | YYYY-MM-DD (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)                      |
+| `issued_at`                                                              | [date](https://docs.python.org/3/library/datetime.html#date-objects)     | :heavy_minus_sign:                                                       | YYYY-MM-DD (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)                      |
+| `number`                                                                 | *Optional[str]*                                                          | :heavy_minus_sign:                                                       | the visa or work permit number                                           |
+| `original_type`                                                          | *Optional[str]*                                                          | :heavy_minus_sign:                                                       | the integration's visa type (eg. H-1B, Skilled Worker)                   |
+| `status`                                                                 | [Optional[shared.HrisVisaStatus]](../../models/shared/hrisvisastatus.md) | :heavy_minus_sign:                                                       | N/A                                                                      |
+| `type`                                                                   | [Optional[shared.HrisVisaType]](../../models/shared/hrisvisatype.md)     | :heavy_minus_sign:                                                       | whether this is a visa, a work permit or a residence permit              |
+| `verified_at`                                                            | [date](https://docs.python.org/3/library/datetime.html#date-objects)     | :heavy_minus_sign:                                                       | YYYY-MM-DD (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)                      |
