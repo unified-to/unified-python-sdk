@@ -59,11 +59,11 @@ with UnifiedTo(
         "genai_agent": {
             "created_at": parse_datetime("2020-12-18T02:23:33.723Z"),
             "description": "Sperno despecto.",
-            "id": "5905b48d-1235-47b7-9648-f2067b64f6fb",
+            "id": "7455dd25-ee24-40f7-a558-64128bc87174",
             "instructions": "Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.",
             "is_active": False,
             "name": "testimonial suddenly",
-            "updated_at": parse_datetime("2025-11-25T15:13:13.522Z"),
+            "updated_at": parse_datetime("2025-11-26T14:17:26.798Z"),
         },
         "connection_id": "<id>",
     })
@@ -120,7 +120,7 @@ with UnifiedTo(
             "dimension": 423.0,
             "embeddings": "Venia tutis cernuus viscus officiis utilis porro utique.",
             "encoding_format": shared.EncodingFormat.FLOAT,
-            "id": "938f173b-e4cf-42bf-a9a3-d6c31209c7a3",
+            "id": "c62d3647-5868-461d-af86-9ceb6770c3aa",
             "max_tokens": 223.0,
             "tokens_used": 836.0,
             "type": "classification",
@@ -175,7 +175,7 @@ with UnifiedTo(
         "genai_memory": {
             "content": "Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.",
             "created_at": parse_datetime("2021-10-22T04:14:41.668Z"),
-            "id": "a66e6005-f845-43d4-88d5-7b8c4fb61515",
+            "id": "747e5557-bd07-4421-bb55-88817e3a1596",
             "metadata": [
                 {
                     "extra_data": {
@@ -190,7 +190,7 @@ with UnifiedTo(
             ],
             "name": "tabella.md",
             "type": shared.GenaiMemoryType.MEMORY,
-            "updated_at": parse_datetime("2023-05-10T22:30:07.276Z"),
+            "updated_at": parse_datetime("2023-05-11T06:55:42.297Z"),
             "user_identifier": "70613433-847d-4db6-a8ea-96a2d7513dad",
         },
         "connection_id": "<id>",
@@ -243,10 +243,10 @@ with UnifiedTo(
         "genai_organization": {
             "created_at": parse_datetime("2020-10-27T16:03:47.122Z"),
             "description": "Subito teneo arbor.",
-            "id": "149a2db2-82b8-41eb-9a68-05fb945fd226",
+            "id": "78a520da-4201-4b4a-9e0c-5c2ba7deebe6",
             "is_active": False,
             "name": "yum yuck",
-            "updated_at": parse_datetime("2023-02-14T04:08:23.437Z"),
+            "updated_at": parse_datetime("2023-02-14T14:37:52.859Z"),
         },
         "connection_id": "<id>",
     })
@@ -418,10 +418,10 @@ with UnifiedTo(
 
     res = unified_to.genai.create_genai_task(request={
         "genai_task": {
-            "completed_at": parse_datetime("2025-11-11T08:24:13.263Z"),
+            "completed_at": parse_datetime("2025-11-12T07:24:40.301Z"),
             "created_at": parse_datetime("2020-10-25T20:19:33.247Z"),
             "files_changed": 19.0,
-            "id": "9dd2ec3d-fabc-4422-96d7-978ee4ebc94c",
+            "id": "03e19841-62e4-41e0-9f5f-4f71172f1e60",
             "instructions": "Angustus cubo cupio abundans admoveo sumptus.",
             "lines_added": 244.0,
             "lines_deleted": 118.0,
@@ -436,12 +436,12 @@ with UnifiedTo(
             "pullrequest_url": "https://github.com/felicity.rowe61/eek-save/pull/383",
             "repo_url": "https://github.com/felicity.rowe61/eek-save",
             "source_branch_identifier": "main",
-            "started_at": parse_datetime("2024-06-20T03:48:52.884Z"),
+            "started_at": parse_datetime("2024-06-20T20:27:49.976Z"),
             "status": shared.GenaiTaskStatus.BLOCKED,
             "summary": "Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.",
             "target_branch_identifier": "agent/eek-save",
             "tokens_used": 2165.0,
-            "updated_at": parse_datetime("2023-03-17T18:15:29.678Z"),
+            "updated_at": parse_datetime("2023-03-18T05:09:30.243Z"),
             "web_url": "https://monstrous-honesty.net",
         },
         "connection_id": "<id>",
@@ -1052,11 +1052,11 @@ with UnifiedTo(
         "genai_agent": {
             "created_at": parse_datetime("2020-12-18T02:23:33.723Z"),
             "description": "Sperno despecto.",
-            "id": "5e8d43ef-b419-4435-b722-4ab5bf0985ed",
+            "id": "995eaeb2-f6d3-46f5-989b-99c3d83854a3",
             "instructions": "Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.",
             "is_active": False,
             "name": "testimonial suddenly",
-            "updated_at": parse_datetime("2025-11-25T15:13:13.525Z"),
+            "updated_at": parse_datetime("2025-11-26T14:17:26.800Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1109,7 +1109,7 @@ with UnifiedTo(
         "genai_memory": {
             "content": "Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.",
             "created_at": parse_datetime("2021-10-22T04:14:41.668Z"),
-            "id": "f2f0e0f7-1df4-4ce6-aa27-2f4f6d88c903",
+            "id": "d4d198ca-4a49-4f21-aed1-4389389da96d",
             "metadata": [
                 {
                     "extra_data": {
@@ -1124,7 +1124,7 @@ with UnifiedTo(
             ],
             "name": "tabella.md",
             "type": shared.GenaiMemoryType.MEMORY,
-            "updated_at": parse_datetime("2023-05-10T22:30:07.278Z"),
+            "updated_at": parse_datetime("2023-05-11T06:55:42.298Z"),
             "user_identifier": "70613433-847d-4db6-a8ea-96a2d7513dad",
         },
         "connection_id": "<id>",
@@ -1178,10 +1178,10 @@ with UnifiedTo(
         "genai_organization": {
             "created_at": parse_datetime("2020-10-27T16:03:47.122Z"),
             "description": "Subito teneo arbor.",
-            "id": "3ce905d4-48ea-435a-ae12-755eb3f325da",
+            "id": "e673dac9-1fc6-48da-b23b-9b123ac7bfd5",
             "is_active": False,
             "name": "yum yuck",
-            "updated_at": parse_datetime("2023-02-14T04:08:23.438Z"),
+            "updated_at": parse_datetime("2023-02-14T14:37:52.859Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1232,10 +1232,10 @@ with UnifiedTo(
 
     res = unified_to.genai.patch_genai_task(request={
         "genai_task": {
-            "completed_at": parse_datetime("2025-11-11T08:24:13.268Z"),
+            "completed_at": parse_datetime("2025-11-12T07:24:40.307Z"),
             "created_at": parse_datetime("2020-10-25T20:19:33.247Z"),
             "files_changed": 19.0,
-            "id": "efe8646b-b8c8-43d5-94a2-0cba645b5e8a",
+            "id": "714e7a0c-8c73-41bd-9530-593a8b878d4e",
             "instructions": "Angustus cubo cupio abundans admoveo sumptus.",
             "lines_added": 244.0,
             "lines_deleted": 118.0,
@@ -1250,12 +1250,12 @@ with UnifiedTo(
             "pullrequest_url": "https://github.com/felicity.rowe61/eek-save/pull/383",
             "repo_url": "https://github.com/felicity.rowe61/eek-save",
             "source_branch_identifier": "main",
-            "started_at": parse_datetime("2024-06-20T03:48:52.888Z"),
+            "started_at": parse_datetime("2024-06-20T20:27:49.980Z"),
             "status": shared.GenaiTaskStatus.BLOCKED,
             "summary": "Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.",
             "target_branch_identifier": "agent/eek-save",
             "tokens_used": 2165.0,
-            "updated_at": parse_datetime("2023-03-17T18:15:29.680Z"),
+            "updated_at": parse_datetime("2023-03-18T05:09:30.246Z"),
             "web_url": "https://monstrous-honesty.net",
         },
         "connection_id": "<id>",
@@ -1544,11 +1544,11 @@ with UnifiedTo(
         "genai_agent": {
             "created_at": parse_datetime("2020-12-18T02:23:33.723Z"),
             "description": "Sperno despecto.",
-            "id": "5e8d43ef-b419-4435-b722-4ab5bf0985ed",
+            "id": "995eaeb2-f6d3-46f5-989b-99c3d83854a3",
             "instructions": "Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.",
             "is_active": False,
             "name": "testimonial suddenly",
-            "updated_at": parse_datetime("2025-11-25T15:13:13.525Z"),
+            "updated_at": parse_datetime("2025-11-26T14:17:26.800Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1601,7 +1601,7 @@ with UnifiedTo(
         "genai_memory": {
             "content": "Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.",
             "created_at": parse_datetime("2021-10-22T04:14:41.668Z"),
-            "id": "f2f0e0f7-1df4-4ce6-aa27-2f4f6d88c903",
+            "id": "d4d198ca-4a49-4f21-aed1-4389389da96d",
             "metadata": [
                 {
                     "extra_data": {
@@ -1616,7 +1616,7 @@ with UnifiedTo(
             ],
             "name": "tabella.md",
             "type": shared.GenaiMemoryType.MEMORY,
-            "updated_at": parse_datetime("2023-05-10T22:30:07.278Z"),
+            "updated_at": parse_datetime("2023-05-11T06:55:42.298Z"),
             "user_identifier": "70613433-847d-4db6-a8ea-96a2d7513dad",
         },
         "connection_id": "<id>",
@@ -1670,10 +1670,10 @@ with UnifiedTo(
         "genai_organization": {
             "created_at": parse_datetime("2020-10-27T16:03:47.122Z"),
             "description": "Subito teneo arbor.",
-            "id": "3ce905d4-48ea-435a-ae12-755eb3f325da",
+            "id": "e673dac9-1fc6-48da-b23b-9b123ac7bfd5",
             "is_active": False,
             "name": "yum yuck",
-            "updated_at": parse_datetime("2023-02-14T04:08:23.438Z"),
+            "updated_at": parse_datetime("2023-02-14T14:37:52.859Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1724,10 +1724,10 @@ with UnifiedTo(
 
     res = unified_to.genai.update_genai_task(request={
         "genai_task": {
-            "completed_at": parse_datetime("2025-11-11T08:24:13.268Z"),
+            "completed_at": parse_datetime("2025-11-12T07:24:40.307Z"),
             "created_at": parse_datetime("2020-10-25T20:19:33.247Z"),
             "files_changed": 19.0,
-            "id": "efe8646b-b8c8-43d5-94a2-0cba645b5e8a",
+            "id": "714e7a0c-8c73-41bd-9530-593a8b878d4e",
             "instructions": "Angustus cubo cupio abundans admoveo sumptus.",
             "lines_added": 244.0,
             "lines_deleted": 118.0,
@@ -1742,12 +1742,12 @@ with UnifiedTo(
             "pullrequest_url": "https://github.com/felicity.rowe61/eek-save/pull/383",
             "repo_url": "https://github.com/felicity.rowe61/eek-save",
             "source_branch_identifier": "main",
-            "started_at": parse_datetime("2024-06-20T03:48:52.888Z"),
+            "started_at": parse_datetime("2024-06-20T20:27:49.980Z"),
             "status": shared.GenaiTaskStatus.BLOCKED,
             "summary": "Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.",
             "target_branch_identifier": "agent/eek-save",
             "tokens_used": 2165.0,
-            "updated_at": parse_datetime("2023-03-17T18:15:29.680Z"),
+            "updated_at": parse_datetime("2023-03-18T05:09:30.246Z"),
             "web_url": "https://monstrous-honesty.net",
         },
         "connection_id": "<id>",

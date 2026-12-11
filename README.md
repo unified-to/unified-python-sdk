@@ -131,7 +131,7 @@ with UnifiedTo(
             "currency": "CAD",
             "customer_defined_code": "6170",
             "description": "Comedo vilitas harum cupiditate animus quo iste.",
-            "id": "8804bff4-5e66-4742-9f9d-8fae274fe7c4",
+            "id": "d3a91ff7-9b98-47c3-ae61-c5f7b96eb699",
             "is_payable": False,
             "metadata": [],
             "name": "Savings Account",
@@ -144,7 +144,7 @@ with UnifiedTo(
                 },
             ],
             "type": shared.Type.ACCOUNTS_RECEIVABLE,
-            "updated_at": parse_datetime("2023-08-19T13:46:00.628Z"),
+            "updated_at": parse_datetime("2023-08-19T20:51:51.629Z"),
         },
         "connection_id": "<id>",
     })
@@ -181,7 +181,7 @@ async def main():
                 "currency": "CAD",
                 "customer_defined_code": "6170",
                 "description": "Comedo vilitas harum cupiditate animus quo iste.",
-                "id": "8804bff4-5e66-4742-9f9d-8fae274fe7c4",
+                "id": "d3a91ff7-9b98-47c3-ae61-c5f7b96eb699",
                 "is_payable": False,
                 "metadata": [],
                 "name": "Savings Account",
@@ -194,7 +194,7 @@ async def main():
                     },
                 ],
                 "type": shared.Type.ACCOUNTS_RECEIVABLE,
-                "updated_at": parse_datetime("2023-08-19T13:46:00.628Z"),
+                "updated_at": parse_datetime("2023-08-19T20:51:51.629Z"),
             },
             "connection_id": "<id>",
         })
@@ -455,6 +455,24 @@ asyncio.run(main())
 * [update_ads_group](docs/sdks/ads/README.md#update_ads_group) - Update a group
 * [update_ads_insertionorder](docs/sdks/ads/README.md#update_ads_insertionorder) - Update an insertionorder
 * [update_ads_organization](docs/sdks/ads/README.md#update_ads_organization) - Update an organization
+
+### [Affiliate](docs/sdks/affiliate/README.md)
+
+* [create_affiliate_partner](docs/sdks/affiliate/README.md#create_affiliate_partner) - Create a partner
+* [create_affiliate_program](docs/sdks/affiliate/README.md#create_affiliate_program) - Create a program
+* [get_affiliate_conversion](docs/sdks/affiliate/README.md#get_affiliate_conversion) - Retrieve a conversion
+* [get_affiliate_partner](docs/sdks/affiliate/README.md#get_affiliate_partner) - Retrieve a partner
+* [get_affiliate_program](docs/sdks/affiliate/README.md#get_affiliate_program) - Retrieve a program
+* [list_affiliate_conversions](docs/sdks/affiliate/README.md#list_affiliate_conversions) - List all conversions
+* [list_affiliate_partners](docs/sdks/affiliate/README.md#list_affiliate_partners) - List all partners
+* [list_affiliate_programs](docs/sdks/affiliate/README.md#list_affiliate_programs) - List all programs
+* [list_affiliate_reports](docs/sdks/affiliate/README.md#list_affiliate_reports) - List all reports
+* [patch_affiliate_partner](docs/sdks/affiliate/README.md#patch_affiliate_partner) - Update a partner
+* [patch_affiliate_program](docs/sdks/affiliate/README.md#patch_affiliate_program) - Update a program
+* [remove_affiliate_partner](docs/sdks/affiliate/README.md#remove_affiliate_partner) - Remove a partner
+* [remove_affiliate_program](docs/sdks/affiliate/README.md#remove_affiliate_program) - Remove a program
+* [update_affiliate_partner](docs/sdks/affiliate/README.md#update_affiliate_partner) - Update a partner
+* [update_affiliate_program](docs/sdks/affiliate/README.md#update_affiliate_program) - Update a program
 
 ### [Agedpayable](docs/sdks/agedpayable/README.md)
 
@@ -1171,6 +1189,11 @@ asyncio.run(main())
 * [create_property_conversation](docs/sdks/conversation/README.md#create_property_conversation) - Create a conversation
 * [get_property_conversation](docs/sdks/conversation/README.md#get_property_conversation) - Retrieve a conversation
 * [list_property_conversations](docs/sdks/conversation/README.md#list_property_conversations) - List all conversations
+
+### [Conversion](docs/sdks/conversion/README.md)
+
+* [get_affiliate_conversion](docs/sdks/conversion/README.md#get_affiliate_conversion) - Retrieve a conversion
+* [list_affiliate_conversions](docs/sdks/conversion/README.md#list_affiliate_conversions) - List all conversions
 
 ### [Course](docs/sdks/course/README.md)
 
@@ -2372,6 +2395,15 @@ asyncio.run(main())
 * [update_dms_part](docs/sdks/part/README.md#update_dms_part) - Update a part
 * [update_plm_part](docs/sdks/part/README.md#update_plm_part) - Update a part
 
+### [Partner](docs/sdks/partner/README.md)
+
+* [create_affiliate_partner](docs/sdks/partner/README.md#create_affiliate_partner) - Create a partner
+* [get_affiliate_partner](docs/sdks/partner/README.md#get_affiliate_partner) - Retrieve a partner
+* [list_affiliate_partners](docs/sdks/partner/README.md#list_affiliate_partners) - List all partners
+* [patch_affiliate_partner](docs/sdks/partner/README.md#patch_affiliate_partner) - Update a partner
+* [remove_affiliate_partner](docs/sdks/partner/README.md#remove_affiliate_partner) - Remove a partner
+* [update_affiliate_partner](docs/sdks/partner/README.md#update_affiliate_partner) - Update a partner
+
 ### [Partsale](docs/sdks/partsale/README.md)
 
 * [create_dms_partsale](docs/sdks/partsale/README.md#create_dms_partsale) - Create a partsale
@@ -2591,6 +2623,15 @@ asyncio.run(main())
 
 * [get_accounting_profitloss](docs/sdks/profitloss/README.md#get_accounting_profitloss) - Retrieve a profitloss
 * [list_accounting_profitlosses](docs/sdks/profitloss/README.md#list_accounting_profitlosses) - List all profitlosses
+
+### [Program](docs/sdks/program/README.md)
+
+* [create_affiliate_program](docs/sdks/program/README.md#create_affiliate_program) - Create a program
+* [get_affiliate_program](docs/sdks/program/README.md#get_affiliate_program) - Retrieve a program
+* [list_affiliate_programs](docs/sdks/program/README.md#list_affiliate_programs) - List all programs
+* [patch_affiliate_program](docs/sdks/program/README.md#patch_affiliate_program) - Update a program
+* [remove_affiliate_program](docs/sdks/program/README.md#remove_affiliate_program) - Remove a program
+* [update_affiliate_program](docs/sdks/program/README.md#update_affiliate_program) - Update a program
 
 ### [Project](docs/sdks/project/README.md)
 
@@ -2858,6 +2899,7 @@ asyncio.run(main())
 
 * [get_healthcare_report](docs/sdks/report/README.md#get_healthcare_report) - Retrieve a report
 * [list_ads_reports](docs/sdks/report/README.md#list_ads_reports) - List all reports
+* [list_affiliate_reports](docs/sdks/report/README.md#list_affiliate_reports) - List all reports
 * [list_analytics_reports](docs/sdks/report/README.md#list_analytics_reports) - List all reports
 * [list_healthcare_reports](docs/sdks/report/README.md#list_healthcare_reports) - List all reports
 * [list_martech_reports](docs/sdks/report/README.md#list_martech_reports) - List all reports
@@ -3613,7 +3655,7 @@ with UnifiedTo(
             "currency": "CAD",
             "customer_defined_code": "6170",
             "description": "Comedo vilitas harum cupiditate animus quo iste.",
-            "id": "8804bff4-5e66-4742-9f9d-8fae274fe7c4",
+            "id": "d3a91ff7-9b98-47c3-ae61-c5f7b96eb699",
             "is_payable": False,
             "metadata": [],
             "name": "Savings Account",
@@ -3626,7 +3668,7 @@ with UnifiedTo(
                 },
             ],
             "type": shared.Type.ACCOUNTS_RECEIVABLE,
-            "updated_at": parse_datetime("2023-08-19T13:46:00.628Z"),
+            "updated_at": parse_datetime("2023-08-19T20:51:51.629Z"),
         },
         "connection_id": "<id>",
     },
@@ -3660,7 +3702,7 @@ with UnifiedTo(
             "currency": "CAD",
             "customer_defined_code": "6170",
             "description": "Comedo vilitas harum cupiditate animus quo iste.",
-            "id": "8804bff4-5e66-4742-9f9d-8fae274fe7c4",
+            "id": "d3a91ff7-9b98-47c3-ae61-c5f7b96eb699",
             "is_payable": False,
             "metadata": [],
             "name": "Savings Account",
@@ -3673,7 +3715,7 @@ with UnifiedTo(
                 },
             ],
             "type": shared.Type.ACCOUNTS_RECEIVABLE,
-            "updated_at": parse_datetime("2023-08-19T13:46:00.628Z"),
+            "updated_at": parse_datetime("2023-08-19T20:51:51.629Z"),
         },
         "connection_id": "<id>",
     })
@@ -3721,7 +3763,7 @@ with UnifiedTo(
                 "currency": "CAD",
                 "customer_defined_code": "6170",
                 "description": "Comedo vilitas harum cupiditate animus quo iste.",
-                "id": "8804bff4-5e66-4742-9f9d-8fae274fe7c4",
+                "id": "d3a91ff7-9b98-47c3-ae61-c5f7b96eb699",
                 "is_payable": False,
                 "metadata": [],
                 "name": "Savings Account",
@@ -3734,7 +3776,7 @@ with UnifiedTo(
                     },
                 ],
                 "type": shared.Type.ACCOUNTS_RECEIVABLE,
-                "updated_at": parse_datetime("2023-08-19T13:46:00.628Z"),
+                "updated_at": parse_datetime("2023-08-19T20:51:51.629Z"),
             },
             "connection_id": "<id>",
         })
@@ -3812,7 +3854,7 @@ with UnifiedTo(
             "currency": "CAD",
             "customer_defined_code": "6170",
             "description": "Comedo vilitas harum cupiditate animus quo iste.",
-            "id": "8804bff4-5e66-4742-9f9d-8fae274fe7c4",
+            "id": "d3a91ff7-9b98-47c3-ae61-c5f7b96eb699",
             "is_payable": False,
             "metadata": [],
             "name": "Savings Account",
@@ -3825,7 +3867,7 @@ with UnifiedTo(
                 },
             ],
             "type": shared.Type.ACCOUNTS_RECEIVABLE,
-            "updated_at": parse_datetime("2023-08-19T13:46:00.628Z"),
+            "updated_at": parse_datetime("2023-08-19T20:51:51.629Z"),
         },
         "connection_id": "<id>",
     })
@@ -3860,7 +3902,7 @@ with UnifiedTo(
             "currency": "CAD",
             "customer_defined_code": "6170",
             "description": "Comedo vilitas harum cupiditate animus quo iste.",
-            "id": "8804bff4-5e66-4742-9f9d-8fae274fe7c4",
+            "id": "d3a91ff7-9b98-47c3-ae61-c5f7b96eb699",
             "is_payable": False,
             "metadata": [],
             "name": "Savings Account",
@@ -3873,7 +3915,7 @@ with UnifiedTo(
                 },
             ],
             "type": shared.Type.ACCOUNTS_RECEIVABLE,
-            "updated_at": parse_datetime("2023-08-19T13:46:00.628Z"),
+            "updated_at": parse_datetime("2023-08-19T20:51:51.629Z"),
         },
         "connection_id": "<id>",
     })
@@ -4016,7 +4058,7 @@ with UnifiedTo(
             "currency": "CAD",
             "customer_defined_code": "6170",
             "description": "Comedo vilitas harum cupiditate animus quo iste.",
-            "id": "8804bff4-5e66-4742-9f9d-8fae274fe7c4",
+            "id": "d3a91ff7-9b98-47c3-ae61-c5f7b96eb699",
             "is_payable": False,
             "metadata": [],
             "name": "Savings Account",
@@ -4029,7 +4071,7 @@ with UnifiedTo(
                 },
             ],
             "type": shared.Type.ACCOUNTS_RECEIVABLE,
-            "updated_at": parse_datetime("2023-08-19T13:46:00.628Z"),
+            "updated_at": parse_datetime("2023-08-19T20:51:51.629Z"),
         },
         "connection_id": "<id>",
     })

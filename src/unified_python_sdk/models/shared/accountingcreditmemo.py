@@ -61,12 +61,16 @@ class AccountingCreditmemoTypedDict(TypedDict):
     creditmemo_number: NotRequired[str]
     r"""External identifier for this invoice"""
     currency: NotRequired[str]
+    delivered_at: NotRequired[datetime]
+    r"""Actual delivery date of the goods or services (EN 16931 BT-72) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     discount_amount: NotRequired[float]
     due_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     id: NotRequired[str]
     invoice_id: NotRequired[str]
     r"""(reference to AccountingInvoice)"""
+    issued_at: NotRequired[datetime]
+    r"""Date printed on the document (the invoice date); posted_at is the bookkeeping entry date (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     lineitems: NotRequired[List[AccountingLineitemTypedDict]]
     metadata: NotRequired[List[AccountingMetadataTypedDict]]
     notes: NotRequired[str]
@@ -84,6 +88,10 @@ class AccountingCreditmemoTypedDict(TypedDict):
     refunded_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     send: NotRequired[bool]
+    service_end_at: NotRequired[datetime]
+    r"""End of the period the document covers (EN 16931 BT-74) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+    service_start_at: NotRequired[datetime]
+    r"""Start of the period the document covers (EN 16931 BT-73) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     status: NotRequired[AccountingCreditmemoStatus]
     tax_amount: NotRequired[float]
     total_amount: NotRequired[float]
@@ -117,6 +125,9 @@ class AccountingCreditmemo(BaseModel):
 
     currency: Optional[str] = None
 
+    delivered_at: Optional[datetime] = None
+    r"""Actual delivery date of the goods or services (EN 16931 BT-72) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+
     discount_amount: Optional[float] = None
 
     due_at: Optional[datetime] = None
@@ -126,6 +137,9 @@ class AccountingCreditmemo(BaseModel):
 
     invoice_id: Optional[str] = None
     r"""(reference to AccountingInvoice)"""
+
+    issued_at: Optional[datetime] = None
+    r"""Date printed on the document (the invoice date); posted_at is the bookkeeping entry date (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     lineitems: Optional[List[AccountingLineitem]] = None
 
@@ -158,6 +172,12 @@ class AccountingCreditmemo(BaseModel):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     send: Optional[bool] = None
+
+    service_end_at: Optional[datetime] = None
+    r"""End of the period the document covers (EN 16931 BT-74) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+
+    service_start_at: Optional[datetime] = None
+    r"""Start of the period the document covers (EN 16931 BT-73) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     status: Optional[AccountingCreditmemoStatus] = None
 
@@ -205,10 +225,12 @@ class AccountingCreditmemo(BaseModel):
                 "created_at",
                 "creditmemo_number",
                 "currency",
+                "delivered_at",
                 "discount_amount",
                 "due_at",
                 "id",
                 "invoice_id",
+                "issued_at",
                 "lineitems",
                 "metadata",
                 "notes",
@@ -222,6 +244,8 @@ class AccountingCreditmemo(BaseModel):
                 "refund_reason",
                 "refunded_at",
                 "send",
+                "service_end_at",
+                "service_start_at",
                 "status",
                 "tax_amount",
                 "total_amount",

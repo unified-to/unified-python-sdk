@@ -97,6 +97,8 @@ class AccountingContactTypedDict(TypedDict):
     portal_url: NotRequired[str]
     r"""URL for the contact’s portal"""
     raw: NotRequired[Dict[str, Any]]
+    registration_number: NotRequired[str]
+    r"""Company number in the national business register, e.g. SIREN or SIRET (France) or Companies House number (UK). The VAT / tax ID stays in tax_number"""
     shipping_address: NotRequired[PropertyAccountingContactShippingAddressTypedDict]
     tax_exemption: NotRequired[TaxExemption]
     tax_number: NotRequired[str]
@@ -165,6 +167,9 @@ class AccountingContact(BaseModel):
 
     raw: Optional[Dict[str, Any]] = None
 
+    registration_number: Optional[str] = None
+    r"""Company number in the national business register, e.g. SIREN or SIRET (France) or Companies House number (UK). The VAT / tax ID stays in tax_number"""
+
     shipping_address: Optional[PropertyAccountingContactShippingAddress] = None
 
     tax_exemption: Optional[TaxExemption] = None
@@ -228,6 +233,7 @@ class AccountingContact(BaseModel):
                 "paymentterm_id",
                 "portal_url",
                 "raw",
+                "registration_number",
                 "shipping_address",
                 "tax_exemption",
                 "tax_number",

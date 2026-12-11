@@ -18,7 +18,7 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
-class ContentType(str, Enum, metaclass=utils.OpenEnumMeta):
+class KmsCommentContentType(str, Enum, metaclass=utils.OpenEnumMeta):
     HTML = "HTML"
     MARKDOWN = "MARKDOWN"
     TEXT = "TEXT"
@@ -32,7 +32,7 @@ class KmsCommentType(str, Enum, metaclass=utils.OpenEnumMeta):
 
 class KmsCommentTypedDict(TypedDict):
     content: NotRequired[str]
-    content_type: NotRequired[ContentType]
+    content_type: NotRequired[KmsCommentContentType]
     created_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     id: NotRequired[str]
@@ -51,7 +51,7 @@ class KmsCommentTypedDict(TypedDict):
 class KmsComment(BaseModel):
     content: Optional[str] = None
 
-    content_type: Optional[ContentType] = None
+    content_type: Optional[KmsCommentContentType] = None
 
     created_at: Optional[datetime] = None
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
@@ -79,7 +79,7 @@ class KmsComment(BaseModel):
     def serialize_content_type(self, value):
         if isinstance(value, str):
             try:
-                return shared.ContentType(value)
+                return shared.KmsCommentContentType(value)
             except ValueError:
                 return value
         return value

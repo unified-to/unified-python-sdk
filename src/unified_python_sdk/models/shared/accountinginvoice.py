@@ -96,6 +96,8 @@ class AccountingInvoiceTypedDict(TypedDict):
     created_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     currency: NotRequired[str]
+    delivered_at: NotRequired[datetime]
+    r"""Actual delivery date of the goods or services (EN 16931 BT-72) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     discount_amount: NotRequired[float]
     due_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
@@ -107,6 +109,8 @@ class AccountingInvoiceTypedDict(TypedDict):
     r"""External identifier (ie. reference) for this invoice"""
     is_inclusive_of_tax: NotRequired[bool]
     r"""True when the document amounts already include tax"""
+    issued_at: NotRequired[datetime]
+    r"""Date printed on the document (the invoice date); posted_at is the bookkeeping entry date (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     lineitems: NotRequired[List[AccountingLineitemTypedDict]]
     r"""The invoice's line items: what is billed, with the quantity, price and amount of each"""
     metadata: NotRequired[List[AccountingMetadataTypedDict]]
@@ -134,6 +138,10 @@ class AccountingInvoiceTypedDict(TypedDict):
     salesorder_ids: NotRequired[List[str]]
     r"""refs -> AccountingSalesorder; the sales orders this invoice was raised from"""
     send: NotRequired[bool]
+    service_end_at: NotRequired[datetime]
+    r"""End of the period the document covers (EN 16931 BT-74) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+    service_start_at: NotRequired[datetime]
+    r"""Start of the period the document covers (EN 16931 BT-73) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     status: NotRequired[AccountingInvoiceStatus]
     sub_total_amount: NotRequired[float]
     r"""Total before tax"""
@@ -167,6 +175,9 @@ class AccountingInvoice(BaseModel):
 
     currency: Optional[str] = None
 
+    delivered_at: Optional[datetime] = None
+    r"""Actual delivery date of the goods or services (EN 16931 BT-72) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+
     discount_amount: Optional[float] = None
 
     due_at: Optional[datetime] = None
@@ -184,6 +195,9 @@ class AccountingInvoice(BaseModel):
 
     is_inclusive_of_tax: Optional[bool] = None
     r"""True when the document amounts already include tax"""
+
+    issued_at: Optional[datetime] = None
+    r"""Date printed on the document (the invoice date); posted_at is the bookkeeping entry date (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     lineitems: Optional[List[AccountingLineitem]] = None
     r"""The invoice's line items: what is billed, with the quantity, price and amount of each"""
@@ -230,6 +244,12 @@ class AccountingInvoice(BaseModel):
     r"""refs -> AccountingSalesorder; the sales orders this invoice was raised from"""
 
     send: Optional[bool] = None
+
+    service_end_at: Optional[datetime] = None
+    r"""End of the period the document covers (EN 16931 BT-74) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+
+    service_start_at: Optional[datetime] = None
+    r"""Start of the period the document covers (EN 16931 BT-73) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     status: Optional[AccountingInvoiceStatus] = None
 
@@ -311,6 +331,7 @@ class AccountingInvoice(BaseModel):
                 "contact_id",
                 "created_at",
                 "currency",
+                "delivered_at",
                 "discount_amount",
                 "due_at",
                 "exchange_rate",
@@ -318,6 +339,7 @@ class AccountingInvoice(BaseModel):
                 "id",
                 "invoice_number",
                 "is_inclusive_of_tax",
+                "issued_at",
                 "lineitems",
                 "metadata",
                 "notes",
@@ -337,6 +359,8 @@ class AccountingInvoice(BaseModel):
                 "refunded_at",
                 "salesorder_ids",
                 "send",
+                "service_end_at",
+                "service_start_at",
                 "status",
                 "sub_total_amount",
                 "tax_amount",

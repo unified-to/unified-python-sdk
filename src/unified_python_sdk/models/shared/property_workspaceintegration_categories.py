@@ -50,3 +50,4 @@ class PropertyWorkspaceIntegrationCategories(str, Enum, metaclass=utils.OpenEnum
     DMS = "dms"
     FHIR = "fhir"
     PRINTING = "printing"
+    AFFILIATE = "affiliate"

@@ -50,3 +50,4 @@ class PropertyConnectionCategories(str, Enum, metaclass=utils.OpenEnumMeta):
     DMS = "dms"
     FHIR = "fhir"
     PRINTING = "printing"
+    AFFILIATE = "affiliate"

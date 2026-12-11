@@ -44,6 +44,12 @@ class AccountingLineitemTypedDict(TypedDict):
     refund_amount: NotRequired[float]
     refunded_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+    service_end_at: NotRequired[datetime]
+    r"""End of the period this line covers (EN 16931 BT-135) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+    service_start_at: NotRequired[datetime]
+    r"""Start of the period this line covers (EN 16931 BT-134) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+    sub_total_amount: NotRequired[float]
+    r"""Line amount before tax, after the line discount"""
     tax_amount: NotRequired[float]
     taxrate_id: NotRequired[str]
     total_amount: NotRequired[float]
@@ -101,6 +107,15 @@ class AccountingLineitem(BaseModel):
     refunded_at: Optional[datetime] = None
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
+    service_end_at: Optional[datetime] = None
+    r"""End of the period this line covers (EN 16931 BT-135) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+
+    service_start_at: Optional[datetime] = None
+    r"""Start of the period this line covers (EN 16931 BT-134) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+
+    sub_total_amount: Optional[float] = None
+    r"""Line amount before tax, after the line discount"""
+
     tax_amount: Optional[float] = None
 
     taxrate_id: Optional[str] = None
@@ -141,6 +156,9 @@ class AccountingLineitem(BaseModel):
                 "project_id",
                 "refund_amount",
                 "refunded_at",
+                "service_end_at",
+                "service_start_at",
+                "sub_total_amount",
                 "tax_amount",
                 "taxrate_id",
                 "total_amount",

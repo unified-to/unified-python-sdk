@@ -83,6 +83,10 @@ class WebhookObjectType(str, Enum, metaclass=utils.OpenEnumMeta):
     COMMERCE_TABLE = "commerce_table"
     COMMERCE_RETURN = "commerce_return"
     COMMERCE_AVAILABILITY = "commerce_availability"
+    AFFILIATE_PARTNER = "affiliate_partner"
+    AFFILIATE_PROGRAM = "affiliate_program"
+    AFFILIATE_CONVERSION = "affiliate_conversion"
+    AFFILIATE_REPORT = "affiliate_report"
     VERIFICATION_PACKAGE = "verification_package"
     VERIFICATION_REQUEST = "verification_request"
     ASSESSMENT_PACKAGE = "assessment_package"
@@ -322,6 +326,8 @@ class WebhookTypedDict(TypedDict):
     r"""The event to subscribe to. \"deleted\" is supported on native webhooks, and on virtual webhooks where the integration supports it. Check the integration's Feature Support tab."""
     object_type: WebhookObjectType
     r"""The object to return (eg. CRM \"contact\")"""
+    callback_url: NotRequired[str]
+    r"""Read-only. For native webhooks the integration has no API to register: the URL to paste into the integration's webhook settings. It carries a per-connection security token; deliveries to the plain URL are rejected."""
     checked_at: NotRequired[datetime]
     r"""Read-only. The time Unified.to last recorded a check on this webhook. Behaviour varies by webhook implementation, so don't use this field to tell whether a webhook is still running. Use is_healthy, and subscribe to WEBHOOK_UNHEALTHY on the notifications webhook, to monitor health. (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     created_at: NotRequired[datetime]
@@ -365,6 +371,9 @@ class Webhook(BaseModel):
 
     object_type: WebhookObjectType
     r"""The object to return (eg. CRM \"contact\")"""
+
+    callback_url: Optional[str] = None
+    r"""Read-only. For native webhooks the integration has no API to register: the URL to paste into the integration's webhook settings. It carries a per-connection security token; deliveries to the plain URL are rejected."""
 
     checked_at: Optional[datetime] = None
     r"""Read-only. The time Unified.to last recorded a check on this webhook. Behaviour varies by webhook implementation, so don't use this field to tell whether a webhook is still running. Use is_healthy, and subscribe to WEBHOOK_UNHEALTHY on the notifications webhook, to monitor health. (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
@@ -461,6 +470,7 @@ class Webhook(BaseModel):
     def serialize_model(self, handler):
         optional_fields = set(
             [
+                "callback_url",
                 "checked_at",
                 "created_at",
                 "db_name_prefix",

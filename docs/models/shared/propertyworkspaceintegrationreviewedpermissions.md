@@ -100,6 +100,14 @@ value = PropertyWorkspaceIntegrationReviewedPermissions.ACCOUNTING_ACCOUNT_READ
 | `COMMERCE_RETURN_WRITE`                | commerce_return_write                  |
 | `COMMERCE_AVAILABILITY_READ`           | commerce_availability_read             |
 | `COMMERCE_AVAILABILITY_WRITE`          | commerce_availability_write            |
+| `AFFILIATE_PARTNER_READ`               | affiliate_partner_read                 |
+| `AFFILIATE_PARTNER_WRITE`              | affiliate_partner_write                |
+| `AFFILIATE_PROGRAM_READ`               | affiliate_program_read                 |
+| `AFFILIATE_PROGRAM_WRITE`              | affiliate_program_write                |
+| `AFFILIATE_CONVERSION_READ`            | affiliate_conversion_read              |
+| `AFFILIATE_CONVERSION_WRITE`           | affiliate_conversion_write             |
+| `AFFILIATE_REPORT_READ`                | affiliate_report_read                  |
+| `AFFILIATE_REPORT_WRITE`               | affiliate_report_write                 |
 | `VERIFICATION_PACKAGE_READ`            | verification_package_read              |
 | `VERIFICATION_REQUEST_READ`            | verification_request_read              |
 | `VERIFICATION_REQUEST_WRITE`           | verification_request_write             |

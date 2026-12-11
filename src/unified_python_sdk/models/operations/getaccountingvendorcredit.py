@@ -42,6 +42,10 @@ class GetAccountingVendorcreditQueryParamFields(str, Enum):
     APPLY_AMOUNT = "apply_amount"
     APPLICATIONS = "applications"
     METADATA = "metadata"
+    ISSUED_AT = "issued_at"
+    DELIVERED_AT = "delivered_at"
+    SERVICE_START_AT = "service_start_at"
+    SERVICE_END_AT = "service_end_at"
     RAW = "raw"
 
 

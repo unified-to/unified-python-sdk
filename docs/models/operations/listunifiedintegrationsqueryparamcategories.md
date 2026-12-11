@@ -57,3 +57,4 @@ value = ListUnifiedIntegrationsQueryParamCategories.PASSTHROUGH
 | `DMS`          | dms            |
 | `FHIR`         | fhir           |
 | `PRINTING`     | printing       |
+| `AFFILIATE`    | affiliate      |

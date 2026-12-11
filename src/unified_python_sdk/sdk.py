@@ -23,6 +23,7 @@ if TYPE_CHECKING:
     from unified_python_sdk.activity import Activity
     from unified_python_sdk.ad import Ad
     from unified_python_sdk.ads import Ads
+    from unified_python_sdk.affiliate import Affiliate
     from unified_python_sdk.agedpayable import Agedpayable
     from unified_python_sdk.agedreceivable import Agedreceivable
     from unified_python_sdk.agent import Agent
@@ -76,6 +77,7 @@ if TYPE_CHECKING:
     from unified_python_sdk.contact import Contact
     from unified_python_sdk.content import Content
     from unified_python_sdk.conversation import Conversation
+    from unified_python_sdk.conversion import Conversion
     from unified_python_sdk.course import Course
     from unified_python_sdk.coverage import Coverage
     from unified_python_sdk.creative import Creative
@@ -164,6 +166,7 @@ if TYPE_CHECKING:
     from unified_python_sdk.package import Package
     from unified_python_sdk.page import Page
     from unified_python_sdk.part import Part
+    from unified_python_sdk.partner import Partner
     from unified_python_sdk.partsale import Partsale
     from unified_python_sdk.passthrough import Passthrough
     from unified_python_sdk.patient import Patient
@@ -185,6 +188,7 @@ if TYPE_CHECKING:
     from unified_python_sdk.product import Product
     from unified_python_sdk.profile import Profile
     from unified_python_sdk.profitloss import Profitloss
+    from unified_python_sdk.program import Program
     from unified_python_sdk.project import Project
     from unified_python_sdk.promoted import Promoted
     from unified_python_sdk.prompt import Prompt
@@ -316,6 +320,10 @@ class UnifiedTo(BaseSDK):
     promoted: "Promoted"
     report: "Report"
     target: "Target"
+    affiliate: "Affiliate"
+    conversion: "Conversion"
+    partner: "Partner"
+    program: "Program"
     analytics: "Analytics"
     event: "Event"
     property: "Property"
@@ -572,6 +580,10 @@ class UnifiedTo(BaseSDK):
         "promoted": ("unified_python_sdk.promoted", "Promoted"),
         "report": ("unified_python_sdk.report", "Report"),
         "target": ("unified_python_sdk.target", "Target"),
+        "affiliate": ("unified_python_sdk.affiliate", "Affiliate"),
+        "conversion": ("unified_python_sdk.conversion", "Conversion"),
+        "partner": ("unified_python_sdk.partner", "Partner"),
+        "program": ("unified_python_sdk.program", "Program"),
         "analytics": ("unified_python_sdk.analytics", "Analytics"),
         "event": ("unified_python_sdk.event", "Event"),
         "property": ("unified_python_sdk.property", "Property"),

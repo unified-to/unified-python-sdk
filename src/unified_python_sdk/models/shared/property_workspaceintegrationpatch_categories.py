@@ -52,3 +52,4 @@ class PropertyWorkspaceIntegrationPatchCategories(
     DMS = "dms"
     FHIR = "fhir"
     PRINTING = "printing"
+    AFFILIATE = "affiliate"

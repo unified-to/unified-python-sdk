@@ -51,12 +51,12 @@ with UnifiedTo(
     res = unified_to.comment.create_kms_comment(request={
         "kms_comment": {
             "content": "Usque arbor laudantium somniculosus officiis conicio vox artificiose crux truculenter.",
-            "content_type": shared.ContentType.HTML,
+            "content_type": shared.KmsCommentContentType.HTML,
             "created_at": parse_datetime("2022-08-26T14:40:49.732Z"),
-            "id": "f9ceff83-4f28-4b5d-84b5-e5d59767deba",
+            "id": "0047b731-4af0-4acc-a27f-32fcead19b05",
             "metadata": [],
             "type": shared.KmsCommentType.PAGE,
-            "updated_at": parse_datetime("2023-12-11T07:03:15.607Z"),
+            "updated_at": parse_datetime("2023-12-11T15:27:46.810Z"),
         },
         "connection_id": "<id>",
     })
@@ -155,10 +155,10 @@ with UnifiedTo(
         "task_comment": {
             "created_at": parse_datetime("2019-10-12T20:33:37.879Z"),
             "has_children": False,
-            "id": "e1db18de-31a8-4252-a9e5-8785dfd347f9",
+            "id": "363b4df6-03e8-4c91-91a4-b08e26e4fb80",
             "metadata": [],
             "text": "Tabernus circumvenio demens placeat.",
-            "updated_at": parse_datetime("2021-10-17T08:27:05.877Z"),
+            "updated_at": parse_datetime("2021-10-17T16:18:17.142Z"),
         },
         "connection_id": "<id>",
     })
@@ -209,9 +209,9 @@ with UnifiedTo(
         "uc_comment": {
             "content": "Aestivus odit ducimus nulla talis.",
             "created_at": "2023-04-02T23:42:31.571Z",
-            "id": "99d5b37f-2530-4413-9a70-5f4e0895fddc",
+            "id": "12600b5d-e511-4ca9-b5fc-3017128d63cc",
             "metadata": [],
-            "updated_at": "2024-02-21T18:59:08.267Z",
+            "updated_at": "2024-02-22T01:43:08.363Z",
         },
         "connection_id": "<id>",
     })
@@ -634,12 +634,12 @@ with UnifiedTo(
     res = unified_to.comment.patch_kms_comment(request={
         "kms_comment": {
             "content": "Usque arbor laudantium somniculosus officiis conicio vox artificiose crux truculenter.",
-            "content_type": shared.ContentType.HTML,
+            "content_type": shared.KmsCommentContentType.HTML,
             "created_at": parse_datetime("2022-08-26T14:40:49.732Z"),
-            "id": "276764af-5d77-4b47-9042-f1e3e3ec5e2c",
+            "id": "a62ef49e-a339-46b0-b671-aa762bf940b4",
             "metadata": [],
             "type": shared.KmsCommentType.PAGE,
-            "updated_at": parse_datetime("2023-12-11T07:03:15.608Z"),
+            "updated_at": parse_datetime("2023-12-11T15:27:46.813Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -740,10 +740,10 @@ with UnifiedTo(
         "task_comment": {
             "created_at": parse_datetime("2019-10-12T20:33:37.879Z"),
             "has_children": False,
-            "id": "69a784ec-71d9-4f0d-aa03-793b1c7bafae",
+            "id": "ae4ff4f6-819c-409a-bd09-c1d71fd9041c",
             "metadata": [],
             "text": "Tabernus circumvenio demens placeat.",
-            "updated_at": parse_datetime("2021-10-17T08:27:05.878Z"),
+            "updated_at": parse_datetime("2021-10-17T16:18:17.144Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -795,9 +795,9 @@ with UnifiedTo(
         "uc_comment": {
             "content": "Aestivus odit ducimus nulla talis.",
             "created_at": "2023-04-02T23:42:31.571Z",
-            "id": "4daf6d16-2a2c-49b9-875e-ba3ca7858ff9",
+            "id": "b149a890-41a0-439b-b253-654a8f65b88a",
             "metadata": [],
-            "updated_at": "2024-02-21T18:59:08.267Z",
+            "updated_at": "2024-02-22T01:43:08.364Z",
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1037,12 +1037,12 @@ with UnifiedTo(
     res = unified_to.comment.update_kms_comment(request={
         "kms_comment": {
             "content": "Usque arbor laudantium somniculosus officiis conicio vox artificiose crux truculenter.",
-            "content_type": shared.ContentType.HTML,
+            "content_type": shared.KmsCommentContentType.HTML,
             "created_at": parse_datetime("2022-08-26T14:40:49.732Z"),
-            "id": "276764af-5d77-4b47-9042-f1e3e3ec5e2c",
+            "id": "a62ef49e-a339-46b0-b671-aa762bf940b4",
             "metadata": [],
             "type": shared.KmsCommentType.PAGE,
-            "updated_at": parse_datetime("2023-12-11T07:03:15.608Z"),
+            "updated_at": parse_datetime("2023-12-11T15:27:46.813Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1143,10 +1143,10 @@ with UnifiedTo(
         "task_comment": {
             "created_at": parse_datetime("2019-10-12T20:33:37.879Z"),
             "has_children": False,
-            "id": "69a784ec-71d9-4f0d-aa03-793b1c7bafae",
+            "id": "ae4ff4f6-819c-409a-bd09-c1d71fd9041c",
             "metadata": [],
             "text": "Tabernus circumvenio demens placeat.",
-            "updated_at": parse_datetime("2021-10-17T08:27:05.878Z"),
+            "updated_at": parse_datetime("2021-10-17T16:18:17.144Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1198,9 +1198,9 @@ with UnifiedTo(
         "uc_comment": {
             "content": "Aestivus odit ducimus nulla talis.",
             "created_at": "2023-04-02T23:42:31.571Z",
-            "id": "4daf6d16-2a2c-49b9-875e-ba3ca7858ff9",
+            "id": "b149a890-41a0-439b-b253-654a8f65b88a",
             "metadata": [],
-            "updated_at": "2024-02-21T18:59:08.267Z",
+            "updated_at": "2024-02-22T01:43:08.364Z",
         },
         "connection_id": "<id>",
         "id": "<id>",

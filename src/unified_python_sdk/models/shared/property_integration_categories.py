@@ -50,3 +50,4 @@ class PropertyIntegrationCategories(str, Enum, metaclass=utils.OpenEnumMeta):
     DMS = "dms"
     FHIR = "fhir"
     PRINTING = "printing"
+    AFFILIATE = "affiliate"

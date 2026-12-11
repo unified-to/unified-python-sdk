@@ -78,6 +78,14 @@
 | `ads_promoted_read`                    | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
 | `ads_report_read`                      | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
 | `ads_target_read`                      | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
+| `affiliate_conversion_read`            | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
+| `affiliate_conversion_write`           | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
+| `affiliate_partner_read`               | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
+| `affiliate_partner_write`              | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
+| `affiliate_program_read`               | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
+| `affiliate_program_write`              | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
+| `affiliate_report_read`                | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
+| `affiliate_report_write`               | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
 | `analytics_event_read`                 | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
 | `analytics_event_write`                | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
 | `analytics_property_read`              | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |

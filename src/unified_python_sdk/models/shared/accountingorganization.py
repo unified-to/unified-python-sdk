@@ -51,6 +51,8 @@ class AccountingOrganizationTypedDict(TypedDict):
     r"""Identifier for tracking and categorizing organizations for reporting or analysis purposes that is defined by the end-customer"""
     parent_id: NotRequired[str]
     raw: NotRequired[Dict[str, Any]]
+    registration_number: NotRequired[str]
+    r"""Company number in the national business register, e.g. SIREN or SIRET (France) or Companies House number (UK). The VAT / tax ID stays in tax_number"""
     tax_number: NotRequired[str]
     r"""Organization's tax number.  For example, in the U.S., this is an Employer Identification Number (EIN)."""
     timezone: NotRequired[str]
@@ -94,6 +96,9 @@ class AccountingOrganization(BaseModel):
 
     raw: Optional[Dict[str, Any]] = None
 
+    registration_number: Optional[str] = None
+    r"""Company number in the national business register, e.g. SIREN or SIRET (France) or Companies House number (UK). The VAT / tax ID stays in tax_number"""
+
     tax_number: Optional[str] = None
     r"""Organization's tax number.  For example, in the U.S., this is an Employer Identification Number (EIN)."""
 
@@ -136,6 +141,7 @@ class AccountingOrganization(BaseModel):
                 "organization_code",
                 "parent_id",
                 "raw",
+                "registration_number",
                 "tax_number",
                 "timezone",
                 "type",

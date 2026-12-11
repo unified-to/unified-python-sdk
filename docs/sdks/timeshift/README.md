@@ -32,7 +32,7 @@ with UnifiedTo(
 
     res = unified_to.timeshift.create_hris_timeshift(request={
         "hris_timeshift": {
-            "approved_at": parse_datetime("2022-08-07T20:28:24.530Z"),
+            "approved_at": parse_datetime("2022-08-08T08:06:41.588Z"),
             "compensation": [
                 {
                     "amount": 76761.0,
@@ -44,13 +44,13 @@ with UnifiedTo(
             ],
             "created_at": parse_datetime("2019-07-01T23:53:15.738Z"),
             "employee_user_id": "<id>",
-            "end_at": parse_datetime("2026-11-15T10:57:36.843Z"),
+            "end_at": parse_datetime("2026-11-16T14:37:50.505Z"),
             "hours": 6.0,
-            "id": "f71d5c55-d1ae-49e1-aff0-40c802011280",
+            "id": "48187011-c76e-46a0-ae8d-f89ffba7b7a4",
             "is_approved": False,
             "metadata": [],
-            "start_at": parse_datetime("2023-08-09T12:31:08.787Z"),
-            "updated_at": parse_datetime("2021-07-15T13:36:11.030Z"),
+            "start_at": parse_datetime("2023-08-10T03:55:26.537Z"),
+            "updated_at": parse_datetime("2021-07-15T21:15:07.898Z"),
         },
         "connection_id": "<id>",
     })
@@ -193,7 +193,7 @@ with UnifiedTo(
 
     res = unified_to.timeshift.patch_hris_timeshift(request={
         "hris_timeshift": {
-            "approved_at": parse_datetime("2022-08-07T20:28:24.534Z"),
+            "approved_at": parse_datetime("2022-08-08T08:06:41.592Z"),
             "compensation": [
                 {
                     "amount": 76761.0,
@@ -205,13 +205,13 @@ with UnifiedTo(
             ],
             "created_at": parse_datetime("2019-07-01T23:53:15.738Z"),
             "employee_user_id": "<id>",
-            "end_at": parse_datetime("2026-11-15T10:57:36.852Z"),
+            "end_at": parse_datetime("2026-11-16T14:37:50.513Z"),
             "hours": 6.0,
-            "id": "b89d931b-7ee4-4d62-bad7-68e75572d155",
+            "id": "a2697ece-f3e5-48ef-8aca-6256de9bfd89",
             "is_approved": False,
             "metadata": [],
-            "start_at": parse_datetime("2023-08-09T12:31:08.792Z"),
-            "updated_at": parse_datetime("2021-07-15T13:36:11.032Z"),
+            "start_at": parse_datetime("2023-08-10T03:55:26.542Z"),
+            "updated_at": parse_datetime("2021-07-15T21:15:07.900Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -309,7 +309,7 @@ with UnifiedTo(
 
     res = unified_to.timeshift.update_hris_timeshift(request={
         "hris_timeshift": {
-            "approved_at": parse_datetime("2022-08-07T20:28:24.534Z"),
+            "approved_at": parse_datetime("2022-08-08T08:06:41.592Z"),
             "compensation": [
                 {
                     "amount": 76761.0,
@@ -321,13 +321,13 @@ with UnifiedTo(
             ],
             "created_at": parse_datetime("2019-07-01T23:53:15.738Z"),
             "employee_user_id": "<id>",
-            "end_at": parse_datetime("2026-11-15T10:57:36.852Z"),
+            "end_at": parse_datetime("2026-11-16T14:37:50.513Z"),
             "hours": 6.0,
-            "id": "b89d931b-7ee4-4d62-bad7-68e75572d155",
+            "id": "a2697ece-f3e5-48ef-8aca-6256de9bfd89",
             "is_approved": False,
             "metadata": [],
-            "start_at": parse_datetime("2023-08-09T12:31:08.792Z"),
-            "updated_at": parse_datetime("2021-07-15T13:36:11.032Z"),
+            "start_at": parse_datetime("2023-08-10T03:55:26.542Z"),
+            "updated_at": parse_datetime("2021-07-15T21:15:07.900Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

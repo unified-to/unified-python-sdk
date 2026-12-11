@@ -5,7 +5,7 @@ from .property_integrationsupport_webhook_events import (
     PropertyIntegrationSupportWebhookEvents,
     PropertyIntegrationSupportWebhookEventsTypedDict,
 )
-from .virtual_webhook_account_id import (
+from .search_name import (
     FromWebhook,
     ListAccountID,
     ListAdID,
@@ -77,6 +77,7 @@ from .virtual_webhook_account_id import (
     ListPageID,
     ListParentID,
     ListPartID,
+    ListPartnerID,
     ListPatientID,
     ListPaymentID,
     ListPayslipID,
@@ -85,6 +86,7 @@ from .virtual_webhook_account_id import (
     ListPracticeareaID,
     ListPractitionerID,
     ListProfileID,
+    ListProgramID,
     ListProjectID,
     ListPropertyID,
     ListQuery,
@@ -154,8 +156,6 @@ from .virtual_webhook_account_id import (
     SearchEmail,
     SearchLinkedinurl,
     SearchName,
-    SearchTwitter,
-    VirtualWebhookAccountID,
 )
 from enum import Enum
 from pydantic import field_serializer, model_serializer
@@ -170,6 +170,18 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class SearchTwitter(str, Enum, metaclass=utils.OpenEnumMeta):
+    SUPPORTED_REQUIRED = "supported-required"
+    SUPPORTED = "supported"
+    NOT_SUPPORTED = "not-supported"
+
+
+class VirtualWebhookAccountID(str, Enum, metaclass=utils.OpenEnumMeta):
+    SUPPORTED_REQUIRED = "supported-required"
+    SUPPORTED = "supported"
+    NOT_SUPPORTED = "not-supported"
 
 
 class VirtualWebhookAdID(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -745,6 +757,7 @@ class IntegrationSupportTypedDict(TypedDict):
     list_page_id: NotRequired[ListPageID]
     list_parent_id: NotRequired[ListParentID]
     list_part_id: NotRequired[ListPartID]
+    list_partner_id: NotRequired[ListPartnerID]
     list_patient_id: NotRequired[ListPatientID]
     list_payment_id: NotRequired[ListPaymentID]
     list_payslip_id: NotRequired[ListPayslipID]
@@ -753,6 +766,7 @@ class IntegrationSupportTypedDict(TypedDict):
     list_practicearea_id: NotRequired[ListPracticeareaID]
     list_practitioner_id: NotRequired[ListPractitionerID]
     list_profile_id: NotRequired[ListProfileID]
+    list_program_id: NotRequired[ListProgramID]
     list_project_id: NotRequired[ListProjectID]
     list_property_id: NotRequired[ListPropertyID]
     list_query: NotRequired[ListQuery]
@@ -1061,6 +1075,8 @@ class IntegrationSupport(BaseModel):
 
     list_part_id: Optional[ListPartID] = None
 
+    list_partner_id: Optional[ListPartnerID] = None
+
     list_patient_id: Optional[ListPatientID] = None
 
     list_payment_id: Optional[ListPaymentID] = None
@@ -1076,6 +1092,8 @@ class IntegrationSupport(BaseModel):
     list_practitioner_id: Optional[ListPractitionerID] = None
 
     list_profile_id: Optional[ListProfileID] = None
+
+    list_program_id: Optional[ListProgramID] = None
 
     list_project_id: Optional[ListProjectID] = None
 
@@ -2032,6 +2050,15 @@ class IntegrationSupport(BaseModel):
                 return value
         return value
 
+    @field_serializer("list_partner_id")
+    def serialize_list_partner_id(self, value):
+        if isinstance(value, str):
+            try:
+                return shared.ListPartnerID(value)
+            except ValueError:
+                return value
+        return value
+
     @field_serializer("list_patient_id")
     def serialize_list_patient_id(self, value):
         if isinstance(value, str):
@@ -2100,6 +2127,15 @@ class IntegrationSupport(BaseModel):
         if isinstance(value, str):
             try:
                 return shared.ListProfileID(value)
+            except ValueError:
+                return value
+        return value
+
+    @field_serializer("list_program_id")
+    def serialize_list_program_id(self, value):
+        if isinstance(value, str):
+            try:
+                return shared.ListProgramID(value)
             except ValueError:
                 return value
         return value
@@ -3569,6 +3605,7 @@ class IntegrationSupport(BaseModel):
                 "list_page_id",
                 "list_parent_id",
                 "list_part_id",
+                "list_partner_id",
                 "list_patient_id",
                 "list_payment_id",
                 "list_payslip_id",
@@ -3577,6 +3614,7 @@ class IntegrationSupport(BaseModel):
                 "list_practicearea_id",
                 "list_practitioner_id",
                 "list_profile_id",
+                "list_program_id",
                 "list_project_id",
                 "list_property_id",
                 "list_query",

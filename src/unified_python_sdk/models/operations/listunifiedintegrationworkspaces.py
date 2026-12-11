@@ -66,6 +66,7 @@ class QueryParamCategories(str, Enum):
     DMS = "dms"
     FHIR = "fhir"
     PRINTING = "printing"
+    AFFILIATE = "affiliate"
 
 
 class ListUnifiedIntegrationWorkspacesRequestTypedDict(TypedDict):

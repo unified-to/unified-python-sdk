@@ -53,4 +53,8 @@ value = GetAccountingInvoiceQueryParamFields.ID
 | `EXCHANGE_RATE`             | exchange_rate               |
 | `IS_INCLUSIVE_OF_TAX`       | is_inclusive_of_tax         |
 | `SALESORDER_IDS`            | salesorder_ids              |
+| `ISSUED_AT`                 | issued_at                   |
+| `DELIVERED_AT`              | delivered_at                |
+| `SERVICE_START_AT`          | service_start_at            |
+| `SERVICE_END_AT`            | service_end_at              |
 | `RAW`                       | raw                         |

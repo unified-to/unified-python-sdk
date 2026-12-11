@@ -62,6 +62,7 @@ class ListUnifiedIntegrationsQueryParamCategories(str, Enum):
     DMS = "dms"
     FHIR = "fhir"
     PRINTING = "printing"
+    AFFILIATE = "affiliate"
 
 
 class ListUnifiedIntegrationsRequestTypedDict(TypedDict):

@@ -91,6 +91,8 @@ class AccountingBillTypedDict(TypedDict):
     created_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     currency: NotRequired[str]
+    delivered_at: NotRequired[datetime]
+    r"""Actual delivery date of the goods or services (EN 16931 BT-72) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     discount_amount: NotRequired[float]
     due_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
@@ -98,6 +100,8 @@ class AccountingBillTypedDict(TypedDict):
     r"""Exchange rate to the base/home currency at the document date"""
     extended_notes: NotRequired[List[AccountingExtendedNoteTypedDict]]
     id: NotRequired[str]
+    issued_at: NotRequired[datetime]
+    r"""Date printed on the document (the invoice date); posted_at is the bookkeeping entry date (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     lineitems: NotRequired[List[AccountingLineitemTypedDict]]
     r"""The bill's line items: what is billed, with the quantity, price and amount of each"""
     metadata: NotRequired[List[AccountingMetadataTypedDict]]
@@ -124,6 +128,10 @@ class AccountingBillTypedDict(TypedDict):
     refunded_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     send: NotRequired[bool]
+    service_end_at: NotRequired[datetime]
+    r"""End of the period the document covers (EN 16931 BT-74) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+    service_start_at: NotRequired[datetime]
+    r"""Start of the period the document covers (EN 16931 BT-73) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     status: NotRequired[AccountingBillStatus]
     sub_total_amount: NotRequired[float]
     r"""Total before tax"""
@@ -158,6 +166,9 @@ class AccountingBill(BaseModel):
 
     currency: Optional[str] = None
 
+    delivered_at: Optional[datetime] = None
+    r"""Actual delivery date of the goods or services (EN 16931 BT-72) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+
     discount_amount: Optional[float] = None
 
     due_at: Optional[datetime] = None
@@ -169,6 +180,9 @@ class AccountingBill(BaseModel):
     extended_notes: Optional[List[AccountingExtendedNote]] = None
 
     id: Optional[str] = None
+
+    issued_at: Optional[datetime] = None
+    r"""Date printed on the document (the invoice date); posted_at is the bookkeeping entry date (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     lineitems: Optional[List[AccountingLineitem]] = None
     r"""The bill's line items: what is billed, with the quantity, price and amount of each"""
@@ -213,6 +227,12 @@ class AccountingBill(BaseModel):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     send: Optional[bool] = None
+
+    service_end_at: Optional[datetime] = None
+    r"""End of the period the document covers (EN 16931 BT-74) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+
+    service_start_at: Optional[datetime] = None
+    r"""Start of the period the document covers (EN 16931 BT-73) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     status: Optional[AccountingBillStatus] = None
 
@@ -283,11 +303,13 @@ class AccountingBill(BaseModel):
                 "contact_id",
                 "created_at",
                 "currency",
+                "delivered_at",
                 "discount_amount",
                 "due_at",
                 "exchange_rate",
                 "extended_notes",
                 "id",
+                "issued_at",
                 "lineitems",
                 "metadata",
                 "notes",
@@ -306,6 +328,8 @@ class AccountingBill(BaseModel):
                 "refund_reason",
                 "refunded_at",
                 "send",
+                "service_end_at",
+                "service_start_at",
                 "status",
                 "sub_total_amount",
                 "tax_amount",

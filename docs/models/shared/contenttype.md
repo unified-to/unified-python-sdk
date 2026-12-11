@@ -1,11 +1,13 @@
 # ContentType
 
+The content that drove the sale
+
 ## Example Usage
 
 ```python
 from unified_python_sdk.models.shared import ContentType
 
-value = ContentType.HTML
+value = ContentType.VIDEO
 
 # Open enum: unrecognized values are captured as UnrecognizedStr
 ```
@@ -15,7 +17,7 @@ value = ContentType.HTML
 
 | Name       | Value      |
 | ---------- | ---------- |
-| `HTML`     | HTML       |
-| `MARKDOWN` | MARKDOWN   |
-| `TEXT`     | TEXT       |
+| `VIDEO`    | VIDEO      |
+| `LIVE`     | LIVE       |
+| `SHOWCASE` | SHOWCASE   |
 | `OTHER`    | OTHER      |

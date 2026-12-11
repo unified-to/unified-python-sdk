@@ -87,6 +87,14 @@ class PropertyWorkspaceIntegrationOverridenScopesTypedDict(TypedDict):
     ads_promoted_read: NotRequired[str]
     ads_report_read: NotRequired[str]
     ads_target_read: NotRequired[str]
+    affiliate_conversion_read: NotRequired[str]
+    affiliate_conversion_write: NotRequired[str]
+    affiliate_partner_read: NotRequired[str]
+    affiliate_partner_write: NotRequired[str]
+    affiliate_program_read: NotRequired[str]
+    affiliate_program_write: NotRequired[str]
+    affiliate_report_read: NotRequired[str]
+    affiliate_report_write: NotRequired[str]
     analytics_event_read: NotRequired[str]
     analytics_event_write: NotRequired[str]
     analytics_property_read: NotRequired[str]
@@ -660,6 +668,22 @@ class PropertyWorkspaceIntegrationOverridenScopes(BaseModel):
     ads_report_read: Optional[str] = None
 
     ads_target_read: Optional[str] = None
+
+    affiliate_conversion_read: Optional[str] = None
+
+    affiliate_conversion_write: Optional[str] = None
+
+    affiliate_partner_read: Optional[str] = None
+
+    affiliate_partner_write: Optional[str] = None
+
+    affiliate_program_read: Optional[str] = None
+
+    affiliate_program_write: Optional[str] = None
+
+    affiliate_report_read: Optional[str] = None
+
+    affiliate_report_write: Optional[str] = None
 
     analytics_event_read: Optional[str] = None
 
@@ -1591,6 +1615,14 @@ class PropertyWorkspaceIntegrationOverridenScopes(BaseModel):
                 "ads_promoted_read",
                 "ads_report_read",
                 "ads_target_read",
+                "affiliate_conversion_read",
+                "affiliate_conversion_write",
+                "affiliate_partner_read",
+                "affiliate_partner_write",
+                "affiliate_program_read",
+                "affiliate_program_write",
+                "affiliate_report_read",
+                "affiliate_report_write",
                 "analytics_event_read",
                 "analytics_event_write",
                 "analytics_property_read",

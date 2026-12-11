@@ -59,3 +59,4 @@ value = PropertyWorkspaceIntegrationCategories.PASSTHROUGH
 | `DMS`          | dms            |
 | `FHIR`         | fhir           |
 | `PRINTING`     | printing       |
+| `AFFILIATE`    | affiliate      |

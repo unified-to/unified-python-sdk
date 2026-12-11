@@ -50,4 +50,8 @@ value = PatchAccountingBillQueryParamFields.ID
 | `SUB_TOTAL_AMOUNT`          | sub_total_amount            |
 | `EXCHANGE_RATE`             | exchange_rate               |
 | `PURCHASEORDER_IDS`         | purchaseorder_ids           |
+| `ISSUED_AT`                 | issued_at                   |
+| `DELIVERED_AT`              | delivered_at                |
+| `SERVICE_START_AT`          | service_start_at            |
+| `SERVICE_END_AT`            | service_end_at              |
 | `RAW`                       | raw                         |

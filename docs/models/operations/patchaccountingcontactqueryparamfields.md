@@ -41,5 +41,6 @@ value = PatchAccountingContactQueryParamFields.ID
 | `WEBSITE`             | website               |
 | `NOTES`               | notes                 |
 | `METADATA`            | metadata              |
+| `REGISTRATION_NUMBER` | registration_number   |
 | `RAW`                 | raw                   |
 | `UNIFIED_PERSON_IDS`  | __unified_person_ids  |

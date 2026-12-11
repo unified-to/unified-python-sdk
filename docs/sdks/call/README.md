@@ -31,16 +31,16 @@ with UnifiedTo(
 
     res = unified_to.call.create_uc_call(request={
         "uc_call": {
-            "answer_at": parse_datetime("2025-06-11T23:32:09.742Z"),
+            "answer_at": parse_datetime("2025-06-12T15:58:19.871Z"),
             "contacts": [],
-            "conversation_identifier": "597decb9-90ac-42f1-804d-2ffaecd43fef",
+            "conversation_identifier": "a301b851-7f31-4bd4-bd16-2c571e9b995b",
             "cost_amount": 2.7016,
             "created_at": parse_datetime("2023-04-22T19:05:34.882Z"),
             "currency": "USD",
             "disposition": "CALLBACK",
             "duration_seconds": 2132.0,
-            "end_at": parse_datetime("2024-06-14T19:17:34.185Z"),
-            "id": "597decb9-90ac-42f1-804d-2ffaecd43fef",
+            "end_at": parse_datetime("2024-06-15T04:06:31.574Z"),
+            "id": "a301b851-7f31-4bd4-bd16-2c571e9b995b",
             "is_private": False,
             "metadata": [
                 {
@@ -48,7 +48,7 @@ with UnifiedTo(
 
                     },
                     "format_": shared.UcMetadataFormat.TEXT,
-                    "id": "48731dd4-74cd-442a-b67c-f375500ccf1a",
+                    "id": "fc093f1f-4f8c-4840-8305-2fc20ecf8d44",
                     "namespace": "custom",
                     "slug": "custom_field",
                     "value": "curo",
@@ -56,7 +56,7 @@ with UnifiedTo(
             ],
             "notes": "Torrens est arbor audentia laboriosam.",
             "queue_identifier": "YvIYeD8s",
-            "start_at": parse_datetime("2023-12-26T17:31:24.427Z"),
+            "start_at": parse_datetime("2023-12-26T22:44:23.999Z"),
             "status": shared.UcCallStatus.IN_PROGRESS,
             "tags": [
                 "ratione",
@@ -66,7 +66,7 @@ with UnifiedTo(
                 "type": shared.PropertyUcCallTelephoneType.MOBILE,
             },
             "type": shared.UcCallType.INBOUND,
-            "updated_at": parse_datetime("2023-08-07T08:38:19.583Z"),
+            "updated_at": parse_datetime("2023-08-07T10:52:51.204Z"),
             "user_phone": "1-894-431-7163 x39343",
         },
         "connection_id": "<id>",
@@ -210,16 +210,16 @@ with UnifiedTo(
 
     res = unified_to.call.patch_uc_call(request={
         "uc_call": {
-            "answer_at": parse_datetime("2025-06-11T23:32:09.757Z"),
+            "answer_at": parse_datetime("2025-06-12T15:58:19.882Z"),
             "contacts": [],
-            "conversation_identifier": "1f8f7691-35e1-4603-b682-74cd81c69ec4",
+            "conversation_identifier": "9a20f16c-3be0-4e5c-a8bc-3760a5f2ac31",
             "cost_amount": 2.7016,
             "created_at": parse_datetime("2023-04-22T19:05:34.882Z"),
             "currency": "USD",
             "disposition": "CALLBACK",
             "duration_seconds": 2132.0,
-            "end_at": parse_datetime("2024-06-14T19:17:34.193Z"),
-            "id": "1f8f7691-35e1-4603-b682-74cd81c69ec4",
+            "end_at": parse_datetime("2024-06-15T04:06:31.580Z"),
+            "id": "9a20f16c-3be0-4e5c-a8bc-3760a5f2ac31",
             "is_private": False,
             "metadata": [
                 {
@@ -227,7 +227,7 @@ with UnifiedTo(
 
                     },
                     "format_": shared.UcMetadataFormat.TEXT,
-                    "id": "9d245e59-1c1b-4e6c-be24-722c7e6ec297",
+                    "id": "4f67b6da-a2f9-437d-a630-36006e8154c7",
                     "namespace": "custom",
                     "slug": "custom_field",
                     "value": "curo",
@@ -235,7 +235,7 @@ with UnifiedTo(
             ],
             "notes": "Torrens est arbor audentia laboriosam.",
             "queue_identifier": "YvIYeD8s",
-            "start_at": parse_datetime("2023-12-26T17:31:24.432Z"),
+            "start_at": parse_datetime("2023-12-26T22:44:24.003Z"),
             "status": shared.UcCallStatus.IN_PROGRESS,
             "tags": [
                 "ratione",
@@ -245,7 +245,7 @@ with UnifiedTo(
                 "type": shared.PropertyUcCallTelephoneType.MOBILE,
             },
             "type": shared.UcCallType.INBOUND,
-            "updated_at": parse_datetime("2023-08-07T08:38:19.586Z"),
+            "updated_at": parse_datetime("2023-08-07T10:52:51.205Z"),
             "user_phone": "1-894-431-7163 x39343",
         },
         "connection_id": "<id>",
@@ -297,16 +297,16 @@ with UnifiedTo(
 
     res = unified_to.call.update_uc_call(request={
         "uc_call": {
-            "answer_at": parse_datetime("2025-06-11T23:32:09.757Z"),
+            "answer_at": parse_datetime("2025-06-12T15:58:19.882Z"),
             "contacts": [],
-            "conversation_identifier": "1f8f7691-35e1-4603-b682-74cd81c69ec4",
+            "conversation_identifier": "9a20f16c-3be0-4e5c-a8bc-3760a5f2ac31",
             "cost_amount": 2.7016,
             "created_at": parse_datetime("2023-04-22T19:05:34.882Z"),
             "currency": "USD",
             "disposition": "CALLBACK",
             "duration_seconds": 2132.0,
-            "end_at": parse_datetime("2024-06-14T19:17:34.193Z"),
-            "id": "1f8f7691-35e1-4603-b682-74cd81c69ec4",
+            "end_at": parse_datetime("2024-06-15T04:06:31.580Z"),
+            "id": "9a20f16c-3be0-4e5c-a8bc-3760a5f2ac31",
             "is_private": False,
             "metadata": [
                 {
@@ -314,7 +314,7 @@ with UnifiedTo(
 
                     },
                     "format_": shared.UcMetadataFormat.TEXT,
-                    "id": "9d245e59-1c1b-4e6c-be24-722c7e6ec297",
+                    "id": "4f67b6da-a2f9-437d-a630-36006e8154c7",
                     "namespace": "custom",
                     "slug": "custom_field",
                     "value": "curo",
@@ -322,7 +322,7 @@ with UnifiedTo(
             ],
             "notes": "Torrens est arbor audentia laboriosam.",
             "queue_identifier": "YvIYeD8s",
-            "start_at": parse_datetime("2023-12-26T17:31:24.432Z"),
+            "start_at": parse_datetime("2023-12-26T22:44:24.003Z"),
             "status": shared.UcCallStatus.IN_PROGRESS,
             "tags": [
                 "ratione",
@@ -332,7 +332,7 @@ with UnifiedTo(
                 "type": shared.PropertyUcCallTelephoneType.MOBILE,
             },
             "type": shared.UcCallType.INBOUND,
-            "updated_at": parse_datetime("2023-08-07T08:38:19.586Z"),
+            "updated_at": parse_datetime("2023-08-07T10:52:51.205Z"),
             "user_phone": "1-894-431-7163 x39343",
         },
         "connection_id": "<id>",
