@@ -122,6 +122,25 @@ class PropertyAdsReportMetricsGroupDeliveryType(
     OTHER = "OTHER"
 
 
+class PropertyAdsReportMetricsGroupDestinationType(
+    str, Enum, metaclass=utils.OpenEnumMeta
+):
+    r"""Where people go when they act on the ad"""
+
+    WEBSITE = "WEBSITE"
+    APP = "APP"
+    MESSAGING = "MESSAGING"
+    MESSENGER = "MESSENGER"
+    WHATSAPP = "WHATSAPP"
+    INSTAGRAM_DIRECT = "INSTAGRAM_DIRECT"
+    LEAD_FORM = "LEAD_FORM"
+    PHONE_CALL = "PHONE_CALL"
+    PROFILE = "PROFILE"
+    SHOP = "SHOP"
+    ON_AD = "ON_AD"
+    OTHER = "OTHER"
+
+
 class PropertyAdsReportMetricsGroupEffectiveStatus(
     str, Enum, metaclass=utils.OpenEnumMeta
 ):
@@ -189,6 +208,8 @@ class PropertyAdsReportMetricsGroupType(str, Enum, metaclass=utils.OpenEnumMeta)
 
 
 class PropertyAdsReportMetricsGroupTypedDict(TypedDict):
+    beneficiary_name: NotRequired[str]
+    r"""Person or organization the ads benefit, shown in the EU ad transparency disclosure (Meta dsa_beneficiary)"""
     bid_amount: NotRequired[float]
     bid_strategy: NotRequired[PropertyAdsReportMetricsGroupBidStrategyTypedDict]
     r"""YOUTUBE_AND_PARTNERS"""
@@ -219,9 +240,13 @@ class PropertyAdsReportMetricsGroupTypedDict(TypedDict):
     r"""Booked delivery goal (Google Ad Manager goal)"""
     delivery_type: NotRequired[PropertyAdsReportMetricsGroupDeliveryType]
     r"""Ad server line item type / delivery class (Google Ad Manager lineItemType)"""
+    destination_type: NotRequired[PropertyAdsReportMetricsGroupDestinationType]
+    r"""Where people go when they act on the ad"""
     effective_status: NotRequired[PropertyAdsReportMetricsGroupEffectiveStatus]
     end_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+    final_url: NotRequired[str]
+    r"""Landing page for the group (Google Ads Performance Max asset group final_urls)"""
     frequency_cap: NotRequired[PropertyAdsReportMetricsGroupFrequencyCapTypedDict]
     has_eu_political_ads: NotRequired[bool]
     id: NotRequired[str]
@@ -236,6 +261,8 @@ class PropertyAdsReportMetricsGroupTypedDict(TypedDict):
     organization_id: NotRequired[str]
     pacing: NotRequired[PropertyAdsReportMetricsGroupPacingTypedDict]
     parent_id: NotRequired[str]
+    payer_name: NotRequired[str]
+    r"""Person or organization paying for the ads, if different from the beneficiary (Meta dsa_payor)"""
     priority: NotRequired[float]
     r"""Ad server delivery priority, lower serves first (Google Ad Manager priority, Kevel priority)"""
     promoted: NotRequired[List[AdsPromotedTypedDict]]
@@ -250,6 +277,9 @@ class PropertyAdsReportMetricsGroupTypedDict(TypedDict):
 
 
 class PropertyAdsReportMetricsGroup(BaseModel):
+    beneficiary_name: Optional[str] = None
+    r"""Person or organization the ads benefit, shown in the EU ad transparency disclosure (Meta dsa_beneficiary)"""
+
     bid_amount: Optional[float] = None
 
     bid_strategy: Optional[PropertyAdsReportMetricsGroupBidStrategy] = None
@@ -298,10 +328,16 @@ class PropertyAdsReportMetricsGroup(BaseModel):
     delivery_type: Optional[PropertyAdsReportMetricsGroupDeliveryType] = None
     r"""Ad server line item type / delivery class (Google Ad Manager lineItemType)"""
 
+    destination_type: Optional[PropertyAdsReportMetricsGroupDestinationType] = None
+    r"""Where people go when they act on the ad"""
+
     effective_status: Optional[PropertyAdsReportMetricsGroupEffectiveStatus] = None
 
     end_at: Optional[datetime] = None
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+
+    final_url: Optional[str] = None
+    r"""Landing page for the group (Google Ads Performance Max asset group final_urls)"""
 
     frequency_cap: Optional[PropertyAdsReportMetricsGroupFrequencyCap] = None
 
@@ -327,6 +363,9 @@ class PropertyAdsReportMetricsGroup(BaseModel):
     pacing: Optional[PropertyAdsReportMetricsGroupPacing] = None
 
     parent_id: Optional[str] = None
+
+    payer_name: Optional[str] = None
+    r"""Person or organization paying for the ads, if different from the beneficiary (Meta dsa_payor)"""
 
     priority: Optional[float] = None
     r"""Ad server delivery priority, lower serves first (Google Ad Manager priority, Kevel priority)"""
@@ -410,6 +449,15 @@ class PropertyAdsReportMetricsGroup(BaseModel):
                 return value
         return value
 
+    @field_serializer("destination_type")
+    def serialize_destination_type(self, value):
+        if isinstance(value, str):
+            try:
+                return shared.PropertyAdsReportMetricsGroupDestinationType(value)
+            except ValueError:
+                return value
+        return value
+
     @field_serializer("effective_status")
     def serialize_effective_status(self, value):
         if isinstance(value, str):
@@ -453,6 +501,7 @@ class PropertyAdsReportMetricsGroup(BaseModel):
     def serialize_model(self, handler):
         optional_fields = set(
             [
+                "beneficiary_name",
                 "bid_amount",
                 "bid_strategy",
                 "billing_event",
@@ -471,8 +520,10 @@ class PropertyAdsReportMetricsGroup(BaseModel):
                 "currency",
                 "delivery_goal",
                 "delivery_type",
+                "destination_type",
                 "effective_status",
                 "end_at",
+                "final_url",
                 "frequency_cap",
                 "has_eu_political_ads",
                 "id",
@@ -484,6 +535,7 @@ class PropertyAdsReportMetricsGroup(BaseModel):
                 "organization_id",
                 "pacing",
                 "parent_id",
+                "payer_name",
                 "priority",
                 "promoted",
                 "raw",

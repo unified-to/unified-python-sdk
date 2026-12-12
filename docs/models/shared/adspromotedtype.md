@@ -32,3 +32,5 @@ value = AdsPromotedType.PAGE_ID
 | `PRODUCT_ID`           | PRODUCT_ID             |
 | `TWEET_ID`             | TWEET_ID               |
 | `AD_GROUP_TYPE`        | AD_GROUP_TYPE          |
+| `INSTAGRAM_ACCOUNT_ID` | INSTAGRAM_ACCOUNT_ID   |
+| `POST_ID`              | POST_ID                |

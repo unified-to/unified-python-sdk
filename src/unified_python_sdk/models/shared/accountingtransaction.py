@@ -53,7 +53,7 @@ class AccountingTransactionTypedDict(TypedDict):
     currency: NotRequired[str]
     customer_message: NotRequired[str]
     exchange_rate: NotRequired[float]
-    r"""Exchange rate to the base/home currency at the transaction date"""
+    r"""Exchange rate to the base/home currency at the transaction date; base/home-currency units per 1 unit of the record currency (e.g. 0.92 for USD when the base currency is EUR)"""
     id: NotRequired[str]
     lineitems: NotRequired[List[AccountingTransactionLineItemTypedDict]]
     memo: NotRequired[str]
@@ -99,7 +99,7 @@ class AccountingTransaction(BaseModel):
     customer_message: Optional[str] = None
 
     exchange_rate: Optional[float] = None
-    r"""Exchange rate to the base/home currency at the transaction date"""
+    r"""Exchange rate to the base/home currency at the transaction date; base/home-currency units per 1 unit of the record currency (e.g. 0.92 for USD when the base currency is EUR)"""
 
     id: Optional[str] = None
 

@@ -55,6 +55,8 @@ class CreateAdsCreativeQueryParamFields(str, Enum):
     LABELS = "labels"
     METADATA = "metadata"
     RAW = "raw"
+    HEADLINES = "headlines"
+    DESCRIPTIONS = "descriptions"
 
 
 class CreateAdsCreativeRequestTypedDict(TypedDict):

@@ -32,7 +32,7 @@ with UnifiedTo(
 
     res = unified_to.timeoff.create_hris_timeoff(request={
         "hris_timeoff": {
-            "approved_at": parse_datetime("2022-02-27T06:01:45.470Z"),
+            "approved_at": parse_datetime("2022-02-27T07:46:16.240Z"),
             "attachments": [
                 {
                     "content_type": "application/pdf",
@@ -46,16 +46,16 @@ with UnifiedTo(
             "created_at": parse_datetime("2021-10-06T18:00:20.615Z"),
             "duration": 4.0,
             "duration_type": shared.DurationType.DAY,
-            "end_at": parse_datetime("2025-01-30T09:34:48.092Z"),
-            "id": "7371bf23-d38a-41ce-b43a-65a0c5382e90",
+            "end_at": parse_datetime("2025-01-31T00:17:15.270Z"),
+            "id": "4b4b5de5-4e2e-424e-9359-6c5647d4e91f",
             "is_paid": True,
             "metadata": [],
             "original_type": "blandior ventus",
             "reason": "tam",
-            "start_at": parse_datetime("2023-09-24T03:46:07.039Z"),
+            "start_at": parse_datetime("2023-09-24T12:28:36.602Z"),
             "status": shared.HrisTimeoffStatus.DENIED,
             "type": shared.HrisTimeoffType.IN_LIEU,
-            "updated_at": parse_datetime("2022-07-20T13:20:36.708Z"),
+            "updated_at": parse_datetime("2022-07-20T16:49:29.674Z"),
             "user_id": "<id>",
         },
         "connection_id": "<id>",
@@ -199,7 +199,7 @@ with UnifiedTo(
 
     res = unified_to.timeoff.patch_hris_timeoff(request={
         "hris_timeoff": {
-            "approved_at": parse_datetime("2022-02-27T06:01:45.470Z"),
+            "approved_at": parse_datetime("2022-02-27T07:46:16.240Z"),
             "attachments": [
                 {
                     "content_type": "application/pdf",
@@ -213,16 +213,16 @@ with UnifiedTo(
             "created_at": parse_datetime("2021-10-06T18:00:20.615Z"),
             "duration": 4.0,
             "duration_type": shared.DurationType.DAY,
-            "end_at": parse_datetime("2025-01-30T09:34:48.097Z"),
-            "id": "c9b901ff-5163-4a05-9219-60524e0aa5f0",
+            "end_at": parse_datetime("2025-01-31T00:17:15.273Z"),
+            "id": "dbe5ee0c-f581-4a6d-a8da-2afe84dceb22",
             "is_paid": True,
             "metadata": [],
             "original_type": "blandior ventus",
             "reason": "tam",
-            "start_at": parse_datetime("2023-09-24T03:46:07.042Z"),
+            "start_at": parse_datetime("2023-09-24T12:28:36.604Z"),
             "status": shared.HrisTimeoffStatus.DENIED,
             "type": shared.HrisTimeoffType.IN_LIEU,
-            "updated_at": parse_datetime("2022-07-20T13:20:36.710Z"),
+            "updated_at": parse_datetime("2022-07-20T16:49:29.675Z"),
             "user_id": "<id>",
         },
         "connection_id": "<id>",
@@ -321,7 +321,7 @@ with UnifiedTo(
 
     res = unified_to.timeoff.update_hris_timeoff(request={
         "hris_timeoff": {
-            "approved_at": parse_datetime("2022-02-27T06:01:45.470Z"),
+            "approved_at": parse_datetime("2022-02-27T07:46:16.240Z"),
             "attachments": [
                 {
                     "content_type": "application/pdf",
@@ -335,16 +335,16 @@ with UnifiedTo(
             "created_at": parse_datetime("2021-10-06T18:00:20.615Z"),
             "duration": 4.0,
             "duration_type": shared.DurationType.DAY,
-            "end_at": parse_datetime("2025-01-30T09:34:48.097Z"),
-            "id": "c9b901ff-5163-4a05-9219-60524e0aa5f0",
+            "end_at": parse_datetime("2025-01-31T00:17:15.273Z"),
+            "id": "dbe5ee0c-f581-4a6d-a8da-2afe84dceb22",
             "is_paid": True,
             "metadata": [],
             "original_type": "blandior ventus",
             "reason": "tam",
-            "start_at": parse_datetime("2023-09-24T03:46:07.042Z"),
+            "start_at": parse_datetime("2023-09-24T12:28:36.604Z"),
             "status": shared.HrisTimeoffStatus.DENIED,
             "type": shared.HrisTimeoffType.IN_LIEU,
-            "updated_at": parse_datetime("2022-07-20T13:20:36.710Z"),
+            "updated_at": parse_datetime("2022-07-20T16:49:29.675Z"),
             "user_id": "<id>",
         },
         "connection_id": "<id>",

@@ -73,7 +73,7 @@ class AccountingQuoteTypedDict(TypedDict):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     currency: NotRequired[str]
     currency_rate: NotRequired[float]
-    r"""exchange rate to the organization's base currency"""
+    r"""exchange rate to the organization's base currency; base/home-currency units per 1 unit of the record currency (e.g. 0.92 for USD when the base currency is EUR)"""
     customer_message: NotRequired[str]
     r"""customer-visible message"""
     declined_at: NotRequired[datetime]
@@ -140,7 +140,7 @@ class AccountingQuote(BaseModel):
     currency: Optional[str] = None
 
     currency_rate: Optional[float] = None
-    r"""exchange rate to the organization's base currency"""
+    r"""exchange rate to the organization's base currency; base/home-currency units per 1 unit of the record currency (e.g. 0.92 for USD when the base currency is EUR)"""
 
     customer_message: Optional[str] = None
     r"""customer-visible message"""

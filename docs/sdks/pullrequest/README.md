@@ -32,9 +32,9 @@ with UnifiedTo(
 
     res = unified_to.pullrequest.create_repo_pullrequest(request={
         "repo_pullrequest": {
-            "closed_at": parse_datetime("2025-05-31T23:59:26.683Z"),
+            "closed_at": parse_datetime("2025-06-01T13:40:56.495Z"),
             "created_at": parse_datetime("2023-02-27T09:37:13.663Z"),
-            "id": "f670f5b2-c79f-4084-826b-72377db30a08",
+            "id": "4626b3ee-1b15-40dc-b72a-c8330d40b201",
             "labels": [
                 "crudelis",
                 "uxor",
@@ -43,7 +43,7 @@ with UnifiedTo(
             "notes": "Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.",
             "status": shared.RepoPullrequestStatus.APPROVED,
             "title": "compress redundant application",
-            "updated_at": parse_datetime("2026-02-26T16:53:38.315Z"),
+            "updated_at": parse_datetime("2026-02-27T11:04:49.287Z"),
         },
         "connection_id": "<id>",
     })
@@ -186,9 +186,9 @@ with UnifiedTo(
 
     res = unified_to.pullrequest.patch_repo_pullrequest(request={
         "repo_pullrequest": {
-            "closed_at": parse_datetime("2025-05-31T23:59:26.687Z"),
+            "closed_at": parse_datetime("2025-06-01T13:40:56.498Z"),
             "created_at": parse_datetime("2023-02-27T09:37:13.663Z"),
-            "id": "f0e88770-7c23-4d06-b90a-7bb12461ef96",
+            "id": "2f90dc6f-f600-4750-b0bc-08bb70ddf6e1",
             "labels": [
                 "crudelis",
                 "uxor",
@@ -197,7 +197,7 @@ with UnifiedTo(
             "notes": "Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.",
             "status": shared.RepoPullrequestStatus.APPROVED,
             "title": "compress redundant application",
-            "updated_at": parse_datetime("2026-02-26T16:53:38.320Z"),
+            "updated_at": parse_datetime("2026-02-27T11:04:49.290Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -295,9 +295,9 @@ with UnifiedTo(
 
     res = unified_to.pullrequest.update_repo_pullrequest(request={
         "repo_pullrequest": {
-            "closed_at": parse_datetime("2025-05-31T23:59:26.687Z"),
+            "closed_at": parse_datetime("2025-06-01T13:40:56.498Z"),
             "created_at": parse_datetime("2023-02-27T09:37:13.663Z"),
-            "id": "f0e88770-7c23-4d06-b90a-7bb12461ef96",
+            "id": "2f90dc6f-f600-4750-b0bc-08bb70ddf6e1",
             "labels": [
                 "crudelis",
                 "uxor",
@@ -306,7 +306,7 @@ with UnifiedTo(
             "notes": "Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.",
             "status": shared.RepoPullrequestStatus.APPROVED,
             "title": "compress redundant application",
-            "updated_at": parse_datetime("2026-02-26T16:53:38.320Z"),
+            "updated_at": parse_datetime("2026-02-27T11:04:49.290Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

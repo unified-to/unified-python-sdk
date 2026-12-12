@@ -29,7 +29,7 @@ class ComputeUsageCategory(str, Enum, metaclass=utils.OpenEnumMeta):
     OTHER = "OTHER"
 
 
-class Unit(str, Enum, metaclass=utils.OpenEnumMeta):
+class ComputeUsageUnit(str, Enum, metaclass=utils.OpenEnumMeta):
     r"""Unit of quantity"""
 
     GPU_HOUR = "GPU_HOUR"
@@ -63,7 +63,7 @@ class ComputeUsageTypedDict(TypedDict):
     r"""Raw data from integration"""
     start_at: NotRequired[datetime]
     r"""Start of the usage period (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
-    unit: NotRequired[Unit]
+    unit: NotRequired[ComputeUsageUnit]
     r"""Unit of quantity"""
     updated_at: NotRequired[datetime]
     r"""When the usage record was last updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
@@ -102,7 +102,7 @@ class ComputeUsage(BaseModel):
     start_at: Optional[datetime] = None
     r"""Start of the usage period (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
-    unit: Optional[Unit] = None
+    unit: Optional[ComputeUsageUnit] = None
     r"""Unit of quantity"""
 
     updated_at: Optional[datetime] = None
@@ -121,7 +121,7 @@ class ComputeUsage(BaseModel):
     def serialize_unit(self, value):
         if isinstance(value, str):
             try:
-                return shared.Unit(value)
+                return shared.ComputeUsageUnit(value)
             except ValueError:
                 return value
         return value

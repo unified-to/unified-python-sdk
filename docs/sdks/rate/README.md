@@ -28,7 +28,7 @@ with UnifiedTo(
     res = unified_to.rate.create_shipping_rate(request={
         "shipping_rate": {
             "currency": "USD",
-            "id": "52f94aa7-547b-4803-a7be-c21b4414d487",
+            "id": "cfb19c9a-5044-4ad9-9a05-ebae0a39bd9a",
             "metadata": [],
             "rates": [
                 {

@@ -48,6 +48,7 @@ class AccountingSalesreceiptTypedDict(TypedDict):
     currency: NotRequired[str]
     discount_amount: NotRequired[float]
     exchange_rate: NotRequired[float]
+    r"""Exchange rate to the base/home currency; base/home-currency units per 1 unit of the record currency (e.g. 0.92 for USD when the base currency is EUR)"""
     id: NotRequired[str]
     is_inclusive_of_tax: NotRequired[bool]
     lineitems: NotRequired[List[AccountingLineitemTypedDict]]
@@ -94,6 +95,7 @@ class AccountingSalesreceipt(BaseModel):
     discount_amount: Optional[float] = None
 
     exchange_rate: Optional[float] = None
+    r"""Exchange rate to the base/home currency; base/home-currency units per 1 unit of the record currency (e.g. 0.92 for USD when the base currency is EUR)"""
 
     id: Optional[str] = None
 

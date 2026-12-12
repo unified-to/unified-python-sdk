@@ -18,7 +18,7 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
-class Source(str, Enum, metaclass=utils.OpenEnumMeta):
+class PlmPartSource(str, Enum, metaclass=utils.OpenEnumMeta):
     r"""Whether a part is made in-house or bought"""
 
     MAKE = "MAKE"
@@ -77,7 +77,7 @@ class PlmPartTypedDict(TypedDict):
     r"""Raw data from integration"""
     revision: NotRequired[str]
     r"""Revision label, e.g. B"""
-    source: NotRequired[Source]
+    source: NotRequired[PlmPartSource]
     r"""Whether a part is made in-house or bought"""
     status: NotRequired[PlmPartStatus]
     r"""Normalized lifecycle status"""
@@ -137,7 +137,7 @@ class PlmPart(BaseModel):
     revision: Optional[str] = None
     r"""Revision label, e.g. B"""
 
-    source: Optional[Source] = None
+    source: Optional[PlmPartSource] = None
     r"""Whether a part is made in-house or bought"""
 
     status: Optional[PlmPartStatus] = None
@@ -161,7 +161,7 @@ class PlmPart(BaseModel):
     def serialize_source(self, value):
         if isinstance(value, str):
             try:
-                return shared.Source(value)
+                return shared.PlmPartSource(value)
             except ValueError:
                 return value
         return value

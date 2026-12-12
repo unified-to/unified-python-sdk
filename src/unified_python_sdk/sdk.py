@@ -38,6 +38,8 @@ if TYPE_CHECKING:
     from unified_python_sdk.asset import Asset
     from unified_python_sdk.ats import Ats
     from unified_python_sdk.attendance import Attendance
+    from unified_python_sdk.audience import Audience
+    from unified_python_sdk.audiencemember import Audiencemember
     from unified_python_sdk.audit import Audit
     from unified_python_sdk.auth import Auth
     from unified_python_sdk.availability import Availability
@@ -78,6 +80,7 @@ if TYPE_CHECKING:
     from unified_python_sdk.content import Content
     from unified_python_sdk.conversation import Conversation
     from unified_python_sdk.conversion import Conversion
+    from unified_python_sdk.conversionevent import Conversionevent
     from unified_python_sdk.course import Course
     from unified_python_sdk.coverage import Coverage
     from unified_python_sdk.creative import Creative
@@ -136,6 +139,7 @@ if TYPE_CHECKING:
     from unified_python_sdk.job import Job
     from unified_python_sdk.journal import Journal
     from unified_python_sdk.key import Key
+    from unified_python_sdk.keyword import Keyword
     from unified_python_sdk.kms import Kms
     from unified_python_sdk.label import Label
     from unified_python_sdk.lead import Lead
@@ -312,16 +316,20 @@ class UnifiedTo(BaseSDK):
     ads: "Ads"
     ad: "Ad"
     asset: "Asset"
+    audience: "Audience"
+    audiencemember: "Audiencemember"
     campaign: "Campaign"
+    conversion: "Conversion"
+    conversionevent: "Conversionevent"
     creative: "Creative"
     group: "Group"
     insertionorder: "Insertionorder"
     inventory: "Inventory"
+    keyword: "Keyword"
     promoted: "Promoted"
     report: "Report"
     target: "Target"
     affiliate: "Affiliate"
-    conversion: "Conversion"
     partner: "Partner"
     program: "Program"
     analytics: "Analytics"
@@ -572,16 +580,20 @@ class UnifiedTo(BaseSDK):
         "ads": ("unified_python_sdk.ads", "Ads"),
         "ad": ("unified_python_sdk.ad", "Ad"),
         "asset": ("unified_python_sdk.asset", "Asset"),
+        "audience": ("unified_python_sdk.audience", "Audience"),
+        "audiencemember": ("unified_python_sdk.audiencemember", "Audiencemember"),
         "campaign": ("unified_python_sdk.campaign", "Campaign"),
+        "conversion": ("unified_python_sdk.conversion", "Conversion"),
+        "conversionevent": ("unified_python_sdk.conversionevent", "Conversionevent"),
         "creative": ("unified_python_sdk.creative", "Creative"),
         "group": ("unified_python_sdk.group", "Group"),
         "insertionorder": ("unified_python_sdk.insertionorder", "Insertionorder"),
         "inventory": ("unified_python_sdk.inventory", "Inventory"),
+        "keyword": ("unified_python_sdk.keyword", "Keyword"),
         "promoted": ("unified_python_sdk.promoted", "Promoted"),
         "report": ("unified_python_sdk.report", "Report"),
         "target": ("unified_python_sdk.target", "Target"),
         "affiliate": ("unified_python_sdk.affiliate", "Affiliate"),
-        "conversion": ("unified_python_sdk.conversion", "Conversion"),
         "partner": ("unified_python_sdk.partner", "Partner"),
         "program": ("unified_python_sdk.program", "Program"),
         "analytics": ("unified_python_sdk.analytics", "Analytics"),

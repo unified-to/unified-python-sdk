@@ -26,7 +26,7 @@ class AccountingLineitemTypedDict(TypedDict):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     discount_amount: NotRequired[float]
     exchange_rate: NotRequired[float]
-    r"""The exchange rate applied to this line, for multi-currency documents"""
+    r"""The exchange rate applied to this line, for multi-currency documents; base/home-currency units per 1 unit of the record currency (e.g. 0.92 for USD when the base currency is EUR)"""
     fees: NotRequired[List[AccountingFeeTypedDict]]
     id: NotRequired[str]
     is_billable: NotRequired[bool]
@@ -75,7 +75,7 @@ class AccountingLineitem(BaseModel):
     discount_amount: Optional[float] = None
 
     exchange_rate: Optional[float] = None
-    r"""The exchange rate applied to this line, for multi-currency documents"""
+    r"""The exchange rate applied to this line, for multi-currency documents; base/home-currency units per 1 unit of the record currency (e.g. 0.92 for USD when the base currency is EUR)"""
 
     fees: Optional[List[AccountingFee]] = None
 

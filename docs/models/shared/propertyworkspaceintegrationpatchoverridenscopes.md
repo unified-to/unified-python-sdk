@@ -64,8 +64,16 @@
 | `ads_ad_write`                         | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
 | `ads_asset_read`                       | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
 | `ads_asset_write`                      | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
+| `ads_audience_read`                    | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
+| `ads_audience_write`                   | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
+| `ads_audiencemember_read`              | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
+| `ads_audiencemember_write`             | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
 | `ads_campaign_read`                    | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
 | `ads_campaign_write`                   | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
+| `ads_conversion_read`                  | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
+| `ads_conversion_write`                 | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
+| `ads_conversionevent_read`             | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
+| `ads_conversionevent_write`            | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
 | `ads_creative_read`                    | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
 | `ads_creative_write`                   | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
 | `ads_group_read`                       | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
@@ -73,6 +81,8 @@
 | `ads_insertionorder_read`              | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
 | `ads_insertionorder_write`             | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
 | `ads_inventory_read`                   | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
+| `ads_keyword_read`                     | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
+| `ads_keyword_write`                    | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
 | `ads_organization_read`                | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
 | `ads_organization_write`               | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |
 | `ads_promoted_read`                    | *Optional[str]*                        | :heavy_minus_sign:                     | N/A                                    |

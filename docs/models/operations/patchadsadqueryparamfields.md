@@ -35,5 +35,14 @@ value = PatchAdsAdQueryParamFields.ID
 | `PATH2`              | path2                |
 | `PROMOTED`           | promoted             |
 | `LOGO_CREATIVE_ID`   | logo_creative_id     |
+| `HEADLINES`          | headlines            |
+| `DESCRIPTIONS`       | descriptions         |
+| `LONG_HEADLINE`      | long_headline        |
+| `BUSINESS_NAME`      | business_name        |
+| `ASSET_IDS`          | asset_ids            |
+| `APPROVAL_STATUS`    | approval_status      |
+| `POLICY_ISSUES`      | policy_issues        |
+| `AD_STRENGTH`        | ad_strength          |
 | `METADATA`           | metadata             |
 | `RAW`                | raw                  |
+| `EFFECTIVE_STATUS`   | effective_status     |

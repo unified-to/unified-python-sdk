@@ -23,3 +23,4 @@ value = HrisGroupType.TEAM
 | `BRANCH`         | BRANCH           |
 | `SUB_DEPARTMENT` | SUB_DEPARTMENT   |
 | `PAY_GROUP`      | PAY_GROUP        |
+| `COST_CENTER`    | COST_CENTER      |

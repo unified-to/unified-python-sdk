@@ -5,7 +5,7 @@
 ```python
 from unified_python_sdk.models.shared import MatchType
 
-value = MatchType.BROAD
+value = MatchType.CONTAINS
 
 # Open enum: unrecognized values are captured as UnrecognizedStr
 ```
@@ -13,8 +13,8 @@ value = MatchType.BROAD
 
 ## Values
 
-| Name     | Value    |
-| -------- | -------- |
-| `BROAD`  | BROAD    |
-| `PHRASE` | PHRASE   |
-| `EXACT`  | EXACT    |
+| Name          | Value         |
+| ------------- | ------------- |
+| `CONTAINS`    | CONTAINS      |
+| `EQUALS`      | EQUALS        |
+| `STARTS_WITH` | STARTS_WITH   |

@@ -21,7 +21,9 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
-class PresenceType(str, Enum, metaclass=utils.OpenEnumMeta):
+class PropertyAdsCampaignTargetingGeographicPresenceType(
+    str, Enum, metaclass=utils.OpenEnumMeta
+):
     PRESENCE = "PRESENCE"
     PRESENCE_OR_INTEREST = "PRESENCE_OR_INTEREST"
 
@@ -38,7 +40,7 @@ class PropertyAdsCampaignTargetingGeographicTypedDict(TypedDict):
         List[PropertyAdsCampaignTargetingGeographicLocationTypes]
     ]
     postal_codes: NotRequired[List[TargetRefTypedDict]]
-    presence_type: NotRequired[PresenceType]
+    presence_type: NotRequired[PropertyAdsCampaignTargetingGeographicPresenceType]
     regions: NotRequired[List[TargetRefTypedDict]]
     us_dmas: NotRequired[List[TargetRefTypedDict]]
 
@@ -64,7 +66,7 @@ class PropertyAdsCampaignTargetingGeographic(BaseModel):
 
     postal_codes: Optional[List[TargetRef]] = None
 
-    presence_type: Optional[PresenceType] = None
+    presence_type: Optional[PropertyAdsCampaignTargetingGeographicPresenceType] = None
 
     regions: Optional[List[TargetRef]] = None
 
@@ -74,7 +76,7 @@ class PropertyAdsCampaignTargetingGeographic(BaseModel):
     def serialize_presence_type(self, value):
         if isinstance(value, str):
             try:
-                return shared.PresenceType(value)
+                return shared.PropertyAdsCampaignTargetingGeographicPresenceType(value)
             except ValueError:
                 return value
         return value

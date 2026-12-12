@@ -61,6 +61,10 @@ class ListAdsGroupsQueryParamFields(str, Enum):
     DELIVERY_GOAL = "delivery_goal"
     CREATIVE_SIZES = "creative_sizes"
     CONVERSION_TRACKING = "conversion_tracking"
+    BENEFICIARY_NAME = "beneficiary_name"
+    PAYER_NAME = "payer_name"
+    DESTINATION_TYPE = "destination_type"
+    FINAL_URL = "final_url"
 
 
 class ListAdsGroupsRequestTypedDict(TypedDict):

@@ -75,6 +75,7 @@ class ListHrisEmployeesQueryParamFields(str, Enum):
     IS_I9_VERIFIED = "is_i9_verified"
     I9_VERIFIED_AT = "i9_verified_at"
     VISAS = "visas"
+    JOB_LEVEL = "job_level"
     RAW = "raw"
     UNIFIED_PERSON_IDS = "__unified_person_ids"
 

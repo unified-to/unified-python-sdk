@@ -54,7 +54,7 @@ class AccountingExpenseTypedDict(TypedDict):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     currency: NotRequired[str]
     exchange_rate: NotRequired[float]
-    r"""Exchange rate to the base/home currency at the expense date"""
+    r"""Exchange rate to the base/home currency at the expense date; base/home-currency units per 1 unit of the record currency (e.g. 0.92 for USD when the base currency is EUR)"""
     external_number: NotRequired[str]
     id: NotRequired[str]
     lineitems: NotRequired[List[AccountingLineitemTypedDict]]
@@ -110,7 +110,7 @@ class AccountingExpense(BaseModel):
     currency: Optional[str] = None
 
     exchange_rate: Optional[float] = None
-    r"""Exchange rate to the base/home currency at the expense date"""
+    r"""Exchange rate to the base/home currency at the expense date; base/home-currency units per 1 unit of the record currency (e.g. 0.92 for USD when the base currency is EUR)"""
 
     external_number: Optional[str] = None
 

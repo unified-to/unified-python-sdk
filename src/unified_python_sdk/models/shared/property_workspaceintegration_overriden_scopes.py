@@ -73,8 +73,16 @@ class PropertyWorkspaceIntegrationOverridenScopesTypedDict(TypedDict):
     ads_ad_write: NotRequired[str]
     ads_asset_read: NotRequired[str]
     ads_asset_write: NotRequired[str]
+    ads_audience_read: NotRequired[str]
+    ads_audience_write: NotRequired[str]
+    ads_audiencemember_read: NotRequired[str]
+    ads_audiencemember_write: NotRequired[str]
     ads_campaign_read: NotRequired[str]
     ads_campaign_write: NotRequired[str]
+    ads_conversion_read: NotRequired[str]
+    ads_conversion_write: NotRequired[str]
+    ads_conversionevent_read: NotRequired[str]
+    ads_conversionevent_write: NotRequired[str]
     ads_creative_read: NotRequired[str]
     ads_creative_write: NotRequired[str]
     ads_group_read: NotRequired[str]
@@ -82,6 +90,8 @@ class PropertyWorkspaceIntegrationOverridenScopesTypedDict(TypedDict):
     ads_insertionorder_read: NotRequired[str]
     ads_insertionorder_write: NotRequired[str]
     ads_inventory_read: NotRequired[str]
+    ads_keyword_read: NotRequired[str]
+    ads_keyword_write: NotRequired[str]
     ads_organization_read: NotRequired[str]
     ads_organization_write: NotRequired[str]
     ads_promoted_read: NotRequired[str]
@@ -641,9 +651,25 @@ class PropertyWorkspaceIntegrationOverridenScopes(BaseModel):
 
     ads_asset_write: Optional[str] = None
 
+    ads_audience_read: Optional[str] = None
+
+    ads_audience_write: Optional[str] = None
+
+    ads_audiencemember_read: Optional[str] = None
+
+    ads_audiencemember_write: Optional[str] = None
+
     ads_campaign_read: Optional[str] = None
 
     ads_campaign_write: Optional[str] = None
+
+    ads_conversion_read: Optional[str] = None
+
+    ads_conversion_write: Optional[str] = None
+
+    ads_conversionevent_read: Optional[str] = None
+
+    ads_conversionevent_write: Optional[str] = None
 
     ads_creative_read: Optional[str] = None
 
@@ -658,6 +684,10 @@ class PropertyWorkspaceIntegrationOverridenScopes(BaseModel):
     ads_insertionorder_write: Optional[str] = None
 
     ads_inventory_read: Optional[str] = None
+
+    ads_keyword_read: Optional[str] = None
+
+    ads_keyword_write: Optional[str] = None
 
     ads_organization_read: Optional[str] = None
 
@@ -1601,8 +1631,16 @@ class PropertyWorkspaceIntegrationOverridenScopes(BaseModel):
                 "ads_ad_write",
                 "ads_asset_read",
                 "ads_asset_write",
+                "ads_audience_read",
+                "ads_audience_write",
+                "ads_audiencemember_read",
+                "ads_audiencemember_write",
                 "ads_campaign_read",
                 "ads_campaign_write",
+                "ads_conversion_read",
+                "ads_conversion_write",
+                "ads_conversionevent_read",
+                "ads_conversionevent_write",
                 "ads_creative_read",
                 "ads_creative_write",
                 "ads_group_read",
@@ -1610,6 +1648,8 @@ class PropertyWorkspaceIntegrationOverridenScopes(BaseModel):
                 "ads_insertionorder_read",
                 "ads_insertionorder_write",
                 "ads_inventory_read",
+                "ads_keyword_read",
+                "ads_keyword_write",
                 "ads_organization_read",
                 "ads_organization_write",
                 "ads_promoted_read",

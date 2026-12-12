@@ -174,6 +174,11 @@ value = WebhookObjectType.ACCOUNTING_ACCOUNT
 | `ADS_GROUP`                      | ads_group                        |
 | `ADS_CREATIVE`                   | ads_creative                     |
 | `ADS_ASSET`                      | ads_asset                        |
+| `ADS_CONVERSION`                 | ads_conversion                   |
+| `ADS_CONVERSIONEVENT`            | ads_conversionevent              |
+| `ADS_AUDIENCE`                   | ads_audience                     |
+| `ADS_AUDIENCEMEMBER`             | ads_audiencemember               |
+| `ADS_KEYWORD`                    | ads_keyword                      |
 | `ADS_INSERTIONORDER`             | ads_insertionorder               |
 | `ADS_TARGET`                     | ads_target                       |
 | `ADS_PROMOTED`                   | ads_promoted                     |

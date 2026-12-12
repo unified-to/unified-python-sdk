@@ -6,49 +6,71 @@
 
 * [create_ads_ad](#create_ads_ad) - Create an ad
 * [create_ads_asset](#create_ads_asset) - Create an asset
+* [create_ads_audience](#create_ads_audience) - Create an audience
+* [create_ads_audiencemember](#create_ads_audiencemember) - Create an audiencemember
 * [create_ads_campaign](#create_ads_campaign) - Create a campaign
+* [create_ads_conversion](#create_ads_conversion) - Create a conversion
+* [create_ads_conversionevent](#create_ads_conversionevent) - Create a conversionevent
 * [create_ads_creative](#create_ads_creative) - Create a creative
 * [create_ads_group](#create_ads_group) - Create a group
 * [create_ads_insertionorder](#create_ads_insertionorder) - Create an insertionorder
+* [create_ads_keyword](#create_ads_keyword) - Create a keyword
 * [create_ads_organization](#create_ads_organization) - Create an organization
 * [get_ads_ad](#get_ads_ad) - Retrieve an ad
 * [get_ads_asset](#get_ads_asset) - Retrieve an asset
+* [get_ads_audience](#get_ads_audience) - Retrieve an audience
 * [get_ads_campaign](#get_ads_campaign) - Retrieve a campaign
+* [get_ads_conversion](#get_ads_conversion) - Retrieve a conversion
 * [get_ads_creative](#get_ads_creative) - Retrieve a creative
 * [get_ads_group](#get_ads_group) - Retrieve a group
 * [get_ads_insertionorder](#get_ads_insertionorder) - Retrieve an insertionorder
 * [get_ads_inventory](#get_ads_inventory) - Retrieve an inventory
+* [get_ads_keyword](#get_ads_keyword) - Retrieve a keyword
 * [get_ads_organization](#get_ads_organization) - Retrieve an organization
 * [get_ads_promoted](#get_ads_promoted) - Retrieve a promoted
 * [get_ads_target](#get_ads_target) - Retrieve a target
 * [list_ads_ads](#list_ads_ads) - List all ads
 * [list_ads_assets](#list_ads_assets) - List all assets
+* [list_ads_audiences](#list_ads_audiences) - List all audiences
 * [list_ads_campaigns](#list_ads_campaigns) - List all campaigns
+* [list_ads_conversions](#list_ads_conversions) - List all conversions
 * [list_ads_creatives](#list_ads_creatives) - List all creatives
 * [list_ads_groups](#list_ads_groups) - List all groups
 * [list_ads_insertionorders](#list_ads_insertionorders) - List all insertionorders
 * [list_ads_inventories](#list_ads_inventories) - List all inventories
+* [list_ads_keywords](#list_ads_keywords) - List all keywords
 * [list_ads_organizations](#list_ads_organizations) - List all organizations
 * [list_ads_promoteds](#list_ads_promoteds) - List all promoteds
 * [list_ads_reports](#list_ads_reports) - List all reports
 * [list_ads_targets](#list_ads_targets) - List all targets
 * [patch_ads_ad](#patch_ads_ad) - Update an ad
+* [patch_ads_asset](#patch_ads_asset) - Update an asset
+* [patch_ads_audience](#patch_ads_audience) - Update an audience
 * [patch_ads_campaign](#patch_ads_campaign) - Update a campaign
+* [patch_ads_conversion](#patch_ads_conversion) - Update a conversion
 * [patch_ads_creative](#patch_ads_creative) - Update a creative
 * [patch_ads_group](#patch_ads_group) - Update a group
 * [patch_ads_insertionorder](#patch_ads_insertionorder) - Update an insertionorder
+* [patch_ads_keyword](#patch_ads_keyword) - Update a keyword
 * [patch_ads_organization](#patch_ads_organization) - Update an organization
 * [remove_ads_ad](#remove_ads_ad) - Remove an ad
+* [remove_ads_audience](#remove_ads_audience) - Remove an audience
 * [remove_ads_campaign](#remove_ads_campaign) - Remove a campaign
+* [remove_ads_conversion](#remove_ads_conversion) - Remove a conversion
 * [remove_ads_creative](#remove_ads_creative) - Remove a creative
 * [remove_ads_group](#remove_ads_group) - Remove a group
 * [remove_ads_insertionorder](#remove_ads_insertionorder) - Remove an insertionorder
+* [remove_ads_keyword](#remove_ads_keyword) - Remove a keyword
 * [remove_ads_organization](#remove_ads_organization) - Remove an organization
 * [update_ads_ad](#update_ads_ad) - Update an ad
+* [update_ads_asset](#update_ads_asset) - Update an asset
+* [update_ads_audience](#update_ads_audience) - Update an audience
 * [update_ads_campaign](#update_ads_campaign) - Update a campaign
+* [update_ads_conversion](#update_ads_conversion) - Update a conversion
 * [update_ads_creative](#update_ads_creative) - Update a creative
 * [update_ads_group](#update_ads_group) - Update a group
 * [update_ads_insertionorder](#update_ads_insertionorder) - Update an insertionorder
+* [update_ads_keyword](#update_ads_keyword) - Update a keyword
 * [update_ads_organization](#update_ads_organization) - Update an organization
 
 ## create_ads_ad
@@ -78,12 +100,13 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-11-08T03:38:20.978Z"),
             "creative_asset_url": "https://picsum.photos/seed/RjqoANMizQ/2569/2440",
             "description": "Adulescens cursim clam vorago fugiat amitto tardus bibo.",
+            "effective_status": shared.EffectiveStatus.REMOVED,
             "final_url": "https://tight-horde.biz",
-            "id": "df473df4-a4bf-48ad-9a74-eba4347b96a1",
+            "id": "34d1599c-bdef-4537-b224-813ad3378e72",
             "metadata": [],
             "name": "Rau, Runolfsson and Leannon",
             "status": shared.AdsAdStatus.ARCHIVED,
-            "updated_at": parse_datetime("2024-07-09T08:53:54.987Z"),
+            "updated_at": parse_datetime("2024-07-09T18:15:38.744Z"),
         },
         "connection_id": "<id>",
     })
@@ -134,15 +157,18 @@ with UnifiedTo(
     res = unified_to.ads.create_ads_asset(request={
         "ads_asset": {
             "created_at": parse_datetime("2020-03-27T20:14:38.603Z"),
-            "height": 400.0,
-            "id": "84a0e527-8873-4a91-9a4d-32e331a957af",
+            "descriptions": [
+                "incidunt terga nobis",
+                "talus coma alienus",
+            ],
+            "final_url": "https://distant-rosemary.org/",
+            "id": "30115d77-04de-4250-9951-9676317c1a19",
+            "is_organization_level": False,
             "metadata": [],
-            "mime_type": "IMAGE_PNG",
             "name": "Gibson and Sons",
-            "type": shared.AdsAssetType.IMAGE,
-            "updated_at": parse_datetime("2022-04-09T15:56:09.831Z"),
-            "url": "https://soulful-mom.net",
-            "width": 600.0,
+            "text": "Shop now",
+            "type": shared.AdsAssetType.SITELINK,
+            "updated_at": parse_datetime("2020-07-11T05:48:59.315Z"),
         },
         "connection_id": "<id>",
     })
@@ -164,6 +190,131 @@ with UnifiedTo(
 ### Response
 
 **[operations.CreateAdsAssetResponse](../../models/operations/createadsassetresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## create_ads_audience
+
+Creates a AdsAudience. Provide the unified AdsAudience fields in the request body; they are mapped to the provider's API. Returns the created AdsAudience.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="createAdsAudience" method="post" path="/ads/{connection_id}/audience" example="ads_audience" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.ads.create_ads_audience(request={
+        "ads_audience": {
+            "created_at": parse_datetime("2023-11-10T10:18:59.315Z"),
+            "id": "bf50701f-7844-44bd-9cd8-5e6ed8725517",
+            "is_read_only": False,
+            "match_rate_percent": 32.0,
+            "membership_duration_days": 30.0,
+            "metadata": [],
+            "name": "Customers",
+            "size": 352652.0,
+            "status": shared.AdsAudienceStatus.ACTIVE,
+            "type": shared.AdsAudienceType.LOOKALIKE,
+            "updated_at": parse_datetime("2024-09-18T22:45:56.516Z"),
+        },
+        "connection_id": "<id>",
+    })
+
+    assert res.ads_audience is not None
+
+    # Handle response
+    print(res.ads_audience)
+
+```
+
+### Parameters
+
+| Parameter                                                                                  | Type                                                                                       | Required                                                                                   | Description                                                                                |
+| ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
+| `request`                                                                                  | [operations.CreateAdsAudienceRequest](../../models/operations/createadsaudiencerequest.md) | :heavy_check_mark:                                                                         | The request object to use for the request.                                                 |
+| `retries`                                                                                  | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                           | :heavy_minus_sign:                                                                         | Configuration to override the default retry behavior of the client.                        |
+
+### Response
+
+**[operations.CreateAdsAudienceResponse](../../models/operations/createadsaudienceresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## create_ads_audiencemember
+
+Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they are mapped to the provider's API. Returns the created AdsAudiencemember.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="createAdsAudiencemember" method="post" path="/ads/{connection_id}/audiencemember" example="ads_audiencemember" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.ads.create_ads_audiencemember(request={
+        "ads_audiencemember": {
+            "action": shared.Action.ADD,
+            "ad_personalization_consent": shared.AdPersonalizationConsent.GRANTED,
+            "ad_user_data_consent": shared.AdUserDataConsent.GRANTED,
+            "company_name": "Crist, Moen and Shanahan",
+            "country": "US",
+            "created_at": parse_datetime("2021-05-06T13:32:24.653Z"),
+            "emails": [
+                "Dolly.Johnson30@gmail.com",
+            ],
+            "first_name": "Amber",
+            "id": "c3707ad2-093d-42c4-8128-74269d38841e",
+            "job_title": "Chief Assurance Administrator",
+            "last_name": "O'Reilly",
+            "metadata": [],
+            "postal_code": "92677",
+            "updated_at": parse_datetime("2025-09-06T05:24:24.416Z"),
+        },
+        "connection_id": "<id>",
+    })
+
+    assert res.ads_audiencemember is not None
+
+    # Handle response
+    print(res.ads_audiencemember)
+
+```
+
+### Parameters
+
+| Parameter                                                                                              | Type                                                                                                   | Required                                                                                               | Description                                                                                            |
+| ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ |
+| `request`                                                                                              | [operations.CreateAdsAudiencememberRequest](../../models/operations/createadsaudiencememberrequest.md) | :heavy_check_mark:                                                                                     | The request object to use for the request.                                                             |
+| `retries`                                                                                              | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                       | :heavy_minus_sign:                                                                                     | Configuration to override the default retry behavior of the client.                                    |
+
+### Response
+
+**[operations.CreateAdsAudiencememberResponse](../../models/operations/createadsaudiencememberresponse.md)**
 
 ### Errors
 
@@ -197,19 +348,19 @@ with UnifiedTo(
             "category": "CREDIT",
             "created_at": parse_datetime("2022-05-21T08:51:41.868Z"),
             "currency": "USD",
-            "effective_status": shared.EffectiveStatus.NOT_ELIGIBLE,
-            "end_at": parse_datetime("2025-07-05T23:01:49.184Z"),
-            "id": "f491a604-b941-4dbc-9586-c1b442386ea2",
+            "effective_status": shared.AdsCampaignEffectiveStatus.NOT_ELIGIBLE,
+            "end_at": parse_datetime("2025-07-06T14:46:25.723Z"),
+            "id": "8c09213e-1575-4343-88bd-86d2442d4767",
             "labels": [
                 "adsuesco",
             ],
             "metadata": [],
             "name": "Davis-Ziemann - Gerhold",
-            "start_at": parse_datetime("2022-07-23T09:10:44.720Z"),
+            "start_at": parse_datetime("2022-07-23T10:02:53.138Z"),
             "status": shared.AdsCampaignStatus.PROCESSING_FAILED,
             "targeting": {},
             "total_spend_amount": 2349.8642875347286,
-            "updated_at": parse_datetime("2026-02-12T08:27:59.328Z"),
+            "updated_at": parse_datetime("2026-02-13T03:15:47.375Z"),
         },
         "connection_id": "<id>",
     })
@@ -231,6 +382,150 @@ with UnifiedTo(
 ### Response
 
 **[operations.CreateAdsCampaignResponse](../../models/operations/createadscampaignresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## create_ads_conversion
+
+Creates a AdsConversion. Provide the unified AdsConversion fields in the request body; they are mapped to the provider's API. Returns the created AdsConversion.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="createAdsConversion" method="post" path="/ads/{connection_id}/conversion" example="ads_conversion" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.ads.create_ads_conversion(request={
+        "ads_conversion": {
+            "category": shared.AdsConversionCategory.DOWNLOAD,
+            "count_type": shared.CountType.ONE,
+            "created_at": parse_datetime("2023-01-11T01:33:27.791Z"),
+            "currency": "USD",
+            "default_value_amount": 61.52031909348443,
+            "id": "28366d30-bb36-4633-992d-a3cd2f813c43",
+            "metadata": [],
+            "name": "Phone call",
+            "post_click_window_days": 30.0,
+            "post_view_window_days": 1.0,
+            "status": shared.AdsConversionStatus.ACTIVE,
+            "type": shared.AdsConversionType.OTHER,
+            "updated_at": parse_datetime("2026-10-18T01:09:56.093Z"),
+            "url_rules": [
+                {
+                    "match_type": shared.MatchType.CONTAINS,
+                    "value": "thank-you",
+                },
+            ],
+        },
+        "connection_id": "<id>",
+    })
+
+    assert res.ads_conversion is not None
+
+    # Handle response
+    print(res.ads_conversion)
+
+```
+
+### Parameters
+
+| Parameter                                                                                      | Type                                                                                           | Required                                                                                       | Description                                                                                    |
+| ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `request`                                                                                      | [operations.CreateAdsConversionRequest](../../models/operations/createadsconversionrequest.md) | :heavy_check_mark:                                                                             | The request object to use for the request.                                                     |
+| `retries`                                                                                      | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                               | :heavy_minus_sign:                                                                             | Configuration to override the default retry behavior of the client.                            |
+
+### Response
+
+**[operations.CreateAdsConversionResponse](../../models/operations/createadsconversionresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## create_ads_conversionevent
+
+Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body; they are mapped to the provider's API. Returns the created AdsConversionevent.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="createAdsConversionevent" method="post" path="/ads/{connection_id}/conversionevent" example="ads_conversionevent" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.ads.create_ads_conversionevent(request={
+        "ads_conversionevent": {
+            "ad_user_data_consent": shared.AdsConversioneventAdUserDataConsent.GRANTED,
+            "category": shared.AdsConversioneventCategory.PURCHASE,
+            "click_identifier": "zP0SnlEAm31SxzqDwKN64seOZNbVauqmHxJ92aed",
+            "click_identifier_type": shared.ClickIdentifierType.GCLID,
+            "created_at": parse_datetime("2022-10-25T23:05:38.574Z"),
+            "currency": "USD",
+            "emails": [
+                "Giuseppe71@gmail.com",
+            ],
+            "event_identifier": "43af85e4-db0e-4351-968f-8df92f480f7e",
+            "id": "6521cea2-eb41-4bef-8379-da9c8cad406a",
+            "items": [
+                {
+                    "identifier": "uVc1e9Ay",
+                    "price_amount": 59.20555452397093,
+                    "quantity": 1.0,
+                },
+            ],
+            "metadata": [],
+            "occurred_at": parse_datetime("2022-10-25T23:05:38.574Z"),
+            "order_identifier": "mkjGTPiZL0HX",
+            "source": shared.Source.WEBSITE,
+            "source_url": "https://circular-mixture.name/",
+            "type": shared.AdsConversioneventType.CONVERSION,
+            "updated_at": parse_datetime("2024-10-13T06:17:39.087Z"),
+            "user_agent": "Mozilla/5.0 (compatible; MSIE 8.0; Windows NT 5.1; Trident/4.0)",
+            "value_amount": 23.588218060322106,
+        },
+        "connection_id": "<id>",
+    })
+
+    assert res.ads_conversionevent is not None
+
+    # Handle response
+    print(res.ads_conversionevent)
+
+```
+
+### Parameters
+
+| Parameter                                                                                                | Type                                                                                                     | Required                                                                                                 | Description                                                                                              |
+| -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| `request`                                                                                                | [operations.CreateAdsConversioneventRequest](../../models/operations/createadsconversioneventrequest.md) | :heavy_check_mark:                                                                                       | The request object to use for the request.                                                               |
+| `retries`                                                                                                | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                         | :heavy_minus_sign:                                                                                       | Configuration to override the default retry behavior of the client.                                      |
+
+### Response
+
+**[operations.CreateAdsConversioneventResponse](../../models/operations/createadsconversioneventresponse.md)**
 
 ### Errors
 
@@ -260,7 +555,7 @@ with UnifiedTo(
     res = unified_to.ads.create_ads_creative(request={
         "ads_creative": {
             "created_at": parse_datetime("2020-02-17T11:24:51.093Z"),
-            "id": "bf528396-3bad-45d9-a3bc-ac15fa09e77f",
+            "id": "956f89f5-3e10-4ae6-a31d-4559b44330e2",
             "labels": [
                 "ventosus",
                 "in",
@@ -269,7 +564,7 @@ with UnifiedTo(
             "metadata": [],
             "name": "Sauer, Stiedemann and Bauch",
             "status": shared.AdsCreativeStatus.PAUSED,
-            "updated_at": parse_datetime("2021-07-08T03:32:11.019Z"),
+            "updated_at": parse_datetime("2021-07-08T08:12:37.563Z"),
         },
         "connection_id": "<id>",
     })
@@ -319,21 +614,23 @@ with UnifiedTo(
 
     res = unified_to.ads.create_ads_group(request={
         "ads_group": {
+            "beneficiary_name": "Wiza, Pollich-Wiegand and Frami",
             "bid_amount": 26.16030164062977,
             "budget_amount": 5099.175239447504,
             "budget_period": shared.AdsGroupBudgetPeriod.MONTHLY,
             "created_at": parse_datetime("2019-08-29T17:59:41.045Z"),
             "currency": "USD",
             "effective_status": shared.AdsGroupEffectiveStatus.PAUSED,
-            "end_at": parse_datetime("2026-08-12T18:25:07.217Z"),
-            "id": "1c05d38d-f49e-4ce4-998e-dadc9d0da065",
+            "end_at": parse_datetime("2026-08-13T16:20:15.904Z"),
+            "final_url": "https://extra-large-fort.info",
+            "id": "6f477cd6-2500-4658-a446-fa0c1981f0d6",
             "language_locale": "fr-FR",
             "metadata": [],
             "name": "Shanahan, Schumm and Emard",
-            "start_at": parse_datetime("2026-02-23T17:24:33.434Z"),
+            "start_at": parse_datetime("2026-02-24T13:51:39.561Z"),
             "status": shared.AdsGroupStatus.PROCESSING,
             "targeting": {},
-            "updated_at": parse_datetime("2022-01-30T15:26:03.017Z"),
+            "updated_at": parse_datetime("2022-01-30T23:04:13.286Z"),
         },
         "connection_id": "<id>",
     })
@@ -384,11 +681,11 @@ with UnifiedTo(
     res = unified_to.ads.create_ads_insertionorder(request={
         "ads_insertionorder": {
             "created_at": parse_datetime("2021-04-10T06:57:36.611Z"),
-            "id": "14a287a6-cc8a-4341-a374-d8ea281dac64",
+            "id": "333e2a07-4164-4f49-a8c9-261ebd7caf70",
             "metadata": [],
             "name": "Barton, Gorczany and Marks",
             "status": shared.AdsInsertionorderStatus.UNSPECIFIED,
-            "updated_at": parse_datetime("2021-04-29T07:01:32.261Z"),
+            "updated_at": parse_datetime("2021-04-29T07:14:10.677Z"),
         },
         "connection_id": "<id>",
     })
@@ -410,6 +707,67 @@ with UnifiedTo(
 ### Response
 
 **[operations.CreateAdsInsertionorderResponse](../../models/operations/createadsinsertionorderresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## create_ads_keyword
+
+Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to the provider's API. Returns the created AdsKeyword.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="createAdsKeyword" method="post" path="/ads/{connection_id}/keyword" example="ads_keyword" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.ads.create_ads_keyword(request={
+        "ads_keyword": {
+            "approval_status": shared.AdsKeywordApprovalStatus.APPROVED_LIMITED,
+            "bid_amount": 1.4326869390904902,
+            "created_at": parse_datetime("2019-02-09T06:31:13.682Z"),
+            "final_url": "https://focused-utilization.info/",
+            "id": "39d6713c-fc0a-4e0a-9b5a-521e6977326c",
+            "is_negative": False,
+            "match_type": shared.AdsKeywordMatchType.PHRASE,
+            "metadata": [],
+            "quality_score": 10.0,
+            "status": shared.AdsKeywordStatus.PAUSED,
+            "text": "trail running shoes",
+            "updated_at": parse_datetime("2020-12-15T11:16:08.144Z"),
+        },
+        "connection_id": "<id>",
+    })
+
+    assert res.ads_keyword is not None
+
+    # Handle response
+    print(res.ads_keyword)
+
+```
+
+### Parameters
+
+| Parameter                                                                                | Type                                                                                     | Required                                                                                 | Description                                                                              |
+| ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| `request`                                                                                | [operations.CreateAdsKeywordRequest](../../models/operations/createadskeywordrequest.md) | :heavy_check_mark:                                                                       | The request object to use for the request.                                               |
+| `retries`                                                                                | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                         | :heavy_minus_sign:                                                                       | Configuration to override the default retry behavior of the client.                      |
+
+### Response
+
+**[operations.CreateAdsKeywordResponse](../../models/operations/createadskeywordresponse.md)**
 
 ### Errors
 
@@ -441,13 +799,13 @@ with UnifiedTo(
             "account_number": "TgWQyrQXzW",
             "created_at": parse_datetime("2020-07-23T21:47:11.440Z"),
             "currency": "USD",
-            "id": "0bd82294-a863-4df0-b325-8df29f9e0cc2",
+            "id": "87ee0b82-dd09-4d67-8047-396305d56a80",
             "managers": [],
             "metadata": [],
             "name": "Ullrich, Collier and Metz",
             "status": shared.AdsOrganizationStatus.PROCESSING,
             "timezone": "Pacific/Kanton",
-            "updated_at": parse_datetime("2026-05-14T12:43:02.794Z"),
+            "updated_at": parse_datetime("2026-05-15T09:36:04.868Z"),
         },
         "connection_id": "<id>",
     })
@@ -570,6 +928,53 @@ with UnifiedTo(
 | --------------- | --------------- | --------------- |
 | errors.SDKError | 4XX, 5XX        | \*/\*           |
 
+## get_ads_audience
+
+Retrieves a single AdsAudience by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="getAdsAudience" method="get" path="/ads/{connection_id}/audience/{id}" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.ads.get_ads_audience(request={
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.ads_audience is not None
+
+    # Handle response
+    print(res.ads_audience)
+
+```
+
+### Parameters
+
+| Parameter                                                                            | Type                                                                                 | Required                                                                             | Description                                                                          |
+| ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ |
+| `request`                                                                            | [operations.GetAdsAudienceRequest](../../models/operations/getadsaudiencerequest.md) | :heavy_check_mark:                                                                   | The request object to use for the request.                                           |
+| `retries`                                                                            | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                     | :heavy_minus_sign:                                                                   | Configuration to override the default retry behavior of the client.                  |
+
+### Response
+
+**[operations.GetAdsAudienceResponse](../../models/operations/getadsaudienceresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
 ## get_ads_campaign
 
 Retrieves a single AdsCampaign by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
@@ -610,6 +1015,53 @@ with UnifiedTo(
 ### Response
 
 **[operations.GetAdsCampaignResponse](../../models/operations/getadscampaignresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## get_ads_conversion
+
+Retrieves a single AdsConversion by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="getAdsConversion" method="get" path="/ads/{connection_id}/conversion/{id}" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.ads.get_ads_conversion(request={
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.ads_conversion is not None
+
+    # Handle response
+    print(res.ads_conversion)
+
+```
+
+### Parameters
+
+| Parameter                                                                                | Type                                                                                     | Required                                                                                 | Description                                                                              |
+| ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| `request`                                                                                | [operations.GetAdsConversionRequest](../../models/operations/getadsconversionrequest.md) | :heavy_check_mark:                                                                       | The request object to use for the request.                                               |
+| `retries`                                                                                | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                         | :heavy_minus_sign:                                                                       | Configuration to override the default retry behavior of the client.                      |
+
+### Response
+
+**[operations.GetAdsConversionResponse](../../models/operations/getadsconversionresponse.md)**
 
 ### Errors
 
@@ -798,6 +1250,53 @@ with UnifiedTo(
 ### Response
 
 **[operations.GetAdsInventoryResponse](../../models/operations/getadsinventoryresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## get_ads_keyword
+
+Retrieves a single AdsKeyword by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="getAdsKeyword" method="get" path="/ads/{connection_id}/keyword/{id}" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.ads.get_ads_keyword(request={
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.ads_keyword is not None
+
+    # Handle response
+    print(res.ads_keyword)
+
+```
+
+### Parameters
+
+| Parameter                                                                          | Type                                                                               | Required                                                                           | Description                                                                        |
+| ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| `request`                                                                          | [operations.GetAdsKeywordRequest](../../models/operations/getadskeywordrequest.md) | :heavy_check_mark:                                                                 | The request object to use for the request.                                         |
+| `retries`                                                                          | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                   | :heavy_minus_sign:                                                                 | Configuration to override the default retry behavior of the client.                |
+
+### Response
+
+**[operations.GetAdsKeywordResponse](../../models/operations/getadskeywordresponse.md)**
 
 ### Errors
 
@@ -1038,6 +1537,52 @@ with UnifiedTo(
 | --------------- | --------------- | --------------- |
 | errors.SDKError | 4XX, 5XX        | \*/\*           |
 
+## list_ads_audiences
+
+Returns a list of AdsAudiences. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="listAdsAudiences" method="get" path="/ads/{connection_id}/audience" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.ads.list_ads_audiences(request={
+        "connection_id": "<id>",
+    })
+
+    assert res.ads_audiences is not None
+
+    # Handle response
+    print(res.ads_audiences)
+
+```
+
+### Parameters
+
+| Parameter                                                                                | Type                                                                                     | Required                                                                                 | Description                                                                              |
+| ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| `request`                                                                                | [operations.ListAdsAudiencesRequest](../../models/operations/listadsaudiencesrequest.md) | :heavy_check_mark:                                                                       | The request object to use for the request.                                               |
+| `retries`                                                                                | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                         | :heavy_minus_sign:                                                                       | Configuration to override the default retry behavior of the client.                      |
+
+### Response
+
+**[operations.ListAdsAudiencesResponse](../../models/operations/listadsaudiencesresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
 ## list_ads_campaigns
 
 Returns a list of AdsCampaigns. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
@@ -1077,6 +1622,52 @@ with UnifiedTo(
 ### Response
 
 **[operations.ListAdsCampaignsResponse](../../models/operations/listadscampaignsresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## list_ads_conversions
+
+Returns a list of AdsConversions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="listAdsConversions" method="get" path="/ads/{connection_id}/conversion" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.ads.list_ads_conversions(request={
+        "connection_id": "<id>",
+    })
+
+    assert res.ads_conversions is not None
+
+    # Handle response
+    print(res.ads_conversions)
+
+```
+
+### Parameters
+
+| Parameter                                                                                    | Type                                                                                         | Required                                                                                     | Description                                                                                  |
+| -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `request`                                                                                    | [operations.ListAdsConversionsRequest](../../models/operations/listadsconversionsrequest.md) | :heavy_check_mark:                                                                           | The request object to use for the request.                                                   |
+| `retries`                                                                                    | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                             | :heavy_minus_sign:                                                                           | Configuration to override the default retry behavior of the client.                          |
+
+### Response
+
+**[operations.ListAdsConversionsResponse](../../models/operations/listadsconversionsresponse.md)**
 
 ### Errors
 
@@ -1261,6 +1852,52 @@ with UnifiedTo(
 ### Response
 
 **[operations.ListAdsInventoriesResponse](../../models/operations/listadsinventoriesresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## list_ads_keywords
+
+Returns a list of AdsKeywords. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="listAdsKeywords" method="get" path="/ads/{connection_id}/keyword" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.ads.list_ads_keywords(request={
+        "connection_id": "<id>",
+    })
+
+    assert res.ads_keywords is not None
+
+    # Handle response
+    print(res.ads_keywords)
+
+```
+
+### Parameters
+
+| Parameter                                                                              | Type                                                                                   | Required                                                                               | Description                                                                            |
+| -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| `request`                                                                              | [operations.ListAdsKeywordsRequest](../../models/operations/listadskeywordsrequest.md) | :heavy_check_mark:                                                                     | The request object to use for the request.                                             |
+| `retries`                                                                              | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                       | :heavy_minus_sign:                                                                     | Configuration to override the default retry behavior of the client.                    |
+
+### Response
+
+**[operations.ListAdsKeywordsResponse](../../models/operations/listadskeywordsresponse.md)**
 
 ### Errors
 
@@ -1479,12 +2116,13 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-11-08T03:38:20.978Z"),
             "creative_asset_url": "https://picsum.photos/seed/RjqoANMizQ/2569/2440",
             "description": "Adulescens cursim clam vorago fugiat amitto tardus bibo.",
+            "effective_status": shared.EffectiveStatus.REMOVED,
             "final_url": "https://tight-horde.biz",
-            "id": "2dde4232-4c3f-4c5c-ac36-133a540dd0dc",
+            "id": "ff224003-6ec8-40ce-82d5-a9f21fb3f77f",
             "metadata": [],
             "name": "Rau, Runolfsson and Leannon",
             "status": shared.AdsAdStatus.ARCHIVED,
-            "updated_at": parse_datetime("2024-07-09T08:53:54.993Z"),
+            "updated_at": parse_datetime("2024-07-09T18:15:38.749Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1507,6 +2145,130 @@ with UnifiedTo(
 ### Response
 
 **[operations.PatchAdsAdResponse](../../models/operations/patchadsadresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## patch_ads_asset
+
+Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="patchAdsAsset" method="patch" path="/ads/{connection_id}/asset/{id}" example="ads_asset" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.ads.patch_ads_asset(request={
+        "ads_asset": {
+            "created_at": parse_datetime("2020-03-27T20:14:38.603Z"),
+            "descriptions": [
+                "incidunt terga nobis",
+                "talus coma alienus",
+            ],
+            "final_url": "https://distant-rosemary.org/",
+            "id": "ae1c636f-cb30-4a37-9446-dd3f641b9048",
+            "is_organization_level": False,
+            "metadata": [],
+            "name": "Gibson and Sons",
+            "text": "Shop now",
+            "type": shared.AdsAssetType.SITELINK,
+            "updated_at": parse_datetime("2020-07-11T05:48:59.315Z"),
+        },
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.ads_asset is not None
+
+    # Handle response
+    print(res.ads_asset)
+
+```
+
+### Parameters
+
+| Parameter                                                                          | Type                                                                               | Required                                                                           | Description                                                                        |
+| ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| `request`                                                                          | [operations.PatchAdsAssetRequest](../../models/operations/patchadsassetrequest.md) | :heavy_check_mark:                                                                 | The request object to use for the request.                                         |
+| `retries`                                                                          | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                   | :heavy_minus_sign:                                                                 | Configuration to override the default retry behavior of the client.                |
+
+### Response
+
+**[operations.PatchAdsAssetResponse](../../models/operations/patchadsassetresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## patch_ads_audience
+
+Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="patchAdsAudience" method="patch" path="/ads/{connection_id}/audience/{id}" example="ads_audience" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.ads.patch_ads_audience(request={
+        "ads_audience": {
+            "created_at": parse_datetime("2023-11-10T10:18:59.315Z"),
+            "id": "25f085c7-182b-478c-93a1-1a8c2fa28bf7",
+            "is_read_only": False,
+            "match_rate_percent": 32.0,
+            "membership_duration_days": 30.0,
+            "metadata": [],
+            "name": "Customers",
+            "size": 352652.0,
+            "status": shared.AdsAudienceStatus.ACTIVE,
+            "type": shared.AdsAudienceType.LOOKALIKE,
+            "updated_at": parse_datetime("2024-09-18T22:45:56.528Z"),
+        },
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.ads_audience is not None
+
+    # Handle response
+    print(res.ads_audience)
+
+```
+
+### Parameters
+
+| Parameter                                                                                | Type                                                                                     | Required                                                                                 | Description                                                                              |
+| ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| `request`                                                                                | [operations.PatchAdsAudienceRequest](../../models/operations/patchadsaudiencerequest.md) | :heavy_check_mark:                                                                       | The request object to use for the request.                                               |
+| `retries`                                                                                | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                         | :heavy_minus_sign:                                                                       | Configuration to override the default retry behavior of the client.                      |
+
+### Response
+
+**[operations.PatchAdsAudienceResponse](../../models/operations/patchadsaudienceresponse.md)**
 
 ### Errors
 
@@ -1540,19 +2302,19 @@ with UnifiedTo(
             "category": "CREDIT",
             "created_at": parse_datetime("2022-05-21T08:51:41.868Z"),
             "currency": "USD",
-            "effective_status": shared.EffectiveStatus.NOT_ELIGIBLE,
-            "end_at": parse_datetime("2025-07-05T23:01:49.229Z"),
-            "id": "f410e076-6927-4412-8c54-955c2a8da7c3",
+            "effective_status": shared.AdsCampaignEffectiveStatus.NOT_ELIGIBLE,
+            "end_at": parse_datetime("2025-07-06T14:46:25.758Z"),
+            "id": "c4eb01c1-af3d-44fe-8458-2c5b1a0896d7",
             "labels": [
                 "adsuesco",
             ],
             "metadata": [],
             "name": "Davis-Ziemann - Gerhold",
-            "start_at": parse_datetime("2022-07-23T09:10:44.722Z"),
+            "start_at": parse_datetime("2022-07-23T10:02:53.140Z"),
             "status": shared.AdsCampaignStatus.PROCESSING_FAILED,
             "targeting": {},
             "total_spend_amount": 2349.8642875347286,
-            "updated_at": parse_datetime("2026-02-12T08:27:59.383Z"),
+            "updated_at": parse_datetime("2026-02-13T03:15:47.417Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1582,6 +2344,75 @@ with UnifiedTo(
 | --------------- | --------------- | --------------- |
 | errors.SDKError | 4XX, 5XX        | \*/\*           |
 
+## patch_ads_conversion
+
+Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="patchAdsConversion" method="patch" path="/ads/{connection_id}/conversion/{id}" example="ads_conversion" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.ads.patch_ads_conversion(request={
+        "ads_conversion": {
+            "category": shared.AdsConversionCategory.DOWNLOAD,
+            "count_type": shared.CountType.ONE,
+            "created_at": parse_datetime("2023-01-11T01:33:27.791Z"),
+            "currency": "USD",
+            "default_value_amount": 61.52031909348443,
+            "id": "70f12c11-208d-4b43-92d0-9ce8ccb0996e",
+            "metadata": [],
+            "name": "Phone call",
+            "post_click_window_days": 30.0,
+            "post_view_window_days": 1.0,
+            "status": shared.AdsConversionStatus.ACTIVE,
+            "type": shared.AdsConversionType.OTHER,
+            "updated_at": parse_datetime("2026-10-18T01:09:56.098Z"),
+            "url_rules": [
+                {
+                    "match_type": shared.MatchType.CONTAINS,
+                    "value": "thank-you",
+                },
+            ],
+        },
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.ads_conversion is not None
+
+    # Handle response
+    print(res.ads_conversion)
+
+```
+
+### Parameters
+
+| Parameter                                                                                    | Type                                                                                         | Required                                                                                     | Description                                                                                  |
+| -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `request`                                                                                    | [operations.PatchAdsConversionRequest](../../models/operations/patchadsconversionrequest.md) | :heavy_check_mark:                                                                           | The request object to use for the request.                                                   |
+| `retries`                                                                                    | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                             | :heavy_minus_sign:                                                                           | Configuration to override the default retry behavior of the client.                          |
+
+### Response
+
+**[operations.PatchAdsConversionResponse](../../models/operations/patchadsconversionresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
 ## patch_ads_creative
 
 Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body.
@@ -1604,7 +2435,7 @@ with UnifiedTo(
     res = unified_to.ads.patch_ads_creative(request={
         "ads_creative": {
             "created_at": parse_datetime("2020-02-17T11:24:51.093Z"),
-            "id": "dcb81de2-0626-4663-a476-1f5f14b8caab",
+            "id": "6f687f12-34c1-4a75-94cb-c873efcd3f93",
             "labels": [
                 "ventosus",
                 "in",
@@ -1613,7 +2444,7 @@ with UnifiedTo(
             "metadata": [],
             "name": "Sauer, Stiedemann and Bauch",
             "status": shared.AdsCreativeStatus.PAUSED,
-            "updated_at": parse_datetime("2021-07-08T03:32:11.022Z"),
+            "updated_at": parse_datetime("2021-07-08T08:12:37.566Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1664,21 +2495,23 @@ with UnifiedTo(
 
     res = unified_to.ads.patch_ads_group(request={
         "ads_group": {
+            "beneficiary_name": "Wiza, Pollich-Wiegand and Frami",
             "bid_amount": 26.16030164062977,
             "budget_amount": 5099.175239447504,
             "budget_period": shared.AdsGroupBudgetPeriod.MONTHLY,
             "created_at": parse_datetime("2019-08-29T17:59:41.045Z"),
             "currency": "USD",
             "effective_status": shared.AdsGroupEffectiveStatus.PAUSED,
-            "end_at": parse_datetime("2026-08-12T18:25:07.295Z"),
-            "id": "4fade107-5971-4553-9684-7b05e410d852",
+            "end_at": parse_datetime("2026-08-13T16:20:15.958Z"),
+            "final_url": "https://extra-large-fort.info",
+            "id": "999559e1-9b83-487d-9b6a-82acfddf50a5",
             "language_locale": "fr-FR",
             "metadata": [],
             "name": "Shanahan, Schumm and Emard",
-            "start_at": parse_datetime("2026-02-23T17:24:33.506Z"),
+            "start_at": parse_datetime("2026-02-24T13:51:39.612Z"),
             "status": shared.AdsGroupStatus.PROCESSING,
             "targeting": {},
-            "updated_at": parse_datetime("2022-01-30T15:26:03.044Z"),
+            "updated_at": parse_datetime("2022-01-30T23:04:13.305Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1730,11 +2563,11 @@ with UnifiedTo(
     res = unified_to.ads.patch_ads_insertionorder(request={
         "ads_insertionorder": {
             "created_at": parse_datetime("2021-04-10T06:57:36.611Z"),
-            "id": "d5829b86-52d4-409f-a0a5-7460aa6a0d5b",
+            "id": "af08f3b5-0514-43e2-9a50-6b97bcbc1c92",
             "metadata": [],
             "name": "Barton, Gorczany and Marks",
             "status": shared.AdsInsertionorderStatus.UNSPECIFIED,
-            "updated_at": parse_datetime("2021-04-29T07:01:32.261Z"),
+            "updated_at": parse_datetime("2021-04-29T07:14:10.677Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1757,6 +2590,68 @@ with UnifiedTo(
 ### Response
 
 **[operations.PatchAdsInsertionorderResponse](../../models/operations/patchadsinsertionorderresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## patch_ads_keyword
+
+Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="patchAdsKeyword" method="patch" path="/ads/{connection_id}/keyword/{id}" example="ads_keyword" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.ads.patch_ads_keyword(request={
+        "ads_keyword_patch": {
+            "approval_status": shared.AdsKeywordPatchApprovalStatus.APPROVED_LIMITED,
+            "bid_amount": 1.4326869390904902,
+            "created_at": parse_datetime("2019-02-09T06:31:13.682Z"),
+            "final_url": "https://focused-utilization.info/",
+            "id": "2854cd07-be1b-4f94-8b83-bdd4d5dcebc6",
+            "is_negative": False,
+            "match_type": shared.AdsKeywordPatchMatchType.PHRASE,
+            "metadata": [],
+            "quality_score": 10.0,
+            "status": shared.AdsKeywordPatchStatus.PAUSED,
+            "text": "trail running shoes",
+            "updated_at": parse_datetime("2020-12-15T11:16:08.146Z"),
+        },
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.ads_keyword is not None
+
+    # Handle response
+    print(res.ads_keyword)
+
+```
+
+### Parameters
+
+| Parameter                                                                              | Type                                                                                   | Required                                                                               | Description                                                                            |
+| -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| `request`                                                                              | [operations.PatchAdsKeywordRequest](../../models/operations/patchadskeywordrequest.md) | :heavy_check_mark:                                                                     | The request object to use for the request.                                             |
+| `retries`                                                                              | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                       | :heavy_minus_sign:                                                                     | Configuration to override the default retry behavior of the client.                    |
+
+### Response
+
+**[operations.PatchAdsKeywordResponse](../../models/operations/patchadskeywordresponse.md)**
 
 ### Errors
 
@@ -1788,13 +2683,13 @@ with UnifiedTo(
             "account_number": "TgWQyrQXzW",
             "created_at": parse_datetime("2020-07-23T21:47:11.440Z"),
             "currency": "USD",
-            "id": "3fde8ba0-3e03-4d48-806e-cbd167e45fad",
+            "id": "9114ee76-9d92-4f27-bb53-ee36c821f8fd",
             "managers": [],
             "metadata": [],
             "name": "Ullrich, Collier and Metz",
             "status": shared.AdsOrganizationStatus.PROCESSING,
             "timezone": "Pacific/Kanton",
-            "updated_at": parse_datetime("2026-05-14T12:43:02.800Z"),
+            "updated_at": parse_datetime("2026-05-15T09:36:04.870Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1871,6 +2766,53 @@ with UnifiedTo(
 | --------------- | --------------- | --------------- |
 | errors.SDKError | 4XX, 5XX        | \*/\*           |
 
+## remove_ads_audience
+
+Deletes the AdsAudience identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="removeAdsAudience" method="delete" path="/ads/{connection_id}/audience/{id}" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.ads.remove_ads_audience(request={
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res is not None
+
+    # Handle response
+    print(res)
+
+```
+
+### Parameters
+
+| Parameter                                                                                  | Type                                                                                       | Required                                                                                   | Description                                                                                |
+| ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
+| `request`                                                                                  | [operations.RemoveAdsAudienceRequest](../../models/operations/removeadsaudiencerequest.md) | :heavy_check_mark:                                                                         | The request object to use for the request.                                                 |
+| `retries`                                                                                  | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                           | :heavy_minus_sign:                                                                         | Configuration to override the default retry behavior of the client.                        |
+
+### Response
+
+**[operations.RemoveAdsAudienceResponse](../../models/operations/removeadsaudienceresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
 ## remove_ads_campaign
 
 Deletes the AdsCampaign identified by `id`.
@@ -1911,6 +2853,53 @@ with UnifiedTo(
 ### Response
 
 **[operations.RemoveAdsCampaignResponse](../../models/operations/removeadscampaignresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## remove_ads_conversion
+
+Deletes the AdsConversion identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="removeAdsConversion" method="delete" path="/ads/{connection_id}/conversion/{id}" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.ads.remove_ads_conversion(request={
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res is not None
+
+    # Handle response
+    print(res)
+
+```
+
+### Parameters
+
+| Parameter                                                                                      | Type                                                                                           | Required                                                                                       | Description                                                                                    |
+| ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `request`                                                                                      | [operations.RemoveAdsConversionRequest](../../models/operations/removeadsconversionrequest.md) | :heavy_check_mark:                                                                             | The request object to use for the request.                                                     |
+| `retries`                                                                                      | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                               | :heavy_minus_sign:                                                                             | Configuration to override the default retry behavior of the client.                            |
+
+### Response
+
+**[operations.RemoveAdsConversionResponse](../../models/operations/removeadsconversionresponse.md)**
 
 ### Errors
 
@@ -2059,6 +3048,53 @@ with UnifiedTo(
 | --------------- | --------------- | --------------- |
 | errors.SDKError | 4XX, 5XX        | \*/\*           |
 
+## remove_ads_keyword
+
+Deletes the AdsKeyword identified by `id`.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="removeAdsKeyword" method="delete" path="/ads/{connection_id}/keyword/{id}" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.ads.remove_ads_keyword(request={
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res is not None
+
+    # Handle response
+    print(res)
+
+```
+
+### Parameters
+
+| Parameter                                                                                | Type                                                                                     | Required                                                                                 | Description                                                                              |
+| ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| `request`                                                                                | [operations.RemoveAdsKeywordRequest](../../models/operations/removeadskeywordrequest.md) | :heavy_check_mark:                                                                       | The request object to use for the request.                                               |
+| `retries`                                                                                | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                         | :heavy_minus_sign:                                                                       | Configuration to override the default retry behavior of the client.                      |
+
+### Response
+
+**[operations.RemoveAdsKeywordResponse](../../models/operations/removeadskeywordresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
 ## remove_ads_organization
 
 Deletes the AdsOrganization identified by `id`.
@@ -2133,12 +3169,13 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-11-08T03:38:20.978Z"),
             "creative_asset_url": "https://picsum.photos/seed/RjqoANMizQ/2569/2440",
             "description": "Adulescens cursim clam vorago fugiat amitto tardus bibo.",
+            "effective_status": shared.EffectiveStatus.REMOVED,
             "final_url": "https://tight-horde.biz",
-            "id": "2dde4232-4c3f-4c5c-ac36-133a540dd0dc",
+            "id": "ff224003-6ec8-40ce-82d5-a9f21fb3f77f",
             "metadata": [],
             "name": "Rau, Runolfsson and Leannon",
             "status": shared.AdsAdStatus.ARCHIVED,
-            "updated_at": parse_datetime("2024-07-09T08:53:54.993Z"),
+            "updated_at": parse_datetime("2024-07-09T18:15:38.749Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2161,6 +3198,130 @@ with UnifiedTo(
 ### Response
 
 **[operations.UpdateAdsAdResponse](../../models/operations/updateadsadresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## update_ads_asset
+
+Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="updateAdsAsset" method="put" path="/ads/{connection_id}/asset/{id}" example="ads_asset" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.ads.update_ads_asset(request={
+        "ads_asset": {
+            "created_at": parse_datetime("2020-03-27T20:14:38.603Z"),
+            "descriptions": [
+                "incidunt terga nobis",
+                "talus coma alienus",
+            ],
+            "final_url": "https://distant-rosemary.org/",
+            "id": "ae1c636f-cb30-4a37-9446-dd3f641b9048",
+            "is_organization_level": False,
+            "metadata": [],
+            "name": "Gibson and Sons",
+            "text": "Shop now",
+            "type": shared.AdsAssetType.SITELINK,
+            "updated_at": parse_datetime("2020-07-11T05:48:59.315Z"),
+        },
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.ads_asset is not None
+
+    # Handle response
+    print(res.ads_asset)
+
+```
+
+### Parameters
+
+| Parameter                                                                            | Type                                                                                 | Required                                                                             | Description                                                                          |
+| ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ |
+| `request`                                                                            | [operations.UpdateAdsAssetRequest](../../models/operations/updateadsassetrequest.md) | :heavy_check_mark:                                                                   | The request object to use for the request.                                           |
+| `retries`                                                                            | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                     | :heavy_minus_sign:                                                                   | Configuration to override the default retry behavior of the client.                  |
+
+### Response
+
+**[operations.UpdateAdsAssetResponse](../../models/operations/updateadsassetresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## update_ads_audience
+
+Updates the AdsAudience identified by `id`. Provide the unified AdsAudience fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="updateAdsAudience" method="put" path="/ads/{connection_id}/audience/{id}" example="ads_audience" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.ads.update_ads_audience(request={
+        "ads_audience": {
+            "created_at": parse_datetime("2023-11-10T10:18:59.315Z"),
+            "id": "25f085c7-182b-478c-93a1-1a8c2fa28bf7",
+            "is_read_only": False,
+            "match_rate_percent": 32.0,
+            "membership_duration_days": 30.0,
+            "metadata": [],
+            "name": "Customers",
+            "size": 352652.0,
+            "status": shared.AdsAudienceStatus.ACTIVE,
+            "type": shared.AdsAudienceType.LOOKALIKE,
+            "updated_at": parse_datetime("2024-09-18T22:45:56.528Z"),
+        },
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.ads_audience is not None
+
+    # Handle response
+    print(res.ads_audience)
+
+```
+
+### Parameters
+
+| Parameter                                                                                  | Type                                                                                       | Required                                                                                   | Description                                                                                |
+| ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
+| `request`                                                                                  | [operations.UpdateAdsAudienceRequest](../../models/operations/updateadsaudiencerequest.md) | :heavy_check_mark:                                                                         | The request object to use for the request.                                                 |
+| `retries`                                                                                  | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                           | :heavy_minus_sign:                                                                         | Configuration to override the default retry behavior of the client.                        |
+
+### Response
+
+**[operations.UpdateAdsAudienceResponse](../../models/operations/updateadsaudienceresponse.md)**
 
 ### Errors
 
@@ -2194,19 +3355,19 @@ with UnifiedTo(
             "category": "CREDIT",
             "created_at": parse_datetime("2022-05-21T08:51:41.868Z"),
             "currency": "USD",
-            "effective_status": shared.EffectiveStatus.NOT_ELIGIBLE,
-            "end_at": parse_datetime("2025-07-05T23:01:49.229Z"),
-            "id": "f410e076-6927-4412-8c54-955c2a8da7c3",
+            "effective_status": shared.AdsCampaignEffectiveStatus.NOT_ELIGIBLE,
+            "end_at": parse_datetime("2025-07-06T14:46:25.758Z"),
+            "id": "c4eb01c1-af3d-44fe-8458-2c5b1a0896d7",
             "labels": [
                 "adsuesco",
             ],
             "metadata": [],
             "name": "Davis-Ziemann - Gerhold",
-            "start_at": parse_datetime("2022-07-23T09:10:44.722Z"),
+            "start_at": parse_datetime("2022-07-23T10:02:53.140Z"),
             "status": shared.AdsCampaignStatus.PROCESSING_FAILED,
             "targeting": {},
             "total_spend_amount": 2349.8642875347286,
-            "updated_at": parse_datetime("2026-02-12T08:27:59.383Z"),
+            "updated_at": parse_datetime("2026-02-13T03:15:47.417Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2236,6 +3397,75 @@ with UnifiedTo(
 | --------------- | --------------- | --------------- |
 | errors.SDKError | 4XX, 5XX        | \*/\*           |
 
+## update_ads_conversion
+
+Updates the AdsConversion identified by `id`. Provide the unified AdsConversion fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="updateAdsConversion" method="put" path="/ads/{connection_id}/conversion/{id}" example="ads_conversion" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.ads.update_ads_conversion(request={
+        "ads_conversion": {
+            "category": shared.AdsConversionCategory.DOWNLOAD,
+            "count_type": shared.CountType.ONE,
+            "created_at": parse_datetime("2023-01-11T01:33:27.791Z"),
+            "currency": "USD",
+            "default_value_amount": 61.52031909348443,
+            "id": "70f12c11-208d-4b43-92d0-9ce8ccb0996e",
+            "metadata": [],
+            "name": "Phone call",
+            "post_click_window_days": 30.0,
+            "post_view_window_days": 1.0,
+            "status": shared.AdsConversionStatus.ACTIVE,
+            "type": shared.AdsConversionType.OTHER,
+            "updated_at": parse_datetime("2026-10-18T01:09:56.098Z"),
+            "url_rules": [
+                {
+                    "match_type": shared.MatchType.CONTAINS,
+                    "value": "thank-you",
+                },
+            ],
+        },
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.ads_conversion is not None
+
+    # Handle response
+    print(res.ads_conversion)
+
+```
+
+### Parameters
+
+| Parameter                                                                                      | Type                                                                                           | Required                                                                                       | Description                                                                                    |
+| ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `request`                                                                                      | [operations.UpdateAdsConversionRequest](../../models/operations/updateadsconversionrequest.md) | :heavy_check_mark:                                                                             | The request object to use for the request.                                                     |
+| `retries`                                                                                      | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                               | :heavy_minus_sign:                                                                             | Configuration to override the default retry behavior of the client.                            |
+
+### Response
+
+**[operations.UpdateAdsConversionResponse](../../models/operations/updateadsconversionresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
 ## update_ads_creative
 
 Updates the AdsCreative identified by `id`. Provide the unified AdsCreative fields to change in the request body.
@@ -2258,7 +3488,7 @@ with UnifiedTo(
     res = unified_to.ads.update_ads_creative(request={
         "ads_creative": {
             "created_at": parse_datetime("2020-02-17T11:24:51.093Z"),
-            "id": "dcb81de2-0626-4663-a476-1f5f14b8caab",
+            "id": "6f687f12-34c1-4a75-94cb-c873efcd3f93",
             "labels": [
                 "ventosus",
                 "in",
@@ -2267,7 +3497,7 @@ with UnifiedTo(
             "metadata": [],
             "name": "Sauer, Stiedemann and Bauch",
             "status": shared.AdsCreativeStatus.PAUSED,
-            "updated_at": parse_datetime("2021-07-08T03:32:11.022Z"),
+            "updated_at": parse_datetime("2021-07-08T08:12:37.566Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2318,21 +3548,23 @@ with UnifiedTo(
 
     res = unified_to.ads.update_ads_group(request={
         "ads_group": {
+            "beneficiary_name": "Wiza, Pollich-Wiegand and Frami",
             "bid_amount": 26.16030164062977,
             "budget_amount": 5099.175239447504,
             "budget_period": shared.AdsGroupBudgetPeriod.MONTHLY,
             "created_at": parse_datetime("2019-08-29T17:59:41.045Z"),
             "currency": "USD",
             "effective_status": shared.AdsGroupEffectiveStatus.PAUSED,
-            "end_at": parse_datetime("2026-08-12T18:25:07.295Z"),
-            "id": "4fade107-5971-4553-9684-7b05e410d852",
+            "end_at": parse_datetime("2026-08-13T16:20:15.958Z"),
+            "final_url": "https://extra-large-fort.info",
+            "id": "999559e1-9b83-487d-9b6a-82acfddf50a5",
             "language_locale": "fr-FR",
             "metadata": [],
             "name": "Shanahan, Schumm and Emard",
-            "start_at": parse_datetime("2026-02-23T17:24:33.506Z"),
+            "start_at": parse_datetime("2026-02-24T13:51:39.612Z"),
             "status": shared.AdsGroupStatus.PROCESSING,
             "targeting": {},
-            "updated_at": parse_datetime("2022-01-30T15:26:03.044Z"),
+            "updated_at": parse_datetime("2022-01-30T23:04:13.305Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2384,11 +3616,11 @@ with UnifiedTo(
     res = unified_to.ads.update_ads_insertionorder(request={
         "ads_insertionorder": {
             "created_at": parse_datetime("2021-04-10T06:57:36.611Z"),
-            "id": "d5829b86-52d4-409f-a0a5-7460aa6a0d5b",
+            "id": "af08f3b5-0514-43e2-9a50-6b97bcbc1c92",
             "metadata": [],
             "name": "Barton, Gorczany and Marks",
             "status": shared.AdsInsertionorderStatus.UNSPECIFIED,
-            "updated_at": parse_datetime("2021-04-29T07:01:32.261Z"),
+            "updated_at": parse_datetime("2021-04-29T07:14:10.677Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2411,6 +3643,68 @@ with UnifiedTo(
 ### Response
 
 **[operations.UpdateAdsInsertionorderResponse](../../models/operations/updateadsinsertionorderresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
+## update_ads_keyword
+
+Updates the AdsKeyword identified by `id`. Provide the unified AdsKeyword fields to change in the request body.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="updateAdsKeyword" method="put" path="/ads/{connection_id}/keyword/{id}" example="ads_keyword" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+from unified_python_sdk.utils import parse_datetime
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.ads.update_ads_keyword(request={
+        "ads_keyword": {
+            "approval_status": shared.AdsKeywordApprovalStatus.APPROVED_LIMITED,
+            "bid_amount": 1.4326869390904902,
+            "created_at": parse_datetime("2019-02-09T06:31:13.682Z"),
+            "final_url": "https://focused-utilization.info/",
+            "id": "c5bfb720-d48b-4a69-b3ba-1b83cd2821be",
+            "is_negative": False,
+            "match_type": shared.AdsKeywordMatchType.PHRASE,
+            "metadata": [],
+            "quality_score": 10.0,
+            "status": shared.AdsKeywordStatus.PAUSED,
+            "text": "trail running shoes",
+            "updated_at": parse_datetime("2020-12-15T11:16:08.145Z"),
+        },
+        "connection_id": "<id>",
+        "id": "<id>",
+    })
+
+    assert res.ads_keyword is not None
+
+    # Handle response
+    print(res.ads_keyword)
+
+```
+
+### Parameters
+
+| Parameter                                                                                | Type                                                                                     | Required                                                                                 | Description                                                                              |
+| ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| `request`                                                                                | [operations.UpdateAdsKeywordRequest](../../models/operations/updateadskeywordrequest.md) | :heavy_check_mark:                                                                       | The request object to use for the request.                                               |
+| `retries`                                                                                | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                         | :heavy_minus_sign:                                                                       | Configuration to override the default retry behavior of the client.                      |
+
+### Response
+
+**[operations.UpdateAdsKeywordResponse](../../models/operations/updateadskeywordresponse.md)**
 
 ### Errors
 
@@ -2442,13 +3736,13 @@ with UnifiedTo(
             "account_number": "TgWQyrQXzW",
             "created_at": parse_datetime("2020-07-23T21:47:11.440Z"),
             "currency": "USD",
-            "id": "3fde8ba0-3e03-4d48-806e-cbd167e45fad",
+            "id": "9114ee76-9d92-4f27-bb53-ee36c821f8fd",
             "managers": [],
             "metadata": [],
             "name": "Ullrich, Collier and Metz",
             "status": shared.AdsOrganizationStatus.PROCESSING,
             "timezone": "Pacific/Kanton",
-            "updated_at": parse_datetime("2026-05-14T12:43:02.800Z"),
+            "updated_at": parse_datetime("2026-05-15T09:36:04.870Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

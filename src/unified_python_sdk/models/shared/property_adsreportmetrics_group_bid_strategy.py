@@ -30,6 +30,14 @@ class PropertyAdsReportMetricsGroupBidStrategyPerformanceGoalType(
     REACH = "REACH"
 
 
+class PropertyAdsReportMetricsGroupBidStrategyTargetImpressionShareLocation(
+    str, Enum, metaclass=utils.OpenEnumMeta
+):
+    ANYWHERE_ON_PAGE = "ANYWHERE_ON_PAGE"
+    TOP_OF_PAGE = "TOP_OF_PAGE"
+    ABSOLUTE_TOP_OF_PAGE = "ABSOLUTE_TOP_OF_PAGE"
+
+
 class PropertyAdsReportMetricsGroupBidStrategyType(
     str, Enum, metaclass=utils.OpenEnumMeta
 ):
@@ -37,6 +45,15 @@ class PropertyAdsReportMetricsGroupBidStrategyType(
     MAXIMIZE_SPEND = "MAXIMIZE_SPEND"
     PERFORMANCE_GOAL = "PERFORMANCE_GOAL"
     YOUTUBE_AND_PARTNERS = "YOUTUBE_AND_PARTNERS"
+    MANUAL_CPC = "MANUAL_CPC"
+    MANUAL_CPM = "MANUAL_CPM"
+    MANUAL_CPV = "MANUAL_CPV"
+    MAXIMIZE_CLICKS = "MAXIMIZE_CLICKS"
+    MAXIMIZE_CONVERSIONS = "MAXIMIZE_CONVERSIONS"
+    MAXIMIZE_CONVERSION_VALUE = "MAXIMIZE_CONVERSION_VALUE"
+    TARGET_CPA = "TARGET_CPA"
+    TARGET_ROAS = "TARGET_ROAS"
+    TARGET_IMPRESSION_SHARE = "TARGET_IMPRESSION_SHARE"
 
 
 class PropertyAdsReportMetricsGroupBidStrategyYoutubeAndPartnersType(
@@ -61,12 +78,22 @@ class PropertyAdsReportMetricsGroupBidStrategyTypedDict(TypedDict):
     type: PropertyAdsReportMetricsGroupBidStrategyType
     custom_bidding_algorithm_id: NotRequired[str]
     fixed_bid_amount: NotRequired[float]
+    id: NotRequired[str]
+    r"""Portfolio (shared) bid strategy the campaign uses (Google Ads bidding_strategy id); unset for a campaign's own strategy"""
     max_average_cpm_bid_amount: NotRequired[float]
+    max_cpc_bid_amount: NotRequired[float]
+    r"""Bid ceiling for automated strategies"""
     performance_goal_amount: NotRequired[float]
     performance_goal_type: NotRequired[
         PropertyAdsReportMetricsGroupBidStrategyPerformanceGoalType
     ]
     raise_bid_for_deals: NotRequired[bool]
+    target_cpa_amount: NotRequired[float]
+    target_impression_share: NotRequired[float]
+    r"""0-1"""
+    target_impression_share_location: NotRequired[
+        PropertyAdsReportMetricsGroupBidStrategyTargetImpressionShareLocation
+    ]
     target_roas: NotRequired[float]
     r"""Target ROAS e.g. 2.5 = 250% (Google)"""
     youtube_and_partners_type: NotRequired[
@@ -84,7 +111,13 @@ class PropertyAdsReportMetricsGroupBidStrategy(BaseModel):
 
     fixed_bid_amount: Optional[float] = None
 
+    id: Optional[str] = None
+    r"""Portfolio (shared) bid strategy the campaign uses (Google Ads bidding_strategy id); unset for a campaign's own strategy"""
+
     max_average_cpm_bid_amount: Optional[float] = None
+
+    max_cpc_bid_amount: Optional[float] = None
+    r"""Bid ceiling for automated strategies"""
 
     performance_goal_amount: Optional[float] = None
 
@@ -93,6 +126,15 @@ class PropertyAdsReportMetricsGroupBidStrategy(BaseModel):
     ] = None
 
     raise_bid_for_deals: Optional[bool] = None
+
+    target_cpa_amount: Optional[float] = None
+
+    target_impression_share: Optional[float] = None
+    r"""0-1"""
+
+    target_impression_share_location: Optional[
+        PropertyAdsReportMetricsGroupBidStrategyTargetImpressionShareLocation
+    ] = None
 
     target_roas: Optional[float] = None
     r"""Target ROAS e.g. 2.5 = 250% (Google)"""
@@ -111,6 +153,17 @@ class PropertyAdsReportMetricsGroupBidStrategy(BaseModel):
                     shared.PropertyAdsReportMetricsGroupBidStrategyPerformanceGoalType(
                         value
                     )
+                )
+            except ValueError:
+                return value
+        return value
+
+    @field_serializer("target_impression_share_location")
+    def serialize_target_impression_share_location(self, value):
+        if isinstance(value, str):
+            try:
+                return shared.PropertyAdsReportMetricsGroupBidStrategyTargetImpressionShareLocation(
+                    value
                 )
             except ValueError:
                 return value
@@ -145,10 +198,15 @@ class PropertyAdsReportMetricsGroupBidStrategy(BaseModel):
             [
                 "custom_bidding_algorithm_id",
                 "fixed_bid_amount",
+                "id",
                 "max_average_cpm_bid_amount",
+                "max_cpc_bid_amount",
                 "performance_goal_amount",
                 "performance_goal_type",
                 "raise_bid_for_deals",
+                "target_cpa_amount",
+                "target_impression_share",
+                "target_impression_share_location",
                 "target_roas",
                 "youtube_and_partners_type",
                 "youtube_and_partners_value",

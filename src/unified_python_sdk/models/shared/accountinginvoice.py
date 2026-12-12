@@ -102,7 +102,7 @@ class AccountingInvoiceTypedDict(TypedDict):
     due_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     exchange_rate: NotRequired[float]
-    r"""Exchange rate to the base/home currency at the document date"""
+    r"""Exchange rate to the base/home currency at the document date; base/home-currency units per 1 unit of the record currency (e.g. 0.92 for USD when the base currency is EUR)"""
     extended_notes: NotRequired[List[AccountingExtendedNoteTypedDict]]
     id: NotRequired[str]
     invoice_number: NotRequired[str]
@@ -184,7 +184,7 @@ class AccountingInvoice(BaseModel):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     exchange_rate: Optional[float] = None
-    r"""Exchange rate to the base/home currency at the document date"""
+    r"""Exchange rate to the base/home currency at the document date; base/home-currency units per 1 unit of the record currency (e.g. 0.92 for USD when the base currency is EUR)"""
 
     extended_notes: Optional[List[AccountingExtendedNote]] = None
 

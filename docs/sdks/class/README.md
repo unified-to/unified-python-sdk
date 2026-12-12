@@ -34,7 +34,7 @@ with UnifiedTo(
         "lms_class": {
             "created_at": parse_datetime("2020-02-20T14:48:51.845Z"),
             "description": "Animus callide corpus.",
-            "id": "cffbafe5-53df-4faa-9c87-eef2c8db4767",
+            "id": "55242a3f-79eb-4684-80d1-ec77757c2032",
             "instructors": [],
             "languages": [
                 "in",
@@ -56,7 +56,7 @@ with UnifiedTo(
             "metadata": [],
             "name": "sperno",
             "students": [],
-            "updated_at": parse_datetime("2025-09-14T14:51:32.545Z"),
+            "updated_at": parse_datetime("2025-09-15T09:38:13.773Z"),
         },
         "connection_id": "<id>",
     })
@@ -201,7 +201,7 @@ with UnifiedTo(
         "lms_class": {
             "created_at": parse_datetime("2020-02-20T14:48:51.845Z"),
             "description": "Animus callide corpus.",
-            "id": "41369a27-dabc-4a71-829c-872b5e232e8e",
+            "id": "3774611c-1d8d-4f8e-89c0-bc27c4587c84",
             "instructors": [],
             "languages": [
                 "in",
@@ -223,7 +223,7 @@ with UnifiedTo(
             "metadata": [],
             "name": "sperno",
             "students": [],
-            "updated_at": parse_datetime("2025-09-14T14:51:32.551Z"),
+            "updated_at": parse_datetime("2025-09-15T09:38:13.777Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -323,7 +323,7 @@ with UnifiedTo(
         "lms_class": {
             "created_at": parse_datetime("2020-02-20T14:48:51.845Z"),
             "description": "Animus callide corpus.",
-            "id": "41369a27-dabc-4a71-829c-872b5e232e8e",
+            "id": "3774611c-1d8d-4f8e-89c0-bc27c4587c84",
             "instructors": [],
             "languages": [
                 "in",
@@ -345,7 +345,7 @@ with UnifiedTo(
             "metadata": [],
             "name": "sperno",
             "students": [],
-            "updated_at": parse_datetime("2025-09-14T14:51:32.551Z"),
+            "updated_at": parse_datetime("2025-09-15T09:38:13.777Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

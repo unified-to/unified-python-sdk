@@ -36,7 +36,7 @@ class PaymentAllocationTypedDict(TypedDict):
     currency: NotRequired[str]
     r"""ISO 4217 currency code of the applied amount"""
     exchange_rate: NotRequired[float]
-    r"""The exchange rate at the time the payment was applied, for multi-currency"""
+    r"""The exchange rate at the time the payment was applied, for multi-currency; base/home-currency units per 1 unit of the record currency (e.g. 0.92 for USD when the base currency is EUR)"""
     object_id: NotRequired[str]
     r"""The id of the object this payment was applied to"""
     object_type: NotRequired[PaymentAllocationObjectType]
@@ -54,7 +54,7 @@ class PaymentAllocation(BaseModel):
     r"""ISO 4217 currency code of the applied amount"""
 
     exchange_rate: Optional[float] = None
-    r"""The exchange rate at the time the payment was applied, for multi-currency"""
+    r"""The exchange rate at the time the payment was applied, for multi-currency; base/home-currency units per 1 unit of the record currency (e.g. 0.92 for USD when the base currency is EUR)"""
 
     object_id: Optional[str] = None
     r"""The id of the object this payment was applied to"""

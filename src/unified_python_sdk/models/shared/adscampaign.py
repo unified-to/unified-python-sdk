@@ -2,6 +2,11 @@
 
 from __future__ import annotations
 from .adsmetadata import AdsMetadata, AdsMetadataTypedDict
+from .adsurlparameter import AdsURLParameter, AdsURLParameterTypedDict
+from .property_adscampaign_bid_strategy import (
+    PropertyAdsCampaignBidStrategy,
+    PropertyAdsCampaignBidStrategyTypedDict,
+)
 from .property_adscampaign_frequency_cap import (
     PropertyAdsCampaignFrequencyCap,
     PropertyAdsCampaignFrequencyCapTypedDict,
@@ -10,6 +15,7 @@ from .property_adscampaign_kpi import (
     PropertyAdsCampaignKpi,
     PropertyAdsCampaignKpiTypedDict,
 )
+from .property_adscampaign_networks import PropertyAdsCampaignNetworks
 from .property_adscampaign_targeting import (
     PropertyAdsCampaignTargeting,
     PropertyAdsCampaignTargetingTypedDict,
@@ -63,7 +69,7 @@ class BudgetUnit(str, Enum, metaclass=utils.OpenEnumMeta):
     IMPRESSIONS = "IMPRESSIONS"
 
 
-class EffectiveStatus(str, Enum, metaclass=utils.OpenEnumMeta):
+class AdsCampaignEffectiveStatus(str, Enum, metaclass=utils.OpenEnumMeta):
     r"""read-only; controlled by the provider (whether/why the campaign can serve), unlike the user-managed status"""
 
     UNSPECIFIED = "UNSPECIFIED"
@@ -103,6 +109,8 @@ class AdsCampaignStatus(str, Enum, metaclass=utils.OpenEnumMeta):
 
 class AdsCampaignTypedDict(TypedDict):
     advertising_channel_type: NotRequired[AdvertisingChannelType]
+    bid_strategy: NotRequired[PropertyAdsCampaignBidStrategyTypedDict]
+    r"""YOUTUBE_AND_PARTNERS"""
     budget_amount: NotRequired[float]
     budget_period: NotRequired[BudgetPeriod]
     budget_unit: NotRequired[BudgetUnit]
@@ -113,10 +121,11 @@ class AdsCampaignTypedDict(TypedDict):
     created_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     currency: NotRequired[str]
-    effective_status: NotRequired[EffectiveStatus]
+    effective_status: NotRequired[AdsCampaignEffectiveStatus]
     r"""read-only; controlled by the provider (whether/why the campaign can serve), unlike the user-managed status"""
     end_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+    final_url_suffix: NotRequired[str]
     frequency_cap: NotRequired[PropertyAdsCampaignFrequencyCapTypedDict]
     goal: NotRequired[Goal]
     has_eu_political_ads: NotRequired[bool]
@@ -126,6 +135,9 @@ class AdsCampaignTypedDict(TypedDict):
     metadata: NotRequired[List[AdsMetadataTypedDict]]
     name: NotRequired[str]
     r"""The campaign's name"""
+    networks: NotRequired[List[PropertyAdsCampaignNetworks]]
+    optimization_score: NotRequired[float]
+    r"""read-only; 0-1"""
     organization_id: NotRequired[str]
     r"""The ID of the ad account the campaign belongs to (an AdsOrganization ID)"""
     planned_spend_amount: NotRequired[float]
@@ -135,12 +147,17 @@ class AdsCampaignTypedDict(TypedDict):
     status: NotRequired[AdsCampaignStatus]
     targeting: NotRequired[PropertyAdsCampaignTargetingTypedDict]
     total_spend_amount: NotRequired[float]
+    tracking_url_template: NotRequired[str]
     updated_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+    url_custom_parameters: NotRequired[List[AdsURLParameterTypedDict]]
 
 
 class AdsCampaign(BaseModel):
     advertising_channel_type: Optional[AdvertisingChannelType] = None
+
+    bid_strategy: Optional[PropertyAdsCampaignBidStrategy] = None
+    r"""YOUTUBE_AND_PARTNERS"""
 
     budget_amount: Optional[float] = None
 
@@ -159,11 +176,13 @@ class AdsCampaign(BaseModel):
 
     currency: Optional[str] = None
 
-    effective_status: Optional[EffectiveStatus] = None
+    effective_status: Optional[AdsCampaignEffectiveStatus] = None
     r"""read-only; controlled by the provider (whether/why the campaign can serve), unlike the user-managed status"""
 
     end_at: Optional[datetime] = None
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+
+    final_url_suffix: Optional[str] = None
 
     frequency_cap: Optional[PropertyAdsCampaignFrequencyCap] = None
 
@@ -182,6 +201,11 @@ class AdsCampaign(BaseModel):
     name: Optional[str] = None
     r"""The campaign's name"""
 
+    networks: Optional[List[PropertyAdsCampaignNetworks]] = None
+
+    optimization_score: Optional[float] = None
+    r"""read-only; 0-1"""
+
     organization_id: Optional[str] = None
     r"""The ID of the ad account the campaign belongs to (an AdsOrganization ID)"""
 
@@ -198,8 +222,12 @@ class AdsCampaign(BaseModel):
 
     total_spend_amount: Optional[float] = None
 
+    tracking_url_template: Optional[str] = None
+
     updated_at: Optional[datetime] = None
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+
+    url_custom_parameters: Optional[List[AdsURLParameter]] = None
 
     @field_serializer("advertising_channel_type")
     def serialize_advertising_channel_type(self, value):
@@ -232,7 +260,7 @@ class AdsCampaign(BaseModel):
     def serialize_effective_status(self, value):
         if isinstance(value, str):
             try:
-                return shared.EffectiveStatus(value)
+                return shared.AdsCampaignEffectiveStatus(value)
             except ValueError:
                 return value
         return value
@@ -263,6 +291,7 @@ class AdsCampaign(BaseModel):
         optional_fields = set(
             [
                 "advertising_channel_type",
+                "bid_strategy",
                 "budget_amount",
                 "budget_period",
                 "budget_unit",
@@ -272,6 +301,7 @@ class AdsCampaign(BaseModel):
                 "currency",
                 "effective_status",
                 "end_at",
+                "final_url_suffix",
                 "frequency_cap",
                 "goal",
                 "has_eu_political_ads",
@@ -280,6 +310,8 @@ class AdsCampaign(BaseModel):
                 "labels",
                 "metadata",
                 "name",
+                "networks",
+                "optimization_score",
                 "organization_id",
                 "planned_spend_amount",
                 "raw",
@@ -287,7 +319,9 @@ class AdsCampaign(BaseModel):
                 "status",
                 "targeting",
                 "total_spend_amount",
+                "tracking_url_template",
                 "updated_at",
+                "url_custom_parameters",
             ]
         )
         exclude_none = current_exclude_none()

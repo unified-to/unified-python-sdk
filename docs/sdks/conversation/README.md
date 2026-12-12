@@ -31,13 +31,13 @@ with UnifiedTo(
         "property_conversation": {
             "created_at": parse_datetime("2022-06-20T00:02:46.530Z"),
             "guest_name": "Maida Funk",
-            "id": "9a30effe-8d82-42c4-965b-a27ecc3b2343",
+            "id": "f08ae28f-0fce-4dad-86f0-965795361d8c",
             "is_unread": False,
             "messages": [
                 {
                     "attachments": [],
-                    "created_at": parse_datetime("2025-05-19T18:00:43.607Z"),
-                    "id": "285d8a15-b308-40e6-978c-0cd834d38fb6",
+                    "created_at": parse_datetime("2025-05-20T08:57:42.831Z"),
+                    "id": "430c740f-c1a8-4868-83fa-91141f8fbed3",
                     "is_automatic": False,
                     "message": "Sophismata admitto colo.",
                     "sender_name": "Maida Funk",
@@ -45,8 +45,8 @@ with UnifiedTo(
                 },
                 {
                     "attachments": [],
-                    "created_at": parse_datetime("2026-06-11T23:44:13.654Z"),
-                    "id": "7a406f26-c1c1-4fc8-bfba-8847e71ef198",
+                    "created_at": parse_datetime("2026-06-12T20:08:16.945Z"),
+                    "id": "27f78541-6225-4307-8f8d-5b5cb621b736",
                     "message": "Aufero torrens tonsor aequitas torqueo curiositas cimentarius repellendus auditor.",
                     "sender_name": "Alysson Sanford",
                     "sender_type": shared.SenderType.HOST,
@@ -54,7 +54,7 @@ with UnifiedTo(
             ],
             "metadata": [],
             "source": "Airbnb",
-            "updated_at": parse_datetime("2026-06-11T23:44:13.654Z"),
+            "updated_at": parse_datetime("2026-06-12T20:08:16.945Z"),
         },
         "connection_id": "<id>",
     })

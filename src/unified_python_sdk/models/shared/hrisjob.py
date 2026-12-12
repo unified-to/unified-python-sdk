@@ -50,6 +50,8 @@ class HrisJobTypedDict(TypedDict):
     r"""the groups (departments, teams, organizations) this job belongs to. May not have all of the Group fields present, but should have id and name"""
     id: NotRequired[str]
     is_active: NotRequired[bool]
+    job_level: NotRequired[str]
+    r"""the job level or seniority, as the integration names it (eg. Junior, Senior, L3)"""
     locations: NotRequired[List[HrisLocationTypedDict]]
     r"""where this job is worked. May not have all of the Location fields present, but should have id and name"""
     metadata: NotRequired[List[HrisMetadataTypedDict]]
@@ -87,6 +89,9 @@ class HrisJob(BaseModel):
     id: Optional[str] = None
 
     is_active: Optional[bool] = None
+
+    job_level: Optional[str] = None
+    r"""the job level or seniority, as the integration names it (eg. Junior, Senior, L3)"""
 
     locations: Optional[List[HrisLocation]] = None
     r"""where this job is worked. May not have all of the Location fields present, but should have id and name"""
@@ -132,6 +137,7 @@ class HrisJob(BaseModel):
                 "groups",
                 "id",
                 "is_active",
+                "job_level",
                 "locations",
                 "metadata",
                 "name",

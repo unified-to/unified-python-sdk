@@ -141,6 +141,8 @@ class HrisEmployeeTypedDict(TypedDict):
     r"""whether the employee's US Form I-9 (employment eligibility) has been verified"""
     job_id: NotRequired[str]
     r"""the hris_job (position) this employee holds; their primary job when they hold more than one"""
+    job_level: NotRequired[str]
+    r"""the job level or seniority, as the integration names it (eg. Junior, Senior, L3)"""
     language_locale: NotRequired[str]
     last_name: NotRequired[str]
     r"""The employee's last (family) name"""
@@ -256,6 +258,9 @@ class HrisEmployee(BaseModel):
 
     job_id: Optional[str] = None
     r"""the hris_job (position) this employee holds; their primary job when they hold more than one"""
+
+    job_level: Optional[str] = None
+    r"""the job level or seniority, as the integration names it (eg. Junior, Senior, L3)"""
 
     language_locale: Optional[str] = None
 
@@ -427,6 +432,7 @@ class HrisEmployee(BaseModel):
                 "image_url",
                 "is_i9_verified",
                 "job_id",
+                "job_level",
                 "language_locale",
                 "last_name",
                 "leave_end_at",

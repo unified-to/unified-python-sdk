@@ -40,7 +40,7 @@ class AccountingJournalTypedDict(TypedDict):
     currency: NotRequired[str]
     description: NotRequired[str]
     exchange_rate: NotRequired[float]
-    r"""Exchange rate to the base/home currency at the posting date"""
+    r"""Exchange rate to the base/home currency at the posting date; base/home-currency units per 1 unit of the record currency (e.g. 0.92 for USD when the base currency is EUR)"""
     id: NotRequired[str]
     is_inclusive_of_tax: NotRequired[bool]
     r"""True when the line amounts already include tax"""
@@ -78,7 +78,7 @@ class AccountingJournal(BaseModel):
     description: Optional[str] = None
 
     exchange_rate: Optional[float] = None
-    r"""Exchange rate to the base/home currency at the posting date"""
+    r"""Exchange rate to the base/home currency at the posting date; base/home-currency units per 1 unit of the record currency (e.g. 0.92 for USD when the base currency is EUR)"""
 
     id: Optional[str] = None
 

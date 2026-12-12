@@ -66,7 +66,7 @@ class PaymentPaymentTypedDict(TypedDict):
     device_id: NotRequired[str]
     r"""POS terminal/register/device (hr device)"""
     exchange_rate: NotRequired[float]
-    r"""Exchange rate to the base/home currency at the payment date"""
+    r"""Exchange rate to the base/home currency at the payment date; base/home-currency units per 1 unit of the record currency (e.g. 0.92 for USD when the base currency is EUR)"""
     fee_amount: NotRequired[float]
     r"""processing/processor fee"""
     id: NotRequired[str]
@@ -128,7 +128,7 @@ class PaymentPayment(BaseModel):
     r"""POS terminal/register/device (hr device)"""
 
     exchange_rate: Optional[float] = None
-    r"""Exchange rate to the base/home currency at the payment date"""
+    r"""Exchange rate to the base/home currency at the payment date; base/home-currency units per 1 unit of the record currency (e.g. 0.92 for USD when the base currency is EUR)"""
 
     fee_amount: Optional[float] = None
     r"""processing/processor fee"""

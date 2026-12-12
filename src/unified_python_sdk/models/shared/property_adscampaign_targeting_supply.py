@@ -17,7 +17,9 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
-class AuthorizedSellerStatus(str, Enum, metaclass=utils.OpenEnumMeta):
+class PropertyAdsCampaignTargetingSupplyAuthorizedSellerStatus(
+    str, Enum, metaclass=utils.OpenEnumMeta
+):
     r"""ads.txt seller authorization to buy from"""
 
     AUTHORIZED_DIRECT_ONLY = "AUTHORIZED_DIRECT_ONLY"
@@ -28,7 +30,9 @@ class AuthorizedSellerStatus(str, Enum, metaclass=utils.OpenEnumMeta):
 class PropertyAdsCampaignTargetingSupplyTypedDict(TypedDict):
     r"""Buy-side inventory: exchanges, deals, deal groups and seller authorization (DSPs)"""
 
-    authorized_seller_status: NotRequired[AuthorizedSellerStatus]
+    authorized_seller_status: NotRequired[
+        PropertyAdsCampaignTargetingSupplyAuthorizedSellerStatus
+    ]
     r"""ads.txt seller authorization to buy from"""
     deal_groups: NotRequired[List[TargetRefTypedDict]]
     r"""Groups of deals (ads_target type DEAL_GROUP)"""
@@ -41,7 +45,9 @@ class PropertyAdsCampaignTargetingSupplyTypedDict(TypedDict):
 class PropertyAdsCampaignTargetingSupply(BaseModel):
     r"""Buy-side inventory: exchanges, deals, deal groups and seller authorization (DSPs)"""
 
-    authorized_seller_status: Optional[AuthorizedSellerStatus] = None
+    authorized_seller_status: Optional[
+        PropertyAdsCampaignTargetingSupplyAuthorizedSellerStatus
+    ] = None
     r"""ads.txt seller authorization to buy from"""
 
     deal_groups: Optional[List[TargetRef]] = None
@@ -57,7 +63,9 @@ class PropertyAdsCampaignTargetingSupply(BaseModel):
     def serialize_authorized_seller_status(self, value):
         if isinstance(value, str):
             try:
-                return shared.AuthorizedSellerStatus(value)
+                return shared.PropertyAdsCampaignTargetingSupplyAuthorizedSellerStatus(
+                    value
+                )
             except ValueError:
                 return value
         return value
