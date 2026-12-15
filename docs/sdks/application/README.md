@@ -33,17 +33,17 @@ with UnifiedTo(
     res = unified_to.application.create_ats_application(request={
         "ats_application": {
             "answers": [],
-            "applied_at": parse_datetime("2025-11-02T11:49:38.502Z"),
+            "applied_at": parse_datetime("2025-11-04T09:14:22.238Z"),
             "created_at": parse_datetime("2023-10-17T07:19:48.787Z"),
-            "hired_at": parse_datetime("2026-06-26T02:47:57.271Z"),
-            "id": "ee0ea4b5-418c-4bfc-86df-10fdf63a4e43",
+            "hired_at": parse_datetime("2026-06-28T14:31:55.228Z"),
+            "id": "be45b6af-779a-4a2b-84ce-07656bd7a49a",
             "metadata": [
                 {
                     "extra_data": {
 
                     },
                     "format_": shared.AtsMetadataFormat.TEXT,
-                    "id": "cfdce556-2d64-47b7-b41b-d31d3043b7f2",
+                    "id": "561e8dc4-5ac3-402b-8439-fad359368a1b",
                     "namespace": "application",
                     "slug": "arguo",
                     "value": "Defessus occaecati adflicto caecus claustrum annus addo.",
@@ -52,12 +52,12 @@ with UnifiedTo(
             "offers": [],
             "original_status": "caput",
             "original_substatus": "admiratio",
-            "rejected_at": parse_datetime("2026-12-02T01:31:55.502Z"),
+            "rejected_at": parse_datetime("2026-12-04T22:55:30.924Z"),
             "rejected_reason": "Talio credo vomica allatus stella.",
             "source": "alii",
             "status": shared.AtsApplicationStatus.REVIEWING,
             "summary": "Crebro nostrum alias sponte turbo sopor vergo surculus nam copiose. Enim casso cursus aestus deprecator. Despecto tabella argentum decretum cultellus aveho distinctio verecundia stella.",
-            "updated_at": parse_datetime("2026-12-09T05:31:50.503Z"),
+            "updated_at": parse_datetime("2026-12-12T03:21:33.970Z"),
         },
         "connection_id": "<id>",
     })
@@ -201,17 +201,17 @@ with UnifiedTo(
     res = unified_to.application.patch_ats_application(request={
         "ats_application": {
             "answers": [],
-            "applied_at": parse_datetime("2025-11-02T11:49:38.506Z"),
+            "applied_at": parse_datetime("2025-11-04T09:14:22.244Z"),
             "created_at": parse_datetime("2023-10-17T07:19:48.787Z"),
-            "hired_at": parse_datetime("2026-06-26T02:47:57.276Z"),
-            "id": "60b963d4-2249-4c85-ab38-14e46c9b4910",
+            "hired_at": parse_datetime("2026-06-28T14:31:55.236Z"),
+            "id": "751a3a2d-6626-403e-b084-8b8b4ae1cb92",
             "metadata": [
                 {
                     "extra_data": {
 
                     },
                     "format_": shared.AtsMetadataFormat.TEXT,
-                    "id": "bc142f0d-323f-4f25-8ae6-a483faab83e6",
+                    "id": "9fb72ff4-7052-4d45-9640-df833cc6c1cf",
                     "namespace": "application",
                     "slug": "arguo",
                     "value": "Defessus occaecati adflicto caecus claustrum annus addo.",
@@ -220,12 +220,12 @@ with UnifiedTo(
             "offers": [],
             "original_status": "caput",
             "original_substatus": "admiratio",
-            "rejected_at": parse_datetime("2026-12-02T01:31:55.508Z"),
+            "rejected_at": parse_datetime("2026-12-04T22:55:30.933Z"),
             "rejected_reason": "Talio credo vomica allatus stella.",
             "source": "alii",
             "status": shared.AtsApplicationStatus.REVIEWING,
             "summary": "Crebro nostrum alias sponte turbo sopor vergo surculus nam copiose. Enim casso cursus aestus deprecator. Despecto tabella argentum decretum cultellus aveho distinctio verecundia stella.",
-            "updated_at": parse_datetime("2026-12-09T05:31:50.509Z"),
+            "updated_at": parse_datetime("2026-12-12T03:21:33.979Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -324,17 +324,17 @@ with UnifiedTo(
     res = unified_to.application.update_ats_application(request={
         "ats_application": {
             "answers": [],
-            "applied_at": parse_datetime("2025-11-02T11:49:38.506Z"),
+            "applied_at": parse_datetime("2025-11-04T09:14:22.244Z"),
             "created_at": parse_datetime("2023-10-17T07:19:48.787Z"),
-            "hired_at": parse_datetime("2026-06-26T02:47:57.276Z"),
-            "id": "60b963d4-2249-4c85-ab38-14e46c9b4910",
+            "hired_at": parse_datetime("2026-06-28T14:31:55.236Z"),
+            "id": "751a3a2d-6626-403e-b084-8b8b4ae1cb92",
             "metadata": [
                 {
                     "extra_data": {
 
                     },
                     "format_": shared.AtsMetadataFormat.TEXT,
-                    "id": "bc142f0d-323f-4f25-8ae6-a483faab83e6",
+                    "id": "9fb72ff4-7052-4d45-9640-df833cc6c1cf",
                     "namespace": "application",
                     "slug": "arguo",
                     "value": "Defessus occaecati adflicto caecus claustrum annus addo.",
@@ -343,12 +343,12 @@ with UnifiedTo(
             "offers": [],
             "original_status": "caput",
             "original_substatus": "admiratio",
-            "rejected_at": parse_datetime("2026-12-02T01:31:55.508Z"),
+            "rejected_at": parse_datetime("2026-12-04T22:55:30.933Z"),
             "rejected_reason": "Talio credo vomica allatus stella.",
             "source": "alii",
             "status": shared.AtsApplicationStatus.REVIEWING,
             "summary": "Crebro nostrum alias sponte turbo sopor vergo surculus nam copiose. Enim casso cursus aestus deprecator. Despecto tabella argentum decretum cultellus aveho distinctio verecundia stella.",
-            "updated_at": parse_datetime("2026-12-09T05:31:50.509Z"),
+            "updated_at": parse_datetime("2026-12-12T03:21:33.979Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

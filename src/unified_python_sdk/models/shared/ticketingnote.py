@@ -22,6 +22,8 @@ class TicketingNoteTypedDict(TypedDict):
     description: NotRequired[str]
     r"""The note's text"""
     id: NotRequired[str]
+    is_private: NotRequired[bool]
+    r"""Whether the note is internal (visible to agents only) rather than a reply the customer can see. Defaults to true (internal) on create"""
     metadata: NotRequired[List[TicketingMetadataTypedDict]]
     raw: NotRequired[Dict[str, Any]]
     ticket_id: NotRequired[str]
@@ -42,6 +44,9 @@ class TicketingNote(BaseModel):
     r"""The note's text"""
 
     id: Optional[str] = None
+
+    is_private: Optional[bool] = None
+    r"""Whether the note is internal (visible to agents only) rather than a reply the customer can see. Defaults to true (internal) on create"""
 
     metadata: Optional[List[TicketingMetadata]] = None
 
@@ -67,6 +72,7 @@ class TicketingNote(BaseModel):
                 "customer_id",
                 "description",
                 "id",
+                "is_private",
                 "metadata",
                 "raw",
                 "ticket_id",

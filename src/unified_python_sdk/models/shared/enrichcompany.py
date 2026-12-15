@@ -7,9 +7,12 @@ from .property_enrichcompany_address import (
     PropertyEnrichCompanyAddressTypedDict,
 )
 from datetime import datetime
-from pydantic import model_serializer
+from enum import Enum
+from pydantic import field_serializer, model_serializer
 from typing import Any, Dict, List, Optional
 from typing_extensions import NotRequired, TypedDict
+from unified_python_sdk import utils
+from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -17,6 +20,22 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class LastFundingType(str, Enum, metaclass=utils.OpenEnumMeta):
+    r"""The type of the company's latest funding round"""
+
+    PRE_SEED = "PRE_SEED"
+    SEED = "SEED"
+    SERIES_A = "SERIES_A"
+    SERIES_B = "SERIES_B"
+    SERIES_C = "SERIES_C"
+    SERIES_D = "SERIES_D"
+    SERIES_E_PLUS = "SERIES_E_PLUS"
+    DEBT = "DEBT"
+    GRANT = "GRANT"
+    PRIVATE_EQUITY = "PRIVATE_EQUITY"
+    OTHER = "OTHER"
 
 
 class EnrichCompanyTypedDict(TypedDict):
@@ -46,6 +65,12 @@ class EnrichCompanyTypedDict(TypedDict):
     r"""The industry of the company"""
     instagram_url: NotRequired[str]
     r"""The Crunchbase URL of the company"""
+    last_funding_amount: NotRequired[float]
+    r"""The amount raised in the company's latest funding round, in USD"""
+    last_funding_at: NotRequired[datetime]
+    r"""When the company's latest funding round was announced (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+    last_funding_type: NotRequired[LastFundingType]
+    r"""The type of the company's latest funding round"""
     linkedin_url: NotRequired[str]
     r"""The LinkedIn URL of the company"""
     logo_url: NotRequired[str]
@@ -62,8 +87,12 @@ class EnrichCompanyTypedDict(TypedDict):
     r"""The SIC code of the company"""
     stock: NotRequired[str]
     r"""The stock ticker of the company (eg. AMZN)"""
+    tags: NotRequired[List[str]]
+    r"""Keyword tags or categories that the integration gives the company"""
     telephones: NotRequired[List[EnrichTelephoneTypedDict]]
     r"""An array of telephones for this company"""
+    total_funding_amount: NotRequired[float]
+    r"""The total amount the company has raised across all funding rounds, in USD"""
     twitter_handle: NotRequired[str]
     r"""The twitter handle of the company"""
     twitter_url: NotRequired[str]
@@ -117,6 +146,15 @@ class EnrichCompany(BaseModel):
     instagram_url: Optional[str] = None
     r"""The Crunchbase URL of the company"""
 
+    last_funding_amount: Optional[float] = None
+    r"""The amount raised in the company's latest funding round, in USD"""
+
+    last_funding_at: Optional[datetime] = None
+    r"""When the company's latest funding round was announced (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+
+    last_funding_type: Optional[LastFundingType] = None
+    r"""The type of the company's latest funding round"""
+
     linkedin_url: Optional[str] = None
     r"""The LinkedIn URL of the company"""
 
@@ -141,8 +179,14 @@ class EnrichCompany(BaseModel):
     stock: Optional[str] = None
     r"""The stock ticker of the company (eg. AMZN)"""
 
+    tags: Optional[List[str]] = None
+    r"""Keyword tags or categories that the integration gives the company"""
+
     telephones: Optional[List[EnrichTelephone]] = None
     r"""An array of telephones for this company"""
+
+    total_funding_amount: Optional[float] = None
+    r"""The total amount the company has raised across all funding rounds, in USD"""
 
     twitter_handle: Optional[str] = None
     r"""The twitter handle of the company"""
@@ -161,6 +205,15 @@ class EnrichCompany(BaseModel):
 
     youtube_url: Optional[str] = None
     r"""The Youtube URL of the company"""
+
+    @field_serializer("last_funding_type")
+    def serialize_last_funding_type(self, value):
+        if isinstance(value, str):
+            try:
+                return shared.LastFundingType(value)
+            except ValueError:
+                return value
+        return value
 
     @model_serializer(mode="wrap")
     def _serialize_model_with_info(self, handler, info):
@@ -181,6 +234,9 @@ class EnrichCompany(BaseModel):
                 "id",
                 "industry",
                 "instagram_url",
+                "last_funding_amount",
+                "last_funding_at",
+                "last_funding_type",
                 "linkedin_url",
                 "logo_url",
                 "naics_code",
@@ -189,7 +245,9 @@ class EnrichCompany(BaseModel):
                 "revenue",
                 "sic_code",
                 "stock",
+                "tags",
                 "telephones",
+                "total_funding_amount",
                 "twitter_handle",
                 "twitter_url",
                 "updated_at",

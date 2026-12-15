@@ -131,7 +131,7 @@ with UnifiedTo(
             "currency": "CAD",
             "customer_defined_code": "6170",
             "description": "Comedo vilitas harum cupiditate animus quo iste.",
-            "id": "8bb00474-0258-4f02-80aa-833d18d36ec6",
+            "id": "67b19629-ac2b-4e79-b2fc-5c4ed0832ca9",
             "is_payable": False,
             "metadata": [],
             "name": "Savings Account",
@@ -144,7 +144,7 @@ with UnifiedTo(
                 },
             ],
             "type": shared.Type.ACCOUNTS_RECEIVABLE,
-            "updated_at": parse_datetime("2023-08-20T02:41:59.834Z"),
+            "updated_at": parse_datetime("2023-08-20T20:29:32.892Z"),
         },
         "connection_id": "<id>",
     })
@@ -181,7 +181,7 @@ async def main():
                 "currency": "CAD",
                 "customer_defined_code": "6170",
                 "description": "Comedo vilitas harum cupiditate animus quo iste.",
-                "id": "8bb00474-0258-4f02-80aa-833d18d36ec6",
+                "id": "67b19629-ac2b-4e79-b2fc-5c4ed0832ca9",
                 "is_payable": False,
                 "metadata": [],
                 "name": "Savings Account",
@@ -194,7 +194,7 @@ async def main():
                     },
                 ],
                 "type": shared.Type.ACCOUNTS_RECEIVABLE,
-                "updated_at": parse_datetime("2023-08-20T02:41:59.834Z"),
+                "updated_at": parse_datetime("2023-08-20T20:29:32.892Z"),
             },
             "connection_id": "<id>",
         })
@@ -1108,6 +1108,7 @@ asyncio.run(main())
 * [remove_ats_company](docs/sdks/company/README.md#remove_ats_company) - Remove a company
 * [remove_crm_company](docs/sdks/company/README.md#remove_crm_company) - Remove a company
 * [remove_hris_company](docs/sdks/company/README.md#remove_hris_company) - Remove a company
+* [search_enrich_companies](docs/sdks/company/README.md#search_enrich_companies) - Search for companies
 * [update_ats_company](docs/sdks/company/README.md#update_ats_company) - Update a company
 * [update_crm_company](docs/sdks/company/README.md#update_crm_company) - Update a company
 * [update_hris_company](docs/sdks/company/README.md#update_hris_company) - Update a company
@@ -1526,6 +1527,8 @@ asyncio.run(main())
 
 * [list_enrich_companies](docs/sdks/enrich/README.md#list_enrich_companies) - Retrieve enrichment information for a company
 * [list_enrich_people](docs/sdks/enrich/README.md#list_enrich_people) - Retrieve enrichment information for a person
+* [search_enrich_companies](docs/sdks/enrich/README.md#search_enrich_companies) - Search for companies
+* [search_enrich_people](docs/sdks/enrich/README.md#search_enrich_people) - Search for people
 
 ### [Environment](docs/sdks/environment/README.md)
 
@@ -2573,6 +2576,7 @@ asyncio.run(main())
 * [list_enrich_people](docs/sdks/person/README.md#list_enrich_people) - Retrieve enrichment information for a person
 * [list_unified_people](docs/sdks/person/README.md#list_unified_people) - Search for persons by email addresses
 * [remove_unified_person](docs/sdks/person/README.md#remove_unified_person) - Erase email addresses from the unified persons
+* [search_enrich_people](docs/sdks/person/README.md#search_enrich_people) - Search for people
 
 ### [Pipeline](docs/sdks/pipeline/README.md)
 
@@ -3711,7 +3715,7 @@ with UnifiedTo(
             "currency": "CAD",
             "customer_defined_code": "6170",
             "description": "Comedo vilitas harum cupiditate animus quo iste.",
-            "id": "8bb00474-0258-4f02-80aa-833d18d36ec6",
+            "id": "67b19629-ac2b-4e79-b2fc-5c4ed0832ca9",
             "is_payable": False,
             "metadata": [],
             "name": "Savings Account",
@@ -3724,7 +3728,7 @@ with UnifiedTo(
                 },
             ],
             "type": shared.Type.ACCOUNTS_RECEIVABLE,
-            "updated_at": parse_datetime("2023-08-20T02:41:59.834Z"),
+            "updated_at": parse_datetime("2023-08-20T20:29:32.892Z"),
         },
         "connection_id": "<id>",
     },
@@ -3758,7 +3762,7 @@ with UnifiedTo(
             "currency": "CAD",
             "customer_defined_code": "6170",
             "description": "Comedo vilitas harum cupiditate animus quo iste.",
-            "id": "8bb00474-0258-4f02-80aa-833d18d36ec6",
+            "id": "67b19629-ac2b-4e79-b2fc-5c4ed0832ca9",
             "is_payable": False,
             "metadata": [],
             "name": "Savings Account",
@@ -3771,7 +3775,7 @@ with UnifiedTo(
                 },
             ],
             "type": shared.Type.ACCOUNTS_RECEIVABLE,
-            "updated_at": parse_datetime("2023-08-20T02:41:59.834Z"),
+            "updated_at": parse_datetime("2023-08-20T20:29:32.892Z"),
         },
         "connection_id": "<id>",
     })
@@ -3819,7 +3823,7 @@ with UnifiedTo(
                 "currency": "CAD",
                 "customer_defined_code": "6170",
                 "description": "Comedo vilitas harum cupiditate animus quo iste.",
-                "id": "8bb00474-0258-4f02-80aa-833d18d36ec6",
+                "id": "67b19629-ac2b-4e79-b2fc-5c4ed0832ca9",
                 "is_payable": False,
                 "metadata": [],
                 "name": "Savings Account",
@@ -3832,7 +3836,7 @@ with UnifiedTo(
                     },
                 ],
                 "type": shared.Type.ACCOUNTS_RECEIVABLE,
-                "updated_at": parse_datetime("2023-08-20T02:41:59.834Z"),
+                "updated_at": parse_datetime("2023-08-20T20:29:32.892Z"),
             },
             "connection_id": "<id>",
         })
@@ -3910,7 +3914,7 @@ with UnifiedTo(
             "currency": "CAD",
             "customer_defined_code": "6170",
             "description": "Comedo vilitas harum cupiditate animus quo iste.",
-            "id": "8bb00474-0258-4f02-80aa-833d18d36ec6",
+            "id": "67b19629-ac2b-4e79-b2fc-5c4ed0832ca9",
             "is_payable": False,
             "metadata": [],
             "name": "Savings Account",
@@ -3923,7 +3927,7 @@ with UnifiedTo(
                 },
             ],
             "type": shared.Type.ACCOUNTS_RECEIVABLE,
-            "updated_at": parse_datetime("2023-08-20T02:41:59.834Z"),
+            "updated_at": parse_datetime("2023-08-20T20:29:32.892Z"),
         },
         "connection_id": "<id>",
     })
@@ -3958,7 +3962,7 @@ with UnifiedTo(
             "currency": "CAD",
             "customer_defined_code": "6170",
             "description": "Comedo vilitas harum cupiditate animus quo iste.",
-            "id": "8bb00474-0258-4f02-80aa-833d18d36ec6",
+            "id": "67b19629-ac2b-4e79-b2fc-5c4ed0832ca9",
             "is_payable": False,
             "metadata": [],
             "name": "Savings Account",
@@ -3971,7 +3975,7 @@ with UnifiedTo(
                 },
             ],
             "type": shared.Type.ACCOUNTS_RECEIVABLE,
-            "updated_at": parse_datetime("2023-08-20T02:41:59.834Z"),
+            "updated_at": parse_datetime("2023-08-20T20:29:32.892Z"),
         },
         "connection_id": "<id>",
     })
@@ -4114,7 +4118,7 @@ with UnifiedTo(
             "currency": "CAD",
             "customer_defined_code": "6170",
             "description": "Comedo vilitas harum cupiditate animus quo iste.",
-            "id": "8bb00474-0258-4f02-80aa-833d18d36ec6",
+            "id": "67b19629-ac2b-4e79-b2fc-5c4ed0832ca9",
             "is_payable": False,
             "metadata": [],
             "name": "Savings Account",
@@ -4127,7 +4131,7 @@ with UnifiedTo(
                 },
             ],
             "type": shared.Type.ACCOUNTS_RECEIVABLE,
-            "updated_at": parse_datetime("2023-08-20T02:41:59.834Z"),
+            "updated_at": parse_datetime("2023-08-20T20:29:32.892Z"),
         },
         "connection_id": "<id>",
     })

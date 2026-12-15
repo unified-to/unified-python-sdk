@@ -27,6 +27,8 @@ class ListEnrichPeopleRequestTypedDict(TypedDict):
     r"""The name of the company the person is associated with.  Not valid by itself."""
     email: NotRequired[str]
     r"""The email of the person to search"""
+    id: NotRequired[str]
+    r"""The integration's id of the person (from a person search)"""
     linkedin_url: NotRequired[str]
     r"""The LinkedIn URL of the person to search"""
     name: NotRequired[str]
@@ -53,6 +55,12 @@ class ListEnrichPeopleRequest(BaseModel):
     ] = None
     r"""The email of the person to search"""
 
+    id: Annotated[
+        Optional[str],
+        FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
+    ] = None
+    r"""The integration's id of the person (from a person search)"""
+
     linkedin_url: Annotated[
         Optional[str],
         FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
@@ -77,7 +85,7 @@ class ListEnrichPeopleRequest(BaseModel):
 
     def serialize_model(self, handler):
         optional_fields = set(
-            ["company_name", "email", "linkedin_url", "name", "twitter"]
+            ["company_name", "email", "id", "linkedin_url", "name", "twitter"]
         )
         exclude_none = current_exclude_none()
         skip_filtered = exclude_none is False or current_filtered_dump()

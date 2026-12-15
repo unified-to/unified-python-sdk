@@ -33,7 +33,7 @@ with UnifiedTo(
     res = unified_to.audience.create_ads_audience(request={
         "ads_audience": {
             "created_at": parse_datetime("2023-11-10T10:18:59.315Z"),
-            "id": "bf50701f-7844-44bd-9cd8-5e6ed8725517",
+            "id": "5f2f65e1-ef61-4ecc-8dcc-b022e14987c9",
             "is_read_only": False,
             "match_rate_percent": 32.0,
             "membership_duration_days": 30.0,
@@ -42,7 +42,7 @@ with UnifiedTo(
             "size": 352652.0,
             "status": shared.AdsAudienceStatus.ACTIVE,
             "type": shared.AdsAudienceType.LOOKALIKE,
-            "updated_at": parse_datetime("2024-09-18T22:45:56.516Z"),
+            "updated_at": parse_datetime("2024-09-19T18:13:41.842Z"),
         },
         "connection_id": "<id>",
     })
@@ -186,7 +186,7 @@ with UnifiedTo(
     res = unified_to.audience.patch_ads_audience(request={
         "ads_audience": {
             "created_at": parse_datetime("2023-11-10T10:18:59.315Z"),
-            "id": "25f085c7-182b-478c-93a1-1a8c2fa28bf7",
+            "id": "76983246-c38a-480b-bc04-45849a7930b1",
             "is_read_only": False,
             "match_rate_percent": 32.0,
             "membership_duration_days": 30.0,
@@ -195,7 +195,7 @@ with UnifiedTo(
             "size": 352652.0,
             "status": shared.AdsAudienceStatus.ACTIVE,
             "type": shared.AdsAudienceType.LOOKALIKE,
-            "updated_at": parse_datetime("2024-09-18T22:45:56.528Z"),
+            "updated_at": parse_datetime("2024-09-19T18:13:41.856Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -294,7 +294,7 @@ with UnifiedTo(
     res = unified_to.audience.update_ads_audience(request={
         "ads_audience": {
             "created_at": parse_datetime("2023-11-10T10:18:59.315Z"),
-            "id": "25f085c7-182b-478c-93a1-1a8c2fa28bf7",
+            "id": "76983246-c38a-480b-bc04-45849a7930b1",
             "is_read_only": False,
             "match_rate_percent": 32.0,
             "membership_duration_days": 30.0,
@@ -303,7 +303,7 @@ with UnifiedTo(
             "size": 352652.0,
             "status": shared.AdsAudienceStatus.ACTIVE,
             "type": shared.AdsAudienceType.LOOKALIKE,
-            "updated_at": parse_datetime("2024-09-18T22:45:56.528Z"),
+            "updated_at": parse_datetime("2024-09-19T18:13:41.856Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

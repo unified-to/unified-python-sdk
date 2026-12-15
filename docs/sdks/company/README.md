@@ -20,6 +20,7 @@
 * [remove_ats_company](#remove_ats_company) - Remove a company
 * [remove_crm_company](#remove_crm_company) - Remove a company
 * [remove_hris_company](#remove_hris_company) - Remove a company
+* [search_enrich_companies](#search_enrich_companies) - Search for companies
 * [update_ats_company](#update_ats_company) - Update a company
 * [update_crm_company](#update_crm_company) - Update a company
 * [update_hris_company](#update_hris_company) - Update a company
@@ -52,10 +53,10 @@ with UnifiedTo(
                     "type": shared.AtsFeeType.CONTINGENCY,
                 },
             ],
-            "id": "887a2428-0100-4755-8ca5-ffe2b5b837d5",
+            "id": "cc29d7bd-5661-4a29-aa65-04fbb08e0173",
             "name": "Streich, Mohr and Barton",
             "phone": "245-586-5728 x0090",
-            "updated_at": parse_datetime("2020-10-11T04:38:14.520Z"),
+            "updated_at": parse_datetime("2020-10-11T18:07:53.173Z"),
             "website_url": "https://www.streichmohr.com",
         },
         "connection_id": "<id>",
@@ -135,7 +136,7 @@ with UnifiedTo(
                 },
             ],
             "employees": 4177.0,
-            "id": "8e680c60-5924-4e81-9c16-a67a2339ccce",
+            "id": "4f23c231-6e2e-4e46-8907-c3868335a4bc",
             "industry": "Accounts",
             "is_active": True,
             "link_urls": [
@@ -147,7 +148,7 @@ with UnifiedTo(
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CrmMetadataFormat.TEXT,
-                    "id": "9093cd68-ca79-4dd1-9b82-89d6fb8a1e55",
+                    "id": "ff6ccc06-6a3a-42bc-b33a-88607fb11bef",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "crur",
@@ -166,7 +167,7 @@ with UnifiedTo(
                 },
             ],
             "timezone": "Australia/Hobart",
-            "updated_at": parse_datetime("2025-04-10T22:33:41.640Z"),
+            "updated_at": parse_datetime("2025-04-13T02:48:12.456Z"),
             "websites": [
                 "https://www.muellergroup.com",
             ],
@@ -228,11 +229,11 @@ with UnifiedTo(
                 "region_code": "DE",
             },
             "created_at": parse_datetime("2021-05-02T22:27:38.970Z"),
-            "id": "ddd50e41-669a-4ab2-8ace-1a61cd4441d6",
+            "id": "ee81a609-975a-4b74-904d-31553554f301",
             "legal_name": "Robel LLC LLC",
             "metadata": [],
             "name": "Robel LLC",
-            "updated_at": parse_datetime("2026-11-29T07:49:04.451Z"),
+            "updated_at": parse_datetime("2026-12-02T05:22:50.440Z"),
         },
         "connection_id": "<id>",
     })
@@ -614,10 +615,10 @@ with UnifiedTo(
                     "type": shared.AtsFeeType.CONTINGENCY,
                 },
             ],
-            "id": "d41798ab-7719-4c33-b783-c23399104332",
+            "id": "7715c813-7a5c-4ea6-96d1-7e9acebbb679",
             "name": "Streich, Mohr and Barton",
             "phone": "245-586-5728 x0090",
-            "updated_at": parse_datetime("2020-10-11T04:38:14.521Z"),
+            "updated_at": parse_datetime("2020-10-11T18:07:53.174Z"),
             "website_url": "https://www.streichmohr.com",
         },
         "connection_id": "<id>",
@@ -698,7 +699,7 @@ with UnifiedTo(
                 },
             ],
             "employees": 4177.0,
-            "id": "ea9f8932-f234-4ed4-a0c6-8571bd2eea38",
+            "id": "5b510746-9eb6-4487-89fa-269069ba725e",
             "industry": "Accounts",
             "is_active": True,
             "link_urls": [
@@ -710,7 +711,7 @@ with UnifiedTo(
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CrmMetadataFormat.TEXT,
-                    "id": "fcf450e3-dc63-4941-bcc4-65a61f84720f",
+                    "id": "2e2b26b9-c3e9-4779-b258-725b058c7ca4",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "crur",
@@ -729,7 +730,7 @@ with UnifiedTo(
                 },
             ],
             "timezone": "Australia/Hobart",
-            "updated_at": parse_datetime("2025-04-10T22:33:41.645Z"),
+            "updated_at": parse_datetime("2025-04-13T02:48:12.463Z"),
             "websites": [
                 "https://www.muellergroup.com",
             ],
@@ -792,11 +793,11 @@ with UnifiedTo(
                 "region_code": "DE",
             },
             "created_at": parse_datetime("2021-05-02T22:27:38.970Z"),
-            "id": "62e6e573-ee22-42b4-b0be-02710e43b59d",
+            "id": "00fcf312-ad5d-422c-bc6b-dc43d08ed3d1",
             "legal_name": "Robel LLC LLC",
             "metadata": [],
             "name": "Robel LLC",
-            "updated_at": parse_datetime("2026-11-29T07:49:04.454Z"),
+            "updated_at": parse_datetime("2026-12-02T05:22:50.444Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -967,6 +968,52 @@ with UnifiedTo(
 | --------------- | --------------- | --------------- |
 | errors.SDKError | 4XX, 5XX        | \*/\*           |
 
+## search_enrich_companies
+
+Returns the companies matching the search parameters. Search results may hold fewer fields than a lookup; enrich a result by its domain for the rest.
+
+### Example Usage
+
+<!-- UsageSnippet language="python" operationID="searchEnrichCompanies" method="get" path="/enrich/{connection_id}/company/search" -->
+```python
+from unified_python_sdk import UnifiedTo
+from unified_python_sdk.models import shared
+
+
+with UnifiedTo(
+    security=shared.Security(
+        jwt="<YOUR_API_KEY_HERE>",
+    ),
+) as unified_to:
+
+    res = unified_to.company.search_enrich_companies(request={
+        "connection_id": "<id>",
+    })
+
+    assert res.enrich_companies is not None
+
+    # Handle response
+    print(res.enrich_companies)
+
+```
+
+### Parameters
+
+| Parameter                                                                                          | Type                                                                                               | Required                                                                                           | Description                                                                                        |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `request`                                                                                          | [operations.SearchEnrichCompaniesRequest](../../models/operations/searchenrichcompaniesrequest.md) | :heavy_check_mark:                                                                                 | The request object to use for the request.                                                         |
+| `retries`                                                                                          | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                                   | :heavy_minus_sign:                                                                                 | Configuration to override the default retry behavior of the client.                                |
+
+### Response
+
+**[operations.SearchEnrichCompaniesResponse](../../models/operations/searchenrichcompaniesresponse.md)**
+
+### Errors
+
+| Error Type      | Status Code     | Content Type    |
+| --------------- | --------------- | --------------- |
+| errors.SDKError | 4XX, 5XX        | \*/\*           |
+
 ## update_ats_company
 
 Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body.
@@ -995,10 +1042,10 @@ with UnifiedTo(
                     "type": shared.AtsFeeType.CONTINGENCY,
                 },
             ],
-            "id": "d41798ab-7719-4c33-b783-c23399104332",
+            "id": "7715c813-7a5c-4ea6-96d1-7e9acebbb679",
             "name": "Streich, Mohr and Barton",
             "phone": "245-586-5728 x0090",
-            "updated_at": parse_datetime("2020-10-11T04:38:14.521Z"),
+            "updated_at": parse_datetime("2020-10-11T18:07:53.174Z"),
             "website_url": "https://www.streichmohr.com",
         },
         "connection_id": "<id>",
@@ -1079,7 +1126,7 @@ with UnifiedTo(
                 },
             ],
             "employees": 4177.0,
-            "id": "ea9f8932-f234-4ed4-a0c6-8571bd2eea38",
+            "id": "5b510746-9eb6-4487-89fa-269069ba725e",
             "industry": "Accounts",
             "is_active": True,
             "link_urls": [
@@ -1091,7 +1138,7 @@ with UnifiedTo(
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CrmMetadataFormat.TEXT,
-                    "id": "fcf450e3-dc63-4941-bcc4-65a61f84720f",
+                    "id": "2e2b26b9-c3e9-4779-b258-725b058c7ca4",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "crur",
@@ -1110,7 +1157,7 @@ with UnifiedTo(
                 },
             ],
             "timezone": "Australia/Hobart",
-            "updated_at": parse_datetime("2025-04-10T22:33:41.645Z"),
+            "updated_at": parse_datetime("2025-04-13T02:48:12.463Z"),
             "websites": [
                 "https://www.muellergroup.com",
             ],
@@ -1173,11 +1220,11 @@ with UnifiedTo(
                 "region_code": "DE",
             },
             "created_at": parse_datetime("2021-05-02T22:27:38.970Z"),
-            "id": "62e6e573-ee22-42b4-b0be-02710e43b59d",
+            "id": "00fcf312-ad5d-422c-bc6b-dc43d08ed3d1",
             "legal_name": "Robel LLC LLC",
             "metadata": [],
             "name": "Robel LLC",
-            "updated_at": parse_datetime("2026-11-29T07:49:04.454Z"),
+            "updated_at": parse_datetime("2026-12-02T05:22:50.444Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

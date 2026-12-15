@@ -7772,6 +7772,18 @@ if TYPE_CHECKING:
         RemoveVerificationRequestResponse,
         RemoveVerificationRequestResponseTypedDict,
     )
+    from .searchenrichcompanies import (
+        SearchEnrichCompaniesRequest,
+        SearchEnrichCompaniesRequestTypedDict,
+        SearchEnrichCompaniesResponse,
+        SearchEnrichCompaniesResponseTypedDict,
+    )
+    from .searchenrichpeople import (
+        SearchEnrichPeopleRequest,
+        SearchEnrichPeopleRequestTypedDict,
+        SearchEnrichPeopleResponse,
+        SearchEnrichPeopleResponseTypedDict,
+    )
     from .updateaccountingaccount import (
         UpdateAccountingAccountQueryParamFields,
         UpdateAccountingAccountRequest,
@@ -14578,6 +14590,14 @@ __all__ = [
     "RemoveVerificationRequestRequestTypedDict",
     "RemoveVerificationRequestResponse",
     "RemoveVerificationRequestResponseTypedDict",
+    "SearchEnrichCompaniesRequest",
+    "SearchEnrichCompaniesRequestTypedDict",
+    "SearchEnrichCompaniesResponse",
+    "SearchEnrichCompaniesResponseTypedDict",
+    "SearchEnrichPeopleRequest",
+    "SearchEnrichPeopleRequestTypedDict",
+    "SearchEnrichPeopleResponse",
+    "SearchEnrichPeopleResponseTypedDict",
     "UpdateAccountingAccountQueryParamFields",
     "UpdateAccountingAccountRequest",
     "UpdateAccountingAccountRequestTypedDict",
@@ -21001,6 +21021,14 @@ _dynamic_imports: dict[str, str] = {
     "RemoveVerificationRequestRequestTypedDict": ".removeverificationrequest",
     "RemoveVerificationRequestResponse": ".removeverificationrequest",
     "RemoveVerificationRequestResponseTypedDict": ".removeverificationrequest",
+    "SearchEnrichCompaniesRequest": ".searchenrichcompanies",
+    "SearchEnrichCompaniesRequestTypedDict": ".searchenrichcompanies",
+    "SearchEnrichCompaniesResponse": ".searchenrichcompanies",
+    "SearchEnrichCompaniesResponseTypedDict": ".searchenrichcompanies",
+    "SearchEnrichPeopleRequest": ".searchenrichpeople",
+    "SearchEnrichPeopleRequestTypedDict": ".searchenrichpeople",
+    "SearchEnrichPeopleResponse": ".searchenrichpeople",
+    "SearchEnrichPeopleResponseTypedDict": ".searchenrichpeople",
     "UpdateAccountingAccountQueryParamFields": ".updateaccountingaccount",
     "UpdateAccountingAccountRequest": ".updateaccountingaccount",
     "UpdateAccountingAccountRequestTypedDict": ".updateaccountingaccount",

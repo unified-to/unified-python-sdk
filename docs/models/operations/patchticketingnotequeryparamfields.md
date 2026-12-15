@@ -22,3 +22,4 @@ value = PatchTicketingNoteQueryParamFields.ID
 | `USER_ID`     | user_id       |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `IS_PRIVATE`  | is_private    |

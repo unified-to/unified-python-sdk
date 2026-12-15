@@ -32,6 +32,7 @@ class UpdateTicketingNoteQueryParamFields(str, Enum):
     USER_ID = "user_id"
     METADATA = "metadata"
     RAW = "raw"
+    IS_PRIVATE = "is_private"
 
 
 class UpdateTicketingNoteRequestTypedDict(TypedDict):

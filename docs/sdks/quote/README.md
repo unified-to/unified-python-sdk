@@ -84,7 +84,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2019-01-02T03:42:06.944Z"),
             "currency": "USD",
             "discount_amount": 0.0,
-            "id": "46c08996-5369-48ea-8338-15f604d0019b",
+            "id": "a55f54f1-6408-40f6-8735-a9bd8a24a2e6",
             "lineitems": [
                 {
                     "files": [
@@ -207,9 +207,9 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-12-18T19:14:11.415Z"),
             "currency": "USD",
             "deposit_amount": 594.54,
-            "end_at": parse_datetime("2026-12-26"),
+            "end_at": parse_datetime("2026-12-29"),
             "guests": 2.0,
-            "id": "7b675de2-c67e-49a5-950c-22852f213576",
+            "id": "172c7a45-85ca-4d01-8405-af4cef4e2d81",
             "line_items": [
                 {
                     "amount": 1665.0,
@@ -231,7 +231,7 @@ with UnifiedTo(
                     "type": shared.PropertyLineitemType.TAX,
                 },
             ],
-            "start_at": parse_datetime("2026-12-17"),
+            "start_at": parse_datetime("2026-12-20"),
             "total_amount": 1981.8,
         },
         "connection_id": "<id>",
