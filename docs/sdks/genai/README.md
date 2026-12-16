@@ -59,11 +59,11 @@ with UnifiedTo(
         "genai_agent": {
             "created_at": parse_datetime("2020-12-18T02:23:33.723Z"),
             "description": "Sperno despecto.",
-            "id": "047960fc-08ea-4db0-baea-07cdaaab2608",
+            "id": "77fc55dd-9d79-4df1-8b87-9510113a85c2",
             "instructions": "Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.",
             "is_active": False,
             "name": "testimonial suddenly",
-            "updated_at": parse_datetime("2025-11-29T19:05:36.741Z"),
+            "updated_at": parse_datetime("2025-11-30T15:45:37.799Z"),
         },
         "connection_id": "<id>",
     })
@@ -120,7 +120,7 @@ with UnifiedTo(
             "dimension": 423.0,
             "embeddings": "Venia tutis cernuus viscus officiis utilis porro utique.",
             "encoding_format": shared.EncodingFormat.FLOAT,
-            "id": "cc5345eb-8a16-412d-af06-df5709194d08",
+            "id": "02ad9c47-d07b-4557-8951-b4ba2c209be4",
             "max_tokens": 223.0,
             "tokens_used": 836.0,
             "type": "classification",
@@ -175,7 +175,7 @@ with UnifiedTo(
         "genai_memory": {
             "content": "Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.",
             "created_at": parse_datetime("2021-10-22T04:14:41.668Z"),
-            "id": "45fe8808-0db1-445b-a6a4-0edbea253fd8",
+            "id": "100a2571-eec1-4f62-94f0-8644f0b7307a",
             "metadata": [
                 {
                     "extra_data": {
@@ -190,7 +190,7 @@ with UnifiedTo(
             ],
             "name": "tabella.md",
             "type": shared.GenaiMemoryType.MEMORY,
-            "updated_at": parse_datetime("2023-05-12T10:58:49.614Z"),
+            "updated_at": parse_datetime("2023-05-12T18:31:44.432Z"),
             "user_identifier": "70613433-847d-4db6-a8ea-96a2d7513dad",
         },
         "connection_id": "<id>",
@@ -243,10 +243,10 @@ with UnifiedTo(
         "genai_organization": {
             "created_at": parse_datetime("2020-10-27T16:03:47.122Z"),
             "description": "Subito teneo arbor.",
-            "id": "ace35c32-cdd7-4d05-96e8-f42b72608f54",
+            "id": "be1f74ae-fdc7-40fe-8835-dc4a2fbaec23",
             "is_active": False,
             "name": "yum yuck",
-            "updated_at": parse_datetime("2023-02-16T01:33:29.805Z"),
+            "updated_at": parse_datetime("2023-02-16T10:57:24.533Z"),
         },
         "connection_id": "<id>",
     })
@@ -418,10 +418,10 @@ with UnifiedTo(
 
     res = unified_to.genai.create_genai_task(request={
         "genai_task": {
-            "completed_at": parse_datetime("2025-11-15T12:00:17.089Z"),
+            "completed_at": parse_datetime("2025-11-16T08:36:55.480Z"),
             "created_at": parse_datetime("2020-10-25T20:19:33.247Z"),
             "files_changed": 19.0,
-            "id": "b88b3cd0-57ce-4708-a723-d73abbebed51",
+            "id": "256b2426-c754-4de9-9f5d-5ac16395606a",
             "instructions": "Angustus cubo cupio abundans admoveo sumptus.",
             "lines_added": 244.0,
             "lines_deleted": 118.0,
@@ -436,12 +436,12 @@ with UnifiedTo(
             "pullrequest_url": "https://github.com/felicity.rowe61/eek-save/pull/383",
             "repo_url": "https://github.com/felicity.rowe61/eek-save",
             "source_branch_identifier": "main",
-            "started_at": parse_datetime("2024-06-23T03:53:24.593Z"),
+            "started_at": parse_datetime("2024-06-23T18:48:17.637Z"),
             "status": shared.GenaiTaskStatus.BLOCKED,
             "summary": "Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.",
             "target_branch_identifier": "agent/eek-save",
             "tokens_used": 2165.0,
-            "updated_at": parse_datetime("2023-03-19T17:26:44.727Z"),
+            "updated_at": parse_datetime("2023-03-20T03:12:37.340Z"),
             "web_url": "https://monstrous-honesty.net",
         },
         "connection_id": "<id>",
@@ -755,7 +755,7 @@ with UnifiedTo(
 
 ## list_genai_agents
 
-Returns a list of GenaiAgents. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of GenaiAgents. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -801,7 +801,7 @@ with UnifiedTo(
 
 ## list_genai_memories
 
-Returns a list of GenaiMemories. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of GenaiMemories. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -847,7 +847,7 @@ with UnifiedTo(
 
 ## list_genai_models
 
-Returns a list of GenaiModels. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of GenaiModels. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -893,7 +893,7 @@ with UnifiedTo(
 
 ## list_genai_organizations
 
-Returns a list of GenaiOrganizations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of GenaiOrganizations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -939,7 +939,7 @@ with UnifiedTo(
 
 ## list_genai_skills
 
-Returns a list of GenaiSkills. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of GenaiSkills. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -985,7 +985,7 @@ with UnifiedTo(
 
 ## list_genai_tasks
 
-Returns a list of GenaiTasks. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of GenaiTasks. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1052,11 +1052,11 @@ with UnifiedTo(
         "genai_agent": {
             "created_at": parse_datetime("2020-12-18T02:23:33.723Z"),
             "description": "Sperno despecto.",
-            "id": "a86d70bd-59ea-4a26-9abc-5dd25b722d69",
+            "id": "4b07eaff-c3c0-439a-8679-4a7c8a8593f3",
             "instructions": "Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.",
             "is_active": False,
             "name": "testimonial suddenly",
-            "updated_at": parse_datetime("2025-11-29T19:05:36.743Z"),
+            "updated_at": parse_datetime("2025-11-30T15:45:37.801Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1109,7 +1109,7 @@ with UnifiedTo(
         "genai_memory": {
             "content": "Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.",
             "created_at": parse_datetime("2021-10-22T04:14:41.668Z"),
-            "id": "de2111b5-3bd1-4370-ab23-91559399ec7c",
+            "id": "5ec4c719-bf6d-4d9e-b057-4401cf95c4fd",
             "metadata": [
                 {
                     "extra_data": {
@@ -1124,7 +1124,7 @@ with UnifiedTo(
             ],
             "name": "tabella.md",
             "type": shared.GenaiMemoryType.MEMORY,
-            "updated_at": parse_datetime("2023-05-12T10:58:49.616Z"),
+            "updated_at": parse_datetime("2023-05-12T18:31:44.433Z"),
             "user_identifier": "70613433-847d-4db6-a8ea-96a2d7513dad",
         },
         "connection_id": "<id>",
@@ -1178,10 +1178,10 @@ with UnifiedTo(
         "genai_organization": {
             "created_at": parse_datetime("2020-10-27T16:03:47.122Z"),
             "description": "Subito teneo arbor.",
-            "id": "effeebff-d927-4b77-8752-accc3d5b1e41",
+            "id": "c12da732-82bf-445e-843e-4dcf4315fe56",
             "is_active": False,
             "name": "yum yuck",
-            "updated_at": parse_datetime("2023-02-16T01:33:29.806Z"),
+            "updated_at": parse_datetime("2023-02-16T10:57:24.534Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1232,10 +1232,10 @@ with UnifiedTo(
 
     res = unified_to.genai.patch_genai_task(request={
         "genai_task": {
-            "completed_at": parse_datetime("2025-11-15T12:00:17.096Z"),
+            "completed_at": parse_datetime("2025-11-16T08:36:55.485Z"),
             "created_at": parse_datetime("2020-10-25T20:19:33.247Z"),
             "files_changed": 19.0,
-            "id": "bf0cdec8-9557-45e1-9258-11b8b5b58ba0",
+            "id": "ef9bf8a7-b8f5-467c-89c2-31c40ee63129",
             "instructions": "Angustus cubo cupio abundans admoveo sumptus.",
             "lines_added": 244.0,
             "lines_deleted": 118.0,
@@ -1250,12 +1250,12 @@ with UnifiedTo(
             "pullrequest_url": "https://github.com/felicity.rowe61/eek-save/pull/383",
             "repo_url": "https://github.com/felicity.rowe61/eek-save",
             "source_branch_identifier": "main",
-            "started_at": parse_datetime("2024-06-23T03:53:24.597Z"),
+            "started_at": parse_datetime("2024-06-23T18:48:17.640Z"),
             "status": shared.GenaiTaskStatus.BLOCKED,
             "summary": "Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.",
             "target_branch_identifier": "agent/eek-save",
             "tokens_used": 2165.0,
-            "updated_at": parse_datetime("2023-03-19T17:26:44.730Z"),
+            "updated_at": parse_datetime("2023-03-20T03:12:37.343Z"),
             "web_url": "https://monstrous-honesty.net",
         },
         "connection_id": "<id>",
@@ -1544,11 +1544,11 @@ with UnifiedTo(
         "genai_agent": {
             "created_at": parse_datetime("2020-12-18T02:23:33.723Z"),
             "description": "Sperno despecto.",
-            "id": "a86d70bd-59ea-4a26-9abc-5dd25b722d69",
+            "id": "4b07eaff-c3c0-439a-8679-4a7c8a8593f3",
             "instructions": "Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.",
             "is_active": False,
             "name": "testimonial suddenly",
-            "updated_at": parse_datetime("2025-11-29T19:05:36.743Z"),
+            "updated_at": parse_datetime("2025-11-30T15:45:37.801Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1601,7 +1601,7 @@ with UnifiedTo(
         "genai_memory": {
             "content": "Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.",
             "created_at": parse_datetime("2021-10-22T04:14:41.668Z"),
-            "id": "de2111b5-3bd1-4370-ab23-91559399ec7c",
+            "id": "5ec4c719-bf6d-4d9e-b057-4401cf95c4fd",
             "metadata": [
                 {
                     "extra_data": {
@@ -1616,7 +1616,7 @@ with UnifiedTo(
             ],
             "name": "tabella.md",
             "type": shared.GenaiMemoryType.MEMORY,
-            "updated_at": parse_datetime("2023-05-12T10:58:49.616Z"),
+            "updated_at": parse_datetime("2023-05-12T18:31:44.433Z"),
             "user_identifier": "70613433-847d-4db6-a8ea-96a2d7513dad",
         },
         "connection_id": "<id>",
@@ -1670,10 +1670,10 @@ with UnifiedTo(
         "genai_organization": {
             "created_at": parse_datetime("2020-10-27T16:03:47.122Z"),
             "description": "Subito teneo arbor.",
-            "id": "effeebff-d927-4b77-8752-accc3d5b1e41",
+            "id": "c12da732-82bf-445e-843e-4dcf4315fe56",
             "is_active": False,
             "name": "yum yuck",
-            "updated_at": parse_datetime("2023-02-16T01:33:29.806Z"),
+            "updated_at": parse_datetime("2023-02-16T10:57:24.534Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1724,10 +1724,10 @@ with UnifiedTo(
 
     res = unified_to.genai.update_genai_task(request={
         "genai_task": {
-            "completed_at": parse_datetime("2025-11-15T12:00:17.096Z"),
+            "completed_at": parse_datetime("2025-11-16T08:36:55.485Z"),
             "created_at": parse_datetime("2020-10-25T20:19:33.247Z"),
             "files_changed": 19.0,
-            "id": "bf0cdec8-9557-45e1-9258-11b8b5b58ba0",
+            "id": "ef9bf8a7-b8f5-467c-89c2-31c40ee63129",
             "instructions": "Angustus cubo cupio abundans admoveo sumptus.",
             "lines_added": 244.0,
             "lines_deleted": 118.0,
@@ -1742,12 +1742,12 @@ with UnifiedTo(
             "pullrequest_url": "https://github.com/felicity.rowe61/eek-save/pull/383",
             "repo_url": "https://github.com/felicity.rowe61/eek-save",
             "source_branch_identifier": "main",
-            "started_at": parse_datetime("2024-06-23T03:53:24.597Z"),
+            "started_at": parse_datetime("2024-06-23T18:48:17.640Z"),
             "status": shared.GenaiTaskStatus.BLOCKED,
             "summary": "Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.",
             "target_branch_identifier": "agent/eek-save",
             "tokens_used": 2165.0,
-            "updated_at": parse_datetime("2023-03-19T17:26:44.730Z"),
+            "updated_at": parse_datetime("2023-03-20T03:12:37.343Z"),
             "web_url": "https://monstrous-honesty.net",
         },
         "connection_id": "<id>",

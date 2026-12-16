@@ -53,16 +53,16 @@ with UnifiedTo(
             "created_at": parse_datetime("2019-08-29T17:59:41.045Z"),
             "currency": "USD",
             "effective_status": shared.AdsGroupEffectiveStatus.PAUSED,
-            "end_at": parse_datetime("2026-08-16T11:10:06.814Z"),
+            "end_at": parse_datetime("2026-08-17T11:03:01.531Z"),
             "final_url": "https://extra-large-fort.info",
-            "id": "ab4f0664-06de-4451-a54f-8bed887bb60c",
+            "id": "889dafe5-0669-4fe0-b820-0c931ac4f22a",
             "language_locale": "fr-FR",
             "metadata": [],
             "name": "Shanahan, Schumm and Emard",
-            "start_at": parse_datetime("2026-02-27T04:13:04.058Z"),
+            "start_at": parse_datetime("2026-02-28T02:30:03.178Z"),
             "status": shared.AdsGroupStatus.PROCESSING,
             "targeting": {},
-            "updated_at": parse_datetime("2022-01-31T22:21:10.533Z"),
+            "updated_at": parse_datetime("2022-02-01T06:40:22.471Z"),
         },
         "connection_id": "<id>",
     })
@@ -114,12 +114,12 @@ with UnifiedTo(
         "hris_group": {
             "created_at": parse_datetime("2023-11-01T13:13:40.714Z"),
             "description": "Umbra comptus temporibus.",
-            "id": "b069003f-e286-4e5b-8f16-66ccff431b9f",
+            "id": "8f2cff51-a021-41ef-aaec-ea43c3a90555",
             "is_active": False,
             "metadata": [],
             "name": "Computers",
             "type": shared.HrisGroupType.BRANCH,
-            "updated_at": parse_datetime("2026-07-08T03:57:02.963Z"),
+            "updated_at": parse_datetime("2026-07-09T01:27:24.951Z"),
         },
         "connection_id": "<id>",
     })
@@ -387,7 +387,7 @@ with UnifiedTo(
 
 ## list_ads_groups
 
-Returns a list of AdsGroups. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AdsGroups. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -433,7 +433,7 @@ with UnifiedTo(
 
 ## list_clubs_groups
 
-Returns a list of ClubsGroups. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of ClubsGroups. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -479,7 +479,7 @@ with UnifiedTo(
 
 ## list_hris_groups
 
-Returns a list of HrisGroups. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisGroups. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -597,16 +597,16 @@ with UnifiedTo(
             "created_at": parse_datetime("2019-08-29T17:59:41.045Z"),
             "currency": "USD",
             "effective_status": shared.AdsGroupEffectiveStatus.PAUSED,
-            "end_at": parse_datetime("2026-08-16T11:10:06.878Z"),
+            "end_at": parse_datetime("2026-08-17T11:03:01.609Z"),
             "final_url": "https://extra-large-fort.info",
-            "id": "90af5c69-f05b-4731-a308-d304a6aed957",
+            "id": "eb473516-ffd4-48c3-9cf6-58c54f131506",
             "language_locale": "fr-FR",
             "metadata": [],
             "name": "Shanahan, Schumm and Emard",
-            "start_at": parse_datetime("2026-02-27T04:13:04.118Z"),
+            "start_at": parse_datetime("2026-02-28T02:30:03.252Z"),
             "status": shared.AdsGroupStatus.PROCESSING,
             "targeting": {},
-            "updated_at": parse_datetime("2022-01-31T22:21:10.555Z"),
+            "updated_at": parse_datetime("2022-02-01T06:40:22.498Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -659,12 +659,12 @@ with UnifiedTo(
         "hris_group": {
             "created_at": parse_datetime("2023-11-01T13:13:40.714Z"),
             "description": "Umbra comptus temporibus.",
-            "id": "4e849fd0-0565-4b95-95e2-1468b7628847",
+            "id": "60b753a5-dcb7-45fe-aa8a-83a8d63158fe",
             "is_active": False,
             "metadata": [],
             "name": "Computers",
             "type": shared.HrisGroupType.BRANCH,
-            "updated_at": parse_datetime("2026-07-08T03:57:02.967Z"),
+            "updated_at": parse_datetime("2026-07-09T01:27:24.959Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -913,16 +913,16 @@ with UnifiedTo(
             "created_at": parse_datetime("2019-08-29T17:59:41.045Z"),
             "currency": "USD",
             "effective_status": shared.AdsGroupEffectiveStatus.PAUSED,
-            "end_at": parse_datetime("2026-08-16T11:10:06.878Z"),
+            "end_at": parse_datetime("2026-08-17T11:03:01.609Z"),
             "final_url": "https://extra-large-fort.info",
-            "id": "90af5c69-f05b-4731-a308-d304a6aed957",
+            "id": "eb473516-ffd4-48c3-9cf6-58c54f131506",
             "language_locale": "fr-FR",
             "metadata": [],
             "name": "Shanahan, Schumm and Emard",
-            "start_at": parse_datetime("2026-02-27T04:13:04.118Z"),
+            "start_at": parse_datetime("2026-02-28T02:30:03.252Z"),
             "status": shared.AdsGroupStatus.PROCESSING,
             "targeting": {},
-            "updated_at": parse_datetime("2022-01-31T22:21:10.555Z"),
+            "updated_at": parse_datetime("2022-02-01T06:40:22.498Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -975,12 +975,12 @@ with UnifiedTo(
         "hris_group": {
             "created_at": parse_datetime("2023-11-01T13:13:40.714Z"),
             "description": "Umbra comptus temporibus.",
-            "id": "4e849fd0-0565-4b95-95e2-1468b7628847",
+            "id": "60b753a5-dcb7-45fe-aa8a-83a8d63158fe",
             "is_active": False,
             "metadata": [],
             "name": "Computers",
             "type": shared.HrisGroupType.BRANCH,
-            "updated_at": parse_datetime("2026-07-08T03:57:02.967Z"),
+            "updated_at": parse_datetime("2026-07-09T01:27:24.959Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

@@ -40,13 +40,13 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-06-23T02:10:00.789Z"),
             "description": "Ea commodo turbo.",
             "domain": "Music",
-            "id": "8812b495-6bbe-4239-9961-cf143a552e76",
+            "id": "db705136-9476-4df9-a3c2-4662f5cf5236",
             "is_active": False,
             "metadata": [],
             "name": "Chief Accountability Representative",
             "subcategory": "Granite",
             "type": shared.HrisTaxonomyType.KNOWLEDGE,
-            "updated_at": parse_datetime("2023-06-10T02:52:07.094Z"),
+            "updated_at": parse_datetime("2023-06-10T08:15:05.082Z"),
             "url": "https://happy-go-lucky-devastation.com",
         },
         "connection_id": "<id>",
@@ -125,7 +125,7 @@ with UnifiedTo(
 
 ## list_crm_taxonomies
 
-Returns a list of CrmTaxonomies. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of CrmTaxonomies. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -171,7 +171,7 @@ with UnifiedTo(
 
 ## list_hris_taxonomies
 
-Returns a list of HrisTaxonomies. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisTaxonomies. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -243,13 +243,13 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-06-23T02:10:00.789Z"),
             "description": "Ea commodo turbo.",
             "domain": "Music",
-            "id": "6936664c-aa4f-4d43-804d-ab2348683076",
+            "id": "6796dd06-85ce-403b-8f65-fddc9d5e5bed",
             "is_active": False,
             "metadata": [],
             "name": "Chief Accountability Representative",
             "subcategory": "Granite",
             "type": shared.HrisTaxonomyType.KNOWLEDGE,
-            "updated_at": parse_datetime("2023-06-10T02:52:07.095Z"),
+            "updated_at": parse_datetime("2023-06-10T08:15:05.083Z"),
             "url": "https://happy-go-lucky-devastation.com",
         },
         "connection_id": "<id>",
@@ -355,13 +355,13 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-06-23T02:10:00.789Z"),
             "description": "Ea commodo turbo.",
             "domain": "Music",
-            "id": "6936664c-aa4f-4d43-804d-ab2348683076",
+            "id": "6796dd06-85ce-403b-8f65-fddc9d5e5bed",
             "is_active": False,
             "metadata": [],
             "name": "Chief Accountability Representative",
             "subcategory": "Granite",
             "type": shared.HrisTaxonomyType.KNOWLEDGE,
-            "updated_at": parse_datetime("2023-06-10T02:52:07.095Z"),
+            "updated_at": parse_datetime("2023-06-10T08:15:05.083Z"),
             "url": "https://happy-go-lucky-devastation.com",
         },
         "connection_id": "<id>",

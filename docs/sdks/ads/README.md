@@ -102,11 +102,11 @@ with UnifiedTo(
             "description": "Adulescens cursim clam vorago fugiat amitto tardus bibo.",
             "effective_status": shared.EffectiveStatus.REMOVED,
             "final_url": "https://tight-horde.biz",
-            "id": "2aed8cf3-cdfb-4563-9f77-1e2003d1c0bf",
+            "id": "d1c81d08-5831-4e65-be3b-aa465ed42db4",
             "metadata": [],
             "name": "Rau, Runolfsson and Leannon",
             "status": shared.AdsAdStatus.ARCHIVED,
-            "updated_at": parse_datetime("2024-07-10T22:48:20.828Z"),
+            "updated_at": parse_datetime("2024-07-11T09:00:22.679Z"),
         },
         "connection_id": "<id>",
     })
@@ -162,13 +162,13 @@ with UnifiedTo(
                 "talus coma alienus",
             ],
             "final_url": "https://distant-rosemary.org/",
-            "id": "2a8160ae-e472-4104-bcd4-cba658e04287",
+            "id": "8a0ca6e0-2f92-4630-9437-8a42c7819509",
             "is_organization_level": False,
             "metadata": [],
             "name": "Gibson and Sons",
             "text": "Shop now",
             "type": shared.AdsAssetType.SITELINK,
-            "updated_at": parse_datetime("2020-07-11T08:49:38.952Z"),
+            "updated_at": parse_datetime("2020-07-11T09:54:12.475Z"),
         },
         "connection_id": "<id>",
     })
@@ -219,7 +219,7 @@ with UnifiedTo(
     res = unified_to.ads.create_ads_audience(request={
         "ads_audience": {
             "created_at": parse_datetime("2023-11-10T10:18:59.315Z"),
-            "id": "5f2f65e1-ef61-4ecc-8dcc-b022e14987c9",
+            "id": "7eff9747-e6a3-4f41-8c3f-a43fca925d3f",
             "is_read_only": False,
             "match_rate_percent": 32.0,
             "membership_duration_days": 30.0,
@@ -228,7 +228,7 @@ with UnifiedTo(
             "size": 352652.0,
             "status": shared.AdsAudienceStatus.ACTIVE,
             "type": shared.AdsAudienceType.LOOKALIKE,
-            "updated_at": parse_datetime("2024-09-19T18:13:41.842Z"),
+            "updated_at": parse_datetime("2024-09-20T01:10:59.549Z"),
         },
         "connection_id": "<id>",
     })
@@ -279,21 +279,62 @@ with UnifiedTo(
     res = unified_to.ads.create_ads_audiencemember(request={
         "ads_audiencemember": {
             "action": shared.Action.ADD,
-            "ad_personalization_consent": shared.AdPersonalizationConsent.GRANTED,
-            "ad_user_data_consent": shared.AdUserDataConsent.GRANTED,
-            "company_name": "Crist, Moen and Shanahan",
-            "country": "US",
             "created_at": parse_datetime("2021-05-06T13:32:24.653Z"),
-            "emails": [
-                "Dolly.Johnson30@gmail.com",
+            "id": "1e715a0a-a073-4639-927d-4bc70755dd59",
+            "is_hashed": False,
+            "member_count": 4.0,
+            "members": [
+                {
+                    "ad_personalization_consent": shared.AdsAudiencememberPersonAdPersonalizationConsent.GRANTED,
+                    "ad_user_data_consent": shared.AdsAudiencememberPersonAdUserDataConsent.GRANTED,
+                    "company_name": "Crist, Moen and Shanahan",
+                    "country": "US",
+                    "emails": [
+                        "Dolly.Johnson30@gmail.com",
+                    ],
+                    "first_name": "Amber",
+                    "job_title": "Chief Assurance Administrator",
+                    "last_name": "O'Reilly",
+                    "postal_code": "92677",
+                },
+                {
+                    "ad_personalization_consent": shared.AdsAudiencememberPersonAdPersonalizationConsent.GRANTED,
+                    "ad_user_data_consent": shared.AdsAudiencememberPersonAdUserDataConsent.GRANTED,
+                    "country": "US",
+                    "emails": [
+                        "Isabell.Rowe@gmail.com",
+                    ],
+                    "first_name": "Antoinette",
+                    "job_title": "Senior Mobility Officer",
+                    "last_name": "Grady",
+                    "postal_code": "59733",
+                },
+                {
+                    "ad_personalization_consent": shared.AdsAudiencememberPersonAdPersonalizationConsent.GRANTED,
+                    "ad_user_data_consent": shared.AdsAudiencememberPersonAdUserDataConsent.GRANTED,
+                    "company_name": "Considine, Hyatt and D'Amore",
+                    "country": "US",
+                    "emails": [
+                        "Fannie_Veum@hotmail.com",
+                    ],
+                    "first_name": "Nayeli",
+                    "last_name": "Hoeger",
+                    "postal_code": "86782",
+                },
+                {
+                    "ad_personalization_consent": shared.AdsAudiencememberPersonAdPersonalizationConsent.GRANTED,
+                    "ad_user_data_consent": shared.AdsAudiencememberPersonAdUserDataConsent.GRANTED,
+                    "country": "US",
+                    "emails": [
+                        "Zelma_Wunsch@gmail.com",
+                    ],
+                    "first_name": "Gloria",
+                    "last_name": "Bins",
+                    "postal_code": "23737",
+                },
             ],
-            "first_name": "Amber",
-            "id": "cd41fcb0-5b47-4bd2-a2f7-7115db70cc27",
-            "job_title": "Chief Assurance Administrator",
-            "last_name": "O'Reilly",
             "metadata": [],
-            "postal_code": "92677",
-            "updated_at": parse_datetime("2025-09-08T11:36:01.561Z"),
+            "updated_at": parse_datetime("2025-07-04T00:40:24.902Z"),
         },
         "connection_id": "<id>",
     })
@@ -349,18 +390,18 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-05-21T08:51:41.868Z"),
             "currency": "USD",
             "effective_status": shared.AdsCampaignEffectiveStatus.NOT_ELIGIBLE,
-            "end_at": parse_datetime("2025-07-08T14:46:31.357Z"),
-            "id": "cf8f4d5f-00c3-49e6-bfca-b8d40a61f019",
+            "end_at": parse_datetime("2025-07-09T07:55:43.084Z"),
+            "id": "81b1a4ce-d176-41a5-a1e8-9768cced1cd5",
             "labels": [
                 "adsuesco",
             ],
             "metadata": [],
             "name": "Davis-Ziemann - Gerhold",
-            "start_at": parse_datetime("2022-07-23T12:41:51.621Z"),
+            "start_at": parse_datetime("2022-07-23T13:38:40.178Z"),
             "status": shared.AdsCampaignStatus.PROCESSING_FAILED,
             "targeting": {},
             "total_spend_amount": 2349.8642875347286,
-            "updated_at": parse_datetime("2026-02-15T12:34:25.895Z"),
+            "updated_at": parse_datetime("2026-02-16T09:03:13.380Z"),
         },
         "connection_id": "<id>",
     })
@@ -415,14 +456,14 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-01-11T01:33:27.791Z"),
             "currency": "USD",
             "default_value_amount": 61.52031909348443,
-            "id": "35913009-fa8c-45f3-bbec-e5fb7d364bde",
+            "id": "95c696ca-bfd3-45f2-b183-942ba3302bed",
             "metadata": [],
             "name": "Phone call",
             "post_click_window_days": 30.0,
             "post_view_window_days": 1.0,
             "status": shared.AdsConversionStatus.ACTIVE,
             "type": shared.AdsConversionType.OTHER,
-            "updated_at": parse_datetime("2026-10-20T20:28:26.710Z"),
+            "updated_at": parse_datetime("2026-10-21T20:31:35.928Z"),
             "url_rules": [
                 {
                     "match_type": shared.MatchType.CONTAINS,
@@ -488,7 +529,7 @@ with UnifiedTo(
                 "Giuseppe71@gmail.com",
             ],
             "event_identifier": "43af85e4-db0e-4351-968f-8df92f480f7e",
-            "id": "82d2b58a-4455-4060-bef9-c0fd8aba1719",
+            "id": "d743f5ca-697d-4e03-80de-746fd8b7fefc",
             "items": [
                 {
                     "identifier": "uVc1e9Ay",
@@ -502,7 +543,7 @@ with UnifiedTo(
             "source": shared.Source.WEBSITE,
             "source_url": "https://circular-mixture.name/",
             "type": shared.AdsConversioneventType.CONVERSION,
-            "updated_at": parse_datetime("2024-10-14T15:38:04.159Z"),
+            "updated_at": parse_datetime("2024-10-15T03:32:54.883Z"),
             "user_agent": "Mozilla/5.0 (compatible; MSIE 8.0; Windows NT 5.1; Trident/4.0)",
             "value_amount": 23.588218060322106,
         },
@@ -555,7 +596,7 @@ with UnifiedTo(
     res = unified_to.ads.create_ads_creative(request={
         "ads_creative": {
             "created_at": parse_datetime("2020-02-17T11:24:51.093Z"),
-            "id": "64e8434f-ab51-4eb3-846d-5159d59430dc",
+            "id": "b69683f3-cabb-4043-85c7-663738b3a99d",
             "labels": [
                 "ventosus",
                 "in",
@@ -564,7 +605,7 @@ with UnifiedTo(
             "metadata": [],
             "name": "Sauer, Stiedemann and Bauch",
             "status": shared.AdsCreativeStatus.PAUSED,
-            "updated_at": parse_datetime("2021-07-08T22:27:41.390Z"),
+            "updated_at": parse_datetime("2021-07-09T03:33:14.705Z"),
         },
         "connection_id": "<id>",
     })
@@ -621,16 +662,16 @@ with UnifiedTo(
             "created_at": parse_datetime("2019-08-29T17:59:41.045Z"),
             "currency": "USD",
             "effective_status": shared.AdsGroupEffectiveStatus.PAUSED,
-            "end_at": parse_datetime("2026-08-16T11:10:06.814Z"),
+            "end_at": parse_datetime("2026-08-17T11:03:01.531Z"),
             "final_url": "https://extra-large-fort.info",
-            "id": "ab4f0664-06de-4451-a54f-8bed887bb60c",
+            "id": "889dafe5-0669-4fe0-b820-0c931ac4f22a",
             "language_locale": "fr-FR",
             "metadata": [],
             "name": "Shanahan, Schumm and Emard",
-            "start_at": parse_datetime("2026-02-27T04:13:04.058Z"),
+            "start_at": parse_datetime("2026-02-28T02:30:03.178Z"),
             "status": shared.AdsGroupStatus.PROCESSING,
             "targeting": {},
-            "updated_at": parse_datetime("2022-01-31T22:21:10.533Z"),
+            "updated_at": parse_datetime("2022-02-01T06:40:22.471Z"),
         },
         "connection_id": "<id>",
     })
@@ -681,11 +722,11 @@ with UnifiedTo(
     res = unified_to.ads.create_ads_insertionorder(request={
         "ads_insertionorder": {
             "created_at": parse_datetime("2021-04-10T06:57:36.611Z"),
-            "id": "babf2f96-34bb-493b-adc1-9480358c1728",
+            "id": "ad977163-75fd-4d03-bd26-40164e2e938e",
             "metadata": [],
             "name": "Barton, Gorczany and Marks",
             "status": shared.AdsInsertionorderStatus.UNSPECIFIED,
-            "updated_at": parse_datetime("2021-04-29T07:52:43.072Z"),
+            "updated_at": parse_datetime("2021-04-29T08:06:29.402Z"),
         },
         "connection_id": "<id>",
     })
@@ -739,14 +780,14 @@ with UnifiedTo(
             "bid_amount": 1.4326869390904902,
             "created_at": parse_datetime("2019-02-09T06:31:13.682Z"),
             "final_url": "https://focused-utilization.info/",
-            "id": "a9efc94b-f225-42e0-a580-047add8b888c",
+            "id": "d521e6ee-e380-41f4-8cd8-4347bb43f77c",
             "is_negative": False,
             "match_type": shared.AdsKeywordMatchType.PHRASE,
             "metadata": [],
             "quality_score": 10.0,
             "status": shared.AdsKeywordStatus.PAUSED,
             "text": "trail running shoes",
-            "updated_at": parse_datetime("2020-12-16T03:46:40.423Z"),
+            "updated_at": parse_datetime("2020-12-16T09:40:38.435Z"),
         },
         "connection_id": "<id>",
     })
@@ -799,13 +840,13 @@ with UnifiedTo(
             "account_number": "TgWQyrQXzW",
             "created_at": parse_datetime("2020-07-23T21:47:11.440Z"),
             "currency": "USD",
-            "id": "53b6364f-320e-4942-9788-a8a71fd15391",
+            "id": "3dee8fb9-e4d5-47b8-b1e3-b6577056e342",
             "managers": [],
             "metadata": [],
             "name": "Ullrich, Collier and Metz",
             "status": shared.AdsOrganizationStatus.PROCESSING,
             "timezone": "Pacific/Kanton",
-            "updated_at": parse_datetime("2026-05-18T01:16:33.474Z"),
+            "updated_at": parse_datetime("2026-05-19T00:01:47.825Z"),
         },
         "connection_id": "<id>",
     })
@@ -1447,7 +1488,7 @@ with UnifiedTo(
 
 ## list_ads_ads
 
-Returns a list of AdsAds. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AdsAds. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1493,7 +1534,7 @@ with UnifiedTo(
 
 ## list_ads_assets
 
-Returns a list of AdsAssets. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AdsAssets. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1539,7 +1580,7 @@ with UnifiedTo(
 
 ## list_ads_audiences
 
-Returns a list of AdsAudiences. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AdsAudiences. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1585,7 +1626,7 @@ with UnifiedTo(
 
 ## list_ads_campaigns
 
-Returns a list of AdsCampaigns. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AdsCampaigns. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1631,7 +1672,7 @@ with UnifiedTo(
 
 ## list_ads_conversions
 
-Returns a list of AdsConversions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AdsConversions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1677,7 +1718,7 @@ with UnifiedTo(
 
 ## list_ads_creatives
 
-Returns a list of AdsCreatives. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AdsCreatives. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1723,7 +1764,7 @@ with UnifiedTo(
 
 ## list_ads_groups
 
-Returns a list of AdsGroups. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AdsGroups. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1769,7 +1810,7 @@ with UnifiedTo(
 
 ## list_ads_insertionorders
 
-Returns a list of AdsInsertionorders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AdsInsertionorders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1815,7 +1856,7 @@ with UnifiedTo(
 
 ## list_ads_inventories
 
-Returns a list of AdsInventories. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AdsInventories. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1861,7 +1902,7 @@ with UnifiedTo(
 
 ## list_ads_keywords
 
-Returns a list of AdsKeywords. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AdsKeywords. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1907,7 +1948,7 @@ with UnifiedTo(
 
 ## list_ads_organizations
 
-Returns a list of AdsOrganizations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AdsOrganizations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1953,7 +1994,7 @@ with UnifiedTo(
 
 ## list_ads_promoteds
 
-Returns a list of AdsPromoteds. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AdsPromoteds. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1999,7 +2040,7 @@ with UnifiedTo(
 
 ## list_ads_reports
 
-Returns a list of AdsReports. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AdsReports. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2045,7 +2086,7 @@ with UnifiedTo(
 
 ## list_ads_targets
 
-Returns a list of AdsTargets. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AdsTargets. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2118,11 +2159,11 @@ with UnifiedTo(
             "description": "Adulescens cursim clam vorago fugiat amitto tardus bibo.",
             "effective_status": shared.EffectiveStatus.REMOVED,
             "final_url": "https://tight-horde.biz",
-            "id": "f6b5e344-7321-4305-9032-b2b9428deed9",
+            "id": "f6db747e-c581-4f53-9fcd-32035fef0c31",
             "metadata": [],
             "name": "Rau, Runolfsson and Leannon",
             "status": shared.AdsAdStatus.ARCHIVED,
-            "updated_at": parse_datetime("2024-07-10T22:48:20.833Z"),
+            "updated_at": parse_datetime("2024-07-11T09:00:22.686Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2179,13 +2220,13 @@ with UnifiedTo(
                 "talus coma alienus",
             ],
             "final_url": "https://distant-rosemary.org/",
-            "id": "26337e18-fd9f-451c-9c26-43c4fe6fb291",
+            "id": "53b59b26-7164-46ce-9b1d-ecdce64b9757",
             "is_organization_level": False,
             "metadata": [],
             "name": "Gibson and Sons",
             "text": "Shop now",
             "type": shared.AdsAssetType.SITELINK,
-            "updated_at": parse_datetime("2020-07-11T08:49:38.953Z"),
+            "updated_at": parse_datetime("2020-07-11T09:54:12.476Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2237,7 +2278,7 @@ with UnifiedTo(
     res = unified_to.ads.patch_ads_audience(request={
         "ads_audience": {
             "created_at": parse_datetime("2023-11-10T10:18:59.315Z"),
-            "id": "76983246-c38a-480b-bc04-45849a7930b1",
+            "id": "e41ab0be-84bc-4dd1-9bcd-d396cf13274f",
             "is_read_only": False,
             "match_rate_percent": 32.0,
             "membership_duration_days": 30.0,
@@ -2246,7 +2287,7 @@ with UnifiedTo(
             "size": 352652.0,
             "status": shared.AdsAudienceStatus.ACTIVE,
             "type": shared.AdsAudienceType.LOOKALIKE,
-            "updated_at": parse_datetime("2024-09-19T18:13:41.856Z"),
+            "updated_at": parse_datetime("2024-09-20T01:10:59.566Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2303,18 +2344,18 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-05-21T08:51:41.868Z"),
             "currency": "USD",
             "effective_status": shared.AdsCampaignEffectiveStatus.NOT_ELIGIBLE,
-            "end_at": parse_datetime("2025-07-08T14:46:31.398Z"),
-            "id": "4137a532-8f29-4936-bf70-6b6d4a911102",
+            "end_at": parse_datetime("2025-07-09T07:55:43.134Z"),
+            "id": "58c1a0b0-515f-46c2-b000-c5a77fe53ee2",
             "labels": [
                 "adsuesco",
             ],
             "metadata": [],
             "name": "Davis-Ziemann - Gerhold",
-            "start_at": parse_datetime("2022-07-23T12:41:51.623Z"),
+            "start_at": parse_datetime("2022-07-23T13:38:40.181Z"),
             "status": shared.AdsCampaignStatus.PROCESSING_FAILED,
             "targeting": {},
             "total_spend_amount": 2349.8642875347286,
-            "updated_at": parse_datetime("2026-02-15T12:34:25.945Z"),
+            "updated_at": parse_datetime("2026-02-16T09:03:13.439Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2370,14 +2411,14 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-01-11T01:33:27.791Z"),
             "currency": "USD",
             "default_value_amount": 61.52031909348443,
-            "id": "ebf074dd-c6b5-4b4a-83b9-15bae5127c81",
+            "id": "259622b2-5bdf-46b8-8df7-f23071963113",
             "metadata": [],
             "name": "Phone call",
             "post_click_window_days": 30.0,
             "post_view_window_days": 1.0,
             "status": shared.AdsConversionStatus.ACTIVE,
             "type": shared.AdsConversionType.OTHER,
-            "updated_at": parse_datetime("2026-10-20T20:28:26.715Z"),
+            "updated_at": parse_datetime("2026-10-21T20:31:35.936Z"),
             "url_rules": [
                 {
                     "match_type": shared.MatchType.CONTAINS,
@@ -2435,7 +2476,7 @@ with UnifiedTo(
     res = unified_to.ads.patch_ads_creative(request={
         "ads_creative": {
             "created_at": parse_datetime("2020-02-17T11:24:51.093Z"),
-            "id": "760576a4-457b-4e08-aa97-33faa63dc709",
+            "id": "4f6d0e4a-4ab0-4196-8684-f0edbb03849d",
             "labels": [
                 "ventosus",
                 "in",
@@ -2444,7 +2485,7 @@ with UnifiedTo(
             "metadata": [],
             "name": "Sauer, Stiedemann and Bauch",
             "status": shared.AdsCreativeStatus.PAUSED,
-            "updated_at": parse_datetime("2021-07-08T22:27:41.393Z"),
+            "updated_at": parse_datetime("2021-07-09T03:33:14.714Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2502,16 +2543,16 @@ with UnifiedTo(
             "created_at": parse_datetime("2019-08-29T17:59:41.045Z"),
             "currency": "USD",
             "effective_status": shared.AdsGroupEffectiveStatus.PAUSED,
-            "end_at": parse_datetime("2026-08-16T11:10:06.878Z"),
+            "end_at": parse_datetime("2026-08-17T11:03:01.609Z"),
             "final_url": "https://extra-large-fort.info",
-            "id": "90af5c69-f05b-4731-a308-d304a6aed957",
+            "id": "eb473516-ffd4-48c3-9cf6-58c54f131506",
             "language_locale": "fr-FR",
             "metadata": [],
             "name": "Shanahan, Schumm and Emard",
-            "start_at": parse_datetime("2026-02-27T04:13:04.118Z"),
+            "start_at": parse_datetime("2026-02-28T02:30:03.252Z"),
             "status": shared.AdsGroupStatus.PROCESSING,
             "targeting": {},
-            "updated_at": parse_datetime("2022-01-31T22:21:10.555Z"),
+            "updated_at": parse_datetime("2022-02-01T06:40:22.498Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2563,11 +2604,11 @@ with UnifiedTo(
     res = unified_to.ads.patch_ads_insertionorder(request={
         "ads_insertionorder": {
             "created_at": parse_datetime("2021-04-10T06:57:36.611Z"),
-            "id": "5dd505a8-f293-4c74-b13f-1cd9ef0e4bfe",
+            "id": "7621c6ae-0bfb-4589-87cc-0ba8b165cd49",
             "metadata": [],
             "name": "Barton, Gorczany and Marks",
             "status": shared.AdsInsertionorderStatus.UNSPECIFIED,
-            "updated_at": parse_datetime("2021-04-29T07:52:43.072Z"),
+            "updated_at": parse_datetime("2021-04-29T08:06:29.402Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2622,14 +2663,14 @@ with UnifiedTo(
             "bid_amount": 1.4326869390904902,
             "created_at": parse_datetime("2019-02-09T06:31:13.682Z"),
             "final_url": "https://focused-utilization.info/",
-            "id": "80f0f3d2-63e9-4dc9-ac15-499443959a27",
+            "id": "5d0fe93d-2d5d-42b5-8023-c121e3b44ec9",
             "is_negative": False,
             "match_type": shared.AdsKeywordPatchMatchType.PHRASE,
             "metadata": [],
             "quality_score": 10.0,
             "status": shared.AdsKeywordPatchStatus.PAUSED,
             "text": "trail running shoes",
-            "updated_at": parse_datetime("2020-12-16T03:46:40.425Z"),
+            "updated_at": parse_datetime("2020-12-16T09:40:38.437Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2683,13 +2724,13 @@ with UnifiedTo(
             "account_number": "TgWQyrQXzW",
             "created_at": parse_datetime("2020-07-23T21:47:11.440Z"),
             "currency": "USD",
-            "id": "28b05963-0ea6-4c44-b9dd-42fd197e3f65",
+            "id": "7bec0010-1c0d-4159-a8af-a2f25ce18dac",
             "managers": [],
             "metadata": [],
             "name": "Ullrich, Collier and Metz",
             "status": shared.AdsOrganizationStatus.PROCESSING,
             "timezone": "Pacific/Kanton",
-            "updated_at": parse_datetime("2026-05-18T01:16:33.478Z"),
+            "updated_at": parse_datetime("2026-05-19T00:01:47.830Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3171,11 +3212,11 @@ with UnifiedTo(
             "description": "Adulescens cursim clam vorago fugiat amitto tardus bibo.",
             "effective_status": shared.EffectiveStatus.REMOVED,
             "final_url": "https://tight-horde.biz",
-            "id": "f6b5e344-7321-4305-9032-b2b9428deed9",
+            "id": "f6db747e-c581-4f53-9fcd-32035fef0c31",
             "metadata": [],
             "name": "Rau, Runolfsson and Leannon",
             "status": shared.AdsAdStatus.ARCHIVED,
-            "updated_at": parse_datetime("2024-07-10T22:48:20.833Z"),
+            "updated_at": parse_datetime("2024-07-11T09:00:22.686Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3232,13 +3273,13 @@ with UnifiedTo(
                 "talus coma alienus",
             ],
             "final_url": "https://distant-rosemary.org/",
-            "id": "26337e18-fd9f-451c-9c26-43c4fe6fb291",
+            "id": "53b59b26-7164-46ce-9b1d-ecdce64b9757",
             "is_organization_level": False,
             "metadata": [],
             "name": "Gibson and Sons",
             "text": "Shop now",
             "type": shared.AdsAssetType.SITELINK,
-            "updated_at": parse_datetime("2020-07-11T08:49:38.953Z"),
+            "updated_at": parse_datetime("2020-07-11T09:54:12.476Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3290,7 +3331,7 @@ with UnifiedTo(
     res = unified_to.ads.update_ads_audience(request={
         "ads_audience": {
             "created_at": parse_datetime("2023-11-10T10:18:59.315Z"),
-            "id": "76983246-c38a-480b-bc04-45849a7930b1",
+            "id": "e41ab0be-84bc-4dd1-9bcd-d396cf13274f",
             "is_read_only": False,
             "match_rate_percent": 32.0,
             "membership_duration_days": 30.0,
@@ -3299,7 +3340,7 @@ with UnifiedTo(
             "size": 352652.0,
             "status": shared.AdsAudienceStatus.ACTIVE,
             "type": shared.AdsAudienceType.LOOKALIKE,
-            "updated_at": parse_datetime("2024-09-19T18:13:41.856Z"),
+            "updated_at": parse_datetime("2024-09-20T01:10:59.566Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3356,18 +3397,18 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-05-21T08:51:41.868Z"),
             "currency": "USD",
             "effective_status": shared.AdsCampaignEffectiveStatus.NOT_ELIGIBLE,
-            "end_at": parse_datetime("2025-07-08T14:46:31.398Z"),
-            "id": "4137a532-8f29-4936-bf70-6b6d4a911102",
+            "end_at": parse_datetime("2025-07-09T07:55:43.134Z"),
+            "id": "58c1a0b0-515f-46c2-b000-c5a77fe53ee2",
             "labels": [
                 "adsuesco",
             ],
             "metadata": [],
             "name": "Davis-Ziemann - Gerhold",
-            "start_at": parse_datetime("2022-07-23T12:41:51.623Z"),
+            "start_at": parse_datetime("2022-07-23T13:38:40.181Z"),
             "status": shared.AdsCampaignStatus.PROCESSING_FAILED,
             "targeting": {},
             "total_spend_amount": 2349.8642875347286,
-            "updated_at": parse_datetime("2026-02-15T12:34:25.945Z"),
+            "updated_at": parse_datetime("2026-02-16T09:03:13.439Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3423,14 +3464,14 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-01-11T01:33:27.791Z"),
             "currency": "USD",
             "default_value_amount": 61.52031909348443,
-            "id": "ebf074dd-c6b5-4b4a-83b9-15bae5127c81",
+            "id": "259622b2-5bdf-46b8-8df7-f23071963113",
             "metadata": [],
             "name": "Phone call",
             "post_click_window_days": 30.0,
             "post_view_window_days": 1.0,
             "status": shared.AdsConversionStatus.ACTIVE,
             "type": shared.AdsConversionType.OTHER,
-            "updated_at": parse_datetime("2026-10-20T20:28:26.715Z"),
+            "updated_at": parse_datetime("2026-10-21T20:31:35.936Z"),
             "url_rules": [
                 {
                     "match_type": shared.MatchType.CONTAINS,
@@ -3488,7 +3529,7 @@ with UnifiedTo(
     res = unified_to.ads.update_ads_creative(request={
         "ads_creative": {
             "created_at": parse_datetime("2020-02-17T11:24:51.093Z"),
-            "id": "760576a4-457b-4e08-aa97-33faa63dc709",
+            "id": "4f6d0e4a-4ab0-4196-8684-f0edbb03849d",
             "labels": [
                 "ventosus",
                 "in",
@@ -3497,7 +3538,7 @@ with UnifiedTo(
             "metadata": [],
             "name": "Sauer, Stiedemann and Bauch",
             "status": shared.AdsCreativeStatus.PAUSED,
-            "updated_at": parse_datetime("2021-07-08T22:27:41.393Z"),
+            "updated_at": parse_datetime("2021-07-09T03:33:14.714Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3555,16 +3596,16 @@ with UnifiedTo(
             "created_at": parse_datetime("2019-08-29T17:59:41.045Z"),
             "currency": "USD",
             "effective_status": shared.AdsGroupEffectiveStatus.PAUSED,
-            "end_at": parse_datetime("2026-08-16T11:10:06.878Z"),
+            "end_at": parse_datetime("2026-08-17T11:03:01.609Z"),
             "final_url": "https://extra-large-fort.info",
-            "id": "90af5c69-f05b-4731-a308-d304a6aed957",
+            "id": "eb473516-ffd4-48c3-9cf6-58c54f131506",
             "language_locale": "fr-FR",
             "metadata": [],
             "name": "Shanahan, Schumm and Emard",
-            "start_at": parse_datetime("2026-02-27T04:13:04.118Z"),
+            "start_at": parse_datetime("2026-02-28T02:30:03.252Z"),
             "status": shared.AdsGroupStatus.PROCESSING,
             "targeting": {},
-            "updated_at": parse_datetime("2022-01-31T22:21:10.555Z"),
+            "updated_at": parse_datetime("2022-02-01T06:40:22.498Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3616,11 +3657,11 @@ with UnifiedTo(
     res = unified_to.ads.update_ads_insertionorder(request={
         "ads_insertionorder": {
             "created_at": parse_datetime("2021-04-10T06:57:36.611Z"),
-            "id": "5dd505a8-f293-4c74-b13f-1cd9ef0e4bfe",
+            "id": "7621c6ae-0bfb-4589-87cc-0ba8b165cd49",
             "metadata": [],
             "name": "Barton, Gorczany and Marks",
             "status": shared.AdsInsertionorderStatus.UNSPECIFIED,
-            "updated_at": parse_datetime("2021-04-29T07:52:43.072Z"),
+            "updated_at": parse_datetime("2021-04-29T08:06:29.402Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3675,14 +3716,14 @@ with UnifiedTo(
             "bid_amount": 1.4326869390904902,
             "created_at": parse_datetime("2019-02-09T06:31:13.682Z"),
             "final_url": "https://focused-utilization.info/",
-            "id": "500ca5db-ad82-4a65-b697-5dda237887a7",
+            "id": "1311a018-a33f-42af-bf72-8c747986452f",
             "is_negative": False,
             "match_type": shared.AdsKeywordMatchType.PHRASE,
             "metadata": [],
             "quality_score": 10.0,
             "status": shared.AdsKeywordStatus.PAUSED,
             "text": "trail running shoes",
-            "updated_at": parse_datetime("2020-12-16T03:46:40.424Z"),
+            "updated_at": parse_datetime("2020-12-16T09:40:38.436Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3736,13 +3777,13 @@ with UnifiedTo(
             "account_number": "TgWQyrQXzW",
             "created_at": parse_datetime("2020-07-23T21:47:11.440Z"),
             "currency": "USD",
-            "id": "28b05963-0ea6-4c44-b9dd-42fd197e3f65",
+            "id": "7bec0010-1c0d-4159-a8af-a2f25ce18dac",
             "managers": [],
             "metadata": [],
             "name": "Ullrich, Collier and Metz",
             "status": shared.AdsOrganizationStatus.PROCESSING,
             "timezone": "Pacific/Kanton",
-            "updated_at": parse_datetime("2026-05-18T01:16:33.478Z"),
+            "updated_at": parse_datetime("2026-05-19T00:01:47.830Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

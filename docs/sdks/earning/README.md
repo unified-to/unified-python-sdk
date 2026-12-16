@@ -36,12 +36,12 @@ with UnifiedTo(
             "created_at": parse_datetime("2019-01-26T12:44:52.326Z"),
             "currency": "USD",
             "frequency": shared.HrisEarningFrequency.SEMIMONTHLY,
-            "id": "bb13e8b0-d427-4afd-9b14-75d7f253343b",
+            "id": "e20d60dd-7ab9-48d7-a4e0-a4bc42170aaa",
             "metadata": [],
             "notes": "Beatae degusto decipio volo sum.",
-            "start_at": parse_datetime("2022-08-19T06:49:31.645Z"),
+            "start_at": parse_datetime("2022-08-19T18:07:29.335Z"),
             "status": shared.HrisEarningStatus.ENDED,
-            "updated_at": parse_datetime("2020-02-16T04:58:12.436Z"),
+            "updated_at": parse_datetime("2020-02-16T08:19:13.452Z"),
         },
         "connection_id": "<id>",
     })
@@ -119,7 +119,7 @@ with UnifiedTo(
 
 ## list_hris_earnings
 
-Returns a list of HrisEarnings. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisEarnings. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -188,12 +188,12 @@ with UnifiedTo(
             "created_at": parse_datetime("2019-01-26T12:44:52.326Z"),
             "currency": "USD",
             "frequency": shared.HrisEarningFrequency.SEMIMONTHLY,
-            "id": "8f6a8d7e-06cf-4a33-b955-af24a357aecd",
+            "id": "ab15a943-6a09-4f32-89ea-cb74cd6b9a22",
             "metadata": [],
             "notes": "Beatae degusto decipio volo sum.",
-            "start_at": parse_datetime("2022-08-19T06:49:31.648Z"),
+            "start_at": parse_datetime("2022-08-19T18:07:29.339Z"),
             "status": shared.HrisEarningStatus.ENDED,
-            "updated_at": parse_datetime("2020-02-16T04:58:12.437Z"),
+            "updated_at": parse_datetime("2020-02-16T08:19:13.454Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -295,12 +295,12 @@ with UnifiedTo(
             "created_at": parse_datetime("2019-01-26T12:44:52.326Z"),
             "currency": "USD",
             "frequency": shared.HrisEarningFrequency.SEMIMONTHLY,
-            "id": "8f6a8d7e-06cf-4a33-b955-af24a357aecd",
+            "id": "ab15a943-6a09-4f32-89ea-cb74cd6b9a22",
             "metadata": [],
             "notes": "Beatae degusto decipio volo sum.",
-            "start_at": parse_datetime("2022-08-19T06:49:31.648Z"),
+            "start_at": parse_datetime("2022-08-19T18:07:29.339Z"),
             "status": shared.HrisEarningStatus.ENDED,
-            "updated_at": parse_datetime("2020-02-16T04:58:12.437Z"),
+            "updated_at": parse_datetime("2020-02-16T08:19:13.454Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

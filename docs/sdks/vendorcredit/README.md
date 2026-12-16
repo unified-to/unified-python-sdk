@@ -36,7 +36,7 @@ with UnifiedTo(
             "balance_amount": 0.0,
             "created_at": parse_datetime("2023-04-15T21:14:08.197Z"),
             "currency": "USD",
-            "id": "3a6dc6e6-36cb-4425-ab37-4b3805ce7951",
+            "id": "971a6be8-c2b5-4699-bec7-8c786f077c7c",
             "issued_at": parse_datetime("2023-04-15T21:14:08.197Z"),
             "lineitems": [],
             "metadata": [],
@@ -44,7 +44,7 @@ with UnifiedTo(
             "posted_at": parse_datetime("2023-04-15T21:14:08.197Z"),
             "status": shared.AccountingVendorcreditStatus.AUTHORIZED,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2023-10-10T08:15:52.913Z"),
+            "updated_at": parse_datetime("2023-10-10T11:34:46.712Z"),
         },
         "connection_id": "<id>",
     })
@@ -122,7 +122,7 @@ with UnifiedTo(
 
 ## list_accounting_vendorcredits
 
-Returns a list of AccountingVendorcredits. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingVendorcredits. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -191,7 +191,7 @@ with UnifiedTo(
             "balance_amount": 0.0,
             "created_at": parse_datetime("2023-04-15T21:14:08.197Z"),
             "currency": "USD",
-            "id": "28d4f65a-b434-4808-a4f7-bd5bc08e01cb",
+            "id": "9e439437-f6bd-484a-8c46-9bbd82fa6e30",
             "issued_at": parse_datetime("2023-04-15T21:14:08.197Z"),
             "lineitems": [],
             "metadata": [],
@@ -199,7 +199,7 @@ with UnifiedTo(
             "posted_at": parse_datetime("2023-04-15T21:14:08.197Z"),
             "status": shared.AccountingVendorcreditStatus.AUTHORIZED,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2023-10-10T08:15:52.914Z"),
+            "updated_at": parse_datetime("2023-10-10T11:34:46.714Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -301,7 +301,7 @@ with UnifiedTo(
             "balance_amount": 0.0,
             "created_at": parse_datetime("2023-04-15T21:14:08.197Z"),
             "currency": "USD",
-            "id": "28d4f65a-b434-4808-a4f7-bd5bc08e01cb",
+            "id": "9e439437-f6bd-484a-8c46-9bbd82fa6e30",
             "issued_at": parse_datetime("2023-04-15T21:14:08.197Z"),
             "lineitems": [],
             "metadata": [],
@@ -309,7 +309,7 @@ with UnifiedTo(
             "posted_at": parse_datetime("2023-04-15T21:14:08.197Z"),
             "status": shared.AccountingVendorcreditStatus.AUTHORIZED,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2023-10-10T08:15:52.914Z"),
+            "updated_at": parse_datetime("2023-10-10T11:34:46.714Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

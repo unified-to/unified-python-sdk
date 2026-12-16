@@ -47,10 +47,10 @@ with UnifiedTo(
             "content": "Usque arbor laudantium somniculosus officiis conicio vox artificiose crux truculenter.",
             "content_type": shared.KmsCommentContentType.HTML,
             "created_at": parse_datetime("2022-08-26T14:40:49.732Z"),
-            "id": "4787ded5-88c6-43b2-97e6-bbb962be128e",
+            "id": "d16f0fd5-6ce0-40e8-89b4-80504b32e322",
             "metadata": [],
             "type": shared.KmsCommentType.PAGE,
-            "updated_at": parse_datetime("2023-12-12T19:27:21.672Z"),
+            "updated_at": parse_datetime("2023-12-13T02:59:19.323Z"),
         },
         "connection_id": "<id>",
     })
@@ -103,12 +103,12 @@ with UnifiedTo(
             "created_at": parse_datetime("2019-05-20T18:06:50.749Z"),
             "download_url": "https://rusty-amnesty.name/",
             "has_children": True,
-            "id": "0aa42461-84d6-4421-ba81-c7dc982c8b02",
+            "id": "615476c2-938f-4086-afc2-39e306a32c20",
             "is_active": True,
             "metadata": [],
             "title": "unbearably phooey validity",
             "type": shared.KmsPageType.HTML,
-            "updated_at": parse_datetime("2025-11-25T10:22:15.337Z"),
+            "updated_at": parse_datetime("2025-11-26T07:54:20.491Z"),
             "web_url": "https://spiffy-bend.org/",
         },
         "connection_id": "<id>",
@@ -161,11 +161,11 @@ with UnifiedTo(
         "kms_space": {
             "created_at": parse_datetime("2022-10-31T00:56:54.246Z"),
             "description": "Ante statua defluo virga autem.",
-            "id": "13d2892d-85f7-40e8-af6c-a83bbcc2c821",
+            "id": "b99f3379-050c-4526-8027-63f4e446705d",
             "is_active": False,
             "metadata": [],
             "name": "remark",
-            "updated_at": parse_datetime("2026-02-11T16:10:07.612Z"),
+            "updated_at": parse_datetime("2026-02-12T12:05:42.202Z"),
         },
         "connection_id": "<id>",
     })
@@ -337,7 +337,7 @@ with UnifiedTo(
 
 ## list_kms_comments
 
-Returns a list of KmsComments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of KmsComments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -383,7 +383,7 @@ with UnifiedTo(
 
 ## list_kms_pages
 
-Returns a list of KmsPages. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of KmsPages. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -429,7 +429,7 @@ with UnifiedTo(
 
 ## list_kms_spaces
 
-Returns a list of KmsSpaces. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of KmsSpaces. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -497,10 +497,10 @@ with UnifiedTo(
             "content": "Usque arbor laudantium somniculosus officiis conicio vox artificiose crux truculenter.",
             "content_type": shared.KmsCommentContentType.HTML,
             "created_at": parse_datetime("2022-08-26T14:40:49.732Z"),
-            "id": "9efe1a40-4619-46a7-8591-d17b4b99a76d",
+            "id": "cdccb736-602a-4e9b-8ab6-15d9b95a995f",
             "metadata": [],
             "type": shared.KmsCommentType.PAGE,
-            "updated_at": parse_datetime("2023-12-12T19:27:21.674Z"),
+            "updated_at": parse_datetime("2023-12-13T02:59:19.325Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -554,12 +554,12 @@ with UnifiedTo(
             "created_at": parse_datetime("2019-05-20T18:06:50.749Z"),
             "download_url": "https://rusty-amnesty.name/",
             "has_children": True,
-            "id": "e5c2fb5e-7bfa-40cd-ab34-d7c2de5ecde0",
+            "id": "131ff278-fb6c-449b-8894-42450d43ab36",
             "is_active": True,
             "metadata": [],
             "title": "unbearably phooey validity",
             "type": shared.KmsPageType.HTML,
-            "updated_at": parse_datetime("2025-11-25T10:22:15.340Z"),
+            "updated_at": parse_datetime("2025-11-26T07:54:20.495Z"),
             "web_url": "https://spiffy-bend.org/",
         },
         "connection_id": "<id>",
@@ -613,11 +613,11 @@ with UnifiedTo(
         "kms_space": {
             "created_at": parse_datetime("2022-10-31T00:56:54.246Z"),
             "description": "Ante statua defluo virga autem.",
-            "id": "7e8f0400-2335-49b4-9307-c72e373b4796",
+            "id": "821d3a5a-d1b0-4862-9eaa-344cb7e4b500",
             "is_active": False,
             "metadata": [],
             "name": "remark",
-            "updated_at": parse_datetime("2026-02-11T16:10:07.615Z"),
+            "updated_at": parse_datetime("2026-02-12T12:05:42.206Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -812,10 +812,10 @@ with UnifiedTo(
             "content": "Usque arbor laudantium somniculosus officiis conicio vox artificiose crux truculenter.",
             "content_type": shared.KmsCommentContentType.HTML,
             "created_at": parse_datetime("2022-08-26T14:40:49.732Z"),
-            "id": "9efe1a40-4619-46a7-8591-d17b4b99a76d",
+            "id": "cdccb736-602a-4e9b-8ab6-15d9b95a995f",
             "metadata": [],
             "type": shared.KmsCommentType.PAGE,
-            "updated_at": parse_datetime("2023-12-12T19:27:21.674Z"),
+            "updated_at": parse_datetime("2023-12-13T02:59:19.325Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -869,12 +869,12 @@ with UnifiedTo(
             "created_at": parse_datetime("2019-05-20T18:06:50.749Z"),
             "download_url": "https://rusty-amnesty.name/",
             "has_children": True,
-            "id": "e5c2fb5e-7bfa-40cd-ab34-d7c2de5ecde0",
+            "id": "131ff278-fb6c-449b-8894-42450d43ab36",
             "is_active": True,
             "metadata": [],
             "title": "unbearably phooey validity",
             "type": shared.KmsPageType.HTML,
-            "updated_at": parse_datetime("2025-11-25T10:22:15.340Z"),
+            "updated_at": parse_datetime("2025-11-26T07:54:20.495Z"),
             "web_url": "https://spiffy-bend.org/",
         },
         "connection_id": "<id>",
@@ -928,11 +928,11 @@ with UnifiedTo(
         "kms_space": {
             "created_at": parse_datetime("2022-10-31T00:56:54.246Z"),
             "description": "Ante statua defluo virga autem.",
-            "id": "7e8f0400-2335-49b4-9307-c72e373b4796",
+            "id": "821d3a5a-d1b0-4862-9eaa-344cb7e4b500",
             "is_active": False,
             "metadata": [],
             "name": "remark",
-            "updated_at": parse_datetime("2026-02-11T16:10:07.615Z"),
+            "updated_at": parse_datetime("2026-02-12T12:05:42.206Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

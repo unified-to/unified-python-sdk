@@ -48,16 +48,16 @@ class ListStorageFilesRequestTypedDict(TypedDict):
     connection_id: str
     r"""ID of the connection"""
     expand: NotRequired[bool]
-    r"""Whether to flatten grouped or recurring items into individual entries."""
+    r"""With `parent_id`, also return (or, with `query` / `fulltext`, search) every level below the folder; direct children only by default. Where the integration cannot do this in one call, `expand` is ignored and named in the `X-Unified-Ignored-Filters` response header (see `list_expand` for listing and `list_fulltext_type` for search in the integration support)."""
     fields: NotRequired[List[ListStorageFilesQueryParamFields]]
     r"""Fields to return"""
     fulltext: NotRequired[str]
-    r"""The fulltext to filter by"""
+    r"""Full-text search of file names and contents. With `parent_id`, searches its direct children (every level below with `expand=true`)."""
     limit: NotRequired[float]
     offset: NotRequired[float]
     order: NotRequired[str]
     parent_id: NotRequired[str]
-    r"""The parent ID to filter by"""
+    r"""The folder (or drive) ID to list. Returns its direct children; add `expand=true` for every level below it."""
     query: NotRequired[str]
     r"""Query string to search. eg. email address or name"""
     raw: NotRequired[str]
@@ -81,7 +81,7 @@ class ListStorageFilesRequest(BaseModel):
         Optional[bool],
         FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
     ] = None
-    r"""Whether to flatten grouped or recurring items into individual entries."""
+    r"""With `parent_id`, also return (or, with `query` / `fulltext`, search) every level below the folder; direct children only by default. Where the integration cannot do this in one call, `expand` is ignored and named in the `X-Unified-Ignored-Filters` response header (see `list_expand` for listing and `list_fulltext_type` for search in the integration support)."""
 
     fields: Annotated[
         Optional[List[ListStorageFilesQueryParamFields]],
@@ -93,7 +93,7 @@ class ListStorageFilesRequest(BaseModel):
         Optional[str],
         FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
     ] = None
-    r"""The fulltext to filter by"""
+    r"""Full-text search of file names and contents. With `parent_id`, searches its direct children (every level below with `expand=true`)."""
 
     limit: Annotated[
         Optional[float],
@@ -114,7 +114,7 @@ class ListStorageFilesRequest(BaseModel):
         Optional[str],
         FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
     ] = None
-    r"""The parent ID to filter by"""
+    r"""The folder (or drive) ID to list. Returns its direct children; add `expand=true` for every level below it."""
 
     query: Annotated[
         Optional[str],

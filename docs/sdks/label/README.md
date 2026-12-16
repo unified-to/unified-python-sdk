@@ -33,17 +33,17 @@ with UnifiedTo(
     res = unified_to.label.create_shipping_label(request={
         "shipping_label": {
             "created_at": parse_datetime("2022-11-18T16:45:38.067Z"),
-            "id": "603b275d-5b98-4fb2-9972-c5a96223fd72",
+            "id": "f559c3f3-a84a-4e84-a291-abb708441f0e",
             "is_voided": False,
             "label_cost": 40.83653403213248,
             "label_cost_currency": "USD",
             "label_format": shared.LabelFormat.PNG,
-            "label_url": "https://labels.example.com/603b275d-5b98-4fb2-9972-c5a96223fd72.pdf",
+            "label_url": "https://labels.example.com/f559c3f3-a84a-4e84-a291-abb708441f0e.pdf",
             "metadata": [],
             "service_code": "GIz",
             "status": shared.ShippingLabelStatus.EXCEPTION,
             "tracking_number": "0FOIBUJ6DZYJ",
-            "updated_at": parse_datetime("2024-05-19T02:42:58.060Z"),
+            "updated_at": parse_datetime("2024-05-19T11:55:22.644Z"),
         },
         "connection_id": "<id>",
     })
@@ -121,7 +121,7 @@ with UnifiedTo(
 
 ## list_shipping_labels
 
-Returns a list of ShippingLabels. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of ShippingLabels. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -187,17 +187,17 @@ with UnifiedTo(
     res = unified_to.label.patch_shipping_label(request={
         "shipping_label": {
             "created_at": parse_datetime("2022-11-18T16:45:38.067Z"),
-            "id": "0bfe3ff1-b4c1-4c27-b07c-cb22a8023106",
+            "id": "815fd8d3-2c17-4b56-b35b-805d025a76b6",
             "is_voided": False,
             "label_cost": 40.83653403213248,
             "label_cost_currency": "USD",
             "label_format": shared.LabelFormat.PNG,
-            "label_url": "https://labels.example.com/0bfe3ff1-b4c1-4c27-b07c-cb22a8023106.pdf",
+            "label_url": "https://labels.example.com/815fd8d3-2c17-4b56-b35b-805d025a76b6.pdf",
             "metadata": [],
             "service_code": "GIz",
             "status": shared.ShippingLabelStatus.EXCEPTION,
             "tracking_number": "0FOIBUJ6DZYJ",
-            "updated_at": parse_datetime("2024-05-19T02:42:58.062Z"),
+            "updated_at": parse_datetime("2024-05-19T11:55:22.646Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -296,17 +296,17 @@ with UnifiedTo(
     res = unified_to.label.update_shipping_label(request={
         "shipping_label": {
             "created_at": parse_datetime("2022-11-18T16:45:38.067Z"),
-            "id": "0bfe3ff1-b4c1-4c27-b07c-cb22a8023106",
+            "id": "815fd8d3-2c17-4b56-b35b-805d025a76b6",
             "is_voided": False,
             "label_cost": 40.83653403213248,
             "label_cost_currency": "USD",
             "label_format": shared.LabelFormat.PNG,
-            "label_url": "https://labels.example.com/0bfe3ff1-b4c1-4c27-b07c-cb22a8023106.pdf",
+            "label_url": "https://labels.example.com/815fd8d3-2c17-4b56-b35b-805d025a76b6.pdf",
             "metadata": [],
             "service_code": "GIz",
             "status": shared.ShippingLabelStatus.EXCEPTION,
             "tracking_number": "0FOIBUJ6DZYJ",
-            "updated_at": parse_datetime("2024-05-19T02:42:58.062Z"),
+            "updated_at": parse_datetime("2024-05-19T11:55:22.646Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

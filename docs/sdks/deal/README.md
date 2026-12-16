@@ -33,19 +33,19 @@ with UnifiedTo(
     res = unified_to.deal.create_crm_deal(request={
         "crm_deal": {
             "amount": 98162.0,
-            "closed_at": parse_datetime("2024-03-21T19:22:15.980Z"),
-            "closing_at": parse_datetime("2025-10-06T11:25:27.553Z"),
+            "closed_at": parse_datetime("2024-03-22T00:33:37.277Z"),
+            "closing_at": parse_datetime("2025-10-07T03:48:31.737Z"),
             "created_at": parse_datetime("2023-07-04T12:48:48.470Z"),
             "currency": "USD",
             "description": "Trans tubineus adfectus cubo causa suus.",
-            "id": "aeda9671-2681-46ca-8cd5-6b110fd19131",
+            "id": "41c02a48-ad82-4cb8-9657-fd2996598ff0",
             "metadata": [
                 {
                     "extra_data": {
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CrmMetadataFormat.TEXT,
-                    "id": "3fa06a32-9976-4b2b-b6a7-9aa7e93cd7eb",
+                    "id": "3802f124-be4e-4127-a1cc-48df51f06e16",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "tandem",
@@ -58,7 +58,7 @@ with UnifiedTo(
                 "sol",
                 "odit",
             ],
-            "updated_at": parse_datetime("2024-11-02T02:05:38.394Z"),
+            "updated_at": parse_datetime("2024-11-02T11:45:27.444Z"),
             "won_reason": "Libero soleo cetera unus caterva.",
         },
         "connection_id": "<id>",
@@ -137,7 +137,7 @@ with UnifiedTo(
 
 ## list_crm_deals
 
-Returns a list of CrmDeals. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of CrmDeals. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -203,19 +203,19 @@ with UnifiedTo(
     res = unified_to.deal.patch_crm_deal(request={
         "crm_deal": {
             "amount": 98162.0,
-            "closed_at": parse_datetime("2024-03-21T19:22:15.981Z"),
-            "closing_at": parse_datetime("2025-10-06T11:25:27.557Z"),
+            "closed_at": parse_datetime("2024-03-22T00:33:37.279Z"),
+            "closing_at": parse_datetime("2025-10-07T03:48:31.743Z"),
             "created_at": parse_datetime("2023-07-04T12:48:48.470Z"),
             "currency": "USD",
             "description": "Trans tubineus adfectus cubo causa suus.",
-            "id": "538cd7c4-1a92-4062-9147-ae3506c8ef13",
+            "id": "48498800-366c-4b80-961a-635781804744",
             "metadata": [
                 {
                     "extra_data": {
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CrmMetadataFormat.TEXT,
-                    "id": "8b2cc0ff-e612-41f4-9bae-d6f2b3bdcbb7",
+                    "id": "0a0558ea-1ff1-4472-bc66-be3e60673038",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "tandem",
@@ -228,7 +228,7 @@ with UnifiedTo(
                 "sol",
                 "odit",
             ],
-            "updated_at": parse_datetime("2024-11-02T02:05:38.396Z"),
+            "updated_at": parse_datetime("2024-11-02T11:45:27.448Z"),
             "won_reason": "Libero soleo cetera unus caterva.",
         },
         "connection_id": "<id>",
@@ -328,19 +328,19 @@ with UnifiedTo(
     res = unified_to.deal.update_crm_deal(request={
         "crm_deal": {
             "amount": 98162.0,
-            "closed_at": parse_datetime("2024-03-21T19:22:15.981Z"),
-            "closing_at": parse_datetime("2025-10-06T11:25:27.557Z"),
+            "closed_at": parse_datetime("2024-03-22T00:33:37.279Z"),
+            "closing_at": parse_datetime("2025-10-07T03:48:31.743Z"),
             "created_at": parse_datetime("2023-07-04T12:48:48.470Z"),
             "currency": "USD",
             "description": "Trans tubineus adfectus cubo causa suus.",
-            "id": "538cd7c4-1a92-4062-9147-ae3506c8ef13",
+            "id": "48498800-366c-4b80-961a-635781804744",
             "metadata": [
                 {
                     "extra_data": {
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CrmMetadataFormat.TEXT,
-                    "id": "8b2cc0ff-e612-41f4-9bae-d6f2b3bdcbb7",
+                    "id": "0a0558ea-1ff1-4472-bc66-be3e60673038",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "tandem",
@@ -353,7 +353,7 @@ with UnifiedTo(
                 "sol",
                 "odit",
             ],
-            "updated_at": parse_datetime("2024-11-02T02:05:38.396Z"),
+            "updated_at": parse_datetime("2024-11-02T11:45:27.448Z"),
             "won_reason": "Libero soleo cetera unus caterva.",
         },
         "connection_id": "<id>",

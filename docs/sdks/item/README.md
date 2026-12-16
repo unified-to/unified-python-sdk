@@ -37,7 +37,7 @@ with UnifiedTo(
             "description": "Abeo surculus custodia ventus solio.",
             "duration": 104.0,
             "global_code": "978-0-85270-680-0",
-            "id": "59fc36d1-4842-4a11-97a2-63de66c5fa59",
+            "id": "10063b9c-3a75-4264-ab88-27882acc9518",
             "is_active": False,
             "is_featured": False,
             "is_taxable": True,
@@ -46,10 +46,10 @@ with UnifiedTo(
                 {
                     "alt": "Eveniet acies.",
                     "height": 876.0,
-                    "id": "63bd6557-bdcd-4681-80c8-42295f4a881d",
+                    "id": "b7bbded4-ef2f-4d2f-9da0-bb362e35777f",
                     "metadata": [
                         {
-                            "id": "9f8a65e7-2005-459c-bca8-e202d931935c",
+                            "id": "0fe791ac-5f19-4bfa-aff6-3ebcfe565f7d",
                             "slug": "candidus",
                             "value": "doloremque",
                         },
@@ -62,10 +62,10 @@ with UnifiedTo(
                 {
                     "alt": "Comedo.",
                     "height": 651.0,
-                    "id": "b25467ea-2565-47f1-916b-39b31bc55468",
+                    "id": "f265e27e-beb8-4937-af1c-3e24841405ea",
                     "metadata": [
                         {
-                            "id": "bdbbda88-81ec-49b6-9b90-835bc8a0fee2",
+                            "id": "8d6f48cf-eb51-4cb6-a78f-ab3b7d38bc57",
                             "slug": "bis",
                             "value": "somniculosus",
                         },
@@ -82,7 +82,7 @@ with UnifiedTo(
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CommerceMetadataFormat.TEXT,
-                    "id": "0a069540-bfc2-4135-8b7b-0810b0e630e9",
+                    "id": "4adb86a4-4402-4d4b-b567-c425ea7aaf6c",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "abstergo",
@@ -105,7 +105,7 @@ with UnifiedTo(
             ],
             "total_stock": 682.0,
             "type": "SERVICE",
-            "updated_at": parse_datetime("2022-05-10T15:53:14.027Z"),
+            "updated_at": parse_datetime("2022-05-11T01:31:53.790Z"),
             "vendor_name": "Rohan - Pouros",
             "weight": 37.0,
             "weight_unit": shared.WeightUnit.OZ,
@@ -186,7 +186,7 @@ with UnifiedTo(
 
 ## list_commerce_items
 
-Returns a list of CommerceItems. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of CommerceItems. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -256,7 +256,7 @@ with UnifiedTo(
             "description": "Abeo surculus custodia ventus solio.",
             "duration": 104.0,
             "global_code": "978-0-85270-680-0",
-            "id": "55c3dacf-40ab-4be7-b41f-f5b3973f11ec",
+            "id": "b6cac360-2084-4a3b-ad5f-636524472bee",
             "is_active": False,
             "is_featured": False,
             "is_taxable": True,
@@ -265,10 +265,10 @@ with UnifiedTo(
                 {
                     "alt": "Eveniet acies.",
                     "height": 876.0,
-                    "id": "92fef85a-d251-4170-9c14-c2a5833b6db4",
+                    "id": "947231d8-7a28-41f2-9c4d-e140f9f80fa1",
                     "metadata": [
                         {
-                            "id": "4f17170f-6c94-4c16-9a87-1ae37c6b7447",
+                            "id": "c69910fa-f9e1-4f08-9e86-403ffb30fc52",
                             "slug": "candidus",
                             "value": "doloremque",
                         },
@@ -281,10 +281,10 @@ with UnifiedTo(
                 {
                     "alt": "Comedo.",
                     "height": 651.0,
-                    "id": "1544cb4a-11e0-4594-ae73-307b33bf5b82",
+                    "id": "1fdf9066-c6fa-4dc0-96cd-ecba56476607",
                     "metadata": [
                         {
-                            "id": "79345f40-23e7-40f4-8ceb-f90a3c9485ff",
+                            "id": "873939de-632a-42b5-83a7-5e6792499344",
                             "slug": "bis",
                             "value": "somniculosus",
                         },
@@ -301,7 +301,7 @@ with UnifiedTo(
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CommerceMetadataFormat.TEXT,
-                    "id": "468d5dc3-e197-4047-8f6a-80aaedd0f2d4",
+                    "id": "48a3ca21-bd95-497f-b04a-5df61ff9b314",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "abstergo",
@@ -324,7 +324,7 @@ with UnifiedTo(
             ],
             "total_stock": 682.0,
             "type": "SERVICE",
-            "updated_at": parse_datetime("2022-05-10T15:53:14.031Z"),
+            "updated_at": parse_datetime("2022-05-11T01:31:53.794Z"),
             "vendor_name": "Rohan - Pouros",
             "weight": 37.0,
             "weight_unit": shared.WeightUnit.OZ,
@@ -430,7 +430,7 @@ with UnifiedTo(
             "description": "Abeo surculus custodia ventus solio.",
             "duration": 104.0,
             "global_code": "978-0-85270-680-0",
-            "id": "55c3dacf-40ab-4be7-b41f-f5b3973f11ec",
+            "id": "b6cac360-2084-4a3b-ad5f-636524472bee",
             "is_active": False,
             "is_featured": False,
             "is_taxable": True,
@@ -439,10 +439,10 @@ with UnifiedTo(
                 {
                     "alt": "Eveniet acies.",
                     "height": 876.0,
-                    "id": "92fef85a-d251-4170-9c14-c2a5833b6db4",
+                    "id": "947231d8-7a28-41f2-9c4d-e140f9f80fa1",
                     "metadata": [
                         {
-                            "id": "4f17170f-6c94-4c16-9a87-1ae37c6b7447",
+                            "id": "c69910fa-f9e1-4f08-9e86-403ffb30fc52",
                             "slug": "candidus",
                             "value": "doloremque",
                         },
@@ -455,10 +455,10 @@ with UnifiedTo(
                 {
                     "alt": "Comedo.",
                     "height": 651.0,
-                    "id": "1544cb4a-11e0-4594-ae73-307b33bf5b82",
+                    "id": "1fdf9066-c6fa-4dc0-96cd-ecba56476607",
                     "metadata": [
                         {
-                            "id": "79345f40-23e7-40f4-8ceb-f90a3c9485ff",
+                            "id": "873939de-632a-42b5-83a7-5e6792499344",
                             "slug": "bis",
                             "value": "somniculosus",
                         },
@@ -475,7 +475,7 @@ with UnifiedTo(
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CommerceMetadataFormat.TEXT,
-                    "id": "468d5dc3-e197-4047-8f6a-80aaedd0f2d4",
+                    "id": "48a3ca21-bd95-497f-b04a-5df61ff9b314",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "abstergo",
@@ -498,7 +498,7 @@ with UnifiedTo(
             ],
             "total_stock": 682.0,
             "type": "SERVICE",
-            "updated_at": parse_datetime("2022-05-10T15:53:14.031Z"),
+            "updated_at": parse_datetime("2022-05-11T01:31:53.794Z"),
             "vendor_name": "Rohan - Pouros",
             "weight": 37.0,
             "weight_unit": shared.WeightUnit.OZ,

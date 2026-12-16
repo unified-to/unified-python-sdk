@@ -50,7 +50,7 @@ with UnifiedTo(
             ],
             "finance": {
                 "financed_amount": 0.0,
-                "first_payment_at": parse_datetime("2022-08-22T20:08:58.994Z"),
+                "first_payment_at": parse_datetime("2022-08-23T05:02:58.033Z"),
                 "interest_rate": 6.68,
                 "lender_name": "Mueller, Yundt and Murray Financial",
                 "payment_amount": 339.0,
@@ -58,7 +58,7 @@ with UnifiedTo(
                 "term_months": 72.0,
             },
             "finance_type": shared.FinanceType.FINANCE,
-            "id": "442e46a4-19a4-4761-a56d-5efbacf2fc9a",
+            "id": "75777af3-820f-4b77-b4de-0468c23c857e",
             "metadata": [],
             "number": "D84591",
             "products": [
@@ -83,7 +83,7 @@ with UnifiedTo(
                 },
             ],
             "rebate_amount": 500.0,
-            "sold_at": parse_datetime("2022-08-21T04:53:24.707Z"),
+            "sold_at": parse_datetime("2022-08-21T13:47:23.746Z"),
             "source": "Website",
             "status": shared.DmsVehiclesaleStatus.SOLD,
             "tax_amount": 0.0,
@@ -97,7 +97,7 @@ with UnifiedTo(
             "total_amount": 7891.0,
             "trade_ins": [],
             "type": shared.DmsVehiclesaleType.RETAIL,
-            "updated_at": parse_datetime("2025-04-30T10:37:28.098Z"),
+            "updated_at": parse_datetime("2025-05-01T05:34:20.607Z"),
             "vehicles": [],
         },
         "connection_id": "<id>",
@@ -176,7 +176,7 @@ with UnifiedTo(
 
 ## list_dms_vehiclesales
 
-Returns a list of DmsVehiclesales. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of DmsVehiclesales. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -260,7 +260,7 @@ with UnifiedTo(
             ],
             "finance": {
                 "financed_amount": 0.0,
-                "first_payment_at": parse_datetime("2022-08-22T20:08:59.001Z"),
+                "first_payment_at": parse_datetime("2022-08-23T05:02:58.040Z"),
                 "interest_rate": 6.68,
                 "lender_name": "Mueller, Yundt and Murray Financial",
                 "payment_amount": 339.0,
@@ -268,7 +268,7 @@ with UnifiedTo(
                 "term_months": 72.0,
             },
             "finance_type": shared.FinanceType.FINANCE,
-            "id": "261b42e6-2cfd-48ce-88a2-d1634aff0aec",
+            "id": "473db854-b808-4640-ab6e-5a50e69f1244",
             "metadata": [],
             "number": "D84591",
             "products": [
@@ -293,7 +293,7 @@ with UnifiedTo(
                 },
             ],
             "rebate_amount": 500.0,
-            "sold_at": parse_datetime("2022-08-21T04:53:24.714Z"),
+            "sold_at": parse_datetime("2022-08-21T13:47:23.753Z"),
             "source": "Website",
             "status": shared.DmsVehiclesaleStatus.SOLD,
             "tax_amount": 0.0,
@@ -307,7 +307,7 @@ with UnifiedTo(
             "total_amount": 7891.0,
             "trade_ins": [],
             "type": shared.DmsVehiclesaleType.RETAIL,
-            "updated_at": parse_datetime("2025-04-30T10:37:28.112Z"),
+            "updated_at": parse_datetime("2025-05-01T05:34:20.623Z"),
             "vehicles": [],
         },
         "connection_id": "<id>",
@@ -378,7 +378,7 @@ with UnifiedTo(
             ],
             "finance": {
                 "financed_amount": 0.0,
-                "first_payment_at": parse_datetime("2022-08-22T20:08:59.001Z"),
+                "first_payment_at": parse_datetime("2022-08-23T05:02:58.040Z"),
                 "interest_rate": 6.68,
                 "lender_name": "Mueller, Yundt and Murray Financial",
                 "payment_amount": 339.0,
@@ -386,7 +386,7 @@ with UnifiedTo(
                 "term_months": 72.0,
             },
             "finance_type": shared.FinanceType.FINANCE,
-            "id": "261b42e6-2cfd-48ce-88a2-d1634aff0aec",
+            "id": "473db854-b808-4640-ab6e-5a50e69f1244",
             "metadata": [],
             "number": "D84591",
             "products": [
@@ -411,7 +411,7 @@ with UnifiedTo(
                 },
             ],
             "rebate_amount": 500.0,
-            "sold_at": parse_datetime("2022-08-21T04:53:24.714Z"),
+            "sold_at": parse_datetime("2022-08-21T13:47:23.753Z"),
             "source": "Website",
             "status": shared.DmsVehiclesaleStatus.SOLD,
             "tax_amount": 0.0,
@@ -425,7 +425,7 @@ with UnifiedTo(
             "total_amount": 7891.0,
             "trade_ins": [],
             "type": shared.DmsVehiclesaleType.RETAIL,
-            "updated_at": parse_datetime("2025-04-30T10:37:28.112Z"),
+            "updated_at": parse_datetime("2025-05-01T05:34:20.623Z"),
             "vehicles": [],
         },
         "connection_id": "<id>",

@@ -40,7 +40,7 @@ with UnifiedTo(
             "has_hd_encrypted": True,
             "has_password_manager": True,
             "has_screenlock": False,
-            "id": "fbc9f51c-919a-493d-b2e2-c9702233d718",
+            "id": "82fba468-4ec3-47da-af7b-77f8aa970cea",
             "is_missing": False,
             "manufacturer": "Erdman - Huels",
             "metadata": [],
@@ -48,7 +48,7 @@ with UnifiedTo(
             "name": "nedra-laptop",
             "os": "program",
             "os_version": "4.14.16",
-            "updated_at": parse_datetime("2023-07-08T16:22:07.315Z"),
+            "updated_at": parse_datetime("2023-07-09T06:12:46.346Z"),
             "version": "2.15.16",
         },
         "connection_id": "<id>",
@@ -127,7 +127,7 @@ with UnifiedTo(
 
 ## list_hris_devices
 
-Returns a list of HrisDevices. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisDevices. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -200,7 +200,7 @@ with UnifiedTo(
             "has_hd_encrypted": True,
             "has_password_manager": True,
             "has_screenlock": False,
-            "id": "aa887e6e-bff2-4718-ab34-bec34b1bbaa2",
+            "id": "48a646fe-42ba-4fee-ae9b-16193213f93e",
             "is_missing": False,
             "manufacturer": "Erdman - Huels",
             "metadata": [],
@@ -208,7 +208,7 @@ with UnifiedTo(
             "name": "nedra-laptop",
             "os": "program",
             "os_version": "4.14.16",
-            "updated_at": parse_datetime("2023-07-08T16:22:07.318Z"),
+            "updated_at": parse_datetime("2023-07-09T06:12:46.349Z"),
             "version": "2.15.16",
         },
         "connection_id": "<id>",
@@ -315,7 +315,7 @@ with UnifiedTo(
             "has_hd_encrypted": True,
             "has_password_manager": True,
             "has_screenlock": False,
-            "id": "aa887e6e-bff2-4718-ab34-bec34b1bbaa2",
+            "id": "48a646fe-42ba-4fee-ae9b-16193213f93e",
             "is_missing": False,
             "manufacturer": "Erdman - Huels",
             "metadata": [],
@@ -323,7 +323,7 @@ with UnifiedTo(
             "name": "nedra-laptop",
             "os": "program",
             "os_version": "4.14.16",
-            "updated_at": parse_datetime("2023-07-08T16:22:07.318Z"),
+            "updated_at": parse_datetime("2023-07-09T06:12:46.349Z"),
             "version": "2.15.16",
         },
         "connection_id": "<id>",

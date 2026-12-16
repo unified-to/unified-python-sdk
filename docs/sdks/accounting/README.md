@@ -169,7 +169,7 @@ with UnifiedTo(
             "currency": "CAD",
             "customer_defined_code": "6170",
             "description": "Comedo vilitas harum cupiditate animus quo iste.",
-            "id": "67b19629-ac2b-4e79-b2fc-5c4ed0832ca9",
+            "id": "6476382c-7701-47f0-bb3d-da13f79eaae1",
             "is_payable": False,
             "metadata": [],
             "name": "Savings Account",
@@ -182,7 +182,7 @@ with UnifiedTo(
                 },
             ],
             "type": shared.Type.ACCOUNTS_RECEIVABLE,
-            "updated_at": parse_datetime("2023-08-20T20:29:32.892Z"),
+            "updated_at": parse_datetime("2023-08-21T02:51:02.071Z"),
         },
         "connection_id": "<id>",
     })
@@ -240,12 +240,12 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-10-31T16:42:19.277Z"),
             "currency": "AUD",
             "feed_start_at": parse_datetime("2022-10-31T16:42:19.277Z"),
-            "id": "9c22e1b7-27e3-45c9-9350-ae1374bed166",
+            "id": "eace3ae1-923c-43a4-badf-b41adaabeb93",
             "metadata": [],
             "name": "Kirlin - Rowe Checking",
             "routing_number": "104153154",
             "status": shared.AccountingBankfeedaccountStatus.ACTIVE,
-            "updated_at": parse_datetime("2024-05-14T06:28:28.669Z"),
+            "updated_at": parse_datetime("2024-05-14T15:47:23.925Z"),
         },
         "connection_id": "<id>",
     })
@@ -301,15 +301,15 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-03-24T23:41:08.374Z"),
             "currency": "CAD",
             "description": "deposit processed at Renner - Quigley for SSP 824.35, using card ending ****1112. Account: ***7957.",
-            "id": "293b77e0-222b-45dd-b4c4-6d88d4c7b89c",
+            "id": "1db3d2b9-aeac-4627-8e6b-e0ccf00647f7",
             "is_pending": True,
             "merchant_name": "McKenzie Inc",
             "metadata": [],
-            "posted_at": parse_datetime("2025-05-21T12:17:04.376Z"),
+            "posted_at": parse_datetime("2025-05-22T05:00:06.993Z"),
             "reference": "09339705",
-            "transaction_at": parse_datetime("2022-08-03T12:33:08.734Z"),
+            "transaction_at": parse_datetime("2022-08-03T14:27:31.340Z"),
             "type": shared.AccountingBankfeedtransactionType.CREDIT,
-            "updated_at": parse_datetime("2022-05-27T01:53:35.165Z"),
+            "updated_at": parse_datetime("2022-05-27T02:48:26.850Z"),
         },
         "connection_id": "<id>",
     })
@@ -362,13 +362,13 @@ with UnifiedTo(
             "attachments": [
                 {
                     "download_url": "https://mixed-flame.biz",
-                    "id": "6876f6d7-39a2-4a87-9d72-fd71a34e7170",
+                    "id": "1d674047-e9a6-4029-ae99-c4b2442e9e1f",
                     "mime_type": "application/pdf",
                     "name": "BILL-2466.pdf",
                 },
                 {
                     "download_url": "https://minor-testimonial.biz",
-                    "id": "32658062-3e31-447c-bae1-a09b1fc6d356",
+                    "id": "edecf695-e548-4f16-b10b-176dfeef1103",
                     "mime_type": "application/pdf",
                     "name": "BILL-2466-1.pdf",
                 },
@@ -381,7 +381,7 @@ with UnifiedTo(
             "discount_amount": 0.0,
             "due_at": parse_datetime("2019-09-07T23:03:14.104Z"),
             "extended_notes": [],
-            "id": "33301462-3c2c-46bd-a4b9-d485ee60d600",
+            "id": "968d0232-7e3a-4b53-98e3-5da862f253a7",
             "issued_at": parse_datetime("2019-08-08T23:03:14.104Z"),
             "lineitems": [],
             "metadata": [],
@@ -398,7 +398,7 @@ with UnifiedTo(
             "tax_amount": 0.0,
             "term": shared.Term.NET_90,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2020-06-07T07:40:05.949Z"),
+            "updated_at": parse_datetime("2020-06-07T10:26:17.966Z"),
             "url": "https://utilized-partridge.info/bills/BILL-2466",
         },
         "connection_id": "<id>",
@@ -451,11 +451,11 @@ with UnifiedTo(
         "accounting_category": {
             "created_at": parse_datetime("2023-05-30T12:29:04.257Z"),
             "description": "Labore basium corrumpo crinis ars subito pecto.",
-            "id": "c1538ad4-6f27-4570-8c8d-53c572f05806",
+            "id": "de84c0ac-4f4f-4d40-8f8b-e2bc528f2bfb",
             "is_active": False,
             "metadata": [],
             "name": "Automotive",
-            "updated_at": parse_datetime("2025-10-18T11:28:46.048Z"),
+            "updated_at": parse_datetime("2025-10-19T04:19:45.657Z"),
         },
         "connection_id": "<id>",
     })
@@ -529,7 +529,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Michele",
-            "id": "4927825f-c20a-4b86-b135-645c23c06284",
+            "id": "9704fd12-d53c-448a-87d1-550cd94c0bb7",
             "identification": "508720595",
             "is_active": True,
             "is_customer": True,
@@ -540,7 +540,7 @@ with UnifiedTo(
             "payment_methods": [
                 {
                     "default": True,
-                    "id": "200ba473-186b-4207-8bad-278b1e951859",
+                    "id": "4a833223-1731-497a-ac54-38cd60d81691",
                     "name": "Visa 5318",
                     "type": shared.AccountingContactPaymentMethodType.CARD,
                 },
@@ -563,7 +563,7 @@ with UnifiedTo(
                     "type": shared.AccountingTelephoneType.FAX,
                 },
             ],
-            "updated_at": parse_datetime("2024-01-13T16:49:01.217Z"),
+            "updated_at": parse_datetime("2024-01-14T04:08:03.739Z"),
             "website": "https://ricellc.com",
         },
         "connection_id": "<id>",
@@ -621,7 +621,7 @@ with UnifiedTo(
             "creditmemo_number": "CM-99537",
             "currency": "AUD",
             "discount_amount": 0.0,
-            "id": "b83a287c-cf87-4221-b095-3a93d860a759",
+            "id": "838c0dab-363d-44e1-9374-09d596d6357f",
             "issued_at": parse_datetime("2023-09-20T01:47:01.571Z"),
             "lineitems": [],
             "metadata": [],
@@ -631,7 +631,7 @@ with UnifiedTo(
             "status": shared.AccountingCreditmemoStatus.AUTHORIZED,
             "tax_amount": 0.0,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2025-10-16T12:06:59.429Z"),
+            "updated_at": parse_datetime("2025-10-17T04:08:50.045Z"),
         },
         "connection_id": "<id>",
     })
@@ -684,13 +684,13 @@ with UnifiedTo(
             "attachments": [
                 {
                     "download_url": "https://avaricious-larva.biz",
-                    "id": "5bc3dd6d-9006-442e-8245-406d56771daa",
+                    "id": "21eff2da-93d9-4b0e-b0b9-872a7c7b8648",
                     "mime_type": "application/pdf",
                     "name": "receipt-9696.pdf",
                 },
                 {
                     "download_url": "https://precious-comparison.net/",
-                    "id": "0873359d-b5eb-4058-8571-c2d391e3bd92",
+                    "id": "b3528403-8be5-4c0a-810c-e0ea2752a140",
                     "mime_type": "application/pdf",
                     "name": "receipt-9696-1.pdf",
                 },
@@ -699,10 +699,10 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-06-11T03:39:37.305Z"),
             "currency": "GBP",
             "external_number": "EXP-38303",
-            "id": "966ec377-40c4-46c4-a384-2bec1c5975f7",
+            "id": "21c7d703-2365-446d-a5cb-78692c135e8f",
             "lineitems": [
                 {
-                    "id": "94254aee-c93a-4bc7-8b01-5287292c4117",
+                    "id": "64b6ecc0-f980-40d0-8368-f8d740902887",
                     "item_name": "Client dinner",
                     "tax_amount": 0.0,
                     "total_amount": 364.74,
@@ -710,7 +710,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "20ed59b7-f5a6-4433-8d1c-793673a16bb1",
+                    "id": "b65139c8-b814-417c-a86f-2bdb9425f88b",
                     "item_name": "Client dinner",
                     "tax_amount": 0.0,
                     "total_amount": 258.35,
@@ -718,7 +718,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "9766b3e2-20ee-4da4-a216-525f87f0e3ac",
+                    "id": "8acc2416-d220-4938-925f-cb31f2d47ecc",
                     "item_name": "Conference ticket",
                     "notes": "Sint spiculum carcer ago charisma.",
                     "tax_amount": 0.0,
@@ -727,7 +727,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "db6f74a1-90d5-44fb-93ce-5805238df91c",
+                    "id": "55570d5d-5630-4a5a-b7a5-ef8f1a444979",
                     "item_name": "Hotel",
                     "tax_amount": 0.0,
                     "total_amount": 157.04,
@@ -735,7 +735,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "a3301b76-5bf5-415d-a236-6e1f074ab82f",
+                    "id": "fc2ec290-a4e4-4b85-b860-33f507cab908",
                     "item_name": "Hotel",
                     "tax_amount": 0.0,
                     "total_amount": 164.02,
@@ -751,7 +751,7 @@ with UnifiedTo(
             "tax_amount": 0.0,
             "total_amount": 972.29,
             "type": shared.AccountingExpenseType.COMPANY,
-            "updated_at": parse_datetime("2020-09-04T06:26:08.639Z"),
+            "updated_at": parse_datetime("2020-09-04T07:19:51.964Z"),
         },
         "connection_id": "<id>",
     })
@@ -801,16 +801,16 @@ with UnifiedTo(
 
     res = unified_to.accounting.create_accounting_expensereport(request={
         "accounting_expensereport": {
-            "approved_at": parse_datetime("2021-04-27T02:57:41.495Z"),
+            "approved_at": parse_datetime("2021-04-27T06:26:44.651Z"),
             "attachments": [],
             "category_ids": [],
             "created_at": parse_datetime("2020-05-29T02:04:59.078Z"),
             "currency": "GBP",
             "external_number": "ER-31240",
-            "id": "8fca1bd8-196b-4988-af08-c0d529aa4f20",
+            "id": "152f600b-8d4e-4bb6-9e9f-c5d25fe6da9f",
             "lineitems": [
                 {
-                    "id": "7e8131a0-445d-4b9d-ae5a-96fb2dee7d72",
+                    "id": "2d859708-1176-43b5-a299-3eea4f442a5d",
                     "item_name": "Conference ticket",
                     "tax_amount": 0.0,
                     "total_amount": 39.9,
@@ -818,7 +818,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "61cf6f75-a5ae-4712-90ef-2c5b15c76c11",
+                    "id": "2456b16a-e5f6-4928-8e1f-dccd85e551b7",
                     "item_name": "Flight",
                     "notes": "Aliquam soluta omnis dolor.",
                     "tax_amount": 0.0,
@@ -827,7 +827,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "cc70b82c-f8ae-4bbe-acce-0e495fad81cf",
+                    "id": "4f1d5135-3ba7-4acd-a68d-3ee214b9cd07",
                     "item_name": "Client dinner",
                     "notes": "Altus caveo capio.",
                     "tax_amount": 0.0,
@@ -836,7 +836,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "92d53c25-4198-4e1c-bd2b-c19d98f1f20e",
+                    "id": "ddfe390f-ad3c-4e4e-8509-e0a15da30b83",
                     "item_name": "Flight",
                     "tax_amount": 0.0,
                     "total_amount": 445.27,
@@ -848,11 +848,11 @@ with UnifiedTo(
             "name": "Jamil Christiansen - October expenses",
             "posted_at": parse_datetime("2020-05-29T02:04:59.078Z"),
             "reimbursed_amount": 908.46,
-            "reimbursed_at": parse_datetime("2021-04-27T02:57:41.495Z"),
+            "reimbursed_at": parse_datetime("2021-04-27T06:26:44.651Z"),
             "status": shared.AccountingExpensereportStatus.PAID,
             "tax_amount": 0.0,
             "total_amount": 908.46,
-            "updated_at": parse_datetime("2021-04-27T02:57:41.495Z"),
+            "updated_at": parse_datetime("2021-04-27T06:26:44.651Z"),
         },
         "connection_id": "<id>",
     })
@@ -905,13 +905,13 @@ with UnifiedTo(
             "attachments": [
                 {
                     "download_url": "https://simplistic-translation.com",
-                    "id": "1cc4c6ef-6aa1-42fe-9138-3e489ce313a7",
+                    "id": "13544d8a-112d-40be-90b5-68527b1468d6",
                     "mime_type": "application/pdf",
                     "name": "INV-77705.pdf",
                 },
                 {
                     "download_url": "https://squiggly-amnesty.name/",
-                    "id": "60f711da-5927-4c07-8d29-4ab0a915eda4",
+                    "id": "3bc3d32b-2b8f-4979-9944-9c1cabb8730f",
                     "mime_type": "application/pdf",
                     "name": "INV-77705-1.pdf",
                 },
@@ -923,7 +923,7 @@ with UnifiedTo(
             "discount_amount": 0.0,
             "due_at": parse_datetime("2022-12-07T14:17:29.587Z"),
             "extended_notes": [],
-            "id": "df65066c-df35-4d9d-9bc6-8df2d7b789c8",
+            "id": "c50e968b-8a22-4cd4-8712-32e2b9cbc400",
             "invoice_number": "INV-77705",
             "is_inclusive_of_tax": False,
             "issued_at": parse_datetime("2022-11-07T14:17:29.587Z"),
@@ -942,7 +942,7 @@ with UnifiedTo(
             "term": shared.AccountingInvoiceTerm.NET_25,
             "total_amount": 0.0,
             "type": shared.AccountingInvoiceType.INVOICE,
-            "updated_at": parse_datetime("2026-06-10T13:31:08.276Z"),
+            "updated_at": parse_datetime("2026-06-11T11:24:15.458Z"),
             "url": "https://helpful-exterior.com/invoices/INV-77705",
         },
         "connection_id": "<id>",
@@ -998,16 +998,16 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-02-20T15:14:55.881Z"),
             "currency": "CAD",
             "description": "Constans adipisci.",
-            "id": "9a4ca356-3e4a-4199-b18e-5e74b516ba0e",
+            "id": "838e122d-a7da-4d62-986d-4fde8b3db2d6",
             "is_inclusive_of_tax": True,
             "lineitems": [],
             "metadata": [],
-            "posted_at": parse_datetime("2023-12-06T23:42:18.486Z"),
+            "posted_at": parse_datetime("2023-12-07T13:37:31.308Z"),
             "reference": "JE-78884",
             "source": "crustulum",
             "status": shared.AccountingJournalStatus.VOID,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2022-01-26T09:08:30.107Z"),
+            "updated_at": parse_datetime("2022-01-26T16:13:59.281Z"),
         },
         "connection_id": "<id>",
     })
@@ -1069,7 +1069,7 @@ with UnifiedTo(
             },
             "created_at": parse_datetime("2020-11-20T03:46:49.837Z"),
             "currency": "GBP",
-            "id": "e1024906-a784-42d9-a7b9-8be15e7f4b3c",
+            "id": "67a20c45-f4a1-457d-a57c-409901d8421d",
             "lineitems": [],
             "metadata": [],
             "posted_at": parse_datetime("2020-11-20T03:46:49.837Z"),
@@ -1084,7 +1084,7 @@ with UnifiedTo(
             "status": shared.AccountingOrderStatus.AUTHORIZED,
             "total_amount": 0.0,
             "type": shared.AccountingOrderType.SALES,
-            "updated_at": parse_datetime("2022-02-19T14:38:59.803Z"),
+            "updated_at": parse_datetime("2022-02-19T19:48:09.518Z"),
         },
         "connection_id": "<id>",
     })
@@ -1143,12 +1143,12 @@ with UnifiedTo(
             "discount_percent": 5.0,
             "due_days": 57.0,
             "due_next_month_days": 9.0,
-            "id": "ef8d3c22-3ac5-48e4-b5fa-06a883af5e22",
+            "id": "1ad675b1-11d3-4d57-ab64-68e971c69f22",
             "is_active": False,
             "metadata": [],
             "name": "Net 30",
             "type": shared.AccountingPaymenttermType.NET_15,
-            "updated_at": parse_datetime("2026-02-24T00:49:40.692Z"),
+            "updated_at": parse_datetime("2026-02-24T22:03:05.945Z"),
         },
         "connection_id": "<id>",
     })
@@ -1258,7 +1258,7 @@ with UnifiedTo(
             "category_ids": [],
             "created_at": parse_datetime("2020-12-12T07:17:47.021Z"),
             "currency": "EUR",
-            "id": "00893fd2-cd20-4a3f-8139-de3d5b2825c4",
+            "id": "3560ecb6-0d10-4d1c-a516-9785b8c4bf77",
             "lineitems": [],
             "metadata": [],
             "posted_at": parse_datetime("2020-12-12T07:17:47.021Z"),
@@ -1272,7 +1272,7 @@ with UnifiedTo(
             },
             "status": shared.AccountingPurchaseorderStatus.SUBMITTED,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2021-08-17T11:00:35.380Z"),
+            "updated_at": parse_datetime("2021-08-17T13:50:21.920Z"),
         },
         "connection_id": "<id>",
     })
@@ -1380,13 +1380,13 @@ with UnifiedTo(
                 "region_code": "MT",
             },
             "category_ids": [],
-            "closed_at": parse_datetime("2023-04-08T04:22:02.627Z"),
+            "closed_at": parse_datetime("2023-04-08T10:35:05.948Z"),
             "created_at": parse_datetime("2022-01-17T16:11:50.310Z"),
             "currency": "USD",
             "discount_amount": 0.0,
             "fees": [],
             "fulfillment_type": shared.FulfillmentType.OTHER,
-            "id": "65bdbc9c-0624-4722-a9f0-22677aaa1dd8",
+            "id": "f0658ba0-00c3-4d30-a181-10ba21e33586",
             "lineitems": [],
             "metadata": [],
             "order_number": "832663",
@@ -1409,7 +1409,7 @@ with UnifiedTo(
             "tax_amount": 0.0,
             "tip_amount": 0.0,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2023-04-08T04:22:02.627Z"),
+            "updated_at": parse_datetime("2023-04-08T10:35:05.948Z"),
         },
         "connection_id": "<id>",
     })
@@ -1470,7 +1470,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-01-04T10:37:56.894Z"),
             "description": "Exempt (0%)",
             "effective_rate": 0.0,
-            "id": "54e93314-c38c-4fd6-8b7a-78ebb5450bb4",
+            "id": "259aad11-25cf-44ca-8623-d92a65cd552c",
             "is_active": False,
             "is_compound": False,
             "metadata": [],
@@ -1479,7 +1479,7 @@ with UnifiedTo(
             "region": "FL",
             "total_rate": 0.0,
             "type": shared.AccountingTaxrateType.SALES,
-            "updated_at": parse_datetime("2020-02-14T02:16:25.769Z"),
+            "updated_at": parse_datetime("2020-02-14T02:40:28.918Z"),
         },
         "connection_id": "<id>",
     })
@@ -1530,12 +1530,12 @@ with UnifiedTo(
     res = unified_to.accounting.create_accounting_transaction(request={
         "accounting_transaction": {
             "created_at": parse_datetime("2019-09-25T11:40:42.574Z"),
-            "id": "108c3f54-fac1-466a-b8f2-b13eb2b9aee1",
+            "id": "cc7c80b1-e08c-4ad7-9d72-7f30f77aeedf",
             "lineitems": [
                 {
                     "category_ids": [],
                     "description": "The Wilma Car is the latest in a series of beneficial products from Fritsch Group",
-                    "id": "f7fc7f42-e27b-4674-868c-a8d8b1385674",
+                    "id": "a8128f50-3f9a-423f-83bf-7772c9d29a5b",
                     "name": "Table",
                     "total_amount": 10184.0,
                     "unit_amount": 536.0,
@@ -1548,7 +1548,7 @@ with UnifiedTo(
             "tax_amount": 0.0,
             "total_amount": 10184.0,
             "transaction_at": parse_datetime("2019-09-25T11:40:42.574Z"),
-            "updated_at": parse_datetime("2019-10-14T15:42:50.823Z"),
+            "updated_at": parse_datetime("2019-10-14T15:53:45.251Z"),
         },
         "connection_id": "<id>",
     })
@@ -1602,7 +1602,7 @@ with UnifiedTo(
             "balance_amount": 0.0,
             "created_at": parse_datetime("2023-04-15T21:14:08.197Z"),
             "currency": "USD",
-            "id": "3a6dc6e6-36cb-4425-ab37-4b3805ce7951",
+            "id": "971a6be8-c2b5-4699-bec7-8c786f077c7c",
             "issued_at": parse_datetime("2023-04-15T21:14:08.197Z"),
             "lineitems": [],
             "metadata": [],
@@ -1610,7 +1610,7 @@ with UnifiedTo(
             "posted_at": parse_datetime("2023-04-15T21:14:08.197Z"),
             "status": shared.AccountingVendorcreditStatus.AUTHORIZED,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2023-10-10T08:15:52.913Z"),
+            "updated_at": parse_datetime("2023-10-10T11:34:46.712Z"),
         },
         "connection_id": "<id>",
     })
@@ -3006,7 +3006,7 @@ with UnifiedTo(
 
 ## list_accounting_accounts
 
-Returns a list of AccountingAccounts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingAccounts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3052,7 +3052,7 @@ with UnifiedTo(
 
 ## list_accounting_agedpayables
 
-Returns a list of AccountingAgedpayables. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingAgedpayables. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3098,7 +3098,7 @@ with UnifiedTo(
 
 ## list_accounting_agedreceivables
 
-Returns a list of AccountingAgedreceivables. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingAgedreceivables. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3144,7 +3144,7 @@ with UnifiedTo(
 
 ## list_accounting_balancesheets
 
-Returns a list of AccountingBalancesheets. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingBalancesheets. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3190,7 +3190,7 @@ with UnifiedTo(
 
 ## list_accounting_bankfeedaccounts
 
-Returns a list of AccountingBankfeedaccounts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingBankfeedaccounts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3236,7 +3236,7 @@ with UnifiedTo(
 
 ## list_accounting_bankfeedtransactions
 
-Returns a list of AccountingBankfeedtransactions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingBankfeedtransactions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3282,7 +3282,7 @@ with UnifiedTo(
 
 ## list_accounting_bills
 
-Returns a list of AccountingBills. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingBills. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3328,7 +3328,7 @@ with UnifiedTo(
 
 ## list_accounting_cashflows
 
-Returns a list of AccountingCashflows. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingCashflows. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3374,7 +3374,7 @@ with UnifiedTo(
 
 ## list_accounting_categories
 
-Returns a list of AccountingCategories. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingCategories. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3420,7 +3420,7 @@ with UnifiedTo(
 
 ## list_accounting_contacts
 
-Returns a list of AccountingContacts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingContacts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3466,7 +3466,7 @@ with UnifiedTo(
 
 ## list_accounting_creditmemoes
 
-Returns a list of AccountingCreditmemoes. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingCreditmemoes. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3512,7 +3512,7 @@ with UnifiedTo(
 
 ## list_accounting_expensereports
 
-Returns a list of AccountingExpensereports. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingExpensereports. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3558,7 +3558,7 @@ with UnifiedTo(
 
 ## list_accounting_expenses
 
-Returns a list of AccountingExpenses. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingExpenses. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3604,7 +3604,7 @@ with UnifiedTo(
 
 ## list_accounting_invoices
 
-Returns a list of AccountingInvoices. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingInvoices. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3650,7 +3650,7 @@ with UnifiedTo(
 
 ## list_accounting_journals
 
-Returns a list of AccountingJournals. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingJournals. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3696,7 +3696,7 @@ with UnifiedTo(
 
 ## ~~list_accounting_orders~~
 
-Returns a list of AccountingOrders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingOrders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 > :warning: **DEPRECATED**: This will be removed in a future release, please migrate away from it as soon as possible.
 
@@ -3744,7 +3744,7 @@ with UnifiedTo(
 
 ## list_accounting_organizations
 
-Returns a list of AccountingOrganizations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingOrganizations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3790,7 +3790,7 @@ with UnifiedTo(
 
 ## list_accounting_paymentterms
 
-Returns a list of AccountingPaymentterms. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingPaymentterms. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3836,7 +3836,7 @@ with UnifiedTo(
 
 ## list_accounting_profitlosses
 
-Returns a list of AccountingProfitlosses. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingProfitlosses. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3882,7 +3882,7 @@ with UnifiedTo(
 
 ## list_accounting_projects
 
-Returns a list of AccountingProjects. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingProjects. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3928,7 +3928,7 @@ with UnifiedTo(
 
 ## list_accounting_purchaseorders
 
-Returns a list of AccountingPurchaseorders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingPurchaseorders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3974,7 +3974,7 @@ with UnifiedTo(
 
 ## list_accounting_purchasereceipts
 
-Returns a list of AccountingPurchasereceipts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingPurchasereceipts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -4020,7 +4020,7 @@ with UnifiedTo(
 
 ## list_accounting_quotes
 
-Returns a list of AccountingQuotes. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingQuotes. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -4066,7 +4066,7 @@ with UnifiedTo(
 
 ## list_accounting_salesorders
 
-Returns a list of AccountingSalesorders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingSalesorders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -4112,7 +4112,7 @@ with UnifiedTo(
 
 ## list_accounting_salesreceipts
 
-Returns a list of AccountingSalesreceipts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingSalesreceipts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -4158,7 +4158,7 @@ with UnifiedTo(
 
 ## list_accounting_taxrates
 
-Returns a list of AccountingTaxrates. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingTaxrates. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -4204,7 +4204,7 @@ with UnifiedTo(
 
 ## list_accounting_transactions
 
-Returns a list of AccountingTransactions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingTransactions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -4250,7 +4250,7 @@ with UnifiedTo(
 
 ## list_accounting_trialbalances
 
-Returns a list of AccountingTrialbalances. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingTrialbalances. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -4296,7 +4296,7 @@ with UnifiedTo(
 
 ## list_accounting_vendorcredits
 
-Returns a list of AccountingVendorcredits. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingVendorcredits. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -4366,7 +4366,7 @@ with UnifiedTo(
             "currency": "CAD",
             "customer_defined_code": "6170",
             "description": "Comedo vilitas harum cupiditate animus quo iste.",
-            "id": "1b66ba7a-0287-4765-86a7-c98f2872cb31",
+            "id": "699416e1-53c7-44c7-bd7a-9f1747a61f6c",
             "is_payable": False,
             "metadata": [],
             "name": "Savings Account",
@@ -4379,7 +4379,7 @@ with UnifiedTo(
                 },
             ],
             "type": shared.Type.ACCOUNTS_RECEIVABLE,
-            "updated_at": parse_datetime("2023-08-20T20:29:32.894Z"),
+            "updated_at": parse_datetime("2023-08-21T02:51:02.072Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -4438,12 +4438,12 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-10-31T16:42:19.277Z"),
             "currency": "AUD",
             "feed_start_at": parse_datetime("2022-10-31T16:42:19.277Z"),
-            "id": "31d97e3a-4712-4153-a844-cb77e36db67f",
+            "id": "6321da1c-184f-4201-8011-2a94d854aec8",
             "metadata": [],
             "name": "Kirlin - Rowe Checking",
             "routing_number": "104153154",
             "status": shared.AccountingBankfeedaccountStatus.ACTIVE,
-            "updated_at": parse_datetime("2024-05-14T06:28:28.670Z"),
+            "updated_at": parse_datetime("2024-05-14T15:47:23.928Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -4500,15 +4500,15 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-03-24T23:41:08.374Z"),
             "currency": "CAD",
             "description": "deposit processed at Renner - Quigley for SSP 824.35, using card ending ****1112. Account: ***7957.",
-            "id": "e2e41a97-9a44-4f8a-a5dc-398041dae638",
+            "id": "62b1074b-cf67-45c0-8f18-08cf81252767",
             "is_pending": True,
             "merchant_name": "McKenzie Inc",
             "metadata": [],
-            "posted_at": parse_datetime("2025-05-21T12:17:04.381Z"),
+            "posted_at": parse_datetime("2025-05-22T05:00:06.997Z"),
             "reference": "09339705",
-            "transaction_at": parse_datetime("2022-08-03T12:33:08.735Z"),
+            "transaction_at": parse_datetime("2022-08-03T14:27:31.341Z"),
             "type": shared.AccountingBankfeedtransactionType.CREDIT,
-            "updated_at": parse_datetime("2022-05-27T01:53:35.165Z"),
+            "updated_at": parse_datetime("2022-05-27T02:48:26.850Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -4562,13 +4562,13 @@ with UnifiedTo(
             "attachments": [
                 {
                     "download_url": "https://mixed-flame.biz",
-                    "id": "f8b06bf2-304c-47de-9fa0-32a254b96552",
+                    "id": "2336104b-e7cb-44d4-85cf-71792b40f4c4",
                     "mime_type": "application/pdf",
                     "name": "BILL-2466.pdf",
                 },
                 {
                     "download_url": "https://minor-testimonial.biz",
-                    "id": "914d419d-6255-4405-86be-ee727e05be45",
+                    "id": "f2128fbd-f831-4fee-a67f-42c728105581",
                     "mime_type": "application/pdf",
                     "name": "BILL-2466-1.pdf",
                 },
@@ -4581,7 +4581,7 @@ with UnifiedTo(
             "discount_amount": 0.0,
             "due_at": parse_datetime("2019-09-07T23:03:14.104Z"),
             "extended_notes": [],
-            "id": "ebdc1f76-75fc-49d5-80d2-d9a6471f8fc0",
+            "id": "d14151ea-aba7-44bd-aa89-81bebcd3d8a6",
             "issued_at": parse_datetime("2019-08-08T23:03:14.104Z"),
             "lineitems": [],
             "metadata": [],
@@ -4598,7 +4598,7 @@ with UnifiedTo(
             "tax_amount": 0.0,
             "term": shared.Term.NET_90,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2020-06-07T07:40:05.951Z"),
+            "updated_at": parse_datetime("2020-06-07T10:26:17.968Z"),
             "url": "https://utilized-partridge.info/bills/BILL-2466",
         },
         "connection_id": "<id>",
@@ -4652,11 +4652,11 @@ with UnifiedTo(
         "accounting_category": {
             "created_at": parse_datetime("2023-05-30T12:29:04.257Z"),
             "description": "Labore basium corrumpo crinis ars subito pecto.",
-            "id": "20bccf09-5e0e-419e-8cf8-87fa078645f2",
+            "id": "4e49a6bf-7964-471e-bf2a-3d8d7aeeb176",
             "is_active": False,
             "metadata": [],
             "name": "Automotive",
-            "updated_at": parse_datetime("2025-10-18T11:28:46.052Z"),
+            "updated_at": parse_datetime("2025-10-19T04:19:45.660Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -4731,7 +4731,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Michele",
-            "id": "669f94a9-6c77-4253-b859-c743b18a01ba",
+            "id": "130c5f64-f0a0-41bc-9dfa-a01d4396b253",
             "identification": "508720595",
             "is_active": True,
             "is_customer": True,
@@ -4742,7 +4742,7 @@ with UnifiedTo(
             "payment_methods": [
                 {
                     "default": True,
-                    "id": "ed4d1068-0e3e-4921-ac41-f3ff9a8e97ab",
+                    "id": "e46e75af-7549-4348-9e0d-d241ce5450a0",
                     "name": "Visa 5318",
                     "type": shared.AccountingContactPaymentMethodType.CARD,
                 },
@@ -4765,7 +4765,7 @@ with UnifiedTo(
                     "type": shared.AccountingTelephoneType.FAX,
                 },
             ],
-            "updated_at": parse_datetime("2024-01-13T16:49:01.226Z"),
+            "updated_at": parse_datetime("2024-01-14T04:08:03.746Z"),
             "website": "https://ricellc.com",
         },
         "connection_id": "<id>",
@@ -4824,7 +4824,7 @@ with UnifiedTo(
             "creditmemo_number": "CM-99537",
             "currency": "AUD",
             "discount_amount": 0.0,
-            "id": "17f13c8f-7bb1-406f-8726-1595e33ebd2c",
+            "id": "64a0d8ae-3990-4ab6-9cac-fa4426e69249",
             "issued_at": parse_datetime("2023-09-20T01:47:01.571Z"),
             "lineitems": [],
             "metadata": [],
@@ -4834,7 +4834,7 @@ with UnifiedTo(
             "status": shared.AccountingCreditmemoStatus.AUTHORIZED,
             "tax_amount": 0.0,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2025-10-16T12:06:59.439Z"),
+            "updated_at": parse_datetime("2025-10-17T04:08:50.056Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -4888,13 +4888,13 @@ with UnifiedTo(
             "attachments": [
                 {
                     "download_url": "https://avaricious-larva.biz",
-                    "id": "c3eba925-a9fb-4128-95a6-2d5edc519962",
+                    "id": "250f5754-a1e4-4b57-8bb5-b9132123ed4b",
                     "mime_type": "application/pdf",
                     "name": "receipt-9696.pdf",
                 },
                 {
                     "download_url": "https://precious-comparison.net/",
-                    "id": "b04ffff4-45e6-4af1-8670-fbf3578db6ba",
+                    "id": "c84acd2b-c4d9-4d41-a579-a1467db5e737",
                     "mime_type": "application/pdf",
                     "name": "receipt-9696-1.pdf",
                 },
@@ -4903,10 +4903,10 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-06-11T03:39:37.305Z"),
             "currency": "GBP",
             "external_number": "EXP-38303",
-            "id": "2366a73a-8c34-471e-847a-599cbb0fcf11",
+            "id": "4dae02e8-6dd4-4064-ae89-27baa82a2606",
             "lineitems": [
                 {
-                    "id": "cad3da04-d881-4b90-9eb0-0f0b8c0f95d5",
+                    "id": "41a62d4c-8464-42d6-9b1c-977b42315732",
                     "item_name": "Client dinner",
                     "tax_amount": 0.0,
                     "total_amount": 364.74,
@@ -4914,7 +4914,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "25c65a85-9d8c-4b92-aa15-e30278eb9eb1",
+                    "id": "ed967796-9878-48f8-b1a0-16e162067746",
                     "item_name": "Client dinner",
                     "tax_amount": 0.0,
                     "total_amount": 258.35,
@@ -4922,7 +4922,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "bd7f6601-95c4-46e5-a25b-94dca3da0a2a",
+                    "id": "664545b4-46db-48b7-8882-dc595f728769",
                     "item_name": "Conference ticket",
                     "notes": "Sint spiculum carcer ago charisma.",
                     "tax_amount": 0.0,
@@ -4931,7 +4931,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "49af93e4-97dc-4fb3-8e06-0caae400a1f2",
+                    "id": "6a753568-50e5-423f-8107-7df30806fc5f",
                     "item_name": "Hotel",
                     "tax_amount": 0.0,
                     "total_amount": 157.04,
@@ -4939,7 +4939,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "c364912e-7326-4922-8d0a-3c5e94e4e8cf",
+                    "id": "cd436ea7-9200-4045-b941-262884fbed85",
                     "item_name": "Hotel",
                     "tax_amount": 0.0,
                     "total_amount": 164.02,
@@ -4955,7 +4955,7 @@ with UnifiedTo(
             "tax_amount": 0.0,
             "total_amount": 972.29,
             "type": shared.AccountingExpenseType.COMPANY,
-            "updated_at": parse_datetime("2020-09-04T06:26:08.639Z"),
+            "updated_at": parse_datetime("2020-09-04T07:19:51.965Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -5006,16 +5006,16 @@ with UnifiedTo(
 
     res = unified_to.accounting.patch_accounting_expensereport(request={
         "accounting_expensereport": {
-            "approved_at": parse_datetime("2021-04-27T02:57:41.497Z"),
+            "approved_at": parse_datetime("2021-04-27T06:26:44.653Z"),
             "attachments": [],
             "category_ids": [],
             "created_at": parse_datetime("2020-05-29T02:04:59.078Z"),
             "currency": "GBP",
             "external_number": "ER-31240",
-            "id": "4cf2f71d-cc55-4634-9f21-038db6489950",
+            "id": "5daafe8c-e783-4bea-8069-a7bf4812d3ed",
             "lineitems": [
                 {
-                    "id": "f8449be7-0498-46e3-9907-30d2daf8f009",
+                    "id": "ac5c6f57-011d-4b50-bf44-bc91014a89fc",
                     "item_name": "Conference ticket",
                     "tax_amount": 0.0,
                     "total_amount": 39.9,
@@ -5023,7 +5023,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "28b34e87-4cf1-438f-b2e0-284c0fdca1b7",
+                    "id": "d1c7a9a8-d294-4499-a7d2-44dd58d40a84",
                     "item_name": "Flight",
                     "notes": "Aliquam soluta omnis dolor.",
                     "tax_amount": 0.0,
@@ -5032,7 +5032,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "d5e3873d-786a-4c1b-8e02-e4f8f078fd36",
+                    "id": "5a6e8aba-08c2-444f-81bc-d5fc4493ae76",
                     "item_name": "Client dinner",
                     "notes": "Altus caveo capio.",
                     "tax_amount": 0.0,
@@ -5041,7 +5041,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "d9603e30-6997-4ba5-9333-0cc65e1bac2f",
+                    "id": "9fec436c-c6b3-4c43-9350-a0d5b681565c",
                     "item_name": "Flight",
                     "tax_amount": 0.0,
                     "total_amount": 445.27,
@@ -5053,11 +5053,11 @@ with UnifiedTo(
             "name": "Jamil Christiansen - October expenses",
             "posted_at": parse_datetime("2020-05-29T02:04:59.078Z"),
             "reimbursed_amount": 908.46,
-            "reimbursed_at": parse_datetime("2021-04-27T02:57:41.497Z"),
+            "reimbursed_at": parse_datetime("2021-04-27T06:26:44.653Z"),
             "status": shared.AccountingExpensereportStatus.PAID,
             "tax_amount": 0.0,
             "total_amount": 908.46,
-            "updated_at": parse_datetime("2021-04-27T02:57:41.497Z"),
+            "updated_at": parse_datetime("2021-04-27T06:26:44.653Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -5111,13 +5111,13 @@ with UnifiedTo(
             "attachments": [
                 {
                     "download_url": "https://simplistic-translation.com",
-                    "id": "c3135667-1240-4c3f-9721-fd22210421c1",
+                    "id": "3ced96d6-043e-47bd-affe-bd83f74725b6",
                     "mime_type": "application/pdf",
                     "name": "INV-77705.pdf",
                 },
                 {
                     "download_url": "https://squiggly-amnesty.name/",
-                    "id": "38b2b74b-864c-4398-883a-b3fef7afd369",
+                    "id": "10a6bc6a-2a77-4b41-aeff-ef014fe8f6f9",
                     "mime_type": "application/pdf",
                     "name": "INV-77705-1.pdf",
                 },
@@ -5129,7 +5129,7 @@ with UnifiedTo(
             "discount_amount": 0.0,
             "due_at": parse_datetime("2022-12-07T14:17:29.587Z"),
             "extended_notes": [],
-            "id": "252013a1-ecd6-4d70-b252-2f87da2d57aa",
+            "id": "c8c34978-9f5d-4075-8e0c-b269a2dcef93",
             "invoice_number": "INV-77705",
             "is_inclusive_of_tax": False,
             "issued_at": parse_datetime("2022-11-07T14:17:29.587Z"),
@@ -5148,7 +5148,7 @@ with UnifiedTo(
             "term": shared.AccountingInvoiceTerm.NET_25,
             "total_amount": 0.0,
             "type": shared.AccountingInvoiceType.INVOICE,
-            "updated_at": parse_datetime("2026-06-10T13:31:08.298Z"),
+            "updated_at": parse_datetime("2026-06-11T11:24:15.479Z"),
             "url": "https://helpful-exterior.com/invoices/INV-77705",
         },
         "connection_id": "<id>",
@@ -5205,16 +5205,16 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-02-20T15:14:55.881Z"),
             "currency": "CAD",
             "description": "Constans adipisci.",
-            "id": "6d5bb487-0882-4065-ab47-9bf85025aedd",
+            "id": "098f8883-726c-4055-a353-cae5756733e2",
             "is_inclusive_of_tax": True,
             "lineitems": [],
             "metadata": [],
-            "posted_at": parse_datetime("2023-12-06T23:42:18.492Z"),
+            "posted_at": parse_datetime("2023-12-07T13:37:31.315Z"),
             "reference": "JE-78884",
             "source": "crustulum",
             "status": shared.AccountingJournalStatus.VOID,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2022-01-26T09:08:30.110Z"),
+            "updated_at": parse_datetime("2022-01-26T16:13:59.284Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -5277,7 +5277,7 @@ with UnifiedTo(
             },
             "created_at": parse_datetime("2020-11-20T03:46:49.837Z"),
             "currency": "GBP",
-            "id": "26018e35-2a3d-4733-b479-8c26c56e574a",
+            "id": "4473fba0-37cc-4614-8062-8b8ca8c8d1db",
             "lineitems": [],
             "metadata": [],
             "posted_at": parse_datetime("2020-11-20T03:46:49.837Z"),
@@ -5292,7 +5292,7 @@ with UnifiedTo(
             "status": shared.AccountingOrderStatus.AUTHORIZED,
             "total_amount": 0.0,
             "type": shared.AccountingOrderType.SALES,
-            "updated_at": parse_datetime("2022-02-19T14:38:59.806Z"),
+            "updated_at": parse_datetime("2022-02-19T19:48:09.522Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -5352,12 +5352,12 @@ with UnifiedTo(
             "discount_percent": 5.0,
             "due_days": 57.0,
             "due_next_month_days": 9.0,
-            "id": "2e7f4696-4822-44f2-8136-c463d6bcbf72",
+            "id": "a5f559e5-5de2-4eb0-8551-f28f9efcb7bd",
             "is_active": False,
             "metadata": [],
             "name": "Net 30",
             "type": shared.AccountingPaymenttermType.NET_15,
-            "updated_at": parse_datetime("2026-02-24T00:49:40.695Z"),
+            "updated_at": parse_datetime("2026-02-24T22:03:05.950Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -5469,7 +5469,7 @@ with UnifiedTo(
             "category_ids": [],
             "created_at": parse_datetime("2020-12-12T07:17:47.021Z"),
             "currency": "EUR",
-            "id": "4484238c-dbdd-47b4-9ba8-c70c89c30514",
+            "id": "f99b0c07-2c58-4b79-9fd7-7542a3d4fab5",
             "lineitems": [],
             "metadata": [],
             "posted_at": parse_datetime("2020-12-12T07:17:47.021Z"),
@@ -5483,7 +5483,7 @@ with UnifiedTo(
             },
             "status": shared.AccountingPurchaseorderStatus.SUBMITTED,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2021-08-17T11:00:35.382Z"),
+            "updated_at": parse_datetime("2021-08-17T13:50:21.925Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -5593,13 +5593,13 @@ with UnifiedTo(
                 "region_code": "MT",
             },
             "category_ids": [],
-            "closed_at": parse_datetime("2023-04-08T04:22:02.633Z"),
+            "closed_at": parse_datetime("2023-04-08T10:35:05.955Z"),
             "created_at": parse_datetime("2022-01-17T16:11:50.310Z"),
             "currency": "USD",
             "discount_amount": 0.0,
             "fees": [],
             "fulfillment_type": shared.FulfillmentType.OTHER,
-            "id": "d080d2f0-afc2-4017-9f77-2f2f3e4af970",
+            "id": "92c1d1d0-16a1-47ac-b39f-389514c45a37",
             "lineitems": [],
             "metadata": [],
             "order_number": "832663",
@@ -5622,7 +5622,7 @@ with UnifiedTo(
             "tax_amount": 0.0,
             "tip_amount": 0.0,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2023-04-08T04:22:02.633Z"),
+            "updated_at": parse_datetime("2023-04-08T10:35:05.955Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -5684,7 +5684,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-01-04T10:37:56.894Z"),
             "description": "Exempt (0%)",
             "effective_rate": 0.0,
-            "id": "843b4f50-f615-459e-880f-ec43fd4c5143",
+            "id": "7b299cae-ac70-467b-b0b1-c13ca036bc81",
             "is_active": False,
             "is_compound": False,
             "metadata": [],
@@ -5693,7 +5693,7 @@ with UnifiedTo(
             "region": "FL",
             "total_rate": 0.0,
             "type": shared.AccountingTaxrateType.SALES,
-            "updated_at": parse_datetime("2020-02-14T02:16:25.769Z"),
+            "updated_at": parse_datetime("2020-02-14T02:40:28.918Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -5745,12 +5745,12 @@ with UnifiedTo(
     res = unified_to.accounting.patch_accounting_transaction(request={
         "accounting_transaction": {
             "created_at": parse_datetime("2019-09-25T11:40:42.574Z"),
-            "id": "9ae77985-b55d-4b3e-ad99-b1f0de9077e2",
+            "id": "7dfcffcd-98ef-47fe-9903-4338d0c8c415",
             "lineitems": [
                 {
                     "category_ids": [],
                     "description": "The Wilma Car is the latest in a series of beneficial products from Fritsch Group",
-                    "id": "aa9403b0-0430-42d7-8cc7-192301fa7c0d",
+                    "id": "16c03ed8-afc6-40db-bf17-231eef6e34f9",
                     "name": "Table",
                     "total_amount": 10184.0,
                     "unit_amount": 536.0,
@@ -5763,7 +5763,7 @@ with UnifiedTo(
             "tax_amount": 0.0,
             "total_amount": 10184.0,
             "transaction_at": parse_datetime("2019-09-25T11:40:42.574Z"),
-            "updated_at": parse_datetime("2019-10-14T15:42:50.823Z"),
+            "updated_at": parse_datetime("2019-10-14T15:53:45.251Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -5818,7 +5818,7 @@ with UnifiedTo(
             "balance_amount": 0.0,
             "created_at": parse_datetime("2023-04-15T21:14:08.197Z"),
             "currency": "USD",
-            "id": "28d4f65a-b434-4808-a4f7-bd5bc08e01cb",
+            "id": "9e439437-f6bd-484a-8c46-9bbd82fa6e30",
             "issued_at": parse_datetime("2023-04-15T21:14:08.197Z"),
             "lineitems": [],
             "metadata": [],
@@ -5826,7 +5826,7 @@ with UnifiedTo(
             "posted_at": parse_datetime("2023-04-15T21:14:08.197Z"),
             "status": shared.AccountingVendorcreditStatus.AUTHORIZED,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2023-10-10T08:15:52.914Z"),
+            "updated_at": parse_datetime("2023-10-10T11:34:46.714Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -6824,7 +6824,7 @@ with UnifiedTo(
             "currency": "CAD",
             "customer_defined_code": "6170",
             "description": "Comedo vilitas harum cupiditate animus quo iste.",
-            "id": "1b66ba7a-0287-4765-86a7-c98f2872cb31",
+            "id": "699416e1-53c7-44c7-bd7a-9f1747a61f6c",
             "is_payable": False,
             "metadata": [],
             "name": "Savings Account",
@@ -6837,7 +6837,7 @@ with UnifiedTo(
                 },
             ],
             "type": shared.Type.ACCOUNTS_RECEIVABLE,
-            "updated_at": parse_datetime("2023-08-20T20:29:32.894Z"),
+            "updated_at": parse_datetime("2023-08-21T02:51:02.072Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -6896,12 +6896,12 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-10-31T16:42:19.277Z"),
             "currency": "AUD",
             "feed_start_at": parse_datetime("2022-10-31T16:42:19.277Z"),
-            "id": "31d97e3a-4712-4153-a844-cb77e36db67f",
+            "id": "6321da1c-184f-4201-8011-2a94d854aec8",
             "metadata": [],
             "name": "Kirlin - Rowe Checking",
             "routing_number": "104153154",
             "status": shared.AccountingBankfeedaccountStatus.ACTIVE,
-            "updated_at": parse_datetime("2024-05-14T06:28:28.670Z"),
+            "updated_at": parse_datetime("2024-05-14T15:47:23.928Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -6958,15 +6958,15 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-03-24T23:41:08.374Z"),
             "currency": "CAD",
             "description": "deposit processed at Renner - Quigley for SSP 824.35, using card ending ****1112. Account: ***7957.",
-            "id": "e2e41a97-9a44-4f8a-a5dc-398041dae638",
+            "id": "62b1074b-cf67-45c0-8f18-08cf81252767",
             "is_pending": True,
             "merchant_name": "McKenzie Inc",
             "metadata": [],
-            "posted_at": parse_datetime("2025-05-21T12:17:04.381Z"),
+            "posted_at": parse_datetime("2025-05-22T05:00:06.997Z"),
             "reference": "09339705",
-            "transaction_at": parse_datetime("2022-08-03T12:33:08.735Z"),
+            "transaction_at": parse_datetime("2022-08-03T14:27:31.341Z"),
             "type": shared.AccountingBankfeedtransactionType.CREDIT,
-            "updated_at": parse_datetime("2022-05-27T01:53:35.165Z"),
+            "updated_at": parse_datetime("2022-05-27T02:48:26.850Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -7020,13 +7020,13 @@ with UnifiedTo(
             "attachments": [
                 {
                     "download_url": "https://mixed-flame.biz",
-                    "id": "f8b06bf2-304c-47de-9fa0-32a254b96552",
+                    "id": "2336104b-e7cb-44d4-85cf-71792b40f4c4",
                     "mime_type": "application/pdf",
                     "name": "BILL-2466.pdf",
                 },
                 {
                     "download_url": "https://minor-testimonial.biz",
-                    "id": "914d419d-6255-4405-86be-ee727e05be45",
+                    "id": "f2128fbd-f831-4fee-a67f-42c728105581",
                     "mime_type": "application/pdf",
                     "name": "BILL-2466-1.pdf",
                 },
@@ -7039,7 +7039,7 @@ with UnifiedTo(
             "discount_amount": 0.0,
             "due_at": parse_datetime("2019-09-07T23:03:14.104Z"),
             "extended_notes": [],
-            "id": "ebdc1f76-75fc-49d5-80d2-d9a6471f8fc0",
+            "id": "d14151ea-aba7-44bd-aa89-81bebcd3d8a6",
             "issued_at": parse_datetime("2019-08-08T23:03:14.104Z"),
             "lineitems": [],
             "metadata": [],
@@ -7056,7 +7056,7 @@ with UnifiedTo(
             "tax_amount": 0.0,
             "term": shared.Term.NET_90,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2020-06-07T07:40:05.951Z"),
+            "updated_at": parse_datetime("2020-06-07T10:26:17.968Z"),
             "url": "https://utilized-partridge.info/bills/BILL-2466",
         },
         "connection_id": "<id>",
@@ -7110,11 +7110,11 @@ with UnifiedTo(
         "accounting_category": {
             "created_at": parse_datetime("2023-05-30T12:29:04.257Z"),
             "description": "Labore basium corrumpo crinis ars subito pecto.",
-            "id": "20bccf09-5e0e-419e-8cf8-87fa078645f2",
+            "id": "4e49a6bf-7964-471e-bf2a-3d8d7aeeb176",
             "is_active": False,
             "metadata": [],
             "name": "Automotive",
-            "updated_at": parse_datetime("2025-10-18T11:28:46.052Z"),
+            "updated_at": parse_datetime("2025-10-19T04:19:45.660Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -7189,7 +7189,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Michele",
-            "id": "669f94a9-6c77-4253-b859-c743b18a01ba",
+            "id": "130c5f64-f0a0-41bc-9dfa-a01d4396b253",
             "identification": "508720595",
             "is_active": True,
             "is_customer": True,
@@ -7200,7 +7200,7 @@ with UnifiedTo(
             "payment_methods": [
                 {
                     "default": True,
-                    "id": "ed4d1068-0e3e-4921-ac41-f3ff9a8e97ab",
+                    "id": "e46e75af-7549-4348-9e0d-d241ce5450a0",
                     "name": "Visa 5318",
                     "type": shared.AccountingContactPaymentMethodType.CARD,
                 },
@@ -7223,7 +7223,7 @@ with UnifiedTo(
                     "type": shared.AccountingTelephoneType.FAX,
                 },
             ],
-            "updated_at": parse_datetime("2024-01-13T16:49:01.226Z"),
+            "updated_at": parse_datetime("2024-01-14T04:08:03.746Z"),
             "website": "https://ricellc.com",
         },
         "connection_id": "<id>",
@@ -7282,7 +7282,7 @@ with UnifiedTo(
             "creditmemo_number": "CM-99537",
             "currency": "AUD",
             "discount_amount": 0.0,
-            "id": "17f13c8f-7bb1-406f-8726-1595e33ebd2c",
+            "id": "64a0d8ae-3990-4ab6-9cac-fa4426e69249",
             "issued_at": parse_datetime("2023-09-20T01:47:01.571Z"),
             "lineitems": [],
             "metadata": [],
@@ -7292,7 +7292,7 @@ with UnifiedTo(
             "status": shared.AccountingCreditmemoStatus.AUTHORIZED,
             "tax_amount": 0.0,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2025-10-16T12:06:59.439Z"),
+            "updated_at": parse_datetime("2025-10-17T04:08:50.056Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -7346,13 +7346,13 @@ with UnifiedTo(
             "attachments": [
                 {
                     "download_url": "https://avaricious-larva.biz",
-                    "id": "c3eba925-a9fb-4128-95a6-2d5edc519962",
+                    "id": "250f5754-a1e4-4b57-8bb5-b9132123ed4b",
                     "mime_type": "application/pdf",
                     "name": "receipt-9696.pdf",
                 },
                 {
                     "download_url": "https://precious-comparison.net/",
-                    "id": "b04ffff4-45e6-4af1-8670-fbf3578db6ba",
+                    "id": "c84acd2b-c4d9-4d41-a579-a1467db5e737",
                     "mime_type": "application/pdf",
                     "name": "receipt-9696-1.pdf",
                 },
@@ -7361,10 +7361,10 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-06-11T03:39:37.305Z"),
             "currency": "GBP",
             "external_number": "EXP-38303",
-            "id": "2366a73a-8c34-471e-847a-599cbb0fcf11",
+            "id": "4dae02e8-6dd4-4064-ae89-27baa82a2606",
             "lineitems": [
                 {
-                    "id": "cad3da04-d881-4b90-9eb0-0f0b8c0f95d5",
+                    "id": "41a62d4c-8464-42d6-9b1c-977b42315732",
                     "item_name": "Client dinner",
                     "tax_amount": 0.0,
                     "total_amount": 364.74,
@@ -7372,7 +7372,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "25c65a85-9d8c-4b92-aa15-e30278eb9eb1",
+                    "id": "ed967796-9878-48f8-b1a0-16e162067746",
                     "item_name": "Client dinner",
                     "tax_amount": 0.0,
                     "total_amount": 258.35,
@@ -7380,7 +7380,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "bd7f6601-95c4-46e5-a25b-94dca3da0a2a",
+                    "id": "664545b4-46db-48b7-8882-dc595f728769",
                     "item_name": "Conference ticket",
                     "notes": "Sint spiculum carcer ago charisma.",
                     "tax_amount": 0.0,
@@ -7389,7 +7389,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "49af93e4-97dc-4fb3-8e06-0caae400a1f2",
+                    "id": "6a753568-50e5-423f-8107-7df30806fc5f",
                     "item_name": "Hotel",
                     "tax_amount": 0.0,
                     "total_amount": 157.04,
@@ -7397,7 +7397,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "c364912e-7326-4922-8d0a-3c5e94e4e8cf",
+                    "id": "cd436ea7-9200-4045-b941-262884fbed85",
                     "item_name": "Hotel",
                     "tax_amount": 0.0,
                     "total_amount": 164.02,
@@ -7413,7 +7413,7 @@ with UnifiedTo(
             "tax_amount": 0.0,
             "total_amount": 972.29,
             "type": shared.AccountingExpenseType.COMPANY,
-            "updated_at": parse_datetime("2020-09-04T06:26:08.639Z"),
+            "updated_at": parse_datetime("2020-09-04T07:19:51.965Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -7464,16 +7464,16 @@ with UnifiedTo(
 
     res = unified_to.accounting.update_accounting_expensereport(request={
         "accounting_expensereport": {
-            "approved_at": parse_datetime("2021-04-27T02:57:41.497Z"),
+            "approved_at": parse_datetime("2021-04-27T06:26:44.653Z"),
             "attachments": [],
             "category_ids": [],
             "created_at": parse_datetime("2020-05-29T02:04:59.078Z"),
             "currency": "GBP",
             "external_number": "ER-31240",
-            "id": "4cf2f71d-cc55-4634-9f21-038db6489950",
+            "id": "5daafe8c-e783-4bea-8069-a7bf4812d3ed",
             "lineitems": [
                 {
-                    "id": "f8449be7-0498-46e3-9907-30d2daf8f009",
+                    "id": "ac5c6f57-011d-4b50-bf44-bc91014a89fc",
                     "item_name": "Conference ticket",
                     "tax_amount": 0.0,
                     "total_amount": 39.9,
@@ -7481,7 +7481,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "28b34e87-4cf1-438f-b2e0-284c0fdca1b7",
+                    "id": "d1c7a9a8-d294-4499-a7d2-44dd58d40a84",
                     "item_name": "Flight",
                     "notes": "Aliquam soluta omnis dolor.",
                     "tax_amount": 0.0,
@@ -7490,7 +7490,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "d5e3873d-786a-4c1b-8e02-e4f8f078fd36",
+                    "id": "5a6e8aba-08c2-444f-81bc-d5fc4493ae76",
                     "item_name": "Client dinner",
                     "notes": "Altus caveo capio.",
                     "tax_amount": 0.0,
@@ -7499,7 +7499,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "d9603e30-6997-4ba5-9333-0cc65e1bac2f",
+                    "id": "9fec436c-c6b3-4c43-9350-a0d5b681565c",
                     "item_name": "Flight",
                     "tax_amount": 0.0,
                     "total_amount": 445.27,
@@ -7511,11 +7511,11 @@ with UnifiedTo(
             "name": "Jamil Christiansen - October expenses",
             "posted_at": parse_datetime("2020-05-29T02:04:59.078Z"),
             "reimbursed_amount": 908.46,
-            "reimbursed_at": parse_datetime("2021-04-27T02:57:41.497Z"),
+            "reimbursed_at": parse_datetime("2021-04-27T06:26:44.653Z"),
             "status": shared.AccountingExpensereportStatus.PAID,
             "tax_amount": 0.0,
             "total_amount": 908.46,
-            "updated_at": parse_datetime("2021-04-27T02:57:41.497Z"),
+            "updated_at": parse_datetime("2021-04-27T06:26:44.653Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -7569,13 +7569,13 @@ with UnifiedTo(
             "attachments": [
                 {
                     "download_url": "https://simplistic-translation.com",
-                    "id": "c3135667-1240-4c3f-9721-fd22210421c1",
+                    "id": "3ced96d6-043e-47bd-affe-bd83f74725b6",
                     "mime_type": "application/pdf",
                     "name": "INV-77705.pdf",
                 },
                 {
                     "download_url": "https://squiggly-amnesty.name/",
-                    "id": "38b2b74b-864c-4398-883a-b3fef7afd369",
+                    "id": "10a6bc6a-2a77-4b41-aeff-ef014fe8f6f9",
                     "mime_type": "application/pdf",
                     "name": "INV-77705-1.pdf",
                 },
@@ -7587,7 +7587,7 @@ with UnifiedTo(
             "discount_amount": 0.0,
             "due_at": parse_datetime("2022-12-07T14:17:29.587Z"),
             "extended_notes": [],
-            "id": "252013a1-ecd6-4d70-b252-2f87da2d57aa",
+            "id": "c8c34978-9f5d-4075-8e0c-b269a2dcef93",
             "invoice_number": "INV-77705",
             "is_inclusive_of_tax": False,
             "issued_at": parse_datetime("2022-11-07T14:17:29.587Z"),
@@ -7606,7 +7606,7 @@ with UnifiedTo(
             "term": shared.AccountingInvoiceTerm.NET_25,
             "total_amount": 0.0,
             "type": shared.AccountingInvoiceType.INVOICE,
-            "updated_at": parse_datetime("2026-06-10T13:31:08.298Z"),
+            "updated_at": parse_datetime("2026-06-11T11:24:15.479Z"),
             "url": "https://helpful-exterior.com/invoices/INV-77705",
         },
         "connection_id": "<id>",
@@ -7663,16 +7663,16 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-02-20T15:14:55.881Z"),
             "currency": "CAD",
             "description": "Constans adipisci.",
-            "id": "6d5bb487-0882-4065-ab47-9bf85025aedd",
+            "id": "098f8883-726c-4055-a353-cae5756733e2",
             "is_inclusive_of_tax": True,
             "lineitems": [],
             "metadata": [],
-            "posted_at": parse_datetime("2023-12-06T23:42:18.492Z"),
+            "posted_at": parse_datetime("2023-12-07T13:37:31.315Z"),
             "reference": "JE-78884",
             "source": "crustulum",
             "status": shared.AccountingJournalStatus.VOID,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2022-01-26T09:08:30.110Z"),
+            "updated_at": parse_datetime("2022-01-26T16:13:59.284Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -7735,7 +7735,7 @@ with UnifiedTo(
             },
             "created_at": parse_datetime("2020-11-20T03:46:49.837Z"),
             "currency": "GBP",
-            "id": "26018e35-2a3d-4733-b479-8c26c56e574a",
+            "id": "4473fba0-37cc-4614-8062-8b8ca8c8d1db",
             "lineitems": [],
             "metadata": [],
             "posted_at": parse_datetime("2020-11-20T03:46:49.837Z"),
@@ -7750,7 +7750,7 @@ with UnifiedTo(
             "status": shared.AccountingOrderStatus.AUTHORIZED,
             "total_amount": 0.0,
             "type": shared.AccountingOrderType.SALES,
-            "updated_at": parse_datetime("2022-02-19T14:38:59.806Z"),
+            "updated_at": parse_datetime("2022-02-19T19:48:09.522Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -7810,12 +7810,12 @@ with UnifiedTo(
             "discount_percent": 5.0,
             "due_days": 57.0,
             "due_next_month_days": 9.0,
-            "id": "2e7f4696-4822-44f2-8136-c463d6bcbf72",
+            "id": "a5f559e5-5de2-4eb0-8551-f28f9efcb7bd",
             "is_active": False,
             "metadata": [],
             "name": "Net 30",
             "type": shared.AccountingPaymenttermType.NET_15,
-            "updated_at": parse_datetime("2026-02-24T00:49:40.695Z"),
+            "updated_at": parse_datetime("2026-02-24T22:03:05.950Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -7927,7 +7927,7 @@ with UnifiedTo(
             "category_ids": [],
             "created_at": parse_datetime("2020-12-12T07:17:47.021Z"),
             "currency": "EUR",
-            "id": "4484238c-dbdd-47b4-9ba8-c70c89c30514",
+            "id": "f99b0c07-2c58-4b79-9fd7-7542a3d4fab5",
             "lineitems": [],
             "metadata": [],
             "posted_at": parse_datetime("2020-12-12T07:17:47.021Z"),
@@ -7941,7 +7941,7 @@ with UnifiedTo(
             },
             "status": shared.AccountingPurchaseorderStatus.SUBMITTED,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2021-08-17T11:00:35.382Z"),
+            "updated_at": parse_datetime("2021-08-17T13:50:21.925Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -8051,13 +8051,13 @@ with UnifiedTo(
                 "region_code": "MT",
             },
             "category_ids": [],
-            "closed_at": parse_datetime("2023-04-08T04:22:02.633Z"),
+            "closed_at": parse_datetime("2023-04-08T10:35:05.955Z"),
             "created_at": parse_datetime("2022-01-17T16:11:50.310Z"),
             "currency": "USD",
             "discount_amount": 0.0,
             "fees": [],
             "fulfillment_type": shared.FulfillmentType.OTHER,
-            "id": "d080d2f0-afc2-4017-9f77-2f2f3e4af970",
+            "id": "92c1d1d0-16a1-47ac-b39f-389514c45a37",
             "lineitems": [],
             "metadata": [],
             "order_number": "832663",
@@ -8080,7 +8080,7 @@ with UnifiedTo(
             "tax_amount": 0.0,
             "tip_amount": 0.0,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2023-04-08T04:22:02.633Z"),
+            "updated_at": parse_datetime("2023-04-08T10:35:05.955Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -8142,7 +8142,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-01-04T10:37:56.894Z"),
             "description": "Exempt (0%)",
             "effective_rate": 0.0,
-            "id": "843b4f50-f615-459e-880f-ec43fd4c5143",
+            "id": "7b299cae-ac70-467b-b0b1-c13ca036bc81",
             "is_active": False,
             "is_compound": False,
             "metadata": [],
@@ -8151,7 +8151,7 @@ with UnifiedTo(
             "region": "FL",
             "total_rate": 0.0,
             "type": shared.AccountingTaxrateType.SALES,
-            "updated_at": parse_datetime("2020-02-14T02:16:25.769Z"),
+            "updated_at": parse_datetime("2020-02-14T02:40:28.918Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -8203,12 +8203,12 @@ with UnifiedTo(
     res = unified_to.accounting.update_accounting_transaction(request={
         "accounting_transaction": {
             "created_at": parse_datetime("2019-09-25T11:40:42.574Z"),
-            "id": "9ae77985-b55d-4b3e-ad99-b1f0de9077e2",
+            "id": "7dfcffcd-98ef-47fe-9903-4338d0c8c415",
             "lineitems": [
                 {
                     "category_ids": [],
                     "description": "The Wilma Car is the latest in a series of beneficial products from Fritsch Group",
-                    "id": "aa9403b0-0430-42d7-8cc7-192301fa7c0d",
+                    "id": "16c03ed8-afc6-40db-bf17-231eef6e34f9",
                     "name": "Table",
                     "total_amount": 10184.0,
                     "unit_amount": 536.0,
@@ -8221,7 +8221,7 @@ with UnifiedTo(
             "tax_amount": 0.0,
             "total_amount": 10184.0,
             "transaction_at": parse_datetime("2019-09-25T11:40:42.574Z"),
-            "updated_at": parse_datetime("2019-10-14T15:42:50.823Z"),
+            "updated_at": parse_datetime("2019-10-14T15:53:45.251Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -8276,7 +8276,7 @@ with UnifiedTo(
             "balance_amount": 0.0,
             "created_at": parse_datetime("2023-04-15T21:14:08.197Z"),
             "currency": "USD",
-            "id": "28d4f65a-b434-4808-a4f7-bd5bc08e01cb",
+            "id": "9e439437-f6bd-484a-8c46-9bbd82fa6e30",
             "issued_at": parse_datetime("2023-04-15T21:14:08.197Z"),
             "lineitems": [],
             "metadata": [],
@@ -8284,7 +8284,7 @@ with UnifiedTo(
             "posted_at": parse_datetime("2023-04-15T21:14:08.197Z"),
             "status": shared.AccountingVendorcreditStatus.AUTHORIZED,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2023-10-10T08:15:52.914Z"),
+            "updated_at": parse_datetime("2023-10-10T11:34:46.714Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

@@ -73,7 +73,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-04-11T08:16:20.874Z"),
             "description": "cubicularis caput viriliter",
             "end_at": parse_datetime("2023-12-12T13:04:41.451Z"),
-            "id": "22b1917f-0b03-430a-bc82-ab569c2761d9",
+            "id": "9ac2f12b-d6e3-4889-8f93-c13b65b3a0df",
             "is_virtual": True,
             "meeting_url": "https://cautious-cannon.com/",
             "metadata": [],
@@ -89,7 +89,7 @@ with UnifiedTo(
             "slot_ids": [],
             "start_at": parse_datetime("2023-12-12T12:34:41.451Z"),
             "status": shared.HealthcareAppointmentStatus.BOOKED,
-            "updated_at": parse_datetime("2026-11-14T21:14:42.981Z"),
+            "updated_at": parse_datetime("2026-11-15T21:41:58.068Z"),
         },
         "connection_id": "<id>",
     })
@@ -150,7 +150,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-07-16T04:00:25.853Z"),
             "document_url": "https://noxious-abacus.biz/",
             "filename": "quip.eot",
-            "id": "de4704dc-3481-4b47-8e16-20d8588b8f54",
+            "id": "9270534d-b959-4717-a8c5-0c716dbd7086",
             "is_ai_generated": False,
             "is_draft": False,
             "metadata": [],
@@ -158,7 +158,7 @@ with UnifiedTo(
             "name": "History and physical",
             "status": shared.HealthcareDocumentStatus.SUPERSEDED,
             "type": shared.HealthcareDocumentType.CONSULTATION_NOTE,
-            "updated_at": parse_datetime("2025-01-20T03:18:18.730Z"),
+            "updated_at": parse_datetime("2025-01-20T14:24:37.918Z"),
         },
         "connection_id": "<id>",
     })
@@ -240,15 +240,15 @@ with UnifiedTo(
                 },
             ],
             "created_at": parse_datetime("2022-12-06T21:34:04.293Z"),
-            "id": "8d280030-6382-4eed-a2dc-e686ad6c3ace",
+            "id": "cc3b86c7-f605-4f7f-b0f0-59603a266c0b",
             "interpretation": shared.Interpretation.CRITICAL_HIGH,
-            "issued_at": parse_datetime("2025-06-14T20:14:00.108Z"),
+            "issued_at": parse_datetime("2025-06-15T11:54:51.959Z"),
             "metadata": [],
             "name": "Blood pressure panel",
-            "observed_at": parse_datetime("2025-02-19T06:06:25.435Z"),
+            "observed_at": parse_datetime("2025-02-19T19:49:11.961Z"),
             "status": shared.HealthcareObservationStatus.CORRECTED,
             "type": shared.HealthcareObservationType.VITAL_SIGNS,
-            "updated_at": parse_datetime("2026-05-09T23:15:19.077Z"),
+            "updated_at": parse_datetime("2026-05-10T20:32:25.618Z"),
         },
         "connection_id": "<id>",
     })
@@ -305,7 +305,7 @@ with UnifiedTo(
                 "postal_code": "99263-6004",
                 "region": "New Jersey",
             },
-            "birthdate": "1942-01-13",
+            "birthdate": "1942-01-14",
             "contacts": [
                 {
                     "emails": [],
@@ -328,7 +328,7 @@ with UnifiedTo(
             ],
             "first_name": "Monroe",
             "gender": shared.HealthcarePatientGender.FEMALE,
-            "id": "c9ef8820-ea70-4da8-9b7e-cbdd6b28bdc6",
+            "id": "76c19e13-d6ed-4814-a930-12e7e794fda2",
             "identifiers": [
                 {
                     "type": shared.HealthcareIdentifierType.MRN,
@@ -348,7 +348,7 @@ with UnifiedTo(
                     "type": shared.HealthcareTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2026-08-13T08:48:54.802Z"),
+            "updated_at": parse_datetime("2026-08-14T08:17:48.593Z"),
         },
         "connection_id": "<id>",
     })
@@ -1225,7 +1225,7 @@ with UnifiedTo(
 
 ## list_healthcare_allergies
 
-Returns a list of HealthcareAllergies. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareAllergies. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1271,7 +1271,7 @@ with UnifiedTo(
 
 ## list_healthcare_appointments
 
-Returns a list of HealthcareAppointments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareAppointments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1317,7 +1317,7 @@ with UnifiedTo(
 
 ## list_healthcare_careplans
 
-Returns a list of HealthcareCareplans. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareCareplans. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1363,7 +1363,7 @@ with UnifiedTo(
 
 ## list_healthcare_conditions
 
-Returns a list of HealthcareConditions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareConditions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1409,7 +1409,7 @@ with UnifiedTo(
 
 ## list_healthcare_coverages
 
-Returns a list of HealthcareCoverages. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareCoverages. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1455,7 +1455,7 @@ with UnifiedTo(
 
 ## list_healthcare_documents
 
-Returns a list of HealthcareDocuments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareDocuments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1501,7 +1501,7 @@ with UnifiedTo(
 
 ## list_healthcare_encounters
 
-Returns a list of HealthcareEncounters. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareEncounters. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1547,7 +1547,7 @@ with UnifiedTo(
 
 ## list_healthcare_goals
 
-Returns a list of HealthcareGoals. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareGoals. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1593,7 +1593,7 @@ with UnifiedTo(
 
 ## list_healthcare_immunizations
 
-Returns a list of HealthcareImmunizations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareImmunizations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1639,7 +1639,7 @@ with UnifiedTo(
 
 ## list_healthcare_locations
 
-Returns a list of HealthcareLocations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareLocations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1685,7 +1685,7 @@ with UnifiedTo(
 
 ## list_healthcare_medications
 
-Returns a list of HealthcareMedications. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareMedications. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1731,7 +1731,7 @@ with UnifiedTo(
 
 ## list_healthcare_observations
 
-Returns a list of HealthcareObservations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareObservations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1777,7 +1777,7 @@ with UnifiedTo(
 
 ## list_healthcare_patients
 
-Returns a list of HealthcarePatients. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcarePatients. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1823,7 +1823,7 @@ with UnifiedTo(
 
 ## list_healthcare_practitioners
 
-Returns a list of HealthcarePractitioners. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcarePractitioners. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1869,7 +1869,7 @@ with UnifiedTo(
 
 ## list_healthcare_procedures
 
-Returns a list of HealthcareProcedures. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareProcedures. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1915,7 +1915,7 @@ with UnifiedTo(
 
 ## list_healthcare_reports
 
-Returns a list of HealthcareReports. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareReports. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -1961,7 +1961,7 @@ with UnifiedTo(
 
 ## list_healthcare_slots
 
-Returns a list of HealthcareSlots. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareSlots. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2029,7 +2029,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-04-11T08:16:20.874Z"),
             "description": "cubicularis caput viriliter",
             "end_at": parse_datetime("2023-12-12T13:04:41.451Z"),
-            "id": "fe951f7e-0602-41ad-8bd3-2135108a9618",
+            "id": "8d513039-4100-48a5-9441-eb1a93fc3b88",
             "is_virtual": True,
             "meeting_url": "https://cautious-cannon.com/",
             "metadata": [],
@@ -2045,7 +2045,7 @@ with UnifiedTo(
             "slot_ids": [],
             "start_at": parse_datetime("2023-12-12T12:34:41.451Z"),
             "status": shared.HealthcareAppointmentStatus.BOOKED,
-            "updated_at": parse_datetime("2026-11-14T21:14:42.989Z"),
+            "updated_at": parse_datetime("2026-11-15T21:41:58.077Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2103,7 +2103,7 @@ with UnifiedTo(
                 "postal_code": "99263-6004",
                 "region": "New Jersey",
             },
-            "birthdate": "1942-01-13",
+            "birthdate": "1942-01-14",
             "contacts": [
                 {
                     "emails": [],
@@ -2126,7 +2126,7 @@ with UnifiedTo(
             ],
             "first_name": "Monroe",
             "gender": shared.HealthcarePatientGender.FEMALE,
-            "id": "e2f977b3-c0ca-40bb-8bc2-98d93a1a1969",
+            "id": "a2775b0e-c525-4db5-8324-5938a6e40a6d",
             "identifiers": [
                 {
                     "type": shared.HealthcareIdentifierType.MRN,
@@ -2146,7 +2146,7 @@ with UnifiedTo(
                     "type": shared.HealthcareTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2026-08-13T08:48:54.813Z"),
+            "updated_at": parse_datetime("2026-08-14T08:17:48.608Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2247,7 +2247,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-04-11T08:16:20.874Z"),
             "description": "cubicularis caput viriliter",
             "end_at": parse_datetime("2023-12-12T13:04:41.451Z"),
-            "id": "fe951f7e-0602-41ad-8bd3-2135108a9618",
+            "id": "8d513039-4100-48a5-9441-eb1a93fc3b88",
             "is_virtual": True,
             "meeting_url": "https://cautious-cannon.com/",
             "metadata": [],
@@ -2263,7 +2263,7 @@ with UnifiedTo(
             "slot_ids": [],
             "start_at": parse_datetime("2023-12-12T12:34:41.451Z"),
             "status": shared.HealthcareAppointmentStatus.BOOKED,
-            "updated_at": parse_datetime("2026-11-14T21:14:42.989Z"),
+            "updated_at": parse_datetime("2026-11-15T21:41:58.077Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2321,7 +2321,7 @@ with UnifiedTo(
                 "postal_code": "99263-6004",
                 "region": "New Jersey",
             },
-            "birthdate": "1942-01-13",
+            "birthdate": "1942-01-14",
             "contacts": [
                 {
                     "emails": [],
@@ -2344,7 +2344,7 @@ with UnifiedTo(
             ],
             "first_name": "Monroe",
             "gender": shared.HealthcarePatientGender.FEMALE,
-            "id": "e2f977b3-c0ca-40bb-8bc2-98d93a1a1969",
+            "id": "a2775b0e-c525-4db5-8324-5938a6e40a6d",
             "identifiers": [
                 {
                     "type": shared.HealthcareIdentifierType.MRN,
@@ -2364,7 +2364,7 @@ with UnifiedTo(
                     "type": shared.HealthcareTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2026-08-13T08:48:54.813Z"),
+            "updated_at": parse_datetime("2026-08-14T08:17:48.608Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

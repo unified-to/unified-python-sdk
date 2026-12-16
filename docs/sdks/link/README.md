@@ -40,13 +40,13 @@ with UnifiedTo(
             "created_at": "2023-03-07T13:34:11.959Z",
             "description": "Vito confero utilis.",
             "duration": 74.0,
-            "id": "daa0fec9-72cb-4c61-a0a7-49601d994150",
+            "id": "0ba869be-b0f9-4ea7-a2c3-31f0e0a61ad6",
             "is_active": True,
             "metadata": [],
             "name": "Animus anser.",
             "price_amount": 44.0,
             "price_currency": "USD",
-            "updated_at": "2024-03-31T01:13:39.406Z",
+            "updated_at": "2024-03-31T08:17:44.404Z",
             "url": "https://whirlwind-entry.name",
         },
         "connection_id": "<id>",
@@ -104,13 +104,13 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
             "currency": "CAD",
             "description": "The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen",
-            "id": "7876bc27-df0d-43f9-b423-0b9ad4d4cc6e",
+            "id": "8be634c9-5872-4568-b39a-288d3a19f70e",
             "is_active": True,
             "is_chargeable_now": True,
             "lineitems": [
                 {
                     "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
-                    "id": "908a7634-c8dd-468f-bede-ae5d905ebcdd",
+                    "id": "14461ea2-66f5-4041-84d6-b5ffc125f16c",
                     "item_description": "Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship",
                     "item_name": "Electronic Metal Tuna",
                     "tax_amount": 0.0,
@@ -122,7 +122,7 @@ with UnifiedTo(
                 {
                     "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
                     "discount_amount": 424.32,
-                    "id": "38236cb0-ed1f-4b74-80a4-935d6283488b",
+                    "id": "67e956c3-1c1b-4fa8-a5c5-6fd373d26e93",
                     "item_description": "Soft Computer designed with Bronze for junior performance",
                     "item_name": "Rustic Concrete Shoes",
                     "notes": "Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.",
@@ -134,7 +134,7 @@ with UnifiedTo(
                 },
                 {
                     "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
-                    "id": "9f42ad6a-c86e-4335-b819-b43629ecfd8c",
+                    "id": "3c83d7f4-6e0c-47da-bee2-6535accee59a",
                     "item_description": "The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons",
                     "item_name": "Intelligent Marble Keyboard",
                     "notes": "Damnatio aut bene.",
@@ -147,8 +147,8 @@ with UnifiedTo(
             ],
             "metadata": [],
             "success_url": "https://finished-retention.com",
-            "updated_at": parse_datetime("2024-04-27T08:17:29.223Z"),
-            "url": "https://pay.example.com/7876bc27-df0d-43f9-b423-0b9ad4d4cc6e",
+            "updated_at": parse_datetime("2024-04-27T14:38:55.485Z"),
+            "url": "https://pay.example.com/8be634c9-5872-4568-b39a-288d3a19f70e",
         },
         "connection_id": "<id>",
     })
@@ -273,7 +273,7 @@ with UnifiedTo(
 
 ## list_calendar_links
 
-Returns a list of CalendarLinks. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of CalendarLinks. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -319,7 +319,7 @@ with UnifiedTo(
 
 ## list_payment_links
 
-Returns a list of PaymentLinks. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of PaymentLinks. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -386,13 +386,13 @@ with UnifiedTo(
             "created_at": "2023-03-07T13:34:11.959Z",
             "description": "Vito confero utilis.",
             "duration": 74.0,
-            "id": "373d4f6e-8bdd-420e-8f9f-1e84c79e5f1e",
+            "id": "ca1f7c7d-6be9-4f40-b09d-42c6b7aee42a",
             "is_active": True,
             "metadata": [],
             "name": "Animus anser.",
             "price_amount": 44.0,
             "price_currency": "USD",
-            "updated_at": "2024-03-31T01:13:39.406Z",
+            "updated_at": "2024-03-31T08:17:44.405Z",
             "url": "https://whirlwind-entry.name",
         },
         "connection_id": "<id>",
@@ -451,13 +451,13 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
             "currency": "CAD",
             "description": "The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen",
-            "id": "11858ab1-feea-43fb-bb5e-1febdfa94ac3",
+            "id": "42e80a02-fab3-44e4-b9a2-2679c391a2dc",
             "is_active": True,
             "is_chargeable_now": True,
             "lineitems": [
                 {
                     "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
-                    "id": "3463f368-e54a-4e18-9edd-21bd3a22b005",
+                    "id": "c57b081c-25ed-40f4-b734-87271bdca14d",
                     "item_description": "Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship",
                     "item_name": "Electronic Metal Tuna",
                     "tax_amount": 0.0,
@@ -469,7 +469,7 @@ with UnifiedTo(
                 {
                     "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
                     "discount_amount": 424.32,
-                    "id": "f1ea4498-eb28-49f5-8bd4-efec140da8b6",
+                    "id": "123d920e-f95e-429c-b5ac-3e65d4a3dec0",
                     "item_description": "Soft Computer designed with Bronze for junior performance",
                     "item_name": "Rustic Concrete Shoes",
                     "notes": "Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.",
@@ -481,7 +481,7 @@ with UnifiedTo(
                 },
                 {
                     "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
-                    "id": "7cff4860-32a2-4948-9d0e-ba7340707c5d",
+                    "id": "08dbdde7-d0c4-4cd8-898a-b8b6b3439f1c",
                     "item_description": "The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons",
                     "item_name": "Intelligent Marble Keyboard",
                     "notes": "Damnatio aut bene.",
@@ -494,8 +494,8 @@ with UnifiedTo(
             ],
             "metadata": [],
             "success_url": "https://finished-retention.com",
-            "updated_at": parse_datetime("2024-04-27T08:17:29.225Z"),
-            "url": "https://pay.example.com/11858ab1-feea-43fb-bb5e-1febdfa94ac3",
+            "updated_at": parse_datetime("2024-04-27T14:38:55.487Z"),
+            "url": "https://pay.example.com/42e80a02-fab3-44e4-b9a2-2679c391a2dc",
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -642,13 +642,13 @@ with UnifiedTo(
             "created_at": "2023-03-07T13:34:11.959Z",
             "description": "Vito confero utilis.",
             "duration": 74.0,
-            "id": "373d4f6e-8bdd-420e-8f9f-1e84c79e5f1e",
+            "id": "ca1f7c7d-6be9-4f40-b09d-42c6b7aee42a",
             "is_active": True,
             "metadata": [],
             "name": "Animus anser.",
             "price_amount": 44.0,
             "price_currency": "USD",
-            "updated_at": "2024-03-31T01:13:39.406Z",
+            "updated_at": "2024-03-31T08:17:44.405Z",
             "url": "https://whirlwind-entry.name",
         },
         "connection_id": "<id>",
@@ -707,13 +707,13 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
             "currency": "CAD",
             "description": "The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen",
-            "id": "11858ab1-feea-43fb-bb5e-1febdfa94ac3",
+            "id": "42e80a02-fab3-44e4-b9a2-2679c391a2dc",
             "is_active": True,
             "is_chargeable_now": True,
             "lineitems": [
                 {
                     "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
-                    "id": "3463f368-e54a-4e18-9edd-21bd3a22b005",
+                    "id": "c57b081c-25ed-40f4-b734-87271bdca14d",
                     "item_description": "Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship",
                     "item_name": "Electronic Metal Tuna",
                     "tax_amount": 0.0,
@@ -725,7 +725,7 @@ with UnifiedTo(
                 {
                     "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
                     "discount_amount": 424.32,
-                    "id": "f1ea4498-eb28-49f5-8bd4-efec140da8b6",
+                    "id": "123d920e-f95e-429c-b5ac-3e65d4a3dec0",
                     "item_description": "Soft Computer designed with Bronze for junior performance",
                     "item_name": "Rustic Concrete Shoes",
                     "notes": "Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.",
@@ -737,7 +737,7 @@ with UnifiedTo(
                 },
                 {
                     "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
-                    "id": "7cff4860-32a2-4948-9d0e-ba7340707c5d",
+                    "id": "08dbdde7-d0c4-4cd8-898a-b8b6b3439f1c",
                     "item_description": "The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons",
                     "item_name": "Intelligent Marble Keyboard",
                     "notes": "Damnatio aut bene.",
@@ -750,8 +750,8 @@ with UnifiedTo(
             ],
             "metadata": [],
             "success_url": "https://finished-retention.com",
-            "updated_at": parse_datetime("2024-04-27T08:17:29.225Z"),
-            "url": "https://pay.example.com/11858ab1-feea-43fb-bb5e-1febdfa94ac3",
+            "updated_at": parse_datetime("2024-04-27T14:38:55.487Z"),
+            "url": "https://pay.example.com/42e80a02-fab3-44e4-b9a2-2679c391a2dc",
         },
         "connection_id": "<id>",
         "id": "<id>",

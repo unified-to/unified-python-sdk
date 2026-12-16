@@ -41,12 +41,12 @@ with UnifiedTo(
             "discount_percent": 5.0,
             "due_days": 57.0,
             "due_next_month_days": 9.0,
-            "id": "ef8d3c22-3ac5-48e4-b5fa-06a883af5e22",
+            "id": "1ad675b1-11d3-4d57-ab64-68e971c69f22",
             "is_active": False,
             "metadata": [],
             "name": "Net 30",
             "type": shared.AccountingPaymenttermType.NET_15,
-            "updated_at": parse_datetime("2026-02-24T00:49:40.692Z"),
+            "updated_at": parse_datetime("2026-02-24T22:03:05.945Z"),
         },
         "connection_id": "<id>",
     })
@@ -124,7 +124,7 @@ with UnifiedTo(
 
 ## list_accounting_paymentterms
 
-Returns a list of AccountingPaymentterms. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingPaymentterms. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -198,12 +198,12 @@ with UnifiedTo(
             "discount_percent": 5.0,
             "due_days": 57.0,
             "due_next_month_days": 9.0,
-            "id": "2e7f4696-4822-44f2-8136-c463d6bcbf72",
+            "id": "a5f559e5-5de2-4eb0-8551-f28f9efcb7bd",
             "is_active": False,
             "metadata": [],
             "name": "Net 30",
             "type": shared.AccountingPaymenttermType.NET_15,
-            "updated_at": parse_datetime("2026-02-24T00:49:40.695Z"),
+            "updated_at": parse_datetime("2026-02-24T22:03:05.950Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -310,12 +310,12 @@ with UnifiedTo(
             "discount_percent": 5.0,
             "due_days": 57.0,
             "due_next_month_days": 9.0,
-            "id": "2e7f4696-4822-44f2-8136-c463d6bcbf72",
+            "id": "a5f559e5-5de2-4eb0-8551-f28f9efcb7bd",
             "is_active": False,
             "metadata": [],
             "name": "Net 30",
             "type": shared.AccountingPaymenttermType.NET_15,
-            "updated_at": parse_datetime("2026-02-24T00:49:40.695Z"),
+            "updated_at": parse_datetime("2026-02-24T22:03:05.950Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

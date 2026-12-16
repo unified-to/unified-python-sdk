@@ -263,6 +263,14 @@ class ListFulltext(str, Enum, metaclass=utils.OpenEnumMeta):
     NOT_SUPPORTED = "not-supported"
 
 
+class ListFulltextType(str, Enum, metaclass=utils.OpenEnumMeta):
+    r"""How deep query and fulltext search with parent_id: children = direct children only (expand is ignored), subtree = every level below, both = direct children unless expand=true"""
+
+    CHILDREN = "children"
+    SUBTREE = "subtree"
+    BOTH = "both"
+
+
 class ListGoal(str, Enum, metaclass=utils.OpenEnumMeta):
     SUPPORTED_REQUIRED = "supported-required"
     SUPPORTED = "supported"
@@ -894,12 +902,6 @@ class NativeWebhookParentID(str, Enum, metaclass=utils.OpenEnumMeta):
 
 
 class NativeWebhookProjectID(str, Enum, metaclass=utils.OpenEnumMeta):
-    SUPPORTED_REQUIRED = "supported-required"
-    SUPPORTED = "supported"
-    NOT_SUPPORTED = "not-supported"
-
-
-class NativeWebhookPropertyID(str, Enum, metaclass=utils.OpenEnumMeta):
     SUPPORTED_REQUIRED = "supported-required"
     SUPPORTED = "supported"
     NOT_SUPPORTED = "not-supported"

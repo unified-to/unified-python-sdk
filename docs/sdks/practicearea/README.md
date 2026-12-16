@@ -34,11 +34,11 @@ with UnifiedTo(
         "legal_practicearea": {
             "code": "TLV",
             "created_at": parse_datetime("2023-01-28T21:00:26.264Z"),
-            "id": "0fd84c60-13f1-430a-99de-0e18583d07b0",
+            "id": "9a786391-9f8e-4a09-8dae-fcd9ae8936c2",
             "metadata": [],
             "name": "advanced Law",
             "type": shared.LegalPracticeareaType.EDUCATION,
-            "updated_at": parse_datetime("2025-10-04T16:32:19.422Z"),
+            "updated_at": parse_datetime("2025-10-05T09:50:46.838Z"),
         },
         "connection_id": "<id>",
     })
@@ -116,7 +116,7 @@ with UnifiedTo(
 
 ## list_legal_practiceareas
 
-Returns a list of LegalPracticeareas. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of LegalPracticeareas. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -183,11 +183,11 @@ with UnifiedTo(
         "legal_practicearea": {
             "code": "TLV",
             "created_at": parse_datetime("2023-01-28T21:00:26.264Z"),
-            "id": "f5e2551c-a458-46c2-bdb5-2c602178a840",
+            "id": "ebba009a-6add-4af7-844b-74ba810a4ba7",
             "metadata": [],
             "name": "advanced Law",
             "type": shared.LegalPracticeareaType.EDUCATION,
-            "updated_at": parse_datetime("2025-10-04T16:32:19.427Z"),
+            "updated_at": parse_datetime("2025-10-05T09:50:46.842Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -287,11 +287,11 @@ with UnifiedTo(
         "legal_practicearea": {
             "code": "TLV",
             "created_at": parse_datetime("2023-01-28T21:00:26.264Z"),
-            "id": "f5e2551c-a458-46c2-bdb5-2c602178a840",
+            "id": "ebba009a-6add-4af7-844b-74ba810a4ba7",
             "metadata": [],
             "name": "advanced Law",
             "type": shared.LegalPracticeareaType.EDUCATION,
-            "updated_at": parse_datetime("2025-10-04T16:32:19.427Z"),
+            "updated_at": parse_datetime("2025-10-05T09:50:46.842Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

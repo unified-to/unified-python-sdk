@@ -32,9 +32,9 @@ with UnifiedTo(
 
     res = unified_to.pullrequest.create_repo_pullrequest(request={
         "repo_pullrequest": {
-            "closed_at": parse_datetime("2025-06-03T07:25:40.405Z"),
+            "closed_at": parse_datetime("2025-06-03T22:20:44.120Z"),
             "created_at": parse_datetime("2023-02-27T09:37:13.663Z"),
-            "id": "8a530e1b-7863-4112-80d2-95a61abc95c3",
+            "id": "ddf6b200-c7d0-47b4-9e1c-fc018b263aeb",
             "labels": [
                 "crudelis",
                 "uxor",
@@ -43,7 +43,7 @@ with UnifiedTo(
             "notes": "Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.",
             "status": shared.RepoPullrequestStatus.APPROVED,
             "title": "compress redundant application",
-            "updated_at": parse_datetime("2026-03-01T18:31:49.314Z"),
+            "updated_at": parse_datetime("2026-03-02T14:20:43.211Z"),
         },
         "connection_id": "<id>",
     })
@@ -121,7 +121,7 @@ with UnifiedTo(
 
 ## list_repo_pullrequests
 
-Returns a list of RepoPullrequests. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of RepoPullrequests. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -186,9 +186,9 @@ with UnifiedTo(
 
     res = unified_to.pullrequest.patch_repo_pullrequest(request={
         "repo_pullrequest": {
-            "closed_at": parse_datetime("2025-06-03T07:25:40.408Z"),
+            "closed_at": parse_datetime("2025-06-03T22:20:44.123Z"),
             "created_at": parse_datetime("2023-02-27T09:37:13.663Z"),
-            "id": "02593e39-182c-4bcc-b11c-4e7dfa442733",
+            "id": "d2c19eec-9ec2-40b5-b421-8ed259751b2d",
             "labels": [
                 "crudelis",
                 "uxor",
@@ -197,7 +197,7 @@ with UnifiedTo(
             "notes": "Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.",
             "status": shared.RepoPullrequestStatus.APPROVED,
             "title": "compress redundant application",
-            "updated_at": parse_datetime("2026-03-01T18:31:49.317Z"),
+            "updated_at": parse_datetime("2026-03-02T14:20:43.215Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -295,9 +295,9 @@ with UnifiedTo(
 
     res = unified_to.pullrequest.update_repo_pullrequest(request={
         "repo_pullrequest": {
-            "closed_at": parse_datetime("2025-06-03T07:25:40.408Z"),
+            "closed_at": parse_datetime("2025-06-03T22:20:44.123Z"),
             "created_at": parse_datetime("2023-02-27T09:37:13.663Z"),
-            "id": "02593e39-182c-4bcc-b11c-4e7dfa442733",
+            "id": "d2c19eec-9ec2-40b5-b421-8ed259751b2d",
             "labels": [
                 "crudelis",
                 "uxor",
@@ -306,7 +306,7 @@ with UnifiedTo(
             "notes": "Amet asporto defero coadunatio. Curtus ceno consuasor aggero veritatis suggero adeo creptio tutamen. Aqua delicate adopto derelinquo caritas bibo maiores vulgivagus succurro temporibus.",
             "status": shared.RepoPullrequestStatus.APPROVED,
             "title": "compress redundant application",
-            "updated_at": parse_datetime("2026-03-01T18:31:49.317Z"),
+            "updated_at": parse_datetime("2026-03-02T14:20:43.215Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

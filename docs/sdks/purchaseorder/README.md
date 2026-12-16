@@ -45,7 +45,7 @@ with UnifiedTo(
             "category_ids": [],
             "created_at": parse_datetime("2020-12-12T07:17:47.021Z"),
             "currency": "EUR",
-            "id": "00893fd2-cd20-4a3f-8139-de3d5b2825c4",
+            "id": "3560ecb6-0d10-4d1c-a516-9785b8c4bf77",
             "lineitems": [],
             "metadata": [],
             "posted_at": parse_datetime("2020-12-12T07:17:47.021Z"),
@@ -59,7 +59,7 @@ with UnifiedTo(
             },
             "status": shared.AccountingPurchaseorderStatus.SUBMITTED,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2021-08-17T11:00:35.380Z"),
+            "updated_at": parse_datetime("2021-08-17T13:50:21.920Z"),
         },
         "connection_id": "<id>",
     })
@@ -137,7 +137,7 @@ with UnifiedTo(
 
 ## list_accounting_purchaseorders
 
-Returns a list of AccountingPurchaseorders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingPurchaseorders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -215,7 +215,7 @@ with UnifiedTo(
             "category_ids": [],
             "created_at": parse_datetime("2020-12-12T07:17:47.021Z"),
             "currency": "EUR",
-            "id": "4484238c-dbdd-47b4-9ba8-c70c89c30514",
+            "id": "f99b0c07-2c58-4b79-9fd7-7542a3d4fab5",
             "lineitems": [],
             "metadata": [],
             "posted_at": parse_datetime("2020-12-12T07:17:47.021Z"),
@@ -229,7 +229,7 @@ with UnifiedTo(
             },
             "status": shared.AccountingPurchaseorderStatus.SUBMITTED,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2021-08-17T11:00:35.382Z"),
+            "updated_at": parse_datetime("2021-08-17T13:50:21.925Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -340,7 +340,7 @@ with UnifiedTo(
             "category_ids": [],
             "created_at": parse_datetime("2020-12-12T07:17:47.021Z"),
             "currency": "EUR",
-            "id": "4484238c-dbdd-47b4-9ba8-c70c89c30514",
+            "id": "f99b0c07-2c58-4b79-9fd7-7542a3d4fab5",
             "lineitems": [],
             "metadata": [],
             "posted_at": parse_datetime("2020-12-12T07:17:47.021Z"),
@@ -354,7 +354,7 @@ with UnifiedTo(
             },
             "status": shared.AccountingPurchaseorderStatus.SUBMITTED,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2021-08-17T11:00:35.382Z"),
+            "updated_at": parse_datetime("2021-08-17T13:50:21.925Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

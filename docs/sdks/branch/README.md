@@ -33,11 +33,11 @@ with UnifiedTo(
     res = unified_to.branch.create_repo_branch(request={
         "repo_branch": {
             "created_at": parse_datetime("2019-02-24T09:33:48.540Z"),
-            "id": "3fbfc14f-046a-40b9-a407-010d044e1599",
+            "id": "56b31df3-35c6-4838-a045-e1ab8112b689",
             "metadata": [],
             "name": "feed-generate",
             "repo_id": "<id>",
-            "updated_at": parse_datetime("2020-01-13T13:22:13.468Z"),
+            "updated_at": parse_datetime("2020-01-13T16:12:21.813Z"),
         },
         "connection_id": "<id>",
     })
@@ -115,7 +115,7 @@ with UnifiedTo(
 
 ## list_repo_branches
 
-Returns a list of RepoBranches. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of RepoBranches. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -181,11 +181,11 @@ with UnifiedTo(
     res = unified_to.branch.patch_repo_branch(request={
         "repo_branch": {
             "created_at": parse_datetime("2019-02-24T09:33:48.540Z"),
-            "id": "cfeca288-7895-41ca-acf8-93b324f2b5ff",
+            "id": "d4d5eebb-4d58-4b9d-b443-169638b055c4",
             "metadata": [],
             "name": "feed-generate",
             "repo_id": "<id>",
-            "updated_at": parse_datetime("2020-01-13T13:22:13.468Z"),
+            "updated_at": parse_datetime("2020-01-13T16:12:21.814Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -284,11 +284,11 @@ with UnifiedTo(
     res = unified_to.branch.update_repo_branch(request={
         "repo_branch": {
             "created_at": parse_datetime("2019-02-24T09:33:48.540Z"),
-            "id": "cfeca288-7895-41ca-acf8-93b324f2b5ff",
+            "id": "d4d5eebb-4d58-4b9d-b443-169638b055c4",
             "metadata": [],
             "name": "feed-generate",
             "repo_id": "<id>",
-            "updated_at": parse_datetime("2020-01-13T13:22:13.468Z"),
+            "updated_at": parse_datetime("2020-01-13T16:12:21.814Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

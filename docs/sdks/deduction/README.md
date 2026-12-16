@@ -39,15 +39,15 @@ with UnifiedTo(
             "employer_type": shared.EmployerType.PERCENTAGE,
             "frequency": shared.HrisDeductionFrequency.ONE_TIME,
             "garnishment_type": shared.GarnishmentType.CHILD_SUPPORT,
-            "id": "0ae6e98b-65b9-4282-8bf2-73bd6e7b9b92",
+            "id": "fde45c83-0b5b-49f2-94fb-76ecbfe62c24",
             "is_active": True,
             "loan_identifier": "9M6VMN15",
             "max_amount": 21794.0,
             "metadata": [],
             "notes": "Tepidus colligo.",
-            "start_at": parse_datetime("2025-04-26T02:27:59.568Z"),
+            "start_at": parse_datetime("2025-04-26T21:30:34.582Z"),
             "type": shared.HrisDeductionType.FIXED,
-            "updated_at": parse_datetime("2024-04-25T01:17:49.867Z"),
+            "updated_at": parse_datetime("2024-04-25T16:41:05.942Z"),
         },
         "connection_id": "<id>",
     })
@@ -125,7 +125,7 @@ with UnifiedTo(
 
 ## list_hris_deductions
 
-Returns a list of HrisDeductions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisDeductions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -197,15 +197,15 @@ with UnifiedTo(
             "employer_type": shared.EmployerType.PERCENTAGE,
             "frequency": shared.HrisDeductionFrequency.ONE_TIME,
             "garnishment_type": shared.GarnishmentType.CHILD_SUPPORT,
-            "id": "efd926e2-cb46-4c46-bd12-95a759c7140b",
+            "id": "712e8fd9-8775-4632-952e-9118ba1c9010",
             "is_active": True,
             "loan_identifier": "9M6VMN15",
             "max_amount": 21794.0,
             "metadata": [],
             "notes": "Tepidus colligo.",
-            "start_at": parse_datetime("2025-04-26T02:27:59.572Z"),
+            "start_at": parse_datetime("2025-04-26T21:30:34.587Z"),
             "type": shared.HrisDeductionType.FIXED,
-            "updated_at": parse_datetime("2024-04-25T01:17:49.870Z"),
+            "updated_at": parse_datetime("2024-04-25T16:41:05.946Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -310,15 +310,15 @@ with UnifiedTo(
             "employer_type": shared.EmployerType.PERCENTAGE,
             "frequency": shared.HrisDeductionFrequency.ONE_TIME,
             "garnishment_type": shared.GarnishmentType.CHILD_SUPPORT,
-            "id": "efd926e2-cb46-4c46-bd12-95a759c7140b",
+            "id": "712e8fd9-8775-4632-952e-9118ba1c9010",
             "is_active": True,
             "loan_identifier": "9M6VMN15",
             "max_amount": 21794.0,
             "metadata": [],
             "notes": "Tepidus colligo.",
-            "start_at": parse_datetime("2025-04-26T02:27:59.572Z"),
+            "start_at": parse_datetime("2025-04-26T21:30:34.587Z"),
             "type": shared.HrisDeductionType.FIXED,
-            "updated_at": parse_datetime("2024-04-25T01:17:49.870Z"),
+            "updated_at": parse_datetime("2024-04-25T16:41:05.946Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

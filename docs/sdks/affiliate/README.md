@@ -45,7 +45,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-05-07T10:20:02.883Z"),
             "description": "Vaco corrumpo deleo censura soleo defaeco stillicidium eligendi.",
             "has_collaborated": False,
-            "id": "d0c6569f-73df-4ccd-9dd7-c839e9f0eb35",
+            "id": "a4abd745-5cd3-4cf8-9e93-f93ee888ccb5",
             "metadata": [],
             "metrics": [
                 {
@@ -68,7 +68,7 @@ with UnifiedTo(
             ],
             "name": "Harry Schumm",
             "region": "VN",
-            "updated_at": parse_datetime("2024-08-30T13:50:44.948Z"),
+            "updated_at": parse_datetime("2024-08-31T06:11:14.936Z"),
             "username": "harry.grant",
         },
         "connection_id": "<id>",
@@ -122,9 +122,9 @@ with UnifiedTo(
             "commission_rate": 23.1,
             "created_at": parse_datetime("2022-01-28T02:01:16.336Z"),
             "description": "Summopere acervus triumphus est necessitatibus.",
-            "end_at": parse_datetime("2025-03-27T02:33:17.280Z"),
+            "end_at": parse_datetime("2025-03-27T18:29:24.575Z"),
             "has_free_sample": True,
-            "id": "213d1d9a-a2e7-44e1-9701-c99bdb8f9eaf",
+            "id": "6056eae6-e967-436c-a991-d993ceb92383",
             "item_ids": [],
             "metadata": [],
             "metrics": [
@@ -139,10 +139,10 @@ with UnifiedTo(
             ],
             "name": "Handcrafted Baby collaboration",
             "partner_ids": [],
-            "start_at": parse_datetime("2025-03-08T06:06:12.147Z"),
+            "start_at": parse_datetime("2025-03-08T22:02:19.442Z"),
             "status": shared.AffiliateProgramStatus.ACTIVE,
             "type": shared.AffiliateProgramType.OTHER,
-            "updated_at": parse_datetime("2026-07-26T08:29:49.223Z"),
+            "updated_at": parse_datetime("2026-07-27T07:31:22.388Z"),
         },
         "connection_id": "<id>",
     })
@@ -314,7 +314,7 @@ with UnifiedTo(
 
 ## list_affiliate_conversions
 
-Returns a list of AffiliateConversions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AffiliateConversions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -360,7 +360,7 @@ with UnifiedTo(
 
 ## list_affiliate_partners
 
-Returns a list of AffiliatePartners. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AffiliatePartners. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -406,7 +406,7 @@ with UnifiedTo(
 
 ## list_affiliate_programs
 
-Returns a list of AffiliatePrograms. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AffiliatePrograms. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -452,7 +452,7 @@ with UnifiedTo(
 
 ## list_affiliate_reports
 
-Returns a list of AffiliateReports. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AffiliateReports. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -521,7 +521,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-05-07T10:20:02.883Z"),
             "description": "Vaco corrumpo deleo censura soleo defaeco stillicidium eligendi.",
             "has_collaborated": False,
-            "id": "e849b272-d76a-4b7c-bff0-e64ccaab97db",
+            "id": "af5c711b-ba76-4ee4-a982-cd805c79bcf0",
             "metadata": [],
             "metrics": [
                 {
@@ -544,7 +544,7 @@ with UnifiedTo(
             ],
             "name": "Harry Schumm",
             "region": "VN",
-            "updated_at": parse_datetime("2024-08-30T13:50:44.951Z"),
+            "updated_at": parse_datetime("2024-08-31T06:11:14.940Z"),
             "username": "harry.grant",
         },
         "connection_id": "<id>",
@@ -599,9 +599,9 @@ with UnifiedTo(
             "commission_rate": 23.1,
             "created_at": parse_datetime("2022-01-28T02:01:16.336Z"),
             "description": "Summopere acervus triumphus est necessitatibus.",
-            "end_at": parse_datetime("2025-03-27T02:33:17.283Z"),
+            "end_at": parse_datetime("2025-03-27T18:29:24.581Z"),
             "has_free_sample": True,
-            "id": "8e33a9ce-b17a-4477-a933-6e90884ba01b",
+            "id": "9c45eb36-f915-48d6-9319-4473ad9df0f2",
             "item_ids": [],
             "metadata": [],
             "metrics": [
@@ -616,10 +616,10 @@ with UnifiedTo(
             ],
             "name": "Handcrafted Baby collaboration",
             "partner_ids": [],
-            "start_at": parse_datetime("2025-03-08T06:06:12.150Z"),
+            "start_at": parse_datetime("2025-03-08T22:02:19.448Z"),
             "status": shared.AffiliateProgramStatus.ACTIVE,
             "type": shared.AffiliateProgramType.OTHER,
-            "updated_at": parse_datetime("2026-07-26T08:29:49.227Z"),
+            "updated_at": parse_datetime("2026-07-27T07:31:22.397Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -768,7 +768,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-05-07T10:20:02.883Z"),
             "description": "Vaco corrumpo deleo censura soleo defaeco stillicidium eligendi.",
             "has_collaborated": False,
-            "id": "e849b272-d76a-4b7c-bff0-e64ccaab97db",
+            "id": "af5c711b-ba76-4ee4-a982-cd805c79bcf0",
             "metadata": [],
             "metrics": [
                 {
@@ -791,7 +791,7 @@ with UnifiedTo(
             ],
             "name": "Harry Schumm",
             "region": "VN",
-            "updated_at": parse_datetime("2024-08-30T13:50:44.951Z"),
+            "updated_at": parse_datetime("2024-08-31T06:11:14.940Z"),
             "username": "harry.grant",
         },
         "connection_id": "<id>",
@@ -846,9 +846,9 @@ with UnifiedTo(
             "commission_rate": 23.1,
             "created_at": parse_datetime("2022-01-28T02:01:16.336Z"),
             "description": "Summopere acervus triumphus est necessitatibus.",
-            "end_at": parse_datetime("2025-03-27T02:33:17.283Z"),
+            "end_at": parse_datetime("2025-03-27T18:29:24.581Z"),
             "has_free_sample": True,
-            "id": "8e33a9ce-b17a-4477-a933-6e90884ba01b",
+            "id": "9c45eb36-f915-48d6-9319-4473ad9df0f2",
             "item_ids": [],
             "metadata": [],
             "metrics": [
@@ -863,10 +863,10 @@ with UnifiedTo(
             ],
             "name": "Handcrafted Baby collaboration",
             "partner_ids": [],
-            "start_at": parse_datetime("2025-03-08T06:06:12.150Z"),
+            "start_at": parse_datetime("2025-03-08T22:02:19.448Z"),
             "status": shared.AffiliateProgramStatus.ACTIVE,
             "type": shared.AffiliateProgramType.OTHER,
-            "updated_at": parse_datetime("2026-07-26T08:29:49.227Z"),
+            "updated_at": parse_datetime("2026-07-27T07:31:22.397Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

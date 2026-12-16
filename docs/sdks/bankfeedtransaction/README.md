@@ -38,15 +38,15 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-03-24T23:41:08.374Z"),
             "currency": "CAD",
             "description": "deposit processed at Renner - Quigley for SSP 824.35, using card ending ****1112. Account: ***7957.",
-            "id": "293b77e0-222b-45dd-b4c4-6d88d4c7b89c",
+            "id": "1db3d2b9-aeac-4627-8e6b-e0ccf00647f7",
             "is_pending": True,
             "merchant_name": "McKenzie Inc",
             "metadata": [],
-            "posted_at": parse_datetime("2025-05-21T12:17:04.376Z"),
+            "posted_at": parse_datetime("2025-05-22T05:00:06.993Z"),
             "reference": "09339705",
-            "transaction_at": parse_datetime("2022-08-03T12:33:08.734Z"),
+            "transaction_at": parse_datetime("2022-08-03T14:27:31.340Z"),
             "type": shared.AccountingBankfeedtransactionType.CREDIT,
-            "updated_at": parse_datetime("2022-05-27T01:53:35.165Z"),
+            "updated_at": parse_datetime("2022-05-27T02:48:26.850Z"),
         },
         "connection_id": "<id>",
     })
@@ -124,7 +124,7 @@ with UnifiedTo(
 
 ## list_accounting_bankfeedtransactions
 
-Returns a list of AccountingBankfeedtransactions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingBankfeedtransactions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -195,15 +195,15 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-03-24T23:41:08.374Z"),
             "currency": "CAD",
             "description": "deposit processed at Renner - Quigley for SSP 824.35, using card ending ****1112. Account: ***7957.",
-            "id": "e2e41a97-9a44-4f8a-a5dc-398041dae638",
+            "id": "62b1074b-cf67-45c0-8f18-08cf81252767",
             "is_pending": True,
             "merchant_name": "McKenzie Inc",
             "metadata": [],
-            "posted_at": parse_datetime("2025-05-21T12:17:04.381Z"),
+            "posted_at": parse_datetime("2025-05-22T05:00:06.997Z"),
             "reference": "09339705",
-            "transaction_at": parse_datetime("2022-08-03T12:33:08.735Z"),
+            "transaction_at": parse_datetime("2022-08-03T14:27:31.341Z"),
             "type": shared.AccountingBankfeedtransactionType.CREDIT,
-            "updated_at": parse_datetime("2022-05-27T01:53:35.165Z"),
+            "updated_at": parse_datetime("2022-05-27T02:48:26.850Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -307,15 +307,15 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-03-24T23:41:08.374Z"),
             "currency": "CAD",
             "description": "deposit processed at Renner - Quigley for SSP 824.35, using card ending ****1112. Account: ***7957.",
-            "id": "e2e41a97-9a44-4f8a-a5dc-398041dae638",
+            "id": "62b1074b-cf67-45c0-8f18-08cf81252767",
             "is_pending": True,
             "merchant_name": "McKenzie Inc",
             "metadata": [],
-            "posted_at": parse_datetime("2025-05-21T12:17:04.381Z"),
+            "posted_at": parse_datetime("2025-05-22T05:00:06.997Z"),
             "reference": "09339705",
-            "transaction_at": parse_datetime("2022-08-03T12:33:08.735Z"),
+            "transaction_at": parse_datetime("2022-08-03T14:27:31.341Z"),
             "type": shared.AccountingBankfeedtransactionType.CREDIT,
-            "updated_at": parse_datetime("2022-05-27T01:53:35.165Z"),
+            "updated_at": parse_datetime("2022-05-27T02:48:26.850Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

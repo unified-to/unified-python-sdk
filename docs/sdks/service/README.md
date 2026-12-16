@@ -35,7 +35,7 @@ with UnifiedTo(
             "branch": "main",
             "build_command": "npm run build",
             "created_at": parse_datetime("2023-10-04T02:06:29.391Z"),
-            "id": "ac1d42eb-e82e-43db-8005-b462a05f12ae",
+            "id": "2e30cc5b-3c2e-4ffc-8532-b3f4d2472ba8",
             "instance_count": 6.0,
             "max_instance_count": 6.0,
             "metadata": [],
@@ -46,7 +46,7 @@ with UnifiedTo(
             "runtime": "python",
             "status": shared.ComputeServiceStatus.SUSPENDED,
             "type": shared.ComputeServiceType.OTHER,
-            "updated_at": parse_datetime("2025-05-01T17:46:25.866Z"),
+            "updated_at": parse_datetime("2025-05-02T06:06:12.988Z"),
             "url": "https://infatuated-operating.warlike-publication.name",
         },
         "connection_id": "<id>",
@@ -125,7 +125,7 @@ with UnifiedTo(
 
 ## list_compute_services
 
-Returns a list of ComputeServices. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of ComputeServices. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -193,7 +193,7 @@ with UnifiedTo(
             "branch": "main",
             "build_command": "npm run build",
             "created_at": parse_datetime("2023-10-04T02:06:29.391Z"),
-            "id": "1d09f9be-a9f2-417a-a57a-fd9841078f8f",
+            "id": "2a249539-1bb6-4b4b-93d2-a410e624d34b",
             "instance_count": 6.0,
             "max_instance_count": 6.0,
             "metadata": [],
@@ -204,7 +204,7 @@ with UnifiedTo(
             "runtime": "python",
             "status": shared.ComputeServiceStatus.SUSPENDED,
             "type": shared.ComputeServiceType.OTHER,
-            "updated_at": parse_datetime("2025-05-01T17:46:25.869Z"),
+            "updated_at": parse_datetime("2025-05-02T06:06:12.991Z"),
             "url": "https://infatuated-operating.warlike-publication.name",
         },
         "connection_id": "<id>",
@@ -306,7 +306,7 @@ with UnifiedTo(
             "branch": "main",
             "build_command": "npm run build",
             "created_at": parse_datetime("2023-10-04T02:06:29.391Z"),
-            "id": "1d09f9be-a9f2-417a-a57a-fd9841078f8f",
+            "id": "2a249539-1bb6-4b4b-93d2-a410e624d34b",
             "instance_count": 6.0,
             "max_instance_count": 6.0,
             "metadata": [],
@@ -317,7 +317,7 @@ with UnifiedTo(
             "runtime": "python",
             "status": shared.ComputeServiceStatus.SUSPENDED,
             "type": shared.ComputeServiceType.OTHER,
-            "updated_at": parse_datetime("2025-05-01T17:46:25.869Z"),
+            "updated_at": parse_datetime("2025-05-02T06:06:12.991Z"),
             "url": "https://infatuated-operating.warlike-publication.name",
         },
         "connection_id": "<id>",

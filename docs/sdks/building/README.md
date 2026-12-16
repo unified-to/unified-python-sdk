@@ -49,7 +49,7 @@ with UnifiedTo(
                     "type": shared.PropertyEmailType.WORK,
                 },
             ],
-            "id": "14707d14-6ad2-4d45-8764-d242b82b1179",
+            "id": "41d1d00e-50f4-4dbf-aa12-6059d5ddfdac",
             "image_urls": [
                 "https://picsum.photos/seed/iKwTH/3933/54",
             ],
@@ -67,7 +67,7 @@ with UnifiedTo(
             "timezone": "America/Los_Angeles",
             "type": shared.PropertyBuildingType.STUDENT,
             "unit_count": 132.0,
-            "updated_at": parse_datetime("2026-09-30T00:31:48.531Z"),
+            "updated_at": parse_datetime("2026-10-01T00:06:07.819Z"),
             "year_built": 1963.0,
         },
         "connection_id": "<id>",
@@ -146,7 +146,7 @@ with UnifiedTo(
 
 ## list_property_buildings
 
-Returns a list of PropertyBuildings. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of PropertyBuildings. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -228,7 +228,7 @@ with UnifiedTo(
                     "type": shared.PropertyEmailType.WORK,
                 },
             ],
-            "id": "cd989e90-eb38-4b55-b2e3-3307c7c89e7f",
+            "id": "0f789ea5-d8d2-4c08-96bc-81de39b53948",
             "image_urls": [
                 "https://picsum.photos/seed/iKwTH/3933/54",
             ],
@@ -246,7 +246,7 @@ with UnifiedTo(
             "timezone": "America/Los_Angeles",
             "type": shared.PropertyBuildingType.STUDENT,
             "unit_count": 132.0,
-            "updated_at": parse_datetime("2026-09-30T00:31:48.538Z"),
+            "updated_at": parse_datetime("2026-10-01T00:06:07.829Z"),
             "year_built": 1963.0,
         },
         "connection_id": "<id>",
@@ -362,7 +362,7 @@ with UnifiedTo(
                     "type": shared.PropertyEmailType.WORK,
                 },
             ],
-            "id": "cd989e90-eb38-4b55-b2e3-3307c7c89e7f",
+            "id": "0f789ea5-d8d2-4c08-96bc-81de39b53948",
             "image_urls": [
                 "https://picsum.photos/seed/iKwTH/3933/54",
             ],
@@ -380,7 +380,7 @@ with UnifiedTo(
             "timezone": "America/Los_Angeles",
             "type": shared.PropertyBuildingType.STUDENT,
             "unit_count": 132.0,
-            "updated_at": parse_datetime("2026-09-30T00:31:48.538Z"),
+            "updated_at": parse_datetime("2026-10-01T00:06:07.829Z"),
             "year_built": 1963.0,
         },
         "connection_id": "<id>",

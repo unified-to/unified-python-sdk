@@ -35,12 +35,12 @@ with UnifiedTo(
             "created_at": parse_datetime("2019-05-20T18:06:50.749Z"),
             "download_url": "https://rusty-amnesty.name/",
             "has_children": True,
-            "id": "0aa42461-84d6-4421-ba81-c7dc982c8b02",
+            "id": "615476c2-938f-4086-afc2-39e306a32c20",
             "is_active": True,
             "metadata": [],
             "title": "unbearably phooey validity",
             "type": shared.KmsPageType.HTML,
-            "updated_at": parse_datetime("2025-11-25T10:22:15.337Z"),
+            "updated_at": parse_datetime("2025-11-26T07:54:20.491Z"),
             "web_url": "https://spiffy-bend.org/",
         },
         "connection_id": "<id>",
@@ -119,7 +119,7 @@ with UnifiedTo(
 
 ## list_kms_pages
 
-Returns a list of KmsPages. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of KmsPages. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -187,12 +187,12 @@ with UnifiedTo(
             "created_at": parse_datetime("2019-05-20T18:06:50.749Z"),
             "download_url": "https://rusty-amnesty.name/",
             "has_children": True,
-            "id": "e5c2fb5e-7bfa-40cd-ab34-d7c2de5ecde0",
+            "id": "131ff278-fb6c-449b-8894-42450d43ab36",
             "is_active": True,
             "metadata": [],
             "title": "unbearably phooey validity",
             "type": shared.KmsPageType.HTML,
-            "updated_at": parse_datetime("2025-11-25T10:22:15.340Z"),
+            "updated_at": parse_datetime("2025-11-26T07:54:20.495Z"),
             "web_url": "https://spiffy-bend.org/",
         },
         "connection_id": "<id>",
@@ -294,12 +294,12 @@ with UnifiedTo(
             "created_at": parse_datetime("2019-05-20T18:06:50.749Z"),
             "download_url": "https://rusty-amnesty.name/",
             "has_children": True,
-            "id": "e5c2fb5e-7bfa-40cd-ab34-d7c2de5ecde0",
+            "id": "131ff278-fb6c-449b-8894-42450d43ab36",
             "is_active": True,
             "metadata": [],
             "title": "unbearably phooey validity",
             "type": shared.KmsPageType.HTML,
-            "updated_at": parse_datetime("2025-11-25T10:22:15.340Z"),
+            "updated_at": parse_datetime("2025-11-26T07:54:20.495Z"),
             "web_url": "https://spiffy-bend.org/",
         },
         "connection_id": "<id>",

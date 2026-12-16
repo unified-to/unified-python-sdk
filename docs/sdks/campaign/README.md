@@ -44,18 +44,18 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-05-21T08:51:41.868Z"),
             "currency": "USD",
             "effective_status": shared.AdsCampaignEffectiveStatus.NOT_ELIGIBLE,
-            "end_at": parse_datetime("2025-07-08T14:46:31.357Z"),
-            "id": "cf8f4d5f-00c3-49e6-bfca-b8d40a61f019",
+            "end_at": parse_datetime("2025-07-09T07:55:43.084Z"),
+            "id": "81b1a4ce-d176-41a5-a1e8-9768cced1cd5",
             "labels": [
                 "adsuesco",
             ],
             "metadata": [],
             "name": "Davis-Ziemann - Gerhold",
-            "start_at": parse_datetime("2022-07-23T12:41:51.621Z"),
+            "start_at": parse_datetime("2022-07-23T13:38:40.178Z"),
             "status": shared.AdsCampaignStatus.PROCESSING_FAILED,
             "targeting": {},
             "total_spend_amount": 2349.8642875347286,
-            "updated_at": parse_datetime("2026-02-15T12:34:25.895Z"),
+            "updated_at": parse_datetime("2026-02-16T09:03:13.380Z"),
         },
         "connection_id": "<id>",
     })
@@ -108,7 +108,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2019-05-19T11:18:15.589Z"),
             "from_email": "liana.dare@gmail.com",
             "from_name": "Liana Dare",
-            "id": "7671e1f0-51de-4925-a3a5-ebd4e5e6c655",
+            "id": "da4bd61a-d02e-46f0-be56-ad71f5c954ba",
             "metadata": [],
             "name": "Sumo trepide utpote conculco tibi solio supplanto.",
             "preview_text": "Spoliatio tamen strues auxilium benigne tempus error eaque suasoria soleo tergeo contra solutio vilitas.",
@@ -117,7 +117,7 @@ with UnifiedTo(
             "status": shared.MarketingCampaignStatus.SCHEDULED,
             "subject_line": "Tibi volo auctus votum ver umbra corroboro.",
             "type": "absplit",
-            "updated_at": parse_datetime("2022-07-14T23:33:49.909Z"),
+            "updated_at": parse_datetime("2022-07-15T09:59:03.042Z"),
         },
         "connection_id": "<id>",
     })
@@ -242,7 +242,7 @@ with UnifiedTo(
 
 ## list_ads_campaigns
 
-Returns a list of AdsCampaigns. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AdsCampaigns. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -288,7 +288,7 @@ with UnifiedTo(
 
 ## list_martech_campaigns
 
-Returns a list of MarketingCampaigns. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of MarketingCampaigns. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -359,18 +359,18 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-05-21T08:51:41.868Z"),
             "currency": "USD",
             "effective_status": shared.AdsCampaignEffectiveStatus.NOT_ELIGIBLE,
-            "end_at": parse_datetime("2025-07-08T14:46:31.398Z"),
-            "id": "4137a532-8f29-4936-bf70-6b6d4a911102",
+            "end_at": parse_datetime("2025-07-09T07:55:43.134Z"),
+            "id": "58c1a0b0-515f-46c2-b000-c5a77fe53ee2",
             "labels": [
                 "adsuesco",
             ],
             "metadata": [],
             "name": "Davis-Ziemann - Gerhold",
-            "start_at": parse_datetime("2022-07-23T12:41:51.623Z"),
+            "start_at": parse_datetime("2022-07-23T13:38:40.181Z"),
             "status": shared.AdsCampaignStatus.PROCESSING_FAILED,
             "targeting": {},
             "total_spend_amount": 2349.8642875347286,
-            "updated_at": parse_datetime("2026-02-15T12:34:25.945Z"),
+            "updated_at": parse_datetime("2026-02-16T09:03:13.439Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -424,7 +424,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2019-05-19T11:18:15.589Z"),
             "from_email": "liana.dare@gmail.com",
             "from_name": "Liana Dare",
-            "id": "f9d9fbf8-7ce7-41c0-ac76-c756cce19348",
+            "id": "1e4272cc-be1e-40c4-82cc-fdefdccddda3",
             "metadata": [],
             "name": "Sumo trepide utpote conculco tibi solio supplanto.",
             "preview_text": "Spoliatio tamen strues auxilium benigne tempus error eaque suasoria soleo tergeo contra solutio vilitas.",
@@ -433,7 +433,7 @@ with UnifiedTo(
             "status": shared.MarketingCampaignStatus.SCHEDULED,
             "subject_line": "Tibi volo auctus votum ver umbra corroboro.",
             "type": "absplit",
-            "updated_at": parse_datetime("2022-07-14T23:33:49.911Z"),
+            "updated_at": parse_datetime("2022-07-15T09:59:03.044Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -584,18 +584,18 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-05-21T08:51:41.868Z"),
             "currency": "USD",
             "effective_status": shared.AdsCampaignEffectiveStatus.NOT_ELIGIBLE,
-            "end_at": parse_datetime("2025-07-08T14:46:31.398Z"),
-            "id": "4137a532-8f29-4936-bf70-6b6d4a911102",
+            "end_at": parse_datetime("2025-07-09T07:55:43.134Z"),
+            "id": "58c1a0b0-515f-46c2-b000-c5a77fe53ee2",
             "labels": [
                 "adsuesco",
             ],
             "metadata": [],
             "name": "Davis-Ziemann - Gerhold",
-            "start_at": parse_datetime("2022-07-23T12:41:51.623Z"),
+            "start_at": parse_datetime("2022-07-23T13:38:40.181Z"),
             "status": shared.AdsCampaignStatus.PROCESSING_FAILED,
             "targeting": {},
             "total_spend_amount": 2349.8642875347286,
-            "updated_at": parse_datetime("2026-02-15T12:34:25.945Z"),
+            "updated_at": parse_datetime("2026-02-16T09:03:13.439Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -649,7 +649,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2019-05-19T11:18:15.589Z"),
             "from_email": "liana.dare@gmail.com",
             "from_name": "Liana Dare",
-            "id": "f9d9fbf8-7ce7-41c0-ac76-c756cce19348",
+            "id": "1e4272cc-be1e-40c4-82cc-fdefdccddda3",
             "metadata": [],
             "name": "Sumo trepide utpote conculco tibi solio supplanto.",
             "preview_text": "Spoliatio tamen strues auxilium benigne tempus error eaque suasoria soleo tergeo contra solutio vilitas.",
@@ -658,7 +658,7 @@ with UnifiedTo(
             "status": shared.MarketingCampaignStatus.SCHEDULED,
             "subject_line": "Tibi volo auctus votum ver umbra corroboro.",
             "type": "absplit",
-            "updated_at": parse_datetime("2022-07-14T23:33:49.911Z"),
+            "updated_at": parse_datetime("2022-07-15T09:59:03.044Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

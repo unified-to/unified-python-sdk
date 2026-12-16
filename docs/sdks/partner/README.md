@@ -36,7 +36,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-05-07T10:20:02.883Z"),
             "description": "Vaco corrumpo deleo censura soleo defaeco stillicidium eligendi.",
             "has_collaborated": False,
-            "id": "d0c6569f-73df-4ccd-9dd7-c839e9f0eb35",
+            "id": "a4abd745-5cd3-4cf8-9e93-f93ee888ccb5",
             "metadata": [],
             "metrics": [
                 {
@@ -59,7 +59,7 @@ with UnifiedTo(
             ],
             "name": "Harry Schumm",
             "region": "VN",
-            "updated_at": parse_datetime("2024-08-30T13:50:44.948Z"),
+            "updated_at": parse_datetime("2024-08-31T06:11:14.936Z"),
             "username": "harry.grant",
         },
         "connection_id": "<id>",
@@ -138,7 +138,7 @@ with UnifiedTo(
 
 ## list_affiliate_partners
 
-Returns a list of AffiliatePartners. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AffiliatePartners. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -207,7 +207,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-05-07T10:20:02.883Z"),
             "description": "Vaco corrumpo deleo censura soleo defaeco stillicidium eligendi.",
             "has_collaborated": False,
-            "id": "e849b272-d76a-4b7c-bff0-e64ccaab97db",
+            "id": "af5c711b-ba76-4ee4-a982-cd805c79bcf0",
             "metadata": [],
             "metrics": [
                 {
@@ -230,7 +230,7 @@ with UnifiedTo(
             ],
             "name": "Harry Schumm",
             "region": "VN",
-            "updated_at": parse_datetime("2024-08-30T13:50:44.951Z"),
+            "updated_at": parse_datetime("2024-08-31T06:11:14.940Z"),
             "username": "harry.grant",
         },
         "connection_id": "<id>",
@@ -333,7 +333,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-05-07T10:20:02.883Z"),
             "description": "Vaco corrumpo deleo censura soleo defaeco stillicidium eligendi.",
             "has_collaborated": False,
-            "id": "e849b272-d76a-4b7c-bff0-e64ccaab97db",
+            "id": "af5c711b-ba76-4ee4-a982-cd805c79bcf0",
             "metadata": [],
             "metrics": [
                 {
@@ -356,7 +356,7 @@ with UnifiedTo(
             ],
             "name": "Harry Schumm",
             "region": "VN",
-            "updated_at": parse_datetime("2024-08-30T13:50:44.951Z"),
+            "updated_at": parse_datetime("2024-08-31T06:11:14.940Z"),
             "username": "harry.grant",
         },
         "connection_id": "<id>",

@@ -39,7 +39,7 @@ with UnifiedTo(
             "creditmemo_number": "CM-99537",
             "currency": "AUD",
             "discount_amount": 0.0,
-            "id": "b83a287c-cf87-4221-b095-3a93d860a759",
+            "id": "838c0dab-363d-44e1-9374-09d596d6357f",
             "issued_at": parse_datetime("2023-09-20T01:47:01.571Z"),
             "lineitems": [],
             "metadata": [],
@@ -49,7 +49,7 @@ with UnifiedTo(
             "status": shared.AccountingCreditmemoStatus.AUTHORIZED,
             "tax_amount": 0.0,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2025-10-16T12:06:59.429Z"),
+            "updated_at": parse_datetime("2025-10-17T04:08:50.045Z"),
         },
         "connection_id": "<id>",
     })
@@ -127,7 +127,7 @@ with UnifiedTo(
 
 ## list_accounting_creditmemoes
 
-Returns a list of AccountingCreditmemoes. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingCreditmemoes. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -199,7 +199,7 @@ with UnifiedTo(
             "creditmemo_number": "CM-99537",
             "currency": "AUD",
             "discount_amount": 0.0,
-            "id": "17f13c8f-7bb1-406f-8726-1595e33ebd2c",
+            "id": "64a0d8ae-3990-4ab6-9cac-fa4426e69249",
             "issued_at": parse_datetime("2023-09-20T01:47:01.571Z"),
             "lineitems": [],
             "metadata": [],
@@ -209,7 +209,7 @@ with UnifiedTo(
             "status": shared.AccountingCreditmemoStatus.AUTHORIZED,
             "tax_amount": 0.0,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2025-10-16T12:06:59.439Z"),
+            "updated_at": parse_datetime("2025-10-17T04:08:50.056Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -314,7 +314,7 @@ with UnifiedTo(
             "creditmemo_number": "CM-99537",
             "currency": "AUD",
             "discount_amount": 0.0,
-            "id": "17f13c8f-7bb1-406f-8726-1595e33ebd2c",
+            "id": "64a0d8ae-3990-4ab6-9cac-fa4426e69249",
             "issued_at": parse_datetime("2023-09-20T01:47:01.571Z"),
             "lineitems": [],
             "metadata": [],
@@ -324,7 +324,7 @@ with UnifiedTo(
             "status": shared.AccountingCreditmemoStatus.AUTHORIZED,
             "tax_amount": 0.0,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2025-10-16T12:06:59.439Z"),
+            "updated_at": parse_datetime("2025-10-17T04:08:50.056Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

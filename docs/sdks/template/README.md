@@ -42,10 +42,10 @@ with UnifiedTo(
             "dockerfile": "FROM ubuntu:24.04\nRUN apt-get update",
             "gpu_count": 2.0,
             "gpu_model": shared.ComputeTemplateGpuModel.NVIDIA_GH200,
-            "id": "87326c00-9137-481a-8c02-20332c19fca9",
+            "id": "d254eacb-a300-48a9-9626-01fa3673a098",
             "image": "jaunty-tarragon/demum:5.2",
             "is_public": False,
-            "last_used_at": parse_datetime("2026-05-09T01:23:32.991Z"),
+            "last_used_at": parse_datetime("2026-05-09T22:27:05.567Z"),
             "memory_mb": 8192.0,
             "metadata": [],
             "name": "online-matrix",
@@ -53,7 +53,7 @@ with UnifiedTo(
                 8080.0,
             ],
             "status": shared.ComputeTemplateStatus.OTHER,
-            "updated_at": parse_datetime("2025-03-14T09:10:32.699Z"),
+            "updated_at": parse_datetime("2025-03-14T22:40:07.973Z"),
         },
         "connection_id": "<id>",
     })
@@ -225,7 +225,7 @@ with UnifiedTo(
 
 ## list_compute_templates
 
-Returns a list of ComputeTemplates. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of ComputeTemplates. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -271,7 +271,7 @@ with UnifiedTo(
 
 ## list_printing_templates
 
-Returns a list of PrintingTemplates. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of PrintingTemplates. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -317,7 +317,7 @@ with UnifiedTo(
 
 ## list_signing_templates
 
-Returns a list of SigningTemplates. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of SigningTemplates. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -388,10 +388,10 @@ with UnifiedTo(
             "dockerfile": "FROM ubuntu:24.04\nRUN apt-get update",
             "gpu_count": 2.0,
             "gpu_model": shared.ComputeTemplateGpuModel.NVIDIA_GH200,
-            "id": "39a5471e-278a-4278-9b00-93c4e8c24cf7",
+            "id": "18a7fc1d-e910-48a9-8480-94aaeba0a7c3",
             "image": "jaunty-tarragon/demum:5.2",
             "is_public": False,
-            "last_used_at": parse_datetime("2026-05-09T01:23:32.996Z"),
+            "last_used_at": parse_datetime("2026-05-09T22:27:05.577Z"),
             "memory_mb": 8192.0,
             "metadata": [],
             "name": "online-matrix",
@@ -399,7 +399,7 @@ with UnifiedTo(
                 8080.0,
             ],
             "status": shared.ComputeTemplateStatus.OTHER,
-            "updated_at": parse_datetime("2025-03-14T09:10:32.703Z"),
+            "updated_at": parse_datetime("2025-03-14T22:40:07.979Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -503,10 +503,10 @@ with UnifiedTo(
             "dockerfile": "FROM ubuntu:24.04\nRUN apt-get update",
             "gpu_count": 2.0,
             "gpu_model": shared.ComputeTemplateGpuModel.NVIDIA_GH200,
-            "id": "39a5471e-278a-4278-9b00-93c4e8c24cf7",
+            "id": "18a7fc1d-e910-48a9-8480-94aaeba0a7c3",
             "image": "jaunty-tarragon/demum:5.2",
             "is_public": False,
-            "last_used_at": parse_datetime("2026-05-09T01:23:32.996Z"),
+            "last_used_at": parse_datetime("2026-05-09T22:27:05.577Z"),
             "memory_mb": 8192.0,
             "metadata": [],
             "name": "online-matrix",
@@ -514,7 +514,7 @@ with UnifiedTo(
                 8080.0,
             ],
             "status": shared.ComputeTemplateStatus.OTHER,
-            "updated_at": parse_datetime("2025-03-14T09:10:32.703Z"),
+            "updated_at": parse_datetime("2025-03-14T22:40:07.979Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

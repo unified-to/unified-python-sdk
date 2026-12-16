@@ -58,7 +58,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-12-29T04:15:21.195Z"),
             "currency": "WST",
             "description": "Vulgaris cruciamentum hic numquam tutamen.",
-            "id": "cbd7b5e2-78b6-440a-81f4-8a86ce7731b1",
+            "id": "1a2b9472-72e7-4d0d-bea9-8ba1eea5f36a",
             "image_url": "https://picsum.photos/seed/3ZlSMHUYq/1895/67",
             "is_active": False,
             "language_locale": "cibus",
@@ -69,10 +69,10 @@ with UnifiedTo(
                 {
                     "alt": "Amoveo cinis demulceo tutamen.",
                     "height": 283.0,
-                    "id": "cc9dcc74-f666-4e65-ba55-beb5d6da8b29",
+                    "id": "0474c01b-c45c-475d-b52a-f3349739d1a4",
                     "metadata": [
                         {
-                            "id": "7254e3c1-b652-4fe2-896f-c361e4456dc4",
+                            "id": "b085c19f-923b-443b-a0b5-ea7310146235",
                             "slug": "taedium",
                             "value": "censura",
                         },
@@ -98,7 +98,7 @@ with UnifiedTo(
                     "type": shared.CommerceTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2024-05-09T14:50:01.237Z"),
+            "updated_at": parse_datetime("2024-05-09T23:26:02.653Z"),
             "web_url": "https://formal-declaration.info/",
         },
         "connection_id": "<id>",
@@ -161,7 +161,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2021-07-18T10:32:01.414Z"),
             "currency": "ALL",
             "description": "Accendo sophismata verus.",
-            "id": "f3267b50-83c8-4c3e-8551-eec19a5661e7",
+            "id": "af342a15-a2ab-402e-9b59-c0249d7d28c0",
             "is_active": False,
             "is_hq": True,
             "language_locale": "it",
@@ -182,7 +182,7 @@ with UnifiedTo(
                 },
             ],
             "timezone": "America/Toronto",
-            "updated_at": parse_datetime("2023-07-11T04:20:49.177Z"),
+            "updated_at": parse_datetime("2023-07-11T13:29:53.131Z"),
         },
         "connection_id": "<id>",
     })
@@ -495,7 +495,7 @@ with UnifiedTo(
 
 ## list_calendar_locations
 
-Returns a list of CalendarLocations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of CalendarLocations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -541,7 +541,7 @@ with UnifiedTo(
 
 ## list_clubs_locations
 
-Returns a list of ClubsLocations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of ClubsLocations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -587,7 +587,7 @@ with UnifiedTo(
 
 ## list_commerce_locations
 
-Returns a list of CommerceLocations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of CommerceLocations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -679,7 +679,7 @@ with UnifiedTo(
 
 ## list_healthcare_locations
 
-Returns a list of HealthcareLocations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HealthcareLocations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -725,7 +725,7 @@ with UnifiedTo(
 
 ## list_hris_locations
 
-Returns a list of HrisLocations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisLocations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -802,7 +802,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-12-29T04:15:21.195Z"),
             "currency": "WST",
             "description": "Vulgaris cruciamentum hic numquam tutamen.",
-            "id": "21e330aa-5de9-4925-a16e-128bb1df8d1c",
+            "id": "08e00a89-238a-4ed3-9006-a5d4dd5ac5bb",
             "image_url": "https://picsum.photos/seed/3ZlSMHUYq/1895/67",
             "is_active": False,
             "language_locale": "cibus",
@@ -813,10 +813,10 @@ with UnifiedTo(
                 {
                     "alt": "Amoveo cinis demulceo tutamen.",
                     "height": 283.0,
-                    "id": "f8f44982-8da5-4618-af5f-1e26ac12e4a1",
+                    "id": "2777e3f7-fb1e-4a4b-bdbe-74590a7030c1",
                     "metadata": [
                         {
-                            "id": "fa041779-6dd2-453e-a0b7-63b1a60403d5",
+                            "id": "03523673-e5ea-40a1-98d0-d2113af84696",
                             "slug": "taedium",
                             "value": "censura",
                         },
@@ -842,7 +842,7 @@ with UnifiedTo(
                     "type": shared.CommerceTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2024-05-09T14:50:01.242Z"),
+            "updated_at": parse_datetime("2024-05-09T23:26:02.657Z"),
             "web_url": "https://formal-declaration.info/",
         },
         "connection_id": "<id>",
@@ -906,7 +906,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2021-07-18T10:32:01.414Z"),
             "currency": "ALL",
             "description": "Accendo sophismata verus.",
-            "id": "b4f3e65a-5b44-47fd-a6ec-72aac85806cc",
+            "id": "afa30a6b-0367-41c3-b3ff-d17b2fce8a2f",
             "is_active": False,
             "is_hq": True,
             "language_locale": "it",
@@ -927,7 +927,7 @@ with UnifiedTo(
                 },
             ],
             "timezone": "America/Toronto",
-            "updated_at": parse_datetime("2023-07-11T04:20:49.180Z"),
+            "updated_at": parse_datetime("2023-07-11T13:29:53.133Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1084,7 +1084,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-12-29T04:15:21.195Z"),
             "currency": "WST",
             "description": "Vulgaris cruciamentum hic numquam tutamen.",
-            "id": "21e330aa-5de9-4925-a16e-128bb1df8d1c",
+            "id": "08e00a89-238a-4ed3-9006-a5d4dd5ac5bb",
             "image_url": "https://picsum.photos/seed/3ZlSMHUYq/1895/67",
             "is_active": False,
             "language_locale": "cibus",
@@ -1095,10 +1095,10 @@ with UnifiedTo(
                 {
                     "alt": "Amoveo cinis demulceo tutamen.",
                     "height": 283.0,
-                    "id": "f8f44982-8da5-4618-af5f-1e26ac12e4a1",
+                    "id": "2777e3f7-fb1e-4a4b-bdbe-74590a7030c1",
                     "metadata": [
                         {
-                            "id": "fa041779-6dd2-453e-a0b7-63b1a60403d5",
+                            "id": "03523673-e5ea-40a1-98d0-d2113af84696",
                             "slug": "taedium",
                             "value": "censura",
                         },
@@ -1124,7 +1124,7 @@ with UnifiedTo(
                     "type": shared.CommerceTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2024-05-09T14:50:01.242Z"),
+            "updated_at": parse_datetime("2024-05-09T23:26:02.657Z"),
             "web_url": "https://formal-declaration.info/",
         },
         "connection_id": "<id>",
@@ -1188,7 +1188,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2021-07-18T10:32:01.414Z"),
             "currency": "ALL",
             "description": "Accendo sophismata verus.",
-            "id": "b4f3e65a-5b44-47fd-a6ec-72aac85806cc",
+            "id": "afa30a6b-0367-41c3-b3ff-d17b2fce8a2f",
             "is_active": False,
             "is_hq": True,
             "language_locale": "it",
@@ -1209,7 +1209,7 @@ with UnifiedTo(
                 },
             ],
             "timezone": "America/Toronto",
-            "updated_at": parse_datetime("2023-07-11T04:20:49.180Z"),
+            "updated_at": parse_datetime("2023-07-11T13:29:53.133Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

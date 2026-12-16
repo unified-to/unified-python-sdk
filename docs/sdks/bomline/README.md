@@ -34,11 +34,11 @@ with UnifiedTo(
         "plm_bomline": {
             "created_at": parse_datetime("2022-04-02T07:09:29.598Z"),
             "effective_at": parse_datetime("2022-04-02T07:09:29.598Z"),
-            "id": "99046b45-8d69-4f68-8395-bd265c6af3ba",
+            "id": "435b2de6-1293-4e4e-becf-1f3e57446155",
             "quantity": 7.0,
             "reference_designators": [],
             "unit_of_measure": "EA",
-            "updated_at": parse_datetime("2023-04-26T23:27:45.147Z"),
+            "updated_at": parse_datetime("2023-04-27T05:08:14.325Z"),
         },
         "connection_id": "<id>",
     })
@@ -116,7 +116,7 @@ with UnifiedTo(
 
 ## list_plm_bomlines
 
-Returns a list of PlmBomlines. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of PlmBomlines. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -183,11 +183,11 @@ with UnifiedTo(
         "plm_bomline": {
             "created_at": parse_datetime("2022-04-02T07:09:29.598Z"),
             "effective_at": parse_datetime("2022-04-02T07:09:29.598Z"),
-            "id": "58f3caf3-9e07-48ee-aa77-6396efd5da4e",
+            "id": "f57a8b9a-a6b6-41e3-a5c3-cbc7d5c3009d",
             "quantity": 7.0,
             "reference_designators": [],
             "unit_of_measure": "EA",
-            "updated_at": parse_datetime("2023-04-26T23:27:45.148Z"),
+            "updated_at": parse_datetime("2023-04-27T05:08:14.325Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -287,11 +287,11 @@ with UnifiedTo(
         "plm_bomline": {
             "created_at": parse_datetime("2022-04-02T07:09:29.598Z"),
             "effective_at": parse_datetime("2022-04-02T07:09:29.598Z"),
-            "id": "58f3caf3-9e07-48ee-aa77-6396efd5da4e",
+            "id": "f57a8b9a-a6b6-41e3-a5c3-cbc7d5c3009d",
             "quantity": 7.0,
             "reference_designators": [],
             "unit_of_measure": "EA",
-            "updated_at": parse_datetime("2023-04-26T23:27:45.148Z"),
+            "updated_at": parse_datetime("2023-04-27T05:08:14.325Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

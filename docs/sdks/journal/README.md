@@ -37,16 +37,16 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-02-20T15:14:55.881Z"),
             "currency": "CAD",
             "description": "Constans adipisci.",
-            "id": "9a4ca356-3e4a-4199-b18e-5e74b516ba0e",
+            "id": "838e122d-a7da-4d62-986d-4fde8b3db2d6",
             "is_inclusive_of_tax": True,
             "lineitems": [],
             "metadata": [],
-            "posted_at": parse_datetime("2023-12-06T23:42:18.486Z"),
+            "posted_at": parse_datetime("2023-12-07T13:37:31.308Z"),
             "reference": "JE-78884",
             "source": "crustulum",
             "status": shared.AccountingJournalStatus.VOID,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2022-01-26T09:08:30.107Z"),
+            "updated_at": parse_datetime("2022-01-26T16:13:59.281Z"),
         },
         "connection_id": "<id>",
     })
@@ -124,7 +124,7 @@ with UnifiedTo(
 
 ## list_accounting_journals
 
-Returns a list of AccountingJournals. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of AccountingJournals. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -194,16 +194,16 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-02-20T15:14:55.881Z"),
             "currency": "CAD",
             "description": "Constans adipisci.",
-            "id": "6d5bb487-0882-4065-ab47-9bf85025aedd",
+            "id": "098f8883-726c-4055-a353-cae5756733e2",
             "is_inclusive_of_tax": True,
             "lineitems": [],
             "metadata": [],
-            "posted_at": parse_datetime("2023-12-06T23:42:18.492Z"),
+            "posted_at": parse_datetime("2023-12-07T13:37:31.315Z"),
             "reference": "JE-78884",
             "source": "crustulum",
             "status": shared.AccountingJournalStatus.VOID,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2022-01-26T09:08:30.110Z"),
+            "updated_at": parse_datetime("2022-01-26T16:13:59.284Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -306,16 +306,16 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-02-20T15:14:55.881Z"),
             "currency": "CAD",
             "description": "Constans adipisci.",
-            "id": "6d5bb487-0882-4065-ab47-9bf85025aedd",
+            "id": "098f8883-726c-4055-a353-cae5756733e2",
             "is_inclusive_of_tax": True,
             "lineitems": [],
             "metadata": [],
-            "posted_at": parse_datetime("2023-12-06T23:42:18.492Z"),
+            "posted_at": parse_datetime("2023-12-07T13:37:31.315Z"),
             "reference": "JE-78884",
             "source": "crustulum",
             "status": shared.AccountingJournalStatus.VOID,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2022-01-26T09:08:30.110Z"),
+            "updated_at": parse_datetime("2022-01-26T16:13:59.284Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

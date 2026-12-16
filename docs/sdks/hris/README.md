@@ -136,32 +136,32 @@ with UnifiedTo(
                 "region": "Vermont",
                 "region_code": "MI",
             },
-            "approved_at": parse_datetime("2021-09-20T17:42:58.552Z"),
+            "approved_at": parse_datetime("2021-09-20T18:14:25.942Z"),
             "breaks": [
                 {
                     "duration_minutes": 51.0,
-                    "end_at": parse_datetime("2024-03-12T02:24:16.844Z"),
-                    "id": "ee9e5ee2-eaf6-43bc-bee7-41311ff9e8e7",
+                    "end_at": parse_datetime("2024-03-12T14:30:14.452Z"),
+                    "id": "f75755d3-745d-4672-925a-f91696597de4",
                     "is_paid": False,
                     "name": "Lunch",
-                    "start_at": parse_datetime("2023-11-22T09:29:29.817Z"),
+                    "start_at": parse_datetime("2023-11-22T20:10:20.846Z"),
                 },
             ],
             "created_at": parse_datetime("2021-08-10T19:43:18.452Z"),
             "currency": "EUR",
             "declared_tips_amount": 54.0,
             "employee_user_id": "<id>",
-            "end_at": parse_datetime("2024-05-21T20:41:11.727Z"),
+            "end_at": parse_datetime("2024-05-22T09:41:33.427Z"),
             "hourly_rate": 16.0,
             "hours": 10.0,
-            "id": "cee702f4-12bd-4288-bd10-b606b8df34ee",
+            "id": "84619be9-2833-485f-9e0b-bc807640a3ac",
             "job_name": "Human Accountability Administrator",
             "metadata": [],
             "non_cash_tips_amount": 167.0,
-            "start_at": parse_datetime("2021-11-13T16:57:21.321Z"),
+            "start_at": parse_datetime("2021-11-13T18:10:18.158Z"),
             "status": shared.HrisAttendanceStatus.OPEN,
             "timezone": "Africa/Ouagadougou",
-            "updated_at": parse_datetime("2022-01-24T13:35:04.430Z"),
+            "updated_at": parse_datetime("2022-01-24T15:43:15.998Z"),
         },
         "connection_id": "<id>",
     })
@@ -218,7 +218,7 @@ with UnifiedTo(
             "country_code": "US",
             "created_at": parse_datetime("2019-11-16T16:43:45.976Z"),
             "currency": "USD",
-            "id": "0c5b0f2c-3ae4-4ad1-ad54-82032244f168",
+            "id": "024f3015-6ea3-4b42-94ef-9905cdf2a114",
             "is_primary": True,
             "metadata": [],
             "name": "Rafaela Romaguera - Checking",
@@ -226,7 +226,7 @@ with UnifiedTo(
             "routing_number": "021172195",
             "split_amount": 98.0,
             "split_type": shared.SplitType.PERCENTAGE,
-            "updated_at": parse_datetime("2025-08-14T19:18:59.881Z"),
+            "updated_at": parse_datetime("2025-08-15T15:36:58.870Z"),
         },
         "connection_id": "<id>",
     })
@@ -285,13 +285,13 @@ with UnifiedTo(
             "employer_contribution_max_amount": 179093.0,
             "employer_contribution_type": shared.EmployerContributionType.PERCENTAGE,
             "frequency": shared.HrisBenefitFrequency.MONTH,
-            "id": "69b750a5-79da-48b4-83ae-f5c227a30782",
+            "id": "c738a689-e106-4b88-a201-e6f081185f76",
             "is_active": False,
             "metadata": [],
             "name": "Unbranded Wooden Keyboard",
             "tax": shared.Tax.PRE_TAX,
             "type": shared.HrisBenefitType.EMPLOYER_TAX_CONTRIBUTION,
-            "updated_at": parse_datetime("2025-08-07T00:59:35.458Z"),
+            "updated_at": parse_datetime("2025-08-07T20:48:01.000Z"),
         },
         "connection_id": "<id>",
     })
@@ -350,11 +350,11 @@ with UnifiedTo(
                 "region_code": "DE",
             },
             "created_at": parse_datetime("2021-05-02T22:27:38.970Z"),
-            "id": "ee81a609-975a-4b74-904d-31553554f301",
+            "id": "611ad369-6519-4c5b-a9eb-a803fa00ae4d",
             "legal_name": "Robel LLC LLC",
             "metadata": [],
             "name": "Robel LLC",
-            "updated_at": parse_datetime("2026-12-02T05:22:50.440Z"),
+            "updated_at": parse_datetime("2026-12-03T06:14:19.375Z"),
         },
         "connection_id": "<id>",
     })
@@ -411,15 +411,15 @@ with UnifiedTo(
             "employer_type": shared.EmployerType.PERCENTAGE,
             "frequency": shared.HrisDeductionFrequency.ONE_TIME,
             "garnishment_type": shared.GarnishmentType.CHILD_SUPPORT,
-            "id": "0ae6e98b-65b9-4282-8bf2-73bd6e7b9b92",
+            "id": "fde45c83-0b5b-49f2-94fb-76ecbfe62c24",
             "is_active": True,
             "loan_identifier": "9M6VMN15",
             "max_amount": 21794.0,
             "metadata": [],
             "notes": "Tepidus colligo.",
-            "start_at": parse_datetime("2025-04-26T02:27:59.568Z"),
+            "start_at": parse_datetime("2025-04-26T21:30:34.582Z"),
             "type": shared.HrisDeductionType.FIXED,
-            "updated_at": parse_datetime("2024-04-25T01:17:49.867Z"),
+            "updated_at": parse_datetime("2024-04-25T16:41:05.942Z"),
         },
         "connection_id": "<id>",
     })
@@ -477,7 +477,7 @@ with UnifiedTo(
             "has_hd_encrypted": True,
             "has_password_manager": True,
             "has_screenlock": False,
-            "id": "fbc9f51c-919a-493d-b2e2-c9702233d718",
+            "id": "82fba468-4ec3-47da-af7b-77f8aa970cea",
             "is_missing": False,
             "manufacturer": "Erdman - Huels",
             "metadata": [],
@@ -485,7 +485,7 @@ with UnifiedTo(
             "name": "nedra-laptop",
             "os": "program",
             "os_version": "4.14.16",
-            "updated_at": parse_datetime("2023-07-08T16:22:07.315Z"),
+            "updated_at": parse_datetime("2023-07-09T06:12:46.346Z"),
             "version": "2.15.16",
         },
         "connection_id": "<id>",
@@ -539,10 +539,10 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-10-27T11:47:26.086Z"),
             "document_url": "https://important-puppet.biz/",
             "filename": "soupy_traditionalism.map",
-            "id": "3b115306-07d4-422b-8927-33229cd95629",
+            "id": "c3d1b0c9-923f-4b11-8fb7-4f8f599687e4",
             "metadata": [],
             "type": shared.HrisDocumentType.POLICY,
-            "updated_at": parse_datetime("2025-11-21T08:10:44.256Z"),
+            "updated_at": parse_datetime("2025-11-22T02:45:10.042Z"),
         },
         "connection_id": "<id>",
     })
@@ -596,12 +596,12 @@ with UnifiedTo(
             "created_at": parse_datetime("2019-01-26T12:44:52.326Z"),
             "currency": "USD",
             "frequency": shared.HrisEarningFrequency.SEMIMONTHLY,
-            "id": "bb13e8b0-d427-4afd-9b14-75d7f253343b",
+            "id": "e20d60dd-7ab9-48d7-a4e0-a4bc42170aaa",
             "metadata": [],
             "notes": "Beatae degusto decipio volo sum.",
-            "start_at": parse_datetime("2022-08-19T06:49:31.645Z"),
+            "start_at": parse_datetime("2022-08-19T18:07:29.335Z"),
             "status": shared.HrisEarningStatus.ENDED,
-            "updated_at": parse_datetime("2020-02-16T04:58:12.436Z"),
+            "updated_at": parse_datetime("2020-02-16T08:19:13.452Z"),
         },
         "connection_id": "<id>",
     })
@@ -652,114 +652,113 @@ with UnifiedTo(
     res = unified_to.hris.create_hris_employee(request={
         "hris_employee": {
             "address": {
-                "address1": "2702 Orlo Lake",
-                "address2": "Apt. 163",
-                "city": "Emardton",
+                "address1": "1636 Anissa Circle",
+                "address2": "Suite 844",
+                "city": "North Breanneberg",
                 "country_code": "US",
-                "postal_code": "84400-1711",
-                "region": "California",
-                "region_code": "AZ",
+                "postal_code": "18978",
+                "region": "South Dakota",
+                "region_code": "MN",
             },
-            "bio": "awareness supporter, grad",
+            "bio": "sushi devotee, singer",
             "compensation": [
                 {
-                    "amount": 152000.0,
+                    "amount": 159000.0,
                     "currency": "USD",
                     "frequency": shared.HrisCompensationFrequency.YEAR,
-                    "notes": "Tergeo laborum laboriosam tutis.",
+                    "notes": "Soleo.",
                     "start_at": parse_datetime("2019-09-16T15:08:53.262Z"),
-                    "type": shared.HrisCompensationType.HOURLY,
+                    "type": shared.HrisCompensationType.COMMISSION,
                 },
             ],
             "created_at": parse_datetime("2019-09-16T15:08:53.262Z"),
             "currency": "USD",
-            "date_of_birth": parse_datetime("2001-04-22"),
+            "date_of_birth": parse_datetime("1989-02-27"),
             "emails": [
                 {
                     "email": "milo.padberg@known-petal.com",
                     "type": shared.HrisEmailType.WORK,
                 },
             ],
-            "employee_number": "Ot169CGuCk",
+            "employee_number": "3qaL1eiPnL",
             "employment_status": shared.EmploymentStatus.ACTIVE,
-            "employment_type": shared.HrisEmployeeEmploymentType.PART_TIME,
+            "employment_type": shared.HrisEmployeeEmploymentType.INTERN,
             "first_name": "Milo",
-            "flsa_status": shared.FlsaStatus.EXEMPT,
-            "gender": shared.HrisEmployeeGender.INTERSEX,
-            "has_mfa": False,
+            "flsa_status": shared.FlsaStatus.NON_EXEMPT,
+            "gender": shared.HrisEmployeeGender.TRANS,
+            "has_mfa": True,
             "hired_at": parse_datetime("2019-09-16T15:08:53.262Z"),
-            "id": "fec07afc-8ce5-4a76-ba73-ae42ff6c0e9c",
-            "image_url": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/85.jpg",
+            "id": "4fd04585-4c8e-4b2e-a9ee-2a4b66be279e",
+            "image_url": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/52.jpg",
             "is_i9_verified": False,
             "job_level": "Intermediate",
-            "language_locale": "in",
+            "language_locale": "en",
             "last_name": "Padberg",
             "locations": [],
-            "marital_status": shared.HrisEmployeeMaritalStatus.MARRIED,
+            "marital_status": shared.HrisEmployeeMaritalStatus.SINGLE,
             "metadata": [
                 {
                     "extra_data": {
                         "display_name": "Custom Property",
                     },
                     "format_": shared.HrisMetadataFormat.TEXT,
-                    "id": "94b15355-b0f4-471c-828f-77a153f3fa7c",
+                    "id": "a848a1bf-ac65-4f1a-a25f-a8014b59d171",
                     "namespace": "custom",
                     "slug": "custom_property",
-                    "value": "celo",
+                    "value": "teneo",
                 },
             ],
             "name": "Milo Padberg",
-            "pay_frequency": shared.PayFrequency.WEEK,
-            "pronouns": "she/her",
+            "pay_frequency": shared.PayFrequency.BIWEEKLY,
+            "pronouns": "he/him",
             "relationships": [
                 {
                     "emails": [
                         {
-                            "email": "oscar.padberg@gmail.com",
+                            "email": "amanda.padberg@outlook.com",
                         },
                     ],
-                    "name": "Oscar Padberg",
-                    "type": shared.HrisEmployeerelationshipType.SIBLING,
+                    "name": "Amanda Padberg",
+                    "type": shared.HrisEmployeerelationshipType.CHILD,
                 },
                 {
                     "emails": [
                         {
-                            "email": "norene.padberg@outlook.com",
+                            "email": "alex.padberg@hotmail.com",
                         },
                     ],
-                    "name": "Norene Padberg",
-                    "type": shared.HrisEmployeerelationshipType.OTHER,
+                    "name": "Alex Padberg",
+                    "type": shared.HrisEmployeerelationshipType.EMERGENCY,
                 },
             ],
-            "salutation": "Mr.",
+            "salutation": "Miss",
             "seniority_started_at": parse_datetime("2019-09-16T15:08:53.262Z"),
             "service_started_at": parse_datetime("2019-09-16T15:08:53.262Z"),
-            "ssn_sin": "578-43-0805",
-            "storage_quota_allocated": 1590710.0,
-            "storage_quota_available": 7688906.0,
-            "storage_quota_used": 952356.0,
+            "skills": [
+                {
+                    "level": "Advanced",
+                    "name": "Customer Service",
+                },
+            ],
+            "ssn_sin": "755-85-7843",
+            "storage_quota_allocated": 8366932.0,
+            "storage_quota_available": 1546194.0,
+            "storage_quota_used": 657657.0,
             "telephones": [
                 {
                     "telephone": "(980) 337-0594",
-                    "type": shared.HrisTelephoneType.FAX,
+                    "type": shared.HrisTelephoneType.WORK,
+                },
+                {
+                    "telephone": "(840) 216-6463",
+                    "type": shared.HrisTelephoneType.WORK,
                 },
             ],
             "timeoff_days_total": 17.0,
-            "timeoff_days_used": 9.0,
-            "timezone": "Europe/Ljubljana",
+            "timeoff_days_used": 11.0,
+            "timezone": "America/Nome",
             "title": "Corporate Functionality Executive",
-            "updated_at": parse_datetime("2023-03-25T11:12:43.562Z"),
-            "visas": [
-                {
-                    "country_code": "GB",
-                    "expires_at": parse_datetime("2024-12-12"),
-                    "issued_at": parse_datetime("2019-09-16"),
-                    "number": "5IAUGV7U7",
-                    "original_type": "L-1",
-                    "status": shared.HrisVisaStatus.ACTIVE,
-                    "type": shared.HrisVisaType.VISA,
-                },
-            ],
+            "updated_at": parse_datetime("2023-11-30T00:38:56.602Z"),
         },
         "connection_id": "<id>",
     })
@@ -811,12 +810,12 @@ with UnifiedTo(
         "hris_group": {
             "created_at": parse_datetime("2023-11-01T13:13:40.714Z"),
             "description": "Umbra comptus temporibus.",
-            "id": "b069003f-e286-4e5b-8f16-66ccff431b9f",
+            "id": "8f2cff51-a021-41ef-aaec-ea43c3a90555",
             "is_active": False,
             "metadata": [],
             "name": "Computers",
             "type": shared.HrisGroupType.BRANCH,
-            "updated_at": parse_datetime("2026-07-08T03:57:02.963Z"),
+            "updated_at": parse_datetime("2026-07-09T01:27:24.951Z"),
         },
         "connection_id": "<id>",
     })
@@ -870,11 +869,11 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-10-28T01:13:19.491Z"),
             "description": "Bonus vobis creator tabella callide cavus triumphus caveo abbas patria.",
             "employment_type": shared.HrisJobEmploymentType.FREELANCE,
-            "id": "360c9ac6-109c-4c67-89aa-ad172a2a2be0",
+            "id": "ebe7e55a-4ed8-4997-8b21-5d0f3c840669",
             "is_active": False,
             "metadata": [],
             "name": "Customer Security Assistant",
-            "updated_at": parse_datetime("2023-02-19T22:21:41.414Z"),
+            "updated_at": parse_datetime("2023-02-20T07:48:01.978Z"),
         },
         "connection_id": "<id>",
     })
@@ -936,7 +935,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2021-07-18T10:32:01.414Z"),
             "currency": "ALL",
             "description": "Accendo sophismata verus.",
-            "id": "f3267b50-83c8-4c3e-8551-eec19a5661e7",
+            "id": "af342a15-a2ab-402e-9b59-c0249d7d28c0",
             "is_active": False,
             "is_hq": True,
             "language_locale": "it",
@@ -957,7 +956,7 @@ with UnifiedTo(
                 },
             ],
             "timezone": "America/Toronto",
-            "updated_at": parse_datetime("2023-07-11T04:20:49.177Z"),
+            "updated_at": parse_datetime("2023-07-11T13:29:53.131Z"),
         },
         "connection_id": "<id>",
     })
@@ -1014,13 +1013,13 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-06-23T02:10:00.789Z"),
             "description": "Ea commodo turbo.",
             "domain": "Music",
-            "id": "8812b495-6bbe-4239-9961-cf143a552e76",
+            "id": "db705136-9476-4df9-a3c2-4662f5cf5236",
             "is_active": False,
             "metadata": [],
             "name": "Chief Accountability Representative",
             "subcategory": "Granite",
             "type": shared.HrisTaxonomyType.KNOWLEDGE,
-            "updated_at": parse_datetime("2023-06-10T02:52:07.094Z"),
+            "updated_at": parse_datetime("2023-06-10T08:15:05.082Z"),
             "url": "https://happy-go-lucky-devastation.com",
         },
         "connection_id": "<id>",
@@ -1078,7 +1077,7 @@ with UnifiedTo(
             "extra_withholding_amount": 10.0,
             "filing_status": shared.FilingStatus.QUALIFYING_SURVIVOR,
             "form": shared.Form.STATE_FORM,
-            "id": "cac0012a-bf43-42c7-a374-b150ea911356",
+            "id": "b131f9c9-7219-470b-ae6d-7b0b9560ceac",
             "is_exempt": False,
             "is_resident": True,
             "jurisdiction": "MI",
@@ -1086,7 +1085,7 @@ with UnifiedTo(
             "metadata": [],
             "override_amount": 19.0,
             "override_type": shared.OverrideType.FIXED_AMOUNT,
-            "updated_at": parse_datetime("2026-10-25T08:26:11.004Z"),
+            "updated_at": parse_datetime("2026-10-26T08:39:02.557Z"),
         },
         "connection_id": "<id>",
     })
@@ -1136,7 +1135,7 @@ with UnifiedTo(
 
     res = unified_to.hris.create_hris_timeoff(request={
         "hris_timeoff": {
-            "approved_at": parse_datetime("2022-02-27T13:04:55.494Z"),
+            "approved_at": parse_datetime("2022-02-27T14:58:47.702Z"),
             "attachments": [
                 {
                     "content_type": "application/pdf",
@@ -1150,16 +1149,16 @@ with UnifiedTo(
             "created_at": parse_datetime("2021-10-06T18:00:20.615Z"),
             "duration": 4.0,
             "duration_type": shared.DurationType.DAY,
-            "end_at": parse_datetime("2025-02-01T21:07:48.476Z"),
-            "id": "1b9f789c-8ace-403e-ba1c-d0529e2349d1",
+            "end_at": parse_datetime("2025-02-02T13:09:16.149Z"),
+            "id": "a027017f-26b0-4b8b-b083-ee621217d3f6",
             "is_paid": True,
             "metadata": [],
             "original_type": "blandior ventus",
             "reason": "tam",
-            "start_at": parse_datetime("2023-09-25T15:01:39.799Z"),
+            "start_at": parse_datetime("2023-09-26T00:30:56.168Z"),
             "status": shared.HrisTimeoffStatus.DENIED,
             "type": shared.HrisTimeoffType.IN_LIEU,
-            "updated_at": parse_datetime("2022-07-21T03:26:22.039Z"),
+            "updated_at": parse_datetime("2022-07-21T07:13:57.113Z"),
             "user_id": "<id>",
         },
         "connection_id": "<id>",
@@ -1210,7 +1209,7 @@ with UnifiedTo(
 
     res = unified_to.hris.create_hris_timeshift(request={
         "hris_timeshift": {
-            "approved_at": parse_datetime("2022-08-09T22:51:20.288Z"),
+            "approved_at": parse_datetime("2022-08-10T09:16:52.654Z"),
             "compensation": [
                 {
                     "amount": 76761.0,
@@ -1222,13 +1221,13 @@ with UnifiedTo(
             ],
             "created_at": parse_datetime("2019-07-01T23:53:15.738Z"),
             "employee_user_id": "<id>",
-            "end_at": parse_datetime("2026-11-20T10:44:52.447Z"),
+            "end_at": parse_datetime("2026-11-21T11:32:08.701Z"),
             "hours": 6.0,
-            "id": "06485a4b-2ab8-4a65-ae74-fedb58d5cc1b",
+            "id": "f6045f25-0054-40a0-9c3c-88c817896fc6",
             "is_approved": False,
             "metadata": [],
-            "start_at": parse_datetime("2023-08-12T07:12:29.876Z"),
-            "updated_at": parse_datetime("2021-07-16T22:43:00.362Z"),
+            "start_at": parse_datetime("2023-08-12T21:00:30.228Z"),
+            "updated_at": parse_datetime("2021-07-17T05:34:08.534Z"),
         },
         "connection_id": "<id>",
     })
@@ -2152,7 +2151,7 @@ with UnifiedTo(
 
 ## list_hris_attendances
 
-Returns a list of HrisAttendances. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisAttendances. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2198,7 +2197,7 @@ with UnifiedTo(
 
 ## list_hris_bankaccounts
 
-Returns a list of HrisBankaccounts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisBankaccounts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2244,7 +2243,7 @@ with UnifiedTo(
 
 ## list_hris_benefits
 
-Returns a list of HrisBenefits. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisBenefits. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2290,7 +2289,7 @@ with UnifiedTo(
 
 ## list_hris_companies
 
-Returns a list of HrisCompanies. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisCompanies. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2336,7 +2335,7 @@ with UnifiedTo(
 
 ## list_hris_deductions
 
-Returns a list of HrisDeductions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisDeductions. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2382,7 +2381,7 @@ with UnifiedTo(
 
 ## list_hris_devices
 
-Returns a list of HrisDevices. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisDevices. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2428,7 +2427,7 @@ with UnifiedTo(
 
 ## list_hris_documents
 
-Returns a list of HrisDocuments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisDocuments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2474,7 +2473,7 @@ with UnifiedTo(
 
 ## list_hris_earnings
 
-Returns a list of HrisEarnings. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisEarnings. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2520,7 +2519,7 @@ with UnifiedTo(
 
 ## list_hris_employees
 
-Returns a list of HrisEmployees. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisEmployees. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2566,7 +2565,7 @@ with UnifiedTo(
 
 ## list_hris_groups
 
-Returns a list of HrisGroups. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisGroups. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2612,7 +2611,7 @@ with UnifiedTo(
 
 ## list_hris_jobs
 
-Returns a list of HrisJobs. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisJobs. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2658,7 +2657,7 @@ with UnifiedTo(
 
 ## list_hris_locations
 
-Returns a list of HrisLocations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisLocations. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2704,7 +2703,7 @@ with UnifiedTo(
 
 ## list_hris_paycodes
 
-Returns a list of HrisPaycodes. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisPaycodes. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2750,7 +2749,7 @@ with UnifiedTo(
 
 ## list_hris_payrolls
 
-Returns a list of HrisPayrolls. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisPayrolls. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2796,7 +2795,7 @@ with UnifiedTo(
 
 ## list_hris_payslips
 
-Returns a list of HrisPayslips. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisPayslips. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2842,7 +2841,7 @@ with UnifiedTo(
 
 ## list_hris_taxonomies
 
-Returns a list of HrisTaxonomies. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisTaxonomies. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2888,7 +2887,7 @@ with UnifiedTo(
 
 ## list_hris_taxwithholdings
 
-Returns a list of HrisTaxwithholdings. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisTaxwithholdings. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2934,7 +2933,7 @@ with UnifiedTo(
 
 ## list_hris_timeoffs
 
-Returns a list of HrisTimeoffs. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisTimeoffs. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -2980,7 +2979,7 @@ with UnifiedTo(
 
 ## list_hris_timeshifts
 
-Returns a list of HrisTimeshifts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of HrisTimeshifts. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -3053,32 +3052,32 @@ with UnifiedTo(
                 "region": "Vermont",
                 "region_code": "MI",
             },
-            "approved_at": parse_datetime("2021-09-20T17:42:58.552Z"),
+            "approved_at": parse_datetime("2021-09-20T18:14:25.942Z"),
             "breaks": [
                 {
                     "duration_minutes": 51.0,
-                    "end_at": parse_datetime("2024-03-12T02:24:16.849Z"),
-                    "id": "e12cd7f1-da72-4fa3-b035-c86654174a30",
+                    "end_at": parse_datetime("2024-03-12T14:30:14.456Z"),
+                    "id": "3b6cc735-a17f-455e-a86e-ce4d328016a5",
                     "is_paid": False,
                     "name": "Lunch",
-                    "start_at": parse_datetime("2023-11-22T09:29:29.821Z"),
+                    "start_at": parse_datetime("2023-11-22T20:10:20.850Z"),
                 },
             ],
             "created_at": parse_datetime("2021-08-10T19:43:18.452Z"),
             "currency": "EUR",
             "declared_tips_amount": 54.0,
             "employee_user_id": "<id>",
-            "end_at": parse_datetime("2024-05-21T20:41:11.732Z"),
+            "end_at": parse_datetime("2024-05-22T09:41:33.432Z"),
             "hourly_rate": 16.0,
             "hours": 10.0,
-            "id": "7ff02414-a10d-4bc8-ab93-1b40cfa36241",
+            "id": "7a568b15-8b63-4061-b265-67d2919b2f40",
             "job_name": "Human Accountability Administrator",
             "metadata": [],
             "non_cash_tips_amount": 167.0,
-            "start_at": parse_datetime("2021-11-13T16:57:21.321Z"),
+            "start_at": parse_datetime("2021-11-13T18:10:18.158Z"),
             "status": shared.HrisAttendanceStatus.OPEN,
             "timezone": "Africa/Ouagadougou",
-            "updated_at": parse_datetime("2022-01-24T13:35:04.431Z"),
+            "updated_at": parse_datetime("2022-01-24T15:43:15.999Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3136,7 +3135,7 @@ with UnifiedTo(
             "country_code": "US",
             "created_at": parse_datetime("2019-11-16T16:43:45.976Z"),
             "currency": "USD",
-            "id": "32fe4b65-98a2-4b12-898b-323caa57e74d",
+            "id": "e1dde661-82e6-4583-9565-47b311a5fdd2",
             "is_primary": True,
             "metadata": [],
             "name": "Rafaela Romaguera - Checking",
@@ -3144,7 +3143,7 @@ with UnifiedTo(
             "routing_number": "021172195",
             "split_amount": 98.0,
             "split_type": shared.SplitType.PERCENTAGE,
-            "updated_at": parse_datetime("2025-08-14T19:18:59.886Z"),
+            "updated_at": parse_datetime("2025-08-15T15:36:58.877Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3204,13 +3203,13 @@ with UnifiedTo(
             "employer_contribution_max_amount": 179093.0,
             "employer_contribution_type": shared.EmployerContributionType.PERCENTAGE,
             "frequency": shared.HrisBenefitFrequency.MONTH,
-            "id": "624e02d9-d141-4c14-b954-ab03dbcef9ef",
+            "id": "c3f091e2-c949-4c16-a808-d370a852b1e1",
             "is_active": False,
             "metadata": [],
             "name": "Unbranded Wooden Keyboard",
             "tax": shared.Tax.PRE_TAX,
             "type": shared.HrisBenefitType.EMPLOYER_TAX_CONTRIBUTION,
-            "updated_at": parse_datetime("2025-08-07T00:59:35.464Z"),
+            "updated_at": parse_datetime("2025-08-07T20:48:01.012Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3270,11 +3269,11 @@ with UnifiedTo(
                 "region_code": "DE",
             },
             "created_at": parse_datetime("2021-05-02T22:27:38.970Z"),
-            "id": "00fcf312-ad5d-422c-bc6b-dc43d08ed3d1",
+            "id": "aef5c933-2228-4b5b-91c9-4affff95cbb5",
             "legal_name": "Robel LLC LLC",
             "metadata": [],
             "name": "Robel LLC",
-            "updated_at": parse_datetime("2026-12-02T05:22:50.444Z"),
+            "updated_at": parse_datetime("2026-12-03T06:14:19.382Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3332,15 +3331,15 @@ with UnifiedTo(
             "employer_type": shared.EmployerType.PERCENTAGE,
             "frequency": shared.HrisDeductionFrequency.ONE_TIME,
             "garnishment_type": shared.GarnishmentType.CHILD_SUPPORT,
-            "id": "efd926e2-cb46-4c46-bd12-95a759c7140b",
+            "id": "712e8fd9-8775-4632-952e-9118ba1c9010",
             "is_active": True,
             "loan_identifier": "9M6VMN15",
             "max_amount": 21794.0,
             "metadata": [],
             "notes": "Tepidus colligo.",
-            "start_at": parse_datetime("2025-04-26T02:27:59.572Z"),
+            "start_at": parse_datetime("2025-04-26T21:30:34.587Z"),
             "type": shared.HrisDeductionType.FIXED,
-            "updated_at": parse_datetime("2024-04-25T01:17:49.870Z"),
+            "updated_at": parse_datetime("2024-04-25T16:41:05.946Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3399,7 +3398,7 @@ with UnifiedTo(
             "has_hd_encrypted": True,
             "has_password_manager": True,
             "has_screenlock": False,
-            "id": "aa887e6e-bff2-4718-ab34-bec34b1bbaa2",
+            "id": "48a646fe-42ba-4fee-ae9b-16193213f93e",
             "is_missing": False,
             "manufacturer": "Erdman - Huels",
             "metadata": [],
@@ -3407,7 +3406,7 @@ with UnifiedTo(
             "name": "nedra-laptop",
             "os": "program",
             "os_version": "4.14.16",
-            "updated_at": parse_datetime("2023-07-08T16:22:07.318Z"),
+            "updated_at": parse_datetime("2023-07-09T06:12:46.349Z"),
             "version": "2.15.16",
         },
         "connection_id": "<id>",
@@ -3462,10 +3461,10 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-10-27T11:47:26.086Z"),
             "document_url": "https://important-puppet.biz/",
             "filename": "soupy_traditionalism.map",
-            "id": "cde5b31f-a61a-453f-87af-d9a8b63e04db",
+            "id": "5f8783aa-2d0a-49e3-bede-bf77d3ed250b",
             "metadata": [],
             "type": shared.HrisDocumentType.POLICY,
-            "updated_at": parse_datetime("2025-11-21T08:10:44.259Z"),
+            "updated_at": parse_datetime("2025-11-22T02:45:10.046Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3520,12 +3519,12 @@ with UnifiedTo(
             "created_at": parse_datetime("2019-01-26T12:44:52.326Z"),
             "currency": "USD",
             "frequency": shared.HrisEarningFrequency.SEMIMONTHLY,
-            "id": "8f6a8d7e-06cf-4a33-b955-af24a357aecd",
+            "id": "ab15a943-6a09-4f32-89ea-cb74cd6b9a22",
             "metadata": [],
             "notes": "Beatae degusto decipio volo sum.",
-            "start_at": parse_datetime("2022-08-19T06:49:31.648Z"),
+            "start_at": parse_datetime("2022-08-19T18:07:29.339Z"),
             "status": shared.HrisEarningStatus.ENDED,
-            "updated_at": parse_datetime("2020-02-16T04:58:12.437Z"),
+            "updated_at": parse_datetime("2020-02-16T08:19:13.454Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3577,114 +3576,113 @@ with UnifiedTo(
     res = unified_to.hris.patch_hris_employee(request={
         "hris_employee": {
             "address": {
-                "address1": "2702 Orlo Lake",
-                "address2": "Apt. 163",
-                "city": "Emardton",
+                "address1": "1636 Anissa Circle",
+                "address2": "Suite 844",
+                "city": "North Breanneberg",
                 "country_code": "US",
-                "postal_code": "84400-1711",
-                "region": "California",
-                "region_code": "AZ",
+                "postal_code": "18978",
+                "region": "South Dakota",
+                "region_code": "MN",
             },
-            "bio": "awareness supporter, grad",
+            "bio": "sushi devotee, singer",
             "compensation": [
                 {
-                    "amount": 152000.0,
+                    "amount": 159000.0,
                     "currency": "USD",
                     "frequency": shared.HrisCompensationFrequency.YEAR,
-                    "notes": "Tergeo laborum laboriosam tutis.",
+                    "notes": "Soleo.",
                     "start_at": parse_datetime("2019-09-16T15:08:53.262Z"),
-                    "type": shared.HrisCompensationType.HOURLY,
+                    "type": shared.HrisCompensationType.COMMISSION,
                 },
             ],
             "created_at": parse_datetime("2019-09-16T15:08:53.262Z"),
             "currency": "USD",
-            "date_of_birth": parse_datetime("2001-04-22"),
+            "date_of_birth": parse_datetime("1989-02-27"),
             "emails": [
                 {
                     "email": "milo.padberg@known-petal.com",
                     "type": shared.HrisEmailType.WORK,
                 },
             ],
-            "employee_number": "Ot169CGuCk",
+            "employee_number": "3qaL1eiPnL",
             "employment_status": shared.EmploymentStatus.ACTIVE,
-            "employment_type": shared.HrisEmployeeEmploymentType.PART_TIME,
+            "employment_type": shared.HrisEmployeeEmploymentType.INTERN,
             "first_name": "Milo",
-            "flsa_status": shared.FlsaStatus.EXEMPT,
-            "gender": shared.HrisEmployeeGender.INTERSEX,
-            "has_mfa": False,
+            "flsa_status": shared.FlsaStatus.NON_EXEMPT,
+            "gender": shared.HrisEmployeeGender.TRANS,
+            "has_mfa": True,
             "hired_at": parse_datetime("2019-09-16T15:08:53.262Z"),
-            "id": "7f3d3542-b56f-46dc-8699-a076f6ac0dd6",
-            "image_url": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/85.jpg",
+            "id": "893cc2fc-66dd-49ea-9343-5dfcf9679921",
+            "image_url": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/52.jpg",
             "is_i9_verified": False,
             "job_level": "Intermediate",
-            "language_locale": "in",
+            "language_locale": "en",
             "last_name": "Padberg",
             "locations": [],
-            "marital_status": shared.HrisEmployeeMaritalStatus.MARRIED,
+            "marital_status": shared.HrisEmployeeMaritalStatus.SINGLE,
             "metadata": [
                 {
                     "extra_data": {
                         "display_name": "Custom Property",
                     },
                     "format_": shared.HrisMetadataFormat.TEXT,
-                    "id": "6317dfc9-45dd-4bc6-a0a5-e15b38afdc55",
+                    "id": "dc06fbd7-5e42-42f7-94a0-9f16d3571817",
                     "namespace": "custom",
                     "slug": "custom_property",
-                    "value": "celo",
+                    "value": "teneo",
                 },
             ],
             "name": "Milo Padberg",
-            "pay_frequency": shared.PayFrequency.WEEK,
-            "pronouns": "she/her",
+            "pay_frequency": shared.PayFrequency.BIWEEKLY,
+            "pronouns": "he/him",
             "relationships": [
                 {
                     "emails": [
                         {
-                            "email": "oscar.padberg@gmail.com",
+                            "email": "amanda.padberg@outlook.com",
                         },
                     ],
-                    "name": "Oscar Padberg",
-                    "type": shared.HrisEmployeerelationshipType.SIBLING,
+                    "name": "Amanda Padberg",
+                    "type": shared.HrisEmployeerelationshipType.CHILD,
                 },
                 {
                     "emails": [
                         {
-                            "email": "norene.padberg@outlook.com",
+                            "email": "alex.padberg@hotmail.com",
                         },
                     ],
-                    "name": "Norene Padberg",
-                    "type": shared.HrisEmployeerelationshipType.OTHER,
+                    "name": "Alex Padberg",
+                    "type": shared.HrisEmployeerelationshipType.EMERGENCY,
                 },
             ],
-            "salutation": "Mr.",
+            "salutation": "Miss",
             "seniority_started_at": parse_datetime("2019-09-16T15:08:53.262Z"),
             "service_started_at": parse_datetime("2019-09-16T15:08:53.262Z"),
-            "ssn_sin": "578-43-0805",
-            "storage_quota_allocated": 1590710.0,
-            "storage_quota_available": 7688906.0,
-            "storage_quota_used": 952356.0,
+            "skills": [
+                {
+                    "level": "Advanced",
+                    "name": "Customer Service",
+                },
+            ],
+            "ssn_sin": "755-85-7843",
+            "storage_quota_allocated": 8366932.0,
+            "storage_quota_available": 1546194.0,
+            "storage_quota_used": 657657.0,
             "telephones": [
                 {
                     "telephone": "(980) 337-0594",
-                    "type": shared.HrisTelephoneType.FAX,
+                    "type": shared.HrisTelephoneType.WORK,
+                },
+                {
+                    "telephone": "(840) 216-6463",
+                    "type": shared.HrisTelephoneType.WORK,
                 },
             ],
             "timeoff_days_total": 17.0,
-            "timeoff_days_used": 9.0,
-            "timezone": "Europe/Ljubljana",
+            "timeoff_days_used": 11.0,
+            "timezone": "America/Nome",
             "title": "Corporate Functionality Executive",
-            "updated_at": parse_datetime("2023-03-25T11:12:43.577Z"),
-            "visas": [
-                {
-                    "country_code": "GB",
-                    "expires_at": parse_datetime("2024-12-12"),
-                    "issued_at": parse_datetime("2019-09-16"),
-                    "number": "5IAUGV7U7",
-                    "original_type": "L-1",
-                    "status": shared.HrisVisaStatus.ACTIVE,
-                    "type": shared.HrisVisaType.VISA,
-                },
-            ],
+            "updated_at": parse_datetime("2023-11-30T00:38:56.629Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3737,12 +3735,12 @@ with UnifiedTo(
         "hris_group": {
             "created_at": parse_datetime("2023-11-01T13:13:40.714Z"),
             "description": "Umbra comptus temporibus.",
-            "id": "4e849fd0-0565-4b95-95e2-1468b7628847",
+            "id": "60b753a5-dcb7-45fe-aa8a-83a8d63158fe",
             "is_active": False,
             "metadata": [],
             "name": "Computers",
             "type": shared.HrisGroupType.BRANCH,
-            "updated_at": parse_datetime("2026-07-08T03:57:02.967Z"),
+            "updated_at": parse_datetime("2026-07-09T01:27:24.959Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3797,11 +3795,11 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-10-28T01:13:19.491Z"),
             "description": "Bonus vobis creator tabella callide cavus triumphus caveo abbas patria.",
             "employment_type": shared.HrisJobEmploymentType.FREELANCE,
-            "id": "7cddadcc-c746-41e1-a42b-482e3ff9687b",
+            "id": "13fc5606-64ac-48d9-81fa-5479a86394bc",
             "is_active": False,
             "metadata": [],
             "name": "Customer Security Assistant",
-            "updated_at": parse_datetime("2023-02-19T22:21:41.431Z"),
+            "updated_at": parse_datetime("2023-02-20T07:48:02.001Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3864,7 +3862,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2021-07-18T10:32:01.414Z"),
             "currency": "ALL",
             "description": "Accendo sophismata verus.",
-            "id": "b4f3e65a-5b44-47fd-a6ec-72aac85806cc",
+            "id": "afa30a6b-0367-41c3-b3ff-d17b2fce8a2f",
             "is_active": False,
             "is_hq": True,
             "language_locale": "it",
@@ -3885,7 +3883,7 @@ with UnifiedTo(
                 },
             ],
             "timezone": "America/Toronto",
-            "updated_at": parse_datetime("2023-07-11T04:20:49.180Z"),
+            "updated_at": parse_datetime("2023-07-11T13:29:53.133Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3943,13 +3941,13 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-06-23T02:10:00.789Z"),
             "description": "Ea commodo turbo.",
             "domain": "Music",
-            "id": "6936664c-aa4f-4d43-804d-ab2348683076",
+            "id": "6796dd06-85ce-403b-8f65-fddc9d5e5bed",
             "is_active": False,
             "metadata": [],
             "name": "Chief Accountability Representative",
             "subcategory": "Granite",
             "type": shared.HrisTaxonomyType.KNOWLEDGE,
-            "updated_at": parse_datetime("2023-06-10T02:52:07.095Z"),
+            "updated_at": parse_datetime("2023-06-10T08:15:05.083Z"),
             "url": "https://happy-go-lucky-devastation.com",
         },
         "connection_id": "<id>",
@@ -4008,7 +4006,7 @@ with UnifiedTo(
             "extra_withholding_amount": 10.0,
             "filing_status": shared.FilingStatus.QUALIFYING_SURVIVOR,
             "form": shared.Form.STATE_FORM,
-            "id": "6b23e19d-6c83-4c88-ab4f-c2d2b1283542",
+            "id": "e7022842-e2cd-4f28-a150-497324e96df7",
             "is_exempt": False,
             "is_resident": True,
             "jurisdiction": "MI",
@@ -4016,7 +4014,7 @@ with UnifiedTo(
             "metadata": [],
             "override_amount": 19.0,
             "override_type": shared.OverrideType.FIXED_AMOUNT,
-            "updated_at": parse_datetime("2026-10-25T08:26:11.010Z"),
+            "updated_at": parse_datetime("2026-10-26T08:39:02.565Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -4067,7 +4065,7 @@ with UnifiedTo(
 
     res = unified_to.hris.patch_hris_timeoff(request={
         "hris_timeoff": {
-            "approved_at": parse_datetime("2022-02-27T13:04:55.494Z"),
+            "approved_at": parse_datetime("2022-02-27T14:58:47.703Z"),
             "attachments": [
                 {
                     "content_type": "application/pdf",
@@ -4081,16 +4079,16 @@ with UnifiedTo(
             "created_at": parse_datetime("2021-10-06T18:00:20.615Z"),
             "duration": 4.0,
             "duration_type": shared.DurationType.DAY,
-            "end_at": parse_datetime("2025-02-01T21:07:48.480Z"),
-            "id": "e2f18875-706a-4545-85ca-5ac3face01a1",
+            "end_at": parse_datetime("2025-02-02T13:09:16.154Z"),
+            "id": "337e0498-a332-4680-ba06-33632a951001",
             "is_paid": True,
             "metadata": [],
             "original_type": "blandior ventus",
             "reason": "tam",
-            "start_at": parse_datetime("2023-09-25T15:01:39.801Z"),
+            "start_at": parse_datetime("2023-09-26T00:30:56.171Z"),
             "status": shared.HrisTimeoffStatus.DENIED,
             "type": shared.HrisTimeoffType.IN_LIEU,
-            "updated_at": parse_datetime("2022-07-21T03:26:22.039Z"),
+            "updated_at": parse_datetime("2022-07-21T07:13:57.114Z"),
             "user_id": "<id>",
         },
         "connection_id": "<id>",
@@ -4142,7 +4140,7 @@ with UnifiedTo(
 
     res = unified_to.hris.patch_hris_timeshift(request={
         "hris_timeshift": {
-            "approved_at": parse_datetime("2022-08-09T22:51:20.289Z"),
+            "approved_at": parse_datetime("2022-08-10T09:16:52.657Z"),
             "compensation": [
                 {
                     "amount": 76761.0,
@@ -4154,13 +4152,13 @@ with UnifiedTo(
             ],
             "created_at": parse_datetime("2019-07-01T23:53:15.738Z"),
             "employee_user_id": "<id>",
-            "end_at": parse_datetime("2026-11-20T10:44:52.452Z"),
+            "end_at": parse_datetime("2026-11-21T11:32:08.708Z"),
             "hours": 6.0,
-            "id": "f568f395-97fd-410a-8d7e-dd8faa6aaa24",
+            "id": "9cb2cc83-afc2-42ba-a069-8c2995ad12b1",
             "is_approved": False,
             "metadata": [],
-            "start_at": parse_datetime("2023-08-12T07:12:29.878Z"),
-            "updated_at": parse_datetime("2021-07-16T22:43:00.363Z"),
+            "start_at": parse_datetime("2023-08-12T21:00:30.232Z"),
+            "updated_at": parse_datetime("2021-07-17T05:34:08.536Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -4971,32 +4969,32 @@ with UnifiedTo(
                 "region": "Vermont",
                 "region_code": "MI",
             },
-            "approved_at": parse_datetime("2021-09-20T17:42:58.552Z"),
+            "approved_at": parse_datetime("2021-09-20T18:14:25.942Z"),
             "breaks": [
                 {
                     "duration_minutes": 51.0,
-                    "end_at": parse_datetime("2024-03-12T02:24:16.849Z"),
-                    "id": "e12cd7f1-da72-4fa3-b035-c86654174a30",
+                    "end_at": parse_datetime("2024-03-12T14:30:14.456Z"),
+                    "id": "3b6cc735-a17f-455e-a86e-ce4d328016a5",
                     "is_paid": False,
                     "name": "Lunch",
-                    "start_at": parse_datetime("2023-11-22T09:29:29.821Z"),
+                    "start_at": parse_datetime("2023-11-22T20:10:20.850Z"),
                 },
             ],
             "created_at": parse_datetime("2021-08-10T19:43:18.452Z"),
             "currency": "EUR",
             "declared_tips_amount": 54.0,
             "employee_user_id": "<id>",
-            "end_at": parse_datetime("2024-05-21T20:41:11.732Z"),
+            "end_at": parse_datetime("2024-05-22T09:41:33.432Z"),
             "hourly_rate": 16.0,
             "hours": 10.0,
-            "id": "7ff02414-a10d-4bc8-ab93-1b40cfa36241",
+            "id": "7a568b15-8b63-4061-b265-67d2919b2f40",
             "job_name": "Human Accountability Administrator",
             "metadata": [],
             "non_cash_tips_amount": 167.0,
-            "start_at": parse_datetime("2021-11-13T16:57:21.321Z"),
+            "start_at": parse_datetime("2021-11-13T18:10:18.158Z"),
             "status": shared.HrisAttendanceStatus.OPEN,
             "timezone": "Africa/Ouagadougou",
-            "updated_at": parse_datetime("2022-01-24T13:35:04.431Z"),
+            "updated_at": parse_datetime("2022-01-24T15:43:15.999Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -5054,7 +5052,7 @@ with UnifiedTo(
             "country_code": "US",
             "created_at": parse_datetime("2019-11-16T16:43:45.976Z"),
             "currency": "USD",
-            "id": "32fe4b65-98a2-4b12-898b-323caa57e74d",
+            "id": "e1dde661-82e6-4583-9565-47b311a5fdd2",
             "is_primary": True,
             "metadata": [],
             "name": "Rafaela Romaguera - Checking",
@@ -5062,7 +5060,7 @@ with UnifiedTo(
             "routing_number": "021172195",
             "split_amount": 98.0,
             "split_type": shared.SplitType.PERCENTAGE,
-            "updated_at": parse_datetime("2025-08-14T19:18:59.886Z"),
+            "updated_at": parse_datetime("2025-08-15T15:36:58.877Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -5122,13 +5120,13 @@ with UnifiedTo(
             "employer_contribution_max_amount": 179093.0,
             "employer_contribution_type": shared.EmployerContributionType.PERCENTAGE,
             "frequency": shared.HrisBenefitFrequency.MONTH,
-            "id": "624e02d9-d141-4c14-b954-ab03dbcef9ef",
+            "id": "c3f091e2-c949-4c16-a808-d370a852b1e1",
             "is_active": False,
             "metadata": [],
             "name": "Unbranded Wooden Keyboard",
             "tax": shared.Tax.PRE_TAX,
             "type": shared.HrisBenefitType.EMPLOYER_TAX_CONTRIBUTION,
-            "updated_at": parse_datetime("2025-08-07T00:59:35.464Z"),
+            "updated_at": parse_datetime("2025-08-07T20:48:01.012Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -5188,11 +5186,11 @@ with UnifiedTo(
                 "region_code": "DE",
             },
             "created_at": parse_datetime("2021-05-02T22:27:38.970Z"),
-            "id": "00fcf312-ad5d-422c-bc6b-dc43d08ed3d1",
+            "id": "aef5c933-2228-4b5b-91c9-4affff95cbb5",
             "legal_name": "Robel LLC LLC",
             "metadata": [],
             "name": "Robel LLC",
-            "updated_at": parse_datetime("2026-12-02T05:22:50.444Z"),
+            "updated_at": parse_datetime("2026-12-03T06:14:19.382Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -5250,15 +5248,15 @@ with UnifiedTo(
             "employer_type": shared.EmployerType.PERCENTAGE,
             "frequency": shared.HrisDeductionFrequency.ONE_TIME,
             "garnishment_type": shared.GarnishmentType.CHILD_SUPPORT,
-            "id": "efd926e2-cb46-4c46-bd12-95a759c7140b",
+            "id": "712e8fd9-8775-4632-952e-9118ba1c9010",
             "is_active": True,
             "loan_identifier": "9M6VMN15",
             "max_amount": 21794.0,
             "metadata": [],
             "notes": "Tepidus colligo.",
-            "start_at": parse_datetime("2025-04-26T02:27:59.572Z"),
+            "start_at": parse_datetime("2025-04-26T21:30:34.587Z"),
             "type": shared.HrisDeductionType.FIXED,
-            "updated_at": parse_datetime("2024-04-25T01:17:49.870Z"),
+            "updated_at": parse_datetime("2024-04-25T16:41:05.946Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -5317,7 +5315,7 @@ with UnifiedTo(
             "has_hd_encrypted": True,
             "has_password_manager": True,
             "has_screenlock": False,
-            "id": "aa887e6e-bff2-4718-ab34-bec34b1bbaa2",
+            "id": "48a646fe-42ba-4fee-ae9b-16193213f93e",
             "is_missing": False,
             "manufacturer": "Erdman - Huels",
             "metadata": [],
@@ -5325,7 +5323,7 @@ with UnifiedTo(
             "name": "nedra-laptop",
             "os": "program",
             "os_version": "4.14.16",
-            "updated_at": parse_datetime("2023-07-08T16:22:07.318Z"),
+            "updated_at": parse_datetime("2023-07-09T06:12:46.349Z"),
             "version": "2.15.16",
         },
         "connection_id": "<id>",
@@ -5380,10 +5378,10 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-10-27T11:47:26.086Z"),
             "document_url": "https://important-puppet.biz/",
             "filename": "soupy_traditionalism.map",
-            "id": "cde5b31f-a61a-453f-87af-d9a8b63e04db",
+            "id": "5f8783aa-2d0a-49e3-bede-bf77d3ed250b",
             "metadata": [],
             "type": shared.HrisDocumentType.POLICY,
-            "updated_at": parse_datetime("2025-11-21T08:10:44.259Z"),
+            "updated_at": parse_datetime("2025-11-22T02:45:10.046Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -5438,12 +5436,12 @@ with UnifiedTo(
             "created_at": parse_datetime("2019-01-26T12:44:52.326Z"),
             "currency": "USD",
             "frequency": shared.HrisEarningFrequency.SEMIMONTHLY,
-            "id": "8f6a8d7e-06cf-4a33-b955-af24a357aecd",
+            "id": "ab15a943-6a09-4f32-89ea-cb74cd6b9a22",
             "metadata": [],
             "notes": "Beatae degusto decipio volo sum.",
-            "start_at": parse_datetime("2022-08-19T06:49:31.648Z"),
+            "start_at": parse_datetime("2022-08-19T18:07:29.339Z"),
             "status": shared.HrisEarningStatus.ENDED,
-            "updated_at": parse_datetime("2020-02-16T04:58:12.437Z"),
+            "updated_at": parse_datetime("2020-02-16T08:19:13.454Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -5495,114 +5493,113 @@ with UnifiedTo(
     res = unified_to.hris.update_hris_employee(request={
         "hris_employee": {
             "address": {
-                "address1": "2702 Orlo Lake",
-                "address2": "Apt. 163",
-                "city": "Emardton",
+                "address1": "1636 Anissa Circle",
+                "address2": "Suite 844",
+                "city": "North Breanneberg",
                 "country_code": "US",
-                "postal_code": "84400-1711",
-                "region": "California",
-                "region_code": "AZ",
+                "postal_code": "18978",
+                "region": "South Dakota",
+                "region_code": "MN",
             },
-            "bio": "awareness supporter, grad",
+            "bio": "sushi devotee, singer",
             "compensation": [
                 {
-                    "amount": 152000.0,
+                    "amount": 159000.0,
                     "currency": "USD",
                     "frequency": shared.HrisCompensationFrequency.YEAR,
-                    "notes": "Tergeo laborum laboriosam tutis.",
+                    "notes": "Soleo.",
                     "start_at": parse_datetime("2019-09-16T15:08:53.262Z"),
-                    "type": shared.HrisCompensationType.HOURLY,
+                    "type": shared.HrisCompensationType.COMMISSION,
                 },
             ],
             "created_at": parse_datetime("2019-09-16T15:08:53.262Z"),
             "currency": "USD",
-            "date_of_birth": parse_datetime("2001-04-22"),
+            "date_of_birth": parse_datetime("1989-02-27"),
             "emails": [
                 {
                     "email": "milo.padberg@known-petal.com",
                     "type": shared.HrisEmailType.WORK,
                 },
             ],
-            "employee_number": "Ot169CGuCk",
+            "employee_number": "3qaL1eiPnL",
             "employment_status": shared.EmploymentStatus.ACTIVE,
-            "employment_type": shared.HrisEmployeeEmploymentType.PART_TIME,
+            "employment_type": shared.HrisEmployeeEmploymentType.INTERN,
             "first_name": "Milo",
-            "flsa_status": shared.FlsaStatus.EXEMPT,
-            "gender": shared.HrisEmployeeGender.INTERSEX,
-            "has_mfa": False,
+            "flsa_status": shared.FlsaStatus.NON_EXEMPT,
+            "gender": shared.HrisEmployeeGender.TRANS,
+            "has_mfa": True,
             "hired_at": parse_datetime("2019-09-16T15:08:53.262Z"),
-            "id": "7f3d3542-b56f-46dc-8699-a076f6ac0dd6",
-            "image_url": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/85.jpg",
+            "id": "893cc2fc-66dd-49ea-9343-5dfcf9679921",
+            "image_url": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/52.jpg",
             "is_i9_verified": False,
             "job_level": "Intermediate",
-            "language_locale": "in",
+            "language_locale": "en",
             "last_name": "Padberg",
             "locations": [],
-            "marital_status": shared.HrisEmployeeMaritalStatus.MARRIED,
+            "marital_status": shared.HrisEmployeeMaritalStatus.SINGLE,
             "metadata": [
                 {
                     "extra_data": {
                         "display_name": "Custom Property",
                     },
                     "format_": shared.HrisMetadataFormat.TEXT,
-                    "id": "6317dfc9-45dd-4bc6-a0a5-e15b38afdc55",
+                    "id": "dc06fbd7-5e42-42f7-94a0-9f16d3571817",
                     "namespace": "custom",
                     "slug": "custom_property",
-                    "value": "celo",
+                    "value": "teneo",
                 },
             ],
             "name": "Milo Padberg",
-            "pay_frequency": shared.PayFrequency.WEEK,
-            "pronouns": "she/her",
+            "pay_frequency": shared.PayFrequency.BIWEEKLY,
+            "pronouns": "he/him",
             "relationships": [
                 {
                     "emails": [
                         {
-                            "email": "oscar.padberg@gmail.com",
+                            "email": "amanda.padberg@outlook.com",
                         },
                     ],
-                    "name": "Oscar Padberg",
-                    "type": shared.HrisEmployeerelationshipType.SIBLING,
+                    "name": "Amanda Padberg",
+                    "type": shared.HrisEmployeerelationshipType.CHILD,
                 },
                 {
                     "emails": [
                         {
-                            "email": "norene.padberg@outlook.com",
+                            "email": "alex.padberg@hotmail.com",
                         },
                     ],
-                    "name": "Norene Padberg",
-                    "type": shared.HrisEmployeerelationshipType.OTHER,
+                    "name": "Alex Padberg",
+                    "type": shared.HrisEmployeerelationshipType.EMERGENCY,
                 },
             ],
-            "salutation": "Mr.",
+            "salutation": "Miss",
             "seniority_started_at": parse_datetime("2019-09-16T15:08:53.262Z"),
             "service_started_at": parse_datetime("2019-09-16T15:08:53.262Z"),
-            "ssn_sin": "578-43-0805",
-            "storage_quota_allocated": 1590710.0,
-            "storage_quota_available": 7688906.0,
-            "storage_quota_used": 952356.0,
+            "skills": [
+                {
+                    "level": "Advanced",
+                    "name": "Customer Service",
+                },
+            ],
+            "ssn_sin": "755-85-7843",
+            "storage_quota_allocated": 8366932.0,
+            "storage_quota_available": 1546194.0,
+            "storage_quota_used": 657657.0,
             "telephones": [
                 {
                     "telephone": "(980) 337-0594",
-                    "type": shared.HrisTelephoneType.FAX,
+                    "type": shared.HrisTelephoneType.WORK,
+                },
+                {
+                    "telephone": "(840) 216-6463",
+                    "type": shared.HrisTelephoneType.WORK,
                 },
             ],
             "timeoff_days_total": 17.0,
-            "timeoff_days_used": 9.0,
-            "timezone": "Europe/Ljubljana",
+            "timeoff_days_used": 11.0,
+            "timezone": "America/Nome",
             "title": "Corporate Functionality Executive",
-            "updated_at": parse_datetime("2023-03-25T11:12:43.577Z"),
-            "visas": [
-                {
-                    "country_code": "GB",
-                    "expires_at": parse_datetime("2024-12-12"),
-                    "issued_at": parse_datetime("2019-09-16"),
-                    "number": "5IAUGV7U7",
-                    "original_type": "L-1",
-                    "status": shared.HrisVisaStatus.ACTIVE,
-                    "type": shared.HrisVisaType.VISA,
-                },
-            ],
+            "updated_at": parse_datetime("2023-11-30T00:38:56.629Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -5655,12 +5652,12 @@ with UnifiedTo(
         "hris_group": {
             "created_at": parse_datetime("2023-11-01T13:13:40.714Z"),
             "description": "Umbra comptus temporibus.",
-            "id": "4e849fd0-0565-4b95-95e2-1468b7628847",
+            "id": "60b753a5-dcb7-45fe-aa8a-83a8d63158fe",
             "is_active": False,
             "metadata": [],
             "name": "Computers",
             "type": shared.HrisGroupType.BRANCH,
-            "updated_at": parse_datetime("2026-07-08T03:57:02.967Z"),
+            "updated_at": parse_datetime("2026-07-09T01:27:24.959Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -5715,11 +5712,11 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-10-28T01:13:19.491Z"),
             "description": "Bonus vobis creator tabella callide cavus triumphus caveo abbas patria.",
             "employment_type": shared.HrisJobEmploymentType.FREELANCE,
-            "id": "7cddadcc-c746-41e1-a42b-482e3ff9687b",
+            "id": "13fc5606-64ac-48d9-81fa-5479a86394bc",
             "is_active": False,
             "metadata": [],
             "name": "Customer Security Assistant",
-            "updated_at": parse_datetime("2023-02-19T22:21:41.431Z"),
+            "updated_at": parse_datetime("2023-02-20T07:48:02.001Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -5782,7 +5779,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2021-07-18T10:32:01.414Z"),
             "currency": "ALL",
             "description": "Accendo sophismata verus.",
-            "id": "b4f3e65a-5b44-47fd-a6ec-72aac85806cc",
+            "id": "afa30a6b-0367-41c3-b3ff-d17b2fce8a2f",
             "is_active": False,
             "is_hq": True,
             "language_locale": "it",
@@ -5803,7 +5800,7 @@ with UnifiedTo(
                 },
             ],
             "timezone": "America/Toronto",
-            "updated_at": parse_datetime("2023-07-11T04:20:49.180Z"),
+            "updated_at": parse_datetime("2023-07-11T13:29:53.133Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -5861,13 +5858,13 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-06-23T02:10:00.789Z"),
             "description": "Ea commodo turbo.",
             "domain": "Music",
-            "id": "6936664c-aa4f-4d43-804d-ab2348683076",
+            "id": "6796dd06-85ce-403b-8f65-fddc9d5e5bed",
             "is_active": False,
             "metadata": [],
             "name": "Chief Accountability Representative",
             "subcategory": "Granite",
             "type": shared.HrisTaxonomyType.KNOWLEDGE,
-            "updated_at": parse_datetime("2023-06-10T02:52:07.095Z"),
+            "updated_at": parse_datetime("2023-06-10T08:15:05.083Z"),
             "url": "https://happy-go-lucky-devastation.com",
         },
         "connection_id": "<id>",
@@ -5926,7 +5923,7 @@ with UnifiedTo(
             "extra_withholding_amount": 10.0,
             "filing_status": shared.FilingStatus.QUALIFYING_SURVIVOR,
             "form": shared.Form.STATE_FORM,
-            "id": "6b23e19d-6c83-4c88-ab4f-c2d2b1283542",
+            "id": "e7022842-e2cd-4f28-a150-497324e96df7",
             "is_exempt": False,
             "is_resident": True,
             "jurisdiction": "MI",
@@ -5934,7 +5931,7 @@ with UnifiedTo(
             "metadata": [],
             "override_amount": 19.0,
             "override_type": shared.OverrideType.FIXED_AMOUNT,
-            "updated_at": parse_datetime("2026-10-25T08:26:11.010Z"),
+            "updated_at": parse_datetime("2026-10-26T08:39:02.565Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -5985,7 +5982,7 @@ with UnifiedTo(
 
     res = unified_to.hris.update_hris_timeoff(request={
         "hris_timeoff": {
-            "approved_at": parse_datetime("2022-02-27T13:04:55.494Z"),
+            "approved_at": parse_datetime("2022-02-27T14:58:47.703Z"),
             "attachments": [
                 {
                     "content_type": "application/pdf",
@@ -5999,16 +5996,16 @@ with UnifiedTo(
             "created_at": parse_datetime("2021-10-06T18:00:20.615Z"),
             "duration": 4.0,
             "duration_type": shared.DurationType.DAY,
-            "end_at": parse_datetime("2025-02-01T21:07:48.480Z"),
-            "id": "e2f18875-706a-4545-85ca-5ac3face01a1",
+            "end_at": parse_datetime("2025-02-02T13:09:16.154Z"),
+            "id": "337e0498-a332-4680-ba06-33632a951001",
             "is_paid": True,
             "metadata": [],
             "original_type": "blandior ventus",
             "reason": "tam",
-            "start_at": parse_datetime("2023-09-25T15:01:39.801Z"),
+            "start_at": parse_datetime("2023-09-26T00:30:56.171Z"),
             "status": shared.HrisTimeoffStatus.DENIED,
             "type": shared.HrisTimeoffType.IN_LIEU,
-            "updated_at": parse_datetime("2022-07-21T03:26:22.039Z"),
+            "updated_at": parse_datetime("2022-07-21T07:13:57.114Z"),
             "user_id": "<id>",
         },
         "connection_id": "<id>",
@@ -6060,7 +6057,7 @@ with UnifiedTo(
 
     res = unified_to.hris.update_hris_timeshift(request={
         "hris_timeshift": {
-            "approved_at": parse_datetime("2022-08-09T22:51:20.289Z"),
+            "approved_at": parse_datetime("2022-08-10T09:16:52.657Z"),
             "compensation": [
                 {
                     "amount": 76761.0,
@@ -6072,13 +6069,13 @@ with UnifiedTo(
             ],
             "created_at": parse_datetime("2019-07-01T23:53:15.738Z"),
             "employee_user_id": "<id>",
-            "end_at": parse_datetime("2026-11-20T10:44:52.452Z"),
+            "end_at": parse_datetime("2026-11-21T11:32:08.708Z"),
             "hours": 6.0,
-            "id": "f568f395-97fd-410a-8d7e-dd8faa6aaa24",
+            "id": "9cb2cc83-afc2-42ba-a069-8c2995ad12b1",
             "is_approved": False,
             "metadata": [],
-            "start_at": parse_datetime("2023-08-12T07:12:29.878Z"),
-            "updated_at": parse_datetime("2021-07-16T22:43:00.363Z"),
+            "start_at": parse_datetime("2023-08-12T21:00:30.232Z"),
+            "updated_at": parse_datetime("2021-07-17T05:34:08.536Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

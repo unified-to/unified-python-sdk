@@ -37,13 +37,13 @@ with UnifiedTo(
             "commit_message": "transmit auxiliary microchip",
             "created_at": parse_datetime("2022-06-07T03:52:04.613Z"),
             "environment": shared.Environment.PREVIEW,
-            "finished_at": parse_datetime("2025-10-09T03:57:36.153Z"),
-            "id": "3461b74b-3924-4af3-9b6e-1ba2101d219d",
+            "finished_at": parse_datetime("2025-10-09T22:26:05.936Z"),
+            "id": "7a166339-4d2d-4533-acdf-7ec097caf148",
             "metadata": [],
-            "started_at": parse_datetime("2025-05-15T23:48:13.007Z"),
+            "started_at": parse_datetime("2025-05-16T16:03:54.006Z"),
             "status": shared.ComputeDeploymentStatus.LIVE,
             "trigger": shared.Trigger.API,
-            "updated_at": parse_datetime("2026-04-16T13:57:42.713Z"),
+            "updated_at": parse_datetime("2026-04-17T11:18:18.748Z"),
             "url": "https://dismal-creature.info",
         },
         "connection_id": "<id>",
@@ -122,7 +122,7 @@ with UnifiedTo(
 
 ## list_compute_deployments
 
-Returns a list of ComputeDeployments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of ComputeDeployments. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -192,13 +192,13 @@ with UnifiedTo(
             "commit_message": "transmit auxiliary microchip",
             "created_at": parse_datetime("2022-06-07T03:52:04.613Z"),
             "environment": shared.Environment.PREVIEW,
-            "finished_at": parse_datetime("2025-10-09T03:57:36.156Z"),
-            "id": "5f420831-9fed-40e4-b168-8463d0e73def",
+            "finished_at": parse_datetime("2025-10-09T22:26:05.940Z"),
+            "id": "0866f2b1-d100-490d-9239-5b3099a01ad6",
             "metadata": [],
-            "started_at": parse_datetime("2025-05-15T23:48:13.010Z"),
+            "started_at": parse_datetime("2025-05-16T16:03:54.010Z"),
             "status": shared.ComputeDeploymentStatus.LIVE,
             "trigger": shared.Trigger.API,
-            "updated_at": parse_datetime("2026-04-16T13:57:42.717Z"),
+            "updated_at": parse_datetime("2026-04-17T11:18:18.753Z"),
             "url": "https://dismal-creature.info",
         },
         "connection_id": "<id>",
@@ -302,13 +302,13 @@ with UnifiedTo(
             "commit_message": "transmit auxiliary microchip",
             "created_at": parse_datetime("2022-06-07T03:52:04.613Z"),
             "environment": shared.Environment.PREVIEW,
-            "finished_at": parse_datetime("2025-10-09T03:57:36.156Z"),
-            "id": "5f420831-9fed-40e4-b168-8463d0e73def",
+            "finished_at": parse_datetime("2025-10-09T22:26:05.940Z"),
+            "id": "0866f2b1-d100-490d-9239-5b3099a01ad6",
             "metadata": [],
-            "started_at": parse_datetime("2025-05-15T23:48:13.010Z"),
+            "started_at": parse_datetime("2025-05-16T16:03:54.010Z"),
             "status": shared.ComputeDeploymentStatus.LIVE,
             "trigger": shared.Trigger.API,
-            "updated_at": parse_datetime("2026-04-16T13:57:42.717Z"),
+            "updated_at": parse_datetime("2026-04-17T11:18:18.753Z"),
             "url": "https://dismal-creature.info",
         },
         "connection_id": "<id>",

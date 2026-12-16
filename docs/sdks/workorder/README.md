@@ -33,20 +33,20 @@ with UnifiedTo(
     res = unified_to.workorder.create_property_workorder(request={
         "property_workorder": {
             "category": "General",
-            "completed_at": parse_datetime("2021-12-14T04:27:03.887Z"),
+            "completed_at": parse_datetime("2021-12-14T11:02:33.439Z"),
             "cost_amount": 1363.0,
             "created_at": parse_datetime("2020-02-29T13:01:14.602Z"),
             "currency": "USD",
             "description": "Substantia confido accommodo verumtamen valetudo numquam.",
             "due_at": parse_datetime("2024-01-05T21:50:39.334Z"),
-            "id": "8e0ebc01-1e09-4234-b45a-3fd37330d9db",
+            "id": "a4868314-0233-4a94-a9ce-91bae0d3c5d5",
             "is_entry_permitted": False,
             "metadata": [],
             "name": "Broken dishwasher",
             "priority": shared.Priority.HIGH,
             "scheduled_at": parse_datetime("2024-01-02T03:43:37.840Z"),
             "status": shared.PropertyWorkorderStatus.COMPLETED,
-            "updated_at": parse_datetime("2020-11-28T10:34:12.615Z"),
+            "updated_at": parse_datetime("2020-11-28T13:19:19.774Z"),
         },
         "connection_id": "<id>",
     })
@@ -124,7 +124,7 @@ with UnifiedTo(
 
 ## list_property_workorders
 
-Returns a list of PropertyWorkorders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of PropertyWorkorders. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -190,20 +190,20 @@ with UnifiedTo(
     res = unified_to.workorder.patch_property_workorder(request={
         "property_workorder": {
             "category": "General",
-            "completed_at": parse_datetime("2021-12-14T04:27:03.889Z"),
+            "completed_at": parse_datetime("2021-12-14T11:02:33.441Z"),
             "cost_amount": 1363.0,
             "created_at": parse_datetime("2020-02-29T13:01:14.602Z"),
             "currency": "USD",
             "description": "Substantia confido accommodo verumtamen valetudo numquam.",
             "due_at": parse_datetime("2024-01-05T21:50:39.334Z"),
-            "id": "275ca75e-2411-4998-8aae-35c4184494d4",
+            "id": "993a738c-28aa-4251-818a-e5bc19789eea",
             "is_entry_permitted": False,
             "metadata": [],
             "name": "Broken dishwasher",
             "priority": shared.Priority.HIGH,
             "scheduled_at": parse_datetime("2024-01-02T03:43:37.840Z"),
             "status": shared.PropertyWorkorderStatus.COMPLETED,
-            "updated_at": parse_datetime("2020-11-28T10:34:12.615Z"),
+            "updated_at": parse_datetime("2020-11-28T13:19:19.775Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -302,20 +302,20 @@ with UnifiedTo(
     res = unified_to.workorder.update_property_workorder(request={
         "property_workorder": {
             "category": "General",
-            "completed_at": parse_datetime("2021-12-14T04:27:03.889Z"),
+            "completed_at": parse_datetime("2021-12-14T11:02:33.441Z"),
             "cost_amount": 1363.0,
             "created_at": parse_datetime("2020-02-29T13:01:14.602Z"),
             "currency": "USD",
             "description": "Substantia confido accommodo verumtamen valetudo numquam.",
             "due_at": parse_datetime("2024-01-05T21:50:39.334Z"),
-            "id": "275ca75e-2411-4998-8aae-35c4184494d4",
+            "id": "993a738c-28aa-4251-818a-e5bc19789eea",
             "is_entry_permitted": False,
             "metadata": [],
             "name": "Broken dishwasher",
             "priority": shared.Priority.HIGH,
             "scheduled_at": parse_datetime("2024-01-02T03:43:37.840Z"),
             "status": shared.PropertyWorkorderStatus.COMPLETED,
-            "updated_at": parse_datetime("2020-11-28T10:34:12.615Z"),
+            "updated_at": parse_datetime("2020-11-28T13:19:19.775Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

@@ -40,7 +40,7 @@ with UnifiedTo(
     res = unified_to.performance.create_performance_feedback(request={
         "performance_feedback": {
             "created_at": parse_datetime("2023-04-11T16:21:53.862Z"),
-            "id": "008d510b-dffc-42b9-9979-38a77e71607a",
+            "id": "7037bb77-dd1b-44ce-94f8-e1e587d25ad8",
             "is_visible": True,
             "message": "Aestus viscus curo iure cernuus contigo damno decor carpo succedo est tergiversatio.",
             "metadata": [],
@@ -49,7 +49,7 @@ with UnifiedTo(
                 "mathematics",
             ],
             "type": shared.PerformanceFeedbackType.PRAISE,
-            "updated_at": parse_datetime("2025-10-11T10:29:09.406Z"),
+            "updated_at": parse_datetime("2025-10-12T03:30:05.704Z"),
             "user_id": "<id>",
         },
         "connection_id": "<id>",
@@ -102,14 +102,14 @@ with UnifiedTo(
         "performance_goal": {
             "created_at": parse_datetime("2020-01-09T20:43:07.380Z"),
             "description": "Vel facere valeo vallum degero vado thymum patruus.",
-            "due_at": parse_datetime("2026-09-20T19:15:31.216Z"),
-            "id": "3f61cbc2-0cad-4f23-a956-d73a7ce70494",
+            "due_at": parse_datetime("2026-09-21T19:25:49.296Z"),
+            "id": "43e9be61-f951-42d1-a7b5-00b8c37a0dd0",
             "metadata": [],
             "milestones": [
                 {
                     "current_value": 10.0,
-                    "due_at": parse_datetime("2026-07-25T16:13:40.851Z"),
-                    "id": "a5f15917-f2fd-4d03-b14c-79c4aef8f621",
+                    "due_at": parse_datetime("2026-07-26T15:50:06.575Z"),
+                    "id": "bb041e4c-eda6-4914-8b45-da4ae463277e",
                     "is_completed": True,
                     "name": "Balanced system-worthy collaboration",
                     "target_value": 32.0,
@@ -118,8 +118,8 @@ with UnifiedTo(
                 },
                 {
                     "current_value": 0.0,
-                    "due_at": parse_datetime("2026-09-30T17:15:58.025Z"),
-                    "id": "0517f5f4-080a-4a2f-9caf-99d20075af67",
+                    "due_at": parse_datetime("2026-10-01T17:32:08.916Z"),
+                    "id": "67993634-35f4-4f35-9a9b-36e0c4e081a1",
                     "is_completed": True,
                     "name": "Persevering zero tolerance forecast",
                     "target_value": 32.0,
@@ -128,8 +128,8 @@ with UnifiedTo(
                 {
                     "current_value": 31.0,
                     "description": "Adiuvo ullus magnam eos cohors.",
-                    "due_at": parse_datetime("2026-12-04T01:35:05.722Z"),
-                    "id": "219f560f-5552-4bf4-864c-6c848bb0b89b",
+                    "due_at": parse_datetime("2026-12-05T02:29:25.844Z"),
+                    "id": "d0014eb1-d3de-425f-8d30-45707a993e7b",
                     "is_completed": True,
                     "name": "Networked logistical toolset",
                     "target_value": 32.0,
@@ -138,10 +138,10 @@ with UnifiedTo(
             ],
             "name": "User-centric radical parallelism",
             "progress": 3.0,
-            "start_at": parse_datetime("2025-09-06T04:29:43.679Z"),
+            "start_at": parse_datetime("2025-09-07T00:54:56.361Z"),
             "status": shared.PerformanceGoalStatus.CLOSED,
             "type": shared.PerformanceGoalSchemasType.COMPANY,
-            "updated_at": parse_datetime("2022-10-04T17:16:52.716Z"),
+            "updated_at": parse_datetime("2022-10-05T03:09:08.595Z"),
             "weight": 5.0,
         },
         "connection_id": "<id>",
@@ -361,7 +361,7 @@ with UnifiedTo(
 
 ## list_performance_cycles
 
-Returns a list of PerformanceCycles. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of PerformanceCycles. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -407,7 +407,7 @@ with UnifiedTo(
 
 ## list_performance_feedbacks
 
-Returns a list of PerformanceFeedbacks. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of PerformanceFeedbacks. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -453,7 +453,7 @@ with UnifiedTo(
 
 ## list_performance_goals
 
-Returns a list of PerformanceGoals. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of PerformanceGoals. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -499,7 +499,7 @@ with UnifiedTo(
 
 ## list_performance_reviews
 
-Returns a list of PerformanceReviews. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
+Returns a list of PerformanceReviews. Narrow the results with the query parameters before paging, then page through them with `limit` and `offset` (the default and maximum page size depend on the integration). Use `fields` to return only the fields you need and reduce the response size. When the integration supports a total count, it is returned in the `X-Total-Count` response header. Some integrations name filters they could not apply in the `X-Unified-Ignored-Filters` response header. Use each item's `id` to retrieve, update, or delete it where those operations are supported.
 
 ### Example Usage
 
@@ -566,14 +566,14 @@ with UnifiedTo(
         "performance_goal": {
             "created_at": parse_datetime("2020-01-09T20:43:07.380Z"),
             "description": "Vel facere valeo vallum degero vado thymum patruus.",
-            "due_at": parse_datetime("2026-09-20T19:15:31.224Z"),
-            "id": "a949ff8a-6be0-4885-92b5-e6087545f059",
+            "due_at": parse_datetime("2026-09-21T19:25:49.309Z"),
+            "id": "2aaf67ed-79b4-49fc-bebc-c6eb34a9d723",
             "metadata": [],
             "milestones": [
                 {
                     "current_value": 10.0,
-                    "due_at": parse_datetime("2026-07-25T16:13:40.859Z"),
-                    "id": "272fa9ad-b07f-4d4b-8b68-8cfc97a90b3e",
+                    "due_at": parse_datetime("2026-07-26T15:50:06.588Z"),
+                    "id": "79e49596-f2d6-4ddf-b9d3-7844af57249d",
                     "is_completed": True,
                     "name": "Balanced system-worthy collaboration",
                     "target_value": 32.0,
@@ -582,8 +582,8 @@ with UnifiedTo(
                 },
                 {
                     "current_value": 0.0,
-                    "due_at": parse_datetime("2026-09-30T17:15:58.032Z"),
-                    "id": "3c6b73c7-a1c4-48b9-adfb-9cd60abb22f7",
+                    "due_at": parse_datetime("2026-10-01T17:32:08.929Z"),
+                    "id": "88b2b6ae-1b96-4686-9d7c-9bc8aaa58f98",
                     "is_completed": True,
                     "name": "Persevering zero tolerance forecast",
                     "target_value": 32.0,
@@ -592,8 +592,8 @@ with UnifiedTo(
                 {
                     "current_value": 31.0,
                     "description": "Adiuvo ullus magnam eos cohors.",
-                    "due_at": parse_datetime("2026-12-04T01:35:05.730Z"),
-                    "id": "c85fb2fb-b28b-4f4e-be65-187f05242209",
+                    "due_at": parse_datetime("2026-12-05T02:29:25.858Z"),
+                    "id": "ad541054-aeec-4030-bae1-d3d97b46632d",
                     "is_completed": True,
                     "name": "Networked logistical toolset",
                     "target_value": 32.0,
@@ -602,10 +602,10 @@ with UnifiedTo(
             ],
             "name": "User-centric radical parallelism",
             "progress": 3.0,
-            "start_at": parse_datetime("2025-09-06T04:29:43.685Z"),
+            "start_at": parse_datetime("2025-09-07T00:54:56.372Z"),
             "status": shared.PerformanceGoalStatus.CLOSED,
             "type": shared.PerformanceGoalSchemasType.COMPANY,
-            "updated_at": parse_datetime("2022-10-04T17:16:52.719Z"),
+            "updated_at": parse_datetime("2022-10-05T03:09:08.600Z"),
             "weight": 5.0,
         },
         "connection_id": "<id>",
@@ -706,14 +706,14 @@ with UnifiedTo(
         "performance_goal": {
             "created_at": parse_datetime("2020-01-09T20:43:07.380Z"),
             "description": "Vel facere valeo vallum degero vado thymum patruus.",
-            "due_at": parse_datetime("2026-09-20T19:15:31.224Z"),
-            "id": "a949ff8a-6be0-4885-92b5-e6087545f059",
+            "due_at": parse_datetime("2026-09-21T19:25:49.309Z"),
+            "id": "2aaf67ed-79b4-49fc-bebc-c6eb34a9d723",
             "metadata": [],
             "milestones": [
                 {
                     "current_value": 10.0,
-                    "due_at": parse_datetime("2026-07-25T16:13:40.859Z"),
-                    "id": "272fa9ad-b07f-4d4b-8b68-8cfc97a90b3e",
+                    "due_at": parse_datetime("2026-07-26T15:50:06.588Z"),
+                    "id": "79e49596-f2d6-4ddf-b9d3-7844af57249d",
                     "is_completed": True,
                     "name": "Balanced system-worthy collaboration",
                     "target_value": 32.0,
@@ -722,8 +722,8 @@ with UnifiedTo(
                 },
                 {
                     "current_value": 0.0,
-                    "due_at": parse_datetime("2026-09-30T17:15:58.032Z"),
-                    "id": "3c6b73c7-a1c4-48b9-adfb-9cd60abb22f7",
+                    "due_at": parse_datetime("2026-10-01T17:32:08.929Z"),
+                    "id": "88b2b6ae-1b96-4686-9d7c-9bc8aaa58f98",
                     "is_completed": True,
                     "name": "Persevering zero tolerance forecast",
                     "target_value": 32.0,
@@ -732,8 +732,8 @@ with UnifiedTo(
                 {
                     "current_value": 31.0,
                     "description": "Adiuvo ullus magnam eos cohors.",
-                    "due_at": parse_datetime("2026-12-04T01:35:05.730Z"),
-                    "id": "c85fb2fb-b28b-4f4e-be65-187f05242209",
+                    "due_at": parse_datetime("2026-12-05T02:29:25.858Z"),
+                    "id": "ad541054-aeec-4030-bae1-d3d97b46632d",
                     "is_completed": True,
                     "name": "Networked logistical toolset",
                     "target_value": 32.0,
@@ -742,10 +742,10 @@ with UnifiedTo(
             ],
             "name": "User-centric radical parallelism",
             "progress": 3.0,
-            "start_at": parse_datetime("2025-09-06T04:29:43.685Z"),
+            "start_at": parse_datetime("2025-09-07T00:54:56.372Z"),
             "status": shared.PerformanceGoalStatus.CLOSED,
             "type": shared.PerformanceGoalSchemasType.COMPANY,
-            "updated_at": parse_datetime("2022-10-04T17:16:52.719Z"),
+            "updated_at": parse_datetime("2022-10-05T03:09:08.600Z"),
             "weight": 5.0,
         },
         "connection_id": "<id>",
