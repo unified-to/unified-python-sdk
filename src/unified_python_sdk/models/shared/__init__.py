@@ -753,6 +753,7 @@ if TYPE_CHECKING:
     from .cdpsource import CdpSource, CdpSourceDirection, CdpSourceTypedDict
     from .citytarget import CityTarget, CityTargetTypedDict, RadiusUnit
     from .clubsactivity import ClubsActivity, ClubsActivityType, ClubsActivityTypedDict
+    from .clubsemail import ClubsEmail, ClubsEmailType, ClubsEmailTypedDict
     from .clubsevent import (
         ClubsEvent,
         ClubsEventStatus,
@@ -769,6 +770,7 @@ if TYPE_CHECKING:
     from .clubslocation import ClubsLocation, ClubsLocationTypedDict
     from .clubsmember import (
         ClubsMember,
+        ClubsMemberGender,
         ClubsMemberMembershipStatus,
         ClubsMemberTypedDict,
     )
@@ -788,6 +790,11 @@ if TYPE_CHECKING:
         ClubsMetadataTypedDict,
         ClubsMetadataValue,
         ClubsMetadataValueTypedDict,
+    )
+    from .clubstelephone import (
+        ClubsTelephone,
+        ClubsTelephoneType,
+        ClubsTelephoneTypedDict,
     )
     from .commerceavailability import (
         CommerceAvailability,
@@ -2997,6 +3004,10 @@ if TYPE_CHECKING:
         PropertyClubsLocationAddress,
         PropertyClubsLocationAddressTypedDict,
     )
+    from .property_clubsmember_address import (
+        PropertyClubsMemberAddress,
+        PropertyClubsMemberAddressTypedDict,
+    )
     from .property_commercelocation_address import (
         PropertyCommerceLocationAddress,
         PropertyCommerceLocationAddressTypedDict,
@@ -4995,6 +5006,9 @@ __all__ = [
     "ClubsActivity",
     "ClubsActivityType",
     "ClubsActivityTypedDict",
+    "ClubsEmail",
+    "ClubsEmailType",
+    "ClubsEmailTypedDict",
     "ClubsEvent",
     "ClubsEventStatus",
     "ClubsEventType",
@@ -5004,6 +5018,7 @@ __all__ = [
     "ClubsLocation",
     "ClubsLocationTypedDict",
     "ClubsMember",
+    "ClubsMemberGender",
     "ClubsMemberMembershipStatus",
     "ClubsMemberTypedDict",
     "ClubsMetadata",
@@ -5021,6 +5036,9 @@ __all__ = [
     "ClubsMetadataTypedDict",
     "ClubsMetadataValue",
     "ClubsMetadataValueTypedDict",
+    "ClubsTelephone",
+    "ClubsTelephoneType",
+    "ClubsTelephoneTypedDict",
     "Code",
     "CommerceAvailability",
     "CommerceAvailabilityTypedDict",
@@ -6709,6 +6727,8 @@ __all__ = [
     "PropertyClubsGroupAddressTypedDict",
     "PropertyClubsLocationAddress",
     "PropertyClubsLocationAddressTypedDict",
+    "PropertyClubsMemberAddress",
+    "PropertyClubsMemberAddressTypedDict",
     "PropertyCommerceLocationAddress",
     "PropertyCommerceLocationAddressTypedDict",
     "PropertyCommerceTableLayout",
@@ -8379,6 +8399,9 @@ _dynamic_imports: dict[str, str] = {
     "ClubsActivity": ".clubsactivity",
     "ClubsActivityType": ".clubsactivity",
     "ClubsActivityTypedDict": ".clubsactivity",
+    "ClubsEmail": ".clubsemail",
+    "ClubsEmailType": ".clubsemail",
+    "ClubsEmailTypedDict": ".clubsemail",
     "ClubsEvent": ".clubsevent",
     "ClubsEventStatus": ".clubsevent",
     "ClubsEventType": ".clubsevent",
@@ -8391,6 +8414,7 @@ _dynamic_imports: dict[str, str] = {
     "ClubsLocation": ".clubslocation",
     "ClubsLocationTypedDict": ".clubslocation",
     "ClubsMember": ".clubsmember",
+    "ClubsMemberGender": ".clubsmember",
     "ClubsMemberMembershipStatus": ".clubsmember",
     "ClubsMemberTypedDict": ".clubsmember",
     "ClubsMetadata": ".clubsmetadata",
@@ -8408,6 +8432,9 @@ _dynamic_imports: dict[str, str] = {
     "ClubsMetadataTypedDict": ".clubsmetadata",
     "ClubsMetadataValue": ".clubsmetadata",
     "ClubsMetadataValueTypedDict": ".clubsmetadata",
+    "ClubsTelephone": ".clubstelephone",
+    "ClubsTelephoneType": ".clubstelephone",
+    "ClubsTelephoneTypedDict": ".clubstelephone",
     "CommerceAvailability": ".commerceavailability",
     "CommerceAvailabilityTypedDict": ".commerceavailability",
     "CommerceCollection": ".commercecollection",
@@ -10145,6 +10172,8 @@ _dynamic_imports: dict[str, str] = {
     "PropertyClubsGroupAddressTypedDict": ".property_clubsgroup_address",
     "PropertyClubsLocationAddress": ".property_clubslocation_address",
     "PropertyClubsLocationAddressTypedDict": ".property_clubslocation_address",
+    "PropertyClubsMemberAddress": ".property_clubsmember_address",
+    "PropertyClubsMemberAddressTypedDict": ".property_clubsmember_address",
     "PropertyCommerceLocationAddress": ".property_commercelocation_address",
     "PropertyCommerceLocationAddressTypedDict": ".property_commercelocation_address",
     "PropertyCommerceTableLayout": ".property_commercetable_layout",

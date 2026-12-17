@@ -125,6 +125,8 @@ class HrisEmployeeTypedDict(TypedDict):
     employment_status_reason: NotRequired[EmploymentStatusReason]
     r"""why the employee is not actively working (eg. LEAVE, TERMINATED, RETIRED)"""
     employment_type: NotRequired[HrisEmployeeEmploymentType]
+    ethnicity: NotRequired[str]
+    r"""the employee's race or ethnicity, as the integration names it (eg. a US EEO-1 category or a South African population group)"""
     first_name: NotRequired[str]
     r"""The employee's first (given) name"""
     flsa_status: NotRequired[FlsaStatus]
@@ -236,6 +238,9 @@ class HrisEmployee(BaseModel):
     r"""why the employee is not actively working (eg. LEAVE, TERMINATED, RETIRED)"""
 
     employment_type: Optional[HrisEmployeeEmploymentType] = None
+
+    ethnicity: Optional[str] = None
+    r"""the employee's race or ethnicity, as the integration names it (eg. a US EEO-1 category or a South African population group)"""
 
     first_name: Optional[str] = None
     r"""The employee's first (given) name"""
@@ -434,6 +439,7 @@ class HrisEmployee(BaseModel):
                 "employment_status",
                 "employment_status_reason",
                 "employment_type",
+                "ethnicity",
                 "first_name",
                 "flsa_status",
                 "gender",

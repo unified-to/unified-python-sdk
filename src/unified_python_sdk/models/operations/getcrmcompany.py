@@ -42,6 +42,7 @@ class GetCrmCompanyQueryParamFields(str, Enum):
     USER_ID = "user_id"
     METADATA = "metadata"
     DOMAINS = "domains"
+    LOGO_URL = "logo_url"
     RAW = "raw"
 
 

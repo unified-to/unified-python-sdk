@@ -46,6 +46,8 @@ class HrisBankaccountTypedDict(TypedDict):
     created_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     currency: NotRequired[str]
+    holder_name: NotRequired[str]
+    r"""name of the person or entity the bank account belongs to, as registered with the bank"""
     iban: NotRequired[str]
     r"""International Bank Account Number (non-US accounts)"""
     id: NotRequired[str]
@@ -92,6 +94,9 @@ class HrisBankaccount(BaseModel):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     currency: Optional[str] = None
+
+    holder_name: Optional[str] = None
+    r"""name of the person or entity the bank account belongs to, as registered with the bank"""
 
     iban: Optional[str] = None
     r"""International Bank Account Number (non-US accounts)"""
@@ -160,6 +165,7 @@ class HrisBankaccount(BaseModel):
                 "country_code",
                 "created_at",
                 "currency",
+                "holder_name",
                 "iban",
                 "id",
                 "is_primary",

@@ -24,4 +24,5 @@ value = PatchAtsCompanyQueryParamFields.ID
 | `RECRUITER_IDS` | recruiter_ids   |
 | `METADATA`      | metadata        |
 | `FEES`          | fees            |
+| `LOGO_URL`      | logo_url        |
 | `RAW`           | raw             |

@@ -33,4 +33,5 @@ value = UpdateCrmCompanyQueryParamFields.ID
 | `USER_ID`     | user_id       |
 | `METADATA`    | metadata      |
 | `DOMAINS`     | domains       |
+| `LOGO_URL`    | logo_url      |
 | `RAW`         | raw           |

@@ -30,6 +30,10 @@ class PropertyAdsGroupTargetingOptimizationTypedDict(TypedDict):
 
     advantage_audience: NotRequired[bool]
     advantage_placements: NotRequired[bool]
+    has_custom_audience_expansion: NotRequired[bool]
+    r"""Platform may deliver beyond the custom audiences (Meta targeting_relaxation_types.custom_audience)"""
+    has_lookalike_expansion: NotRequired[bool]
+    r"""Platform may deliver beyond the lookalike audiences (Meta targeting_relaxation_types.lookalike)"""
     mode: NotRequired[PropertyAdsGroupTargetingOptimizationMode]
     r"""Google: bid_only falsetrue"""
     targeting_optimization_expansion_all: NotRequired[bool]
@@ -41,6 +45,12 @@ class PropertyAdsGroupTargetingOptimization(BaseModel):
     advantage_audience: Optional[bool] = None
 
     advantage_placements: Optional[bool] = None
+
+    has_custom_audience_expansion: Optional[bool] = None
+    r"""Platform may deliver beyond the custom audiences (Meta targeting_relaxation_types.custom_audience)"""
+
+    has_lookalike_expansion: Optional[bool] = None
+    r"""Platform may deliver beyond the lookalike audiences (Meta targeting_relaxation_types.lookalike)"""
 
     mode: Optional[PropertyAdsGroupTargetingOptimizationMode] = None
     r"""Google: bid_only falsetrue"""
@@ -65,6 +75,8 @@ class PropertyAdsGroupTargetingOptimization(BaseModel):
             [
                 "advantage_audience",
                 "advantage_placements",
+                "has_custom_audience_expansion",
+                "has_lookalike_expansion",
                 "mode",
                 "targeting_optimization_expansion_all",
             ]

@@ -56,6 +56,8 @@ class ListAdsCreativesQueryParamFields(str, Enum):
     RAW = "raw"
     HEADLINES = "headlines"
     DESCRIPTIONS = "descriptions"
+    HAS_END_CARD = "has_end_card"
+    IS_CARD_ORDER_OPTIMIZED = "is_card_order_optimized"
 
 
 class ListAdsCreativesRequestTypedDict(TypedDict):

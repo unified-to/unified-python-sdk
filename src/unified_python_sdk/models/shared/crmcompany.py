@@ -41,6 +41,8 @@ class CrmCompanyTypedDict(TypedDict):
     is_active: NotRequired[bool]
     link_urls: NotRequired[List[str]]
     r"""Additional URLs associated with the contact e.g., LinkedIn, website, etc"""
+    logo_url: NotRequired[str]
+    r"""The URL of the company's logo"""
     metadata: NotRequired[List[CrmMetadataTypedDict]]
     name: NotRequired[str]
     r"""The name of the company"""
@@ -88,6 +90,9 @@ class CrmCompany(BaseModel):
     link_urls: Optional[List[str]] = None
     r"""Additional URLs associated with the contact e.g., LinkedIn, website, etc"""
 
+    logo_url: Optional[str] = None
+    r"""The URL of the company's logo"""
+
     metadata: Optional[List[CrmMetadata]] = None
 
     name: Optional[str] = None
@@ -129,6 +134,7 @@ class CrmCompany(BaseModel):
                 "industry",
                 "is_active",
                 "link_urls",
+                "logo_url",
                 "metadata",
                 "name",
                 "raw",

@@ -74,11 +74,15 @@ class AdsCreativeTypedDict(TypedDict):
     external_placement_reference: NotRequired[str]
     group_id: NotRequired[str]
     r"""(reference to AdsGroup)"""
+    has_end_card: NotRequired[bool]
+    r"""Carousel: the platform adds a closing card after the last one (Meta multi_share_end_card)"""
     headlines: NotRequired[List[AdsAdTextTypedDict]]
     r"""Text options the platform rotates (Meta asset_feed_spec titles); same shape as AdsAd headlines"""
     height: NotRequired[float]
     hosting_source: NotRequired[HostingSource]
     id: NotRequired[str]
+    is_card_order_optimized: NotRequired[bool]
+    r"""Carousel: the platform picks and orders the cards by performance instead of the order given (Meta multi_share_optimized)"""
     item_id: NotRequired[str]
     r"""references Commerce Item ID (reference to CommerceItem)"""
     labels: NotRequired[List[str]]
@@ -137,6 +141,9 @@ class AdsCreative(BaseModel):
     group_id: Optional[str] = None
     r"""(reference to AdsGroup)"""
 
+    has_end_card: Optional[bool] = None
+    r"""Carousel: the platform adds a closing card after the last one (Meta multi_share_end_card)"""
+
     headlines: Optional[List[AdsAdText]] = None
     r"""Text options the platform rotates (Meta asset_feed_spec titles); same shape as AdsAd headlines"""
 
@@ -145,6 +152,9 @@ class AdsCreative(BaseModel):
     hosting_source: Optional[HostingSource] = None
 
     id: Optional[str] = None
+
+    is_card_order_optimized: Optional[bool] = None
+    r"""Carousel: the platform picks and orders the cards by performance instead of the order given (Meta multi_share_optimized)"""
 
     item_id: Optional[str] = None
     r"""references Commerce Item ID (reference to CommerceItem)"""
@@ -234,10 +244,12 @@ class AdsCreative(BaseModel):
                 "external_creative_reference",
                 "external_placement_reference",
                 "group_id",
+                "has_end_card",
                 "headlines",
                 "height",
                 "hosting_source",
                 "id",
+                "is_card_order_optimized",
                 "item_id",
                 "labels",
                 "link_url",

@@ -5129,3 +5129,13 @@ Based on:
 - [python v0.61.43] .
 ### Releases
 - [PyPI v0.61.43] https://pypi.org/project/Unified-python-sdk/0.61.43 - .
+
+## 2026-12-17 00:28:29
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.814.5 (2.973.3) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [python v0.61.44] .
+### Releases
+- [PyPI v0.61.44] https://pypi.org/project/Unified-python-sdk/0.61.44 - .

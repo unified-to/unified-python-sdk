@@ -42,6 +42,7 @@ class PatchHrisBankaccountQueryParamFields(str, Enum):
     SPLIT_TYPE = "split_type"
     SPLIT_AMOUNT = "split_amount"
     PRIORITY = "priority"
+    HOLDER_NAME = "holder_name"
     METADATA = "metadata"
     RAW = "raw"
 

@@ -27,6 +27,8 @@ class AtsCompanyTypedDict(TypedDict):
     fees: NotRequired[List[AtsFeeTypedDict]]
     r"""The client's default placement fee agreement"""
     id: NotRequired[str]
+    logo_url: NotRequired[str]
+    r"""The URL of the company's logo"""
     metadata: NotRequired[List[AtsMetadataTypedDict]]
     name: NotRequired[str]
     r"""The company's name"""
@@ -49,6 +51,9 @@ class AtsCompany(BaseModel):
     r"""The client's default placement fee agreement"""
 
     id: Optional[str] = None
+
+    logo_url: Optional[str] = None
+    r"""The URL of the company's logo"""
 
     metadata: Optional[List[AtsMetadata]] = None
 
@@ -79,6 +84,7 @@ class AtsCompany(BaseModel):
                 "created_at",
                 "fees",
                 "id",
+                "logo_url",
                 "metadata",
                 "name",
                 "parent_id",

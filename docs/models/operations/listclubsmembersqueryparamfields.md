@@ -25,3 +25,8 @@ value = ListClubsMembersQueryParamFields.ID
 | `MEMBERSHIP_STATUS` | membership_status   |
 | `METADATA`          | metadata            |
 | `RAW`               | raw                 |
+| `EMAILS`            | emails              |
+| `TELEPHONES`        | telephones          |
+| `ADDRESS`           | address             |
+| `DATE_OF_BIRTH`     | date_of_birth       |
+| `GENDER`            | gender              |

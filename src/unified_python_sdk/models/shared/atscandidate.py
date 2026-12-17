@@ -15,9 +15,10 @@ from .property_atscandidate_address import (
 )
 from datetime import datetime
 from enum import Enum
+import pydantic
 from pydantic import field_serializer, model_serializer
 from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing_extensions import Annotated, NotRequired, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -39,6 +40,8 @@ class Origin(str, Enum, metaclass=utils.OpenEnumMeta):
 
 
 class AtsCandidateTypedDict(TypedDict):
+    unified_person_ids: NotRequired[List[str]]
+    r"""Global unified person ids: the current id first, then every id merged into it. Two records are the same person when these arrays intersect. Only returned when requested in fields"""
     address: NotRequired[PropertyAtsCandidateAddressTypedDict]
     company_id: NotRequired[str]
     r"""(reference to AtsCompany)"""
@@ -86,6 +89,11 @@ class AtsCandidateTypedDict(TypedDict):
 
 
 class AtsCandidate(BaseModel):
+    unified_person_ids: Annotated[
+        Optional[List[str]], pydantic.Field(alias="__unified_person_ids")
+    ] = None
+    r"""Global unified person ids: the current id first, then every id merged into it. Two records are the same person when these arrays intersect. Only returned when requested in fields"""
+
     address: Optional[PropertyAtsCandidateAddress] = None
 
     company_id: Optional[str] = None
@@ -177,6 +185,7 @@ class AtsCandidate(BaseModel):
     def serialize_model(self, handler):
         optional_fields = set(
             [
+                "__unified_person_ids",
                 "address",
                 "company_id",
                 "company_name",
@@ -226,3 +235,9 @@ class AtsCandidate(BaseModel):
                     m[k] = val
 
         return m
+
+
+try:
+    AtsCandidate.model_rebuild()
+except NameError:
+    pass
