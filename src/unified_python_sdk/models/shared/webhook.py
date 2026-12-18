@@ -144,9 +144,11 @@ class WebhookObjectType(str, Enum, metaclass=utils.OpenEnumMeta):
     UC_SCORECARDTEMPLATE = "uc_scorecardtemplate"
     ENRICH_PERSON = "enrich_person"
     ENRICH_COMPANY = "enrich_company"
+    ENRICH_LOCATION = "enrich_location"
     STORAGE_FILE = "storage_file"
     GENAI_MODEL = "genai_model"
     GENAI_PROMPT = "genai_prompt"
+    GENAI_DECISION = "genai_decision"
     GENAI_EMBEDDING = "genai_embedding"
     GENAI_TASK = "genai_task"
     GENAI_AGENT = "genai_agent"
@@ -350,7 +352,7 @@ class WebhookTypedDict(TypedDict):
     id: NotRequired[str]
     integration_type: NotRequired[str]
     interval: NotRequired[float]
-    r"""Virtual webhooks only. How often (in minutes) Unified.to checks for new or updated records. Minimum 1 on paid plans, 60 on free. Ignored for native webhooks."""
+    r"""Virtual webhooks only. How often (in minutes) Unified.to checks for new or updated records. Minimum 60 on the free/trial plan and 1 on paid plans; a lower value is raised to the minimum, and the returned interval is the one actually used. Ignored for native webhooks."""
     is_beta: NotRequired[bool]
     is_healthy: NotRequired[bool]
     r"""Read-only. True while the webhook can operate or recover; a transient failure may still be retrying. False after retries are exhausted or a non-retryable failure such as broken connection auth. Cannot be reset; recreate the webhook."""
@@ -409,7 +411,7 @@ class Webhook(BaseModel):
     integration_type: Optional[str] = None
 
     interval: Optional[float] = None
-    r"""Virtual webhooks only. How often (in minutes) Unified.to checks for new or updated records. Minimum 1 on paid plans, 60 on free. Ignored for native webhooks."""
+    r"""Virtual webhooks only. How often (in minutes) Unified.to checks for new or updated records. Minimum 60 on the free/trial plan and 1 on paid plans; a lower value is raised to the minimum, and the returned interval is the one actually used. Ignored for native webhooks."""
 
     is_beta: Optional[bool] = None
 

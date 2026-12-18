@@ -91,6 +91,7 @@ if TYPE_CHECKING:
     from unified_python_sdk.database import Database
     from unified_python_sdk.datastore import Datastore
     from unified_python_sdk.deal import Deal
+    from unified_python_sdk.decision import Decision
     from unified_python_sdk.deduction import Deduction
     from unified_python_sdk.deployment import Deployment
     from unified_python_sdk.destination import Destination
@@ -428,6 +429,7 @@ class UnifiedTo(BaseSDK):
     submission: "Submission"
     genai: "Genai"
     agent: "Agent"
+    decision: "Decision"
     embedding: "Embedding"
     memory: "Memory"
     model: "Model"
@@ -704,6 +706,7 @@ class UnifiedTo(BaseSDK):
         "submission": ("unified_python_sdk.submission", "Submission"),
         "genai": ("unified_python_sdk.genai", "Genai"),
         "agent": ("unified_python_sdk.agent", "Agent"),
+        "decision": ("unified_python_sdk.decision", "Decision"),
         "embedding": ("unified_python_sdk.embedding", "Embedding"),
         "memory": ("unified_python_sdk.memory", "Memory"),
         "model": ("unified_python_sdk.model", "Model"),

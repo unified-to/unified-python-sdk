@@ -250,6 +250,7 @@ class PropertyWorkspaceIntegrationOverridenScopesTypedDict(TypedDict):
     dms_vehiclesale_read: NotRequired[str]
     dms_vehiclesale_write: NotRequired[str]
     enrich_company_read: NotRequired[str]
+    enrich_location_read: NotRequired[str]
     enrich_person_read: NotRequired[str]
     forms_form_read: NotRequired[str]
     forms_form_write: NotRequired[str]
@@ -257,6 +258,8 @@ class PropertyWorkspaceIntegrationOverridenScopesTypedDict(TypedDict):
     forms_submission_write: NotRequired[str]
     genai_agent_read: NotRequired[str]
     genai_agent_write: NotRequired[str]
+    genai_decision_read: NotRequired[str]
+    genai_decision_write: NotRequired[str]
     genai_embedding_read: NotRequired[str]
     genai_embedding_write: NotRequired[str]
     genai_memory_read: NotRequired[str]
@@ -1005,6 +1008,8 @@ class PropertyWorkspaceIntegrationOverridenScopes(BaseModel):
 
     enrich_company_read: Optional[str] = None
 
+    enrich_location_read: Optional[str] = None
+
     enrich_person_read: Optional[str] = None
 
     forms_form_read: Optional[str] = None
@@ -1018,6 +1023,10 @@ class PropertyWorkspaceIntegrationOverridenScopes(BaseModel):
     genai_agent_read: Optional[str] = None
 
     genai_agent_write: Optional[str] = None
+
+    genai_decision_read: Optional[str] = None
+
+    genai_decision_write: Optional[str] = None
 
     genai_embedding_read: Optional[str] = None
 
@@ -1808,6 +1817,7 @@ class PropertyWorkspaceIntegrationOverridenScopes(BaseModel):
                 "dms_vehiclesale_read",
                 "dms_vehiclesale_write",
                 "enrich_company_read",
+                "enrich_location_read",
                 "enrich_person_read",
                 "forms_form_read",
                 "forms_form_write",
@@ -1815,6 +1825,8 @@ class PropertyWorkspaceIntegrationOverridenScopes(BaseModel):
                 "forms_submission_write",
                 "genai_agent_read",
                 "genai_agent_write",
+                "genai_decision_read",
+                "genai_decision_write",
                 "genai_embedding_read",
                 "genai_embedding_write",
                 "genai_memory_read",

@@ -662,6 +662,13 @@ if TYPE_CHECKING:
         CreateGenaiAgentResponse,
         CreateGenaiAgentResponseTypedDict,
     )
+    from .creategenaidecision import (
+        CreateGenaiDecisionQueryParamFields,
+        CreateGenaiDecisionRequest,
+        CreateGenaiDecisionRequestTypedDict,
+        CreateGenaiDecisionResponse,
+        CreateGenaiDecisionResponseTypedDict,
+    )
     from .creategenaiembedding import (
         CreateGenaiEmbeddingQueryParamFields,
         CreateGenaiEmbeddingRequest,
@@ -4217,6 +4224,12 @@ if TYPE_CHECKING:
         ListEnrichCompaniesRequestTypedDict,
         ListEnrichCompaniesResponse,
         ListEnrichCompaniesResponseTypedDict,
+    )
+    from .listenrichlocations import (
+        ListEnrichLocationsRequest,
+        ListEnrichLocationsRequestTypedDict,
+        ListEnrichLocationsResponse,
+        ListEnrichLocationsResponseTypedDict,
     )
     from .listenrichpeople import (
         ListEnrichPeopleRequest,
@@ -9588,6 +9601,11 @@ __all__ = [
     "CreateGenaiAgentRequestTypedDict",
     "CreateGenaiAgentResponse",
     "CreateGenaiAgentResponseTypedDict",
+    "CreateGenaiDecisionQueryParamFields",
+    "CreateGenaiDecisionRequest",
+    "CreateGenaiDecisionRequestTypedDict",
+    "CreateGenaiDecisionResponse",
+    "CreateGenaiDecisionResponseTypedDict",
     "CreateGenaiEmbeddingQueryParamFields",
     "CreateGenaiEmbeddingRequest",
     "CreateGenaiEmbeddingRequestTypedDict",
@@ -12114,6 +12132,10 @@ __all__ = [
     "ListEnrichCompaniesRequestTypedDict",
     "ListEnrichCompaniesResponse",
     "ListEnrichCompaniesResponseTypedDict",
+    "ListEnrichLocationsRequest",
+    "ListEnrichLocationsRequestTypedDict",
+    "ListEnrichLocationsResponse",
+    "ListEnrichLocationsResponseTypedDict",
     "ListEnrichPeopleRequest",
     "ListEnrichPeopleRequestTypedDict",
     "ListEnrichPeopleResponse",
@@ -16019,6 +16041,11 @@ _dynamic_imports: dict[str, str] = {
     "CreateGenaiAgentRequestTypedDict": ".creategenaiagent",
     "CreateGenaiAgentResponse": ".creategenaiagent",
     "CreateGenaiAgentResponseTypedDict": ".creategenaiagent",
+    "CreateGenaiDecisionQueryParamFields": ".creategenaidecision",
+    "CreateGenaiDecisionRequest": ".creategenaidecision",
+    "CreateGenaiDecisionRequestTypedDict": ".creategenaidecision",
+    "CreateGenaiDecisionResponse": ".creategenaidecision",
+    "CreateGenaiDecisionResponseTypedDict": ".creategenaidecision",
     "CreateGenaiEmbeddingQueryParamFields": ".creategenaiembedding",
     "CreateGenaiEmbeddingRequest": ".creategenaiembedding",
     "CreateGenaiEmbeddingRequestTypedDict": ".creategenaiembedding",
@@ -18545,6 +18572,10 @@ _dynamic_imports: dict[str, str] = {
     "ListEnrichCompaniesRequestTypedDict": ".listenrichcompanies",
     "ListEnrichCompaniesResponse": ".listenrichcompanies",
     "ListEnrichCompaniesResponseTypedDict": ".listenrichcompanies",
+    "ListEnrichLocationsRequest": ".listenrichlocations",
+    "ListEnrichLocationsRequestTypedDict": ".listenrichlocations",
+    "ListEnrichLocationsResponse": ".listenrichlocations",
+    "ListEnrichLocationsResponseTypedDict": ".listenrichlocations",
     "ListEnrichPeopleRequest": ".listenrichpeople",
     "ListEnrichPeopleRequestTypedDict": ".listenrichpeople",
     "ListEnrichPeopleResponse": ".listenrichpeople",

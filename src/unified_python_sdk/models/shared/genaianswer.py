@@ -28,7 +28,7 @@ class GenaiAnswerType(str, Enum, metaclass=utils.OpenEnumMeta):
 
 class GenaiAnswerTypedDict(TypedDict):
     id: str
-    r"""The id of the genai_prompt question that this answers."""
+    r"""The id of the genai_decision question that this answers."""
     type: GenaiAnswerType
     confidence: NotRequired[float]
     r"""0-1: how certain the model is of the answer."""
@@ -42,7 +42,7 @@ class GenaiAnswerTypedDict(TypedDict):
 
 class GenaiAnswer(BaseModel):
     id: str
-    r"""The id of the genai_prompt question that this answers."""
+    r"""The id of the genai_decision question that this answers."""
 
     type: GenaiAnswerType
 

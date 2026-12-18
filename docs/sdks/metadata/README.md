@@ -35,7 +35,7 @@ with UnifiedTo(
         "metadata_metadata": {
             "created_at": parse_datetime("2021-03-25T03:02:17.656Z"),
             "format_": shared.MetadataMetadataFormat.PRICE,
-            "id": "9298a106-9907-4534-843c-8ab630da635f",
+            "id": "1ee6f806-89cd-499d-b758-be82053ea519",
             "is_required": False,
             "name": "tollo",
             "object_type": "property_listing",
@@ -45,7 +45,7 @@ with UnifiedTo(
             "options": [],
             "original_format": "deputo",
             "slug": "acidus",
-            "updated_at": parse_datetime("2025-05-01T18:09:01.426Z"),
+            "updated_at": parse_datetime("2025-05-02T11:20:42.269Z"),
         },
         "connection_id": "<id>",
     })
@@ -236,7 +236,7 @@ with UnifiedTo(
         "metadata_metadata": {
             "created_at": parse_datetime("2021-03-25T03:02:17.656Z"),
             "format_": shared.MetadataMetadataFormat.PRICE,
-            "id": "cc527d49-6de3-4432-b886-276b3d014f1d",
+            "id": "ed7cda2a-d65b-44d9-9d8f-a71eae566814",
             "is_required": False,
             "name": "tollo",
             "object_type": "property_listing",
@@ -246,7 +246,7 @@ with UnifiedTo(
             "options": [],
             "original_format": "deputo",
             "slug": "acidus",
-            "updated_at": parse_datetime("2025-05-01T18:09:01.429Z"),
+            "updated_at": parse_datetime("2025-05-02T11:20:42.272Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -346,7 +346,7 @@ with UnifiedTo(
         "metadata_metadata": {
             "created_at": parse_datetime("2021-03-25T03:02:17.656Z"),
             "format_": shared.MetadataMetadataFormat.PRICE,
-            "id": "cc527d49-6de3-4432-b886-276b3d014f1d",
+            "id": "ed7cda2a-d65b-44d9-9d8f-a71eae566814",
             "is_required": False,
             "name": "tollo",
             "object_type": "property_listing",
@@ -356,7 +356,7 @@ with UnifiedTo(
             "options": [],
             "original_format": "deputo",
             "slug": "acidus",
-            "updated_at": parse_datetime("2025-05-01T18:09:01.429Z"),
+            "updated_at": parse_datetime("2025-05-02T11:20:42.272Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

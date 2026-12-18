@@ -34,10 +34,10 @@ with UnifiedTo(
         "calendar_webinar": {
             "conference": [],
             "created_at": parse_datetime("2022-07-06T11:45:14.631Z"),
-            "end_at": parse_datetime("2025-12-11T16:52:37.887Z"),
+            "end_at": parse_datetime("2025-12-12T11:24:59.325Z"),
             "has_polls": False,
             "has_recording": False,
-            "id": "8b3442b4-a68d-4abb-ae69-21e085ce74fa",
+            "id": "2694b6ec-3e3a-41c0-b0aa-ca20a3f88a77",
             "is_auto_approve": False,
             "is_enabled": True,
             "is_webcast": False,
@@ -47,13 +47,13 @@ with UnifiedTo(
             "recurrence": [
                 {
                     "count": 10.0,
-                    "end_at": parse_datetime("2023-09-15T22:05:50.344Z"),
+                    "end_at": parse_datetime("2023-09-16T04:32:54.485Z"),
                     "excluded_dates": [
-                        "2025-03-19T15:21:40.971Z",
+                        "2025-03-20T05:57:10.969Z",
                     ],
                     "frequency": shared.CalendarEventRecurrenceFrequency.MONTHLY,
                     "included_dates": [
-                        "2024-05-22T07:58:40.321Z",
+                        "2024-05-22T18:06:56.601Z",
                     ],
                     "interval": 8.0,
                     "on_days": [
@@ -444,16 +444,16 @@ with UnifiedTo(
                 },
                 {
                     "count": 3.0,
-                    "end_at": parse_datetime("2022-10-03T19:23:44.804Z"),
+                    "end_at": parse_datetime("2022-10-03T20:42:57.773Z"),
                     "excluded_dates": [
-                        "2024-09-30T09:35:48.029Z",
-                        "2024-09-14T07:04:32.839Z",
+                        "2024-09-30T21:40:18.903Z",
+                        "2024-09-14T18:54:46.703Z",
                     ],
                     "frequency": shared.CalendarEventRecurrenceFrequency.DAILY,
                     "included_dates": [
-                        "2024-04-16T23:38:43.532Z",
-                        "2026-03-01T04:04:29.403Z",
-                        "2023-08-28T22:31:42.109Z",
+                        "2024-04-17T09:15:38.854Z",
+                        "2026-03-01T23:47:19.557Z",
+                        "2023-08-29T04:42:49.358Z",
                     ],
                     "interval": 1.0,
                     "on_days": [
@@ -597,16 +597,16 @@ with UnifiedTo(
                 },
                 {
                     "count": 8.0,
-                    "end_at": parse_datetime("2026-09-18T08:31:42.187Z"),
+                    "end_at": parse_datetime("2026-09-19T07:12:58.185Z"),
                     "excluded_dates": [
-                        "2023-07-01T05:13:47.552Z",
-                        "2023-06-19T20:30:29.181Z",
+                        "2023-07-01T10:32:50.047Z",
+                        "2023-06-20T01:39:26.986Z",
                     ],
                     "frequency": shared.CalendarEventRecurrenceFrequency.WEEKLY,
                     "included_dates": [
-                        "2024-04-25T07:31:34.649Z",
-                        "2023-09-03T23:01:20.173Z",
-                        "2024-10-26T12:21:23.916Z",
+                        "2024-04-25T17:15:53.156Z",
+                        "2023-09-04T05:17:47.800Z",
+                        "2024-10-27T00:49:04.467Z",
                     ],
                     "interval": 8.0,
                     "on_days": [
@@ -759,11 +759,11 @@ with UnifiedTo(
             "registrant_password": "0W7J6Dhk",
             "require_address": False,
             "require_job_title": False,
-            "start_at": parse_datetime("2025-06-06T23:20:23.412Z"),
+            "start_at": parse_datetime("2025-06-07T15:06:14.989Z"),
             "status": shared.CalendarWebinarStatus.TENTATIVE,
             "subject": "Ex cubo ancilla cresco textor.",
             "timezone": "Pacific/Pohnpei",
-            "updated_at": parse_datetime("2026-11-25T17:20:02.186Z"),
+            "updated_at": parse_datetime("2026-11-26T17:01:56.245Z"),
             "web_url": "https://nervous-perp.name/",
         },
         "connection_id": "<id>",
@@ -909,10 +909,10 @@ with UnifiedTo(
         "calendar_webinar": {
             "conference": [],
             "created_at": parse_datetime("2022-07-06T11:45:14.631Z"),
-            "end_at": parse_datetime("2025-12-11T16:52:37.899Z"),
+            "end_at": parse_datetime("2025-12-12T11:24:59.343Z"),
             "has_polls": False,
             "has_recording": False,
-            "id": "6ffbfc5a-25b2-435c-9597-7eea61f4b08d",
+            "id": "06662574-e809-4d72-b0bc-ea01eba7b1f0",
             "is_auto_approve": False,
             "is_enabled": True,
             "is_webcast": False,
@@ -922,13 +922,13 @@ with UnifiedTo(
             "recurrence": [
                 {
                     "count": 10.0,
-                    "end_at": parse_datetime("2023-09-15T22:05:50.349Z"),
+                    "end_at": parse_datetime("2023-09-16T04:32:54.492Z"),
                     "excluded_dates": [
-                        "2025-03-19T15:21:40.981Z",
+                        "2025-03-20T05:57:10.984Z",
                     ],
                     "frequency": shared.CalendarEventRecurrenceFrequency.MONTHLY,
                     "included_dates": [
-                        "2024-05-22T07:58:40.328Z",
+                        "2024-05-22T18:06:56.611Z",
                     ],
                     "interval": 8.0,
                     "on_days": [
@@ -1319,16 +1319,16 @@ with UnifiedTo(
                 },
                 {
                     "count": 3.0,
-                    "end_at": parse_datetime("2022-10-03T19:23:44.805Z"),
+                    "end_at": parse_datetime("2022-10-03T20:42:57.775Z"),
                     "excluded_dates": [
-                        "2024-09-30T09:35:48.037Z",
-                        "2024-09-14T07:04:32.847Z",
+                        "2024-09-30T21:40:18.916Z",
+                        "2024-09-14T18:54:46.715Z",
                     ],
                     "frequency": shared.CalendarEventRecurrenceFrequency.DAILY,
                     "included_dates": [
-                        "2024-04-16T23:38:43.539Z",
-                        "2026-03-01T04:04:29.416Z",
-                        "2023-08-28T22:31:42.113Z",
+                        "2024-04-17T09:15:38.864Z",
+                        "2026-03-01T23:47:19.578Z",
+                        "2023-08-29T04:42:49.364Z",
                     ],
                     "interval": 1.0,
                     "on_days": [
@@ -1472,16 +1472,16 @@ with UnifiedTo(
                 },
                 {
                     "count": 8.0,
-                    "end_at": parse_datetime("2026-09-18T08:31:42.202Z"),
+                    "end_at": parse_datetime("2026-09-19T07:12:58.209Z"),
                     "excluded_dates": [
-                        "2023-07-01T05:13:47.556Z",
-                        "2023-06-19T20:30:29.184Z",
+                        "2023-07-01T10:32:50.053Z",
+                        "2023-06-20T01:39:26.991Z",
                     ],
                     "frequency": shared.CalendarEventRecurrenceFrequency.WEEKLY,
                     "included_dates": [
-                        "2024-04-25T07:31:34.656Z",
-                        "2023-09-03T23:01:20.177Z",
-                        "2024-10-26T12:21:23.924Z",
+                        "2024-04-25T17:15:53.166Z",
+                        "2023-09-04T05:17:47.806Z",
+                        "2024-10-27T00:49:04.480Z",
                     ],
                     "interval": 8.0,
                     "on_days": [
@@ -1634,11 +1634,11 @@ with UnifiedTo(
             "registrant_password": "0W7J6Dhk",
             "require_address": False,
             "require_job_title": False,
-            "start_at": parse_datetime("2025-06-06T23:20:23.422Z"),
+            "start_at": parse_datetime("2025-06-07T15:06:15.004Z"),
             "status": shared.CalendarWebinarStatus.TENTATIVE,
             "subject": "Ex cubo ancilla cresco textor.",
             "timezone": "Pacific/Pohnpei",
-            "updated_at": parse_datetime("2026-11-25T17:20:02.202Z"),
+            "updated_at": parse_datetime("2026-11-26T17:01:56.269Z"),
             "web_url": "https://nervous-perp.name/",
         },
         "connection_id": "<id>",
@@ -1739,10 +1739,10 @@ with UnifiedTo(
         "calendar_webinar": {
             "conference": [],
             "created_at": parse_datetime("2022-07-06T11:45:14.631Z"),
-            "end_at": parse_datetime("2025-12-11T16:52:37.899Z"),
+            "end_at": parse_datetime("2025-12-12T11:24:59.343Z"),
             "has_polls": False,
             "has_recording": False,
-            "id": "6ffbfc5a-25b2-435c-9597-7eea61f4b08d",
+            "id": "06662574-e809-4d72-b0bc-ea01eba7b1f0",
             "is_auto_approve": False,
             "is_enabled": True,
             "is_webcast": False,
@@ -1752,13 +1752,13 @@ with UnifiedTo(
             "recurrence": [
                 {
                     "count": 10.0,
-                    "end_at": parse_datetime("2023-09-15T22:05:50.349Z"),
+                    "end_at": parse_datetime("2023-09-16T04:32:54.492Z"),
                     "excluded_dates": [
-                        "2025-03-19T15:21:40.981Z",
+                        "2025-03-20T05:57:10.984Z",
                     ],
                     "frequency": shared.CalendarEventRecurrenceFrequency.MONTHLY,
                     "included_dates": [
-                        "2024-05-22T07:58:40.328Z",
+                        "2024-05-22T18:06:56.611Z",
                     ],
                     "interval": 8.0,
                     "on_days": [
@@ -2149,16 +2149,16 @@ with UnifiedTo(
                 },
                 {
                     "count": 3.0,
-                    "end_at": parse_datetime("2022-10-03T19:23:44.805Z"),
+                    "end_at": parse_datetime("2022-10-03T20:42:57.775Z"),
                     "excluded_dates": [
-                        "2024-09-30T09:35:48.037Z",
-                        "2024-09-14T07:04:32.847Z",
+                        "2024-09-30T21:40:18.916Z",
+                        "2024-09-14T18:54:46.715Z",
                     ],
                     "frequency": shared.CalendarEventRecurrenceFrequency.DAILY,
                     "included_dates": [
-                        "2024-04-16T23:38:43.539Z",
-                        "2026-03-01T04:04:29.416Z",
-                        "2023-08-28T22:31:42.113Z",
+                        "2024-04-17T09:15:38.864Z",
+                        "2026-03-01T23:47:19.578Z",
+                        "2023-08-29T04:42:49.364Z",
                     ],
                     "interval": 1.0,
                     "on_days": [
@@ -2302,16 +2302,16 @@ with UnifiedTo(
                 },
                 {
                     "count": 8.0,
-                    "end_at": parse_datetime("2026-09-18T08:31:42.202Z"),
+                    "end_at": parse_datetime("2026-09-19T07:12:58.209Z"),
                     "excluded_dates": [
-                        "2023-07-01T05:13:47.556Z",
-                        "2023-06-19T20:30:29.184Z",
+                        "2023-07-01T10:32:50.053Z",
+                        "2023-06-20T01:39:26.991Z",
                     ],
                     "frequency": shared.CalendarEventRecurrenceFrequency.WEEKLY,
                     "included_dates": [
-                        "2024-04-25T07:31:34.656Z",
-                        "2023-09-03T23:01:20.177Z",
-                        "2024-10-26T12:21:23.924Z",
+                        "2024-04-25T17:15:53.166Z",
+                        "2023-09-04T05:17:47.806Z",
+                        "2024-10-27T00:49:04.480Z",
                     ],
                     "interval": 8.0,
                     "on_days": [
@@ -2464,11 +2464,11 @@ with UnifiedTo(
             "registrant_password": "0W7J6Dhk",
             "require_address": False,
             "require_job_title": False,
-            "start_at": parse_datetime("2025-06-06T23:20:23.422Z"),
+            "start_at": parse_datetime("2025-06-07T15:06:15.004Z"),
             "status": shared.CalendarWebinarStatus.TENTATIVE,
             "subject": "Ex cubo ancilla cresco textor.",
             "timezone": "Pacific/Pohnpei",
-            "updated_at": parse_datetime("2026-11-25T17:20:02.202Z"),
+            "updated_at": parse_datetime("2026-11-26T17:01:56.269Z"),
             "web_url": "https://nervous-perp.name/",
         },
         "connection_id": "<id>",

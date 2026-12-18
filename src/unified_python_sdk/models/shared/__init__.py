@@ -1160,6 +1160,11 @@ if TYPE_CHECKING:
     )
     from .enrichcompany import EnrichCompany, EnrichCompanyTypedDict, LastFundingType
     from .enrichemail import EnrichEmail, EnrichEmailType, EnrichEmailTypedDict
+    from .enrichlocation import (
+        EnrichLocation,
+        EnrichLocationType,
+        EnrichLocationTypedDict,
+    )
     from .enrichperson import EnrichPerson, EnrichPersonGender, EnrichPersonTypedDict
     from .enrichpersonworkhistory import (
         EnrichPersonWorkHistory,
@@ -1405,6 +1410,7 @@ if TYPE_CHECKING:
         GenaiAnswerProbabilityTypedDict,
     )
     from .genaicontent import GenaiContent, GenaiContentTypedDict, Role
+    from .genaidecision import GenaiDecision, GenaiDecisionTypedDict
     from .genaiembedding import EncodingFormat, GenaiEmbedding, GenaiEmbeddingTypedDict
     from .genaiembeddingcontent import (
         GenaiEmbeddingContent,
@@ -3181,6 +3187,10 @@ if TYPE_CHECKING:
     from .property_enrichcompany_address import (
         PropertyEnrichCompanyAddress,
         PropertyEnrichCompanyAddressTypedDict,
+    )
+    from .property_enrichlocation_address import (
+        PropertyEnrichLocationAddress,
+        PropertyEnrichLocationAddressTypedDict,
     )
     from .property_enrichperson_address import (
         PropertyEnrichPersonAddress,
@@ -5364,6 +5374,9 @@ __all__ = [
     "EnrichEmail",
     "EnrichEmailType",
     "EnrichEmailTypedDict",
+    "EnrichLocation",
+    "EnrichLocationType",
+    "EnrichLocationTypedDict",
     "EnrichPerson",
     "EnrichPersonGender",
     "EnrichPersonTypedDict",
@@ -5566,6 +5579,8 @@ __all__ = [
     "GenaiAnswerTypedDict",
     "GenaiContent",
     "GenaiContentTypedDict",
+    "GenaiDecision",
+    "GenaiDecisionTypedDict",
     "GenaiEmbedding",
     "GenaiEmbeddingContent",
     "GenaiEmbeddingContentTypedDict",
@@ -6823,6 +6838,8 @@ __all__ = [
     "PropertyEmailTypedDict",
     "PropertyEnrichCompanyAddress",
     "PropertyEnrichCompanyAddressTypedDict",
+    "PropertyEnrichLocationAddress",
+    "PropertyEnrichLocationAddressTypedDict",
     "PropertyEnrichPersonAddress",
     "PropertyEnrichPersonAddressTypedDict",
     "PropertyFhirAllergyIntoleranceCategory",
@@ -8750,6 +8767,9 @@ _dynamic_imports: dict[str, str] = {
     "EnrichEmail": ".enrichemail",
     "EnrichEmailType": ".enrichemail",
     "EnrichEmailTypedDict": ".enrichemail",
+    "EnrichLocation": ".enrichlocation",
+    "EnrichLocationType": ".enrichlocation",
+    "EnrichLocationTypedDict": ".enrichlocation",
     "EnrichPerson": ".enrichperson",
     "EnrichPersonGender": ".enrichperson",
     "EnrichPersonTypedDict": ".enrichperson",
@@ -8945,6 +8965,8 @@ _dynamic_imports: dict[str, str] = {
     "GenaiContent": ".genaicontent",
     "GenaiContentTypedDict": ".genaicontent",
     "Role": ".genaicontent",
+    "GenaiDecision": ".genaidecision",
+    "GenaiDecisionTypedDict": ".genaidecision",
     "EncodingFormat": ".genaiembedding",
     "GenaiEmbedding": ".genaiembedding",
     "GenaiEmbeddingTypedDict": ".genaiembedding",
@@ -10266,6 +10288,8 @@ _dynamic_imports: dict[str, str] = {
     "PropertyDmsVehiclesaleFinanceTypedDict": ".property_dmsvehiclesale_finance",
     "PropertyEnrichCompanyAddress": ".property_enrichcompany_address",
     "PropertyEnrichCompanyAddressTypedDict": ".property_enrichcompany_address",
+    "PropertyEnrichLocationAddress": ".property_enrichlocation_address",
+    "PropertyEnrichLocationAddressTypedDict": ".property_enrichlocation_address",
     "PropertyEnrichPersonAddress": ".property_enrichperson_address",
     "PropertyEnrichPersonAddressTypedDict": ".property_enrichperson_address",
     "PropertyFhirAllergyIntoleranceCategory": ".property_fhirallergyintolerance_category",

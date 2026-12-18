@@ -26,27 +26,8 @@ with UnifiedTo(
 
     res = unified_to.prompt.create_genai_prompt(request={
         "genai_prompt": {
-            "answers": [
-                {
-                    "confidence": 0.5384309098590165,
-                    "id": "DiYHdUlr",
-                    "probabilities": [
-                        {
-                            "option": "ulterius",
-                            "probability": 0.05683182482607663,
-                        },
-                        {
-                            "option": "spiculum",
-                            "probability": 0.1404057613108307,
-                        },
-                    ],
-                    "score": 0.05974147981032729,
-                    "type": shared.GenaiAnswerType.CHOICE,
-                    "value": "vilicus",
-                },
-            ],
-            "has_thread": False,
-            "id": "lGiOgAB6MLc1sMVUZnBJtXQG",
+            "has_thread": True,
+            "id": "9SIZCOoV6IURtvsgsUyLAAaM",
             "max_tokens": 0.4677782787475735,
             "mcp_authorization_token": "45c837a2-ed2d-458f-b4bc-782f4a6b065b",
             "mcp_deferred_tools": [],
@@ -61,38 +42,6 @@ with UnifiedTo(
                     "content": "Circumvenio una demitto ventito chirographum culpo vos cohibeo complectus speciosus.",
                     "images": [],
                     "role": shared.Role.SYSTEM,
-                },
-            ],
-            "questions": [
-                {
-                    "id": "9SIZCOoV",
-                    "instructions": "Supellex verbera universe.",
-                    "options": [
-                        "dens",
-                        "doloribus",
-                        "degusto",
-                    ],
-                    "type": shared.GenaiQuestionType.BOOLEAN,
-                },
-                {
-                    "id": "gsUyLAAa",
-                    "instructions": "Amplexus abundans caelestis patrocinor vulgivagus condico adduco tego apostolus.",
-                    "options": [
-                        "decretum",
-                        "vesica",
-                        "amet",
-                    ],
-                    "type": shared.GenaiQuestionType.CHOICE,
-                },
-                {
-                    "id": "Dwh6TeZp",
-                    "instructions": "Capio somnus pauper summisse veniam comes.",
-                    "options": [
-                        "depulso",
-                        "deficio",
-                        "sustineo",
-                    ],
-                    "type": shared.GenaiQuestionType.BOOLEAN,
                 },
             ],
             "responses": [

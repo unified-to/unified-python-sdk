@@ -16,7 +16,7 @@ from unified_python_sdk.types.basemodel import current_filtered_dump
 class GenaiModelTypedDict(TypedDict):
     description: NotRequired[str]
     has_questions: NotRequired[bool]
-    r"""Whether the model is a decision model (such as TypeSafe Jev or Cloudflare Clef) that answers the typed questions of a prompt with answers instead of generating text responses."""
+    r"""Whether the model is a decision model (such as TypeSafe Jev or Cloudflare Clef) that answers the typed questions of a genai_decision with answers instead of generating text responses (genai_prompt)."""
     has_temperature: NotRequired[bool]
     r"""Controls randomness of responses. A lower temperature leads to more predictable outputs while a higher temperature results in more varies and sometimes more creative outputs. 0-1"""
     has_vision: NotRequired[bool]
@@ -33,7 +33,7 @@ class GenaiModel(BaseModel):
     description: Optional[str] = None
 
     has_questions: Optional[bool] = None
-    r"""Whether the model is a decision model (such as TypeSafe Jev or Cloudflare Clef) that answers the typed questions of a prompt with answers instead of generating text responses."""
+    r"""Whether the model is a decision model (such as TypeSafe Jev or Cloudflare Clef) that answers the typed questions of a genai_decision with answers instead of generating text responses (genai_prompt)."""
 
     has_temperature: Optional[bool] = None
     r"""Controls randomness of responses. A lower temperature leads to more predictable outputs while a higher temperature results in more varies and sometimes more creative outputs. 0-1"""
