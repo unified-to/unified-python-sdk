@@ -13,7 +13,7 @@
 
 ## create_legal_matter
 
-Creates a LegalMatter. Provide the unified LegalMatter fields in the request body; they are mapped to the provider's API. Returns the created LegalMatter.
+Creates a LegalMatter. Provide the unified LegalMatter fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalMatter.
 
 ### Example Usage
 
@@ -39,11 +39,11 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-05-28T04:10:42.375Z"),
             "currency": "CRC",
             "description": "Arma currus curiositas utilis decor color summa peior occaecati.",
-            "id": "98eb2ed5-8436-4005-b864-67f0008d606e",
+            "id": "12f54cc2-55c1-4fe8-9f47-908da9b98b76",
             "metadata": [],
             "name": "Spinka v. Dickinson Inc",
             "number": "2023-3062",
-            "opened_at": parse_datetime("2023-07-07T00:58:49.664Z"),
+            "opened_at": parse_datetime("2023-07-07T01:43:28.953Z"),
             "parties": [
                 {
                     "description": "Tremayne Spinka",
@@ -52,8 +52,8 @@ with UnifiedTo(
             ],
             "stage": "recusandae",
             "status": shared.LegalMatterStatus.OPEN,
-            "statute_of_limitations_at": parse_datetime("2029-10-07T06:34:16.740Z"),
-            "updated_at": parse_datetime("2023-07-19T18:22:39.109Z"),
+            "statute_of_limitations_at": parse_datetime("2029-10-08T06:50:09.582Z"),
+            "updated_at": parse_datetime("2023-07-19T19:21:33.588Z"),
         },
         "connection_id": "<id>",
     })
@@ -177,7 +177,7 @@ with UnifiedTo(
 
 ## patch_legal_matter
 
-Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body.
+Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -203,11 +203,11 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-05-28T04:10:42.375Z"),
             "currency": "CRC",
             "description": "Arma currus curiositas utilis decor color summa peior occaecati.",
-            "id": "8cc7243c-6427-4a4b-8338-c6e297f6c856",
+            "id": "fc43c911-bd64-4d4d-bbde-60271ecce28a",
             "metadata": [],
             "name": "Spinka v. Dickinson Inc",
             "number": "2023-3062",
-            "opened_at": parse_datetime("2023-07-07T00:58:49.664Z"),
+            "opened_at": parse_datetime("2023-07-07T01:43:28.953Z"),
             "parties": [
                 {
                     "description": "Tremayne Spinka",
@@ -216,8 +216,8 @@ with UnifiedTo(
             ],
             "stage": "recusandae",
             "status": shared.LegalMatterStatus.OPEN,
-            "statute_of_limitations_at": parse_datetime("2029-10-07T06:34:16.754Z"),
-            "updated_at": parse_datetime("2023-07-19T18:22:39.109Z"),
+            "statute_of_limitations_at": parse_datetime("2029-10-08T06:50:09.597Z"),
+            "updated_at": parse_datetime("2023-07-19T19:21:33.588Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -296,7 +296,7 @@ with UnifiedTo(
 
 ## update_legal_matter
 
-Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body.
+Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -322,11 +322,11 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-05-28T04:10:42.375Z"),
             "currency": "CRC",
             "description": "Arma currus curiositas utilis decor color summa peior occaecati.",
-            "id": "8cc7243c-6427-4a4b-8338-c6e297f6c856",
+            "id": "fc43c911-bd64-4d4d-bbde-60271ecce28a",
             "metadata": [],
             "name": "Spinka v. Dickinson Inc",
             "number": "2023-3062",
-            "opened_at": parse_datetime("2023-07-07T00:58:49.664Z"),
+            "opened_at": parse_datetime("2023-07-07T01:43:28.953Z"),
             "parties": [
                 {
                     "description": "Tremayne Spinka",
@@ -335,8 +335,8 @@ with UnifiedTo(
             ],
             "stage": "recusandae",
             "status": shared.LegalMatterStatus.OPEN,
-            "statute_of_limitations_at": parse_datetime("2029-10-07T06:34:16.754Z"),
-            "updated_at": parse_datetime("2023-07-19T18:22:39.109Z"),
+            "statute_of_limitations_at": parse_datetime("2029-10-08T06:50:09.597Z"),
+            "updated_at": parse_datetime("2023-07-19T19:21:33.588Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

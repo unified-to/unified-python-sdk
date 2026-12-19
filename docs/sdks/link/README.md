@@ -19,7 +19,7 @@
 
 ## create_calendar_link
 
-Creates a CalendarLink. Provide the unified CalendarLink fields in the request body; they are mapped to the provider's API. Returns the created CalendarLink.
+Creates a CalendarLink. Provide the unified CalendarLink fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarLink.
 
 ### Example Usage
 
@@ -40,13 +40,13 @@ with UnifiedTo(
             "created_at": "2023-03-07T13:34:11.959Z",
             "description": "Vito confero utilis.",
             "duration": 74.0,
-            "id": "320c35c6-b5ac-4f9f-bc83-493d632b1a99",
+            "id": "2c20769c-ab90-47bf-88dc-75f11a556c5d",
             "is_active": True,
             "metadata": [],
             "name": "Animus anser.",
             "price_amount": 44.0,
             "price_currency": "USD",
-            "updated_at": "2024-03-31T22:08:23.525Z",
+            "updated_at": "2024-04-01T04:59:48.166Z",
             "url": "https://whirlwind-entry.name",
         },
         "connection_id": "<id>",
@@ -78,7 +78,7 @@ with UnifiedTo(
 
 ## create_payment_link
 
-Creates a PaymentLink. Provide the unified PaymentLink fields in the request body; they are mapped to the provider's API. Returns the created PaymentLink.
+Creates a PaymentLink. Provide the unified PaymentLink fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PaymentLink.
 
 ### Example Usage
 
@@ -104,13 +104,13 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
             "currency": "CAD",
             "description": "The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen",
-            "id": "2f9c11bc-4d1b-444a-a90c-46ef9c5952b0",
+            "id": "b2528322-ff7f-4525-bc61-69ec8b8f6885",
             "is_active": True,
             "is_chargeable_now": True,
             "lineitems": [
                 {
                     "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
-                    "id": "aa2e7651-92e7-4b39-85ee-5d6eed71493c",
+                    "id": "c58c8bfb-d3b9-48e0-b013-eda901d4f4ca",
                     "item_description": "Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship",
                     "item_name": "Electronic Metal Tuna",
                     "tax_amount": 0.0,
@@ -122,7 +122,7 @@ with UnifiedTo(
                 {
                     "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
                     "discount_amount": 424.32,
-                    "id": "8c56d64b-e325-4980-8242-936650d8d011",
+                    "id": "8564e58a-8d38-4fa0-8702-055676b8c608",
                     "item_description": "Soft Computer designed with Bronze for junior performance",
                     "item_name": "Rustic Concrete Shoes",
                     "notes": "Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.",
@@ -134,7 +134,7 @@ with UnifiedTo(
                 },
                 {
                     "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
-                    "id": "0bdde9c9-f8d6-49d1-910b-584e9a653c5c",
+                    "id": "f425a1cb-1def-4ce2-8967-90e5973e5686",
                     "item_description": "The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons",
                     "item_name": "Intelligent Marble Keyboard",
                     "notes": "Damnatio aut bene.",
@@ -147,8 +147,8 @@ with UnifiedTo(
             ],
             "metadata": [],
             "success_url": "https://finished-retention.com",
-            "updated_at": parse_datetime("2024-04-28T03:06:02.810Z"),
-            "url": "https://pay.example.com/2f9c11bc-4d1b-444a-a90c-46ef9c5952b0",
+            "updated_at": parse_datetime("2024-04-28T09:16:05.188Z"),
+            "url": "https://pay.example.com/b2528322-ff7f-4525-bc61-69ec8b8f6885",
         },
         "connection_id": "<id>",
     })
@@ -365,7 +365,7 @@ with UnifiedTo(
 
 ## patch_calendar_link
 
-Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body.
+Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -386,13 +386,13 @@ with UnifiedTo(
             "created_at": "2023-03-07T13:34:11.959Z",
             "description": "Vito confero utilis.",
             "duration": 74.0,
-            "id": "8f3603d9-6c05-44cf-a690-f95c79ded536",
+            "id": "44a42f97-0bbd-4f26-a769-a4c4612d5380",
             "is_active": True,
             "metadata": [],
             "name": "Animus anser.",
             "price_amount": 44.0,
             "price_currency": "USD",
-            "updated_at": "2024-03-31T22:08:23.527Z",
+            "updated_at": "2024-04-01T04:59:48.168Z",
             "url": "https://whirlwind-entry.name",
         },
         "connection_id": "<id>",
@@ -425,7 +425,7 @@ with UnifiedTo(
 
 ## patch_payment_link
 
-Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
+Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -451,13 +451,13 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
             "currency": "CAD",
             "description": "The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen",
-            "id": "923c2f1b-c034-4f7f-9fe9-ca4919aa0e3a",
+            "id": "14183744-d6f3-4249-8f15-ff8802c51e64",
             "is_active": True,
             "is_chargeable_now": True,
             "lineitems": [
                 {
                     "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
-                    "id": "a1f6598c-7ad9-4bb0-a1fc-a16dc2bc34a1",
+                    "id": "e3e99e4e-eed2-4737-88e8-ea8c16ce95c6",
                     "item_description": "Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship",
                     "item_name": "Electronic Metal Tuna",
                     "tax_amount": 0.0,
@@ -469,7 +469,7 @@ with UnifiedTo(
                 {
                     "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
                     "discount_amount": 424.32,
-                    "id": "275b48dc-2513-4ffe-ae01-5447cd250875",
+                    "id": "0f8bab76-0653-4220-b6ea-21fdc820fc2d",
                     "item_description": "Soft Computer designed with Bronze for junior performance",
                     "item_name": "Rustic Concrete Shoes",
                     "notes": "Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.",
@@ -481,7 +481,7 @@ with UnifiedTo(
                 },
                 {
                     "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
-                    "id": "0659a165-b602-4720-8068-13570cc91751",
+                    "id": "acf7e3f3-b846-445c-a6f7-40024a531fca",
                     "item_description": "The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons",
                     "item_name": "Intelligent Marble Keyboard",
                     "notes": "Damnatio aut bene.",
@@ -494,8 +494,8 @@ with UnifiedTo(
             ],
             "metadata": [],
             "success_url": "https://finished-retention.com",
-            "updated_at": parse_datetime("2024-04-28T03:06:02.813Z"),
-            "url": "https://pay.example.com/923c2f1b-c034-4f7f-9fe9-ca4919aa0e3a",
+            "updated_at": parse_datetime("2024-04-28T09:16:05.190Z"),
+            "url": "https://pay.example.com/14183744-d6f3-4249-8f15-ff8802c51e64",
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -621,7 +621,7 @@ with UnifiedTo(
 
 ## update_calendar_link
 
-Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body.
+Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -642,13 +642,13 @@ with UnifiedTo(
             "created_at": "2023-03-07T13:34:11.959Z",
             "description": "Vito confero utilis.",
             "duration": 74.0,
-            "id": "8f3603d9-6c05-44cf-a690-f95c79ded536",
+            "id": "44a42f97-0bbd-4f26-a769-a4c4612d5380",
             "is_active": True,
             "metadata": [],
             "name": "Animus anser.",
             "price_amount": 44.0,
             "price_currency": "USD",
-            "updated_at": "2024-03-31T22:08:23.527Z",
+            "updated_at": "2024-04-01T04:59:48.168Z",
             "url": "https://whirlwind-entry.name",
         },
         "connection_id": "<id>",
@@ -681,7 +681,7 @@ with UnifiedTo(
 
 ## update_payment_link
 
-Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
+Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -707,13 +707,13 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
             "currency": "CAD",
             "description": "The Daron Sausages is the latest in a series of informal products from Dach, Beatty and Moen",
-            "id": "923c2f1b-c034-4f7f-9fe9-ca4919aa0e3a",
+            "id": "14183744-d6f3-4249-8f15-ff8802c51e64",
             "is_active": True,
             "is_chargeable_now": True,
             "lineitems": [
                 {
                     "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
-                    "id": "a1f6598c-7ad9-4bb0-a1fc-a16dc2bc34a1",
+                    "id": "e3e99e4e-eed2-4737-88e8-ea8c16ce95c6",
                     "item_description": "Introducing the Syrian Arab Republic-inspired Chips, blending neat style with local craftsmanship",
                     "item_name": "Electronic Metal Tuna",
                     "tax_amount": 0.0,
@@ -725,7 +725,7 @@ with UnifiedTo(
                 {
                     "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
                     "discount_amount": 424.32,
-                    "id": "275b48dc-2513-4ffe-ae01-5447cd250875",
+                    "id": "0f8bab76-0653-4220-b6ea-21fdc820fc2d",
                     "item_description": "Soft Computer designed with Bronze for junior performance",
                     "item_name": "Rustic Concrete Shoes",
                     "notes": "Doloremque appositus cito cursim bellicus rerum ubi voluptatibus.",
@@ -737,7 +737,7 @@ with UnifiedTo(
                 },
                 {
                     "created_at": parse_datetime("2023-06-04T16:11:45.685Z"),
-                    "id": "0659a165-b602-4720-8068-13570cc91751",
+                    "id": "acf7e3f3-b846-445c-a6f7-40024a531fca",
                     "item_description": "The Donnie Shirt is the latest in a series of tinted products from Nitzsche and Sons",
                     "item_name": "Intelligent Marble Keyboard",
                     "notes": "Damnatio aut bene.",
@@ -750,8 +750,8 @@ with UnifiedTo(
             ],
             "metadata": [],
             "success_url": "https://finished-retention.com",
-            "updated_at": parse_datetime("2024-04-28T03:06:02.813Z"),
-            "url": "https://pay.example.com/923c2f1b-c034-4f7f-9fe9-ca4919aa0e3a",
+            "updated_at": parse_datetime("2024-04-28T09:16:05.190Z"),
+            "url": "https://pay.example.com/14183744-d6f3-4249-8f15-ff8802c51e64",
         },
         "connection_id": "<id>",
         "id": "<id>",

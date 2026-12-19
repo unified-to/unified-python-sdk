@@ -13,7 +13,7 @@
 
 ## create_lms_content
 
-Creates a LmsContent. Provide the unified LmsContent fields in the request body; they are mapped to the provider's API. Returns the created LmsContent.
+Creates a LmsContent. Provide the unified LmsContent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsContent.
 
 ### Example Usage
 
@@ -39,7 +39,7 @@ with UnifiedTo(
             "description": "Adflicto despecto suppellex socius cresco.",
             "difficulty": "Beginner",
             "duration_minutes": 19.0,
-            "id": "6eb95b6f-f813-4ca0-9c59-caf2f5f2a539",
+            "id": "b0d141a3-412c-45f9-be1d-746e3e98196c",
             "instructors": [],
             "is_active": True,
             "languages": [
@@ -99,7 +99,7 @@ with UnifiedTo(
             "metadata": [],
             "name": "laboriosam",
             "provider_name": "Mraz - Keeling",
-            "published_at": parse_datetime("2022-09-21T06:38:54.636Z"),
+            "published_at": parse_datetime("2022-09-21T14:11:22.703Z"),
             "short_description": "Videlicet pauci.",
             "skills": [
                 "soleo",
@@ -114,7 +114,7 @@ with UnifiedTo(
             "tags": [
                 "audio",
             ],
-            "updated_at": parse_datetime("2022-10-23T00:34:29.609Z"),
+            "updated_at": parse_datetime("2022-10-23T08:27:31.843Z"),
         },
         "connection_id": "<id>",
     })
@@ -238,7 +238,7 @@ with UnifiedTo(
 
 ## patch_lms_content
 
-Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body.
+Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -264,7 +264,7 @@ with UnifiedTo(
             "description": "Adflicto despecto suppellex socius cresco.",
             "difficulty": "Beginner",
             "duration_minutes": 19.0,
-            "id": "a5f26883-ccdd-4a8b-b37b-96d3c71dd30b",
+            "id": "1bc2d88f-5b3c-4fb6-91c3-58810b2e8a0a",
             "instructors": [],
             "is_active": True,
             "languages": [
@@ -324,7 +324,7 @@ with UnifiedTo(
             "metadata": [],
             "name": "laboriosam",
             "provider_name": "Mraz - Keeling",
-            "published_at": parse_datetime("2022-09-21T06:38:54.641Z"),
+            "published_at": parse_datetime("2022-09-21T14:11:22.708Z"),
             "short_description": "Videlicet pauci.",
             "skills": [
                 "soleo",
@@ -339,7 +339,7 @@ with UnifiedTo(
             "tags": [
                 "audio",
             ],
-            "updated_at": parse_datetime("2022-10-23T00:34:29.613Z"),
+            "updated_at": parse_datetime("2022-10-23T08:27:31.849Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -418,7 +418,7 @@ with UnifiedTo(
 
 ## update_lms_content
 
-Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body.
+Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -444,7 +444,7 @@ with UnifiedTo(
             "description": "Adflicto despecto suppellex socius cresco.",
             "difficulty": "Beginner",
             "duration_minutes": 19.0,
-            "id": "a5f26883-ccdd-4a8b-b37b-96d3c71dd30b",
+            "id": "1bc2d88f-5b3c-4fb6-91c3-58810b2e8a0a",
             "instructors": [],
             "is_active": True,
             "languages": [
@@ -504,7 +504,7 @@ with UnifiedTo(
             "metadata": [],
             "name": "laboriosam",
             "provider_name": "Mraz - Keeling",
-            "published_at": parse_datetime("2022-09-21T06:38:54.641Z"),
+            "published_at": parse_datetime("2022-09-21T14:11:22.708Z"),
             "short_description": "Videlicet pauci.",
             "skills": [
                 "soleo",
@@ -519,7 +519,7 @@ with UnifiedTo(
             "tags": [
                 "audio",
             ],
-            "updated_at": parse_datetime("2022-10-23T00:34:29.613Z"),
+            "updated_at": parse_datetime("2022-10-23T08:27:31.849Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

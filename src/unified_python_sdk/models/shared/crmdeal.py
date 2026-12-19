@@ -26,33 +26,42 @@ class CrmDealTypedDict(TypedDict):
     closing_at: NotRequired[datetime]
     r"""expected closing date (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     company_ids: NotRequired[List[str]]
+    r"""IDs of the companies associated with this deal"""
     contact_ids: NotRequired[List[str]]
+    r"""IDs of the contacts associated with this deal"""
     created_at: NotRequired[datetime]
     r"""The date that this deal object was created (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     currency: NotRequired[str]
     r"""The currency for the deal amount (3 letter ISO code; eg. USD)"""
     description: NotRequired[str]
+    r"""A free-text description of this deal"""
     id: NotRequired[str]
     r"""Unique identifier for this deal object"""
     lost_reason: NotRequired[str]
+    r"""Why the deal was lost"""
     metadata: NotRequired[List[CrmMetadataTypedDict]]
     name: NotRequired[str]
     r"""The name of this deal"""
     pipelines: NotRequired[List[CrmReferenceTypedDict]]
+    r"""The pipelines this deal is in (usually one; several where the integration supports it). Integrations without pipelines return a single pipeline with id `default` that holds their stages. Empty when the integration has no stages."""
     probability: NotRequired[float]
+    r"""The likelihood of winning the deal, as a percentage (0-100)"""
     raw: NotRequired[Dict[str, Any]]
     r"""The raw data returned by the integration for this deal"""
     source: NotRequired[str]
     r"""The source for this deal"""
     stages: NotRequired[List[CrmReferenceTypedDict]]
+    r"""The deal's current stages: one per pipeline in `pipelines` (usually one). Each stage `id` is one of its pipeline's `stages` ids (see crm_pipeline). To move the deal, update `stages` with the target stage `id`."""
     tags: NotRequired[List[str]]
+    r"""Tags (labels) on this deal"""
     updated_at: NotRequired[datetime]
     r"""The last date that this deal object was updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     user_id: NotRequired[str]
-    r"""(reference to HrisEmployee)"""
+    r"""The ID of the user who owns this deal (reference to HrisEmployee)"""
     vehicle_ids: NotRequired[List[str]]
     r"""DMS Vehicles this deal is for"""
     won_reason: NotRequired[str]
+    r"""Why the deal was won"""
 
 
 class CrmDeal(BaseModel):
@@ -68,8 +77,10 @@ class CrmDeal(BaseModel):
     r"""expected closing date (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     company_ids: Optional[List[str]] = None
+    r"""IDs of the companies associated with this deal"""
 
     contact_ids: Optional[List[str]] = None
+    r"""IDs of the contacts associated with this deal"""
 
     created_at: Optional[datetime] = None
     r"""The date that this deal object was created (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
@@ -78,11 +89,13 @@ class CrmDeal(BaseModel):
     r"""The currency for the deal amount (3 letter ISO code; eg. USD)"""
 
     description: Optional[str] = None
+    r"""A free-text description of this deal"""
 
     id: Optional[str] = None
     r"""Unique identifier for this deal object"""
 
     lost_reason: Optional[str] = None
+    r"""Why the deal was lost"""
 
     metadata: Optional[List[CrmMetadata]] = None
 
@@ -90,8 +103,10 @@ class CrmDeal(BaseModel):
     r"""The name of this deal"""
 
     pipelines: Optional[List[CrmReference]] = None
+    r"""The pipelines this deal is in (usually one; several where the integration supports it). Integrations without pipelines return a single pipeline with id `default` that holds their stages. Empty when the integration has no stages."""
 
     probability: Optional[float] = None
+    r"""The likelihood of winning the deal, as a percentage (0-100)"""
 
     raw: Optional[Dict[str, Any]] = None
     r"""The raw data returned by the integration for this deal"""
@@ -100,19 +115,22 @@ class CrmDeal(BaseModel):
     r"""The source for this deal"""
 
     stages: Optional[List[CrmReference]] = None
+    r"""The deal's current stages: one per pipeline in `pipelines` (usually one). Each stage `id` is one of its pipeline's `stages` ids (see crm_pipeline). To move the deal, update `stages` with the target stage `id`."""
 
     tags: Optional[List[str]] = None
+    r"""Tags (labels) on this deal"""
 
     updated_at: Optional[datetime] = None
     r"""The last date that this deal object was updated (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     user_id: Optional[str] = None
-    r"""(reference to HrisEmployee)"""
+    r"""The ID of the user who owns this deal (reference to HrisEmployee)"""
 
     vehicle_ids: Optional[List[str]] = None
     r"""DMS Vehicles this deal is for"""
 
     won_reason: Optional[str] = None
+    r"""Why the deal was won"""
 
     @model_serializer(mode="wrap")
     def _serialize_model_with_info(self, handler, info):

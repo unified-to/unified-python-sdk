@@ -24,7 +24,7 @@ class Company(BaseSDK):
     ) -> operations.CreateAtsCompanyResponse:
         r"""Create a company
 
-        Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to the provider's API. Returns the created AtsCompany.
+        Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsCompany.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Company(BaseSDK):
     ) -> operations.CreateAtsCompanyResponse:
         r"""Create a company
 
-        Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to the provider's API. Returns the created AtsCompany.
+        Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsCompany.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -218,7 +218,7 @@ class Company(BaseSDK):
     ) -> operations.CreateCrmCompanyResponse:
         r"""Create a company
 
-        Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to the provider's API. Returns the created CrmCompany.
+        Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmCompany.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -315,7 +315,7 @@ class Company(BaseSDK):
     ) -> operations.CreateCrmCompanyResponse:
         r"""Create a company
 
-        Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to the provider's API. Returns the created CrmCompany.
+        Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmCompany.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -412,7 +412,7 @@ class Company(BaseSDK):
     ) -> operations.CreateHrisCompanyResponse:
         r"""Create a company
 
-        Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped to the provider's API. Returns the created HrisCompany.
+        Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisCompany.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -509,7 +509,7 @@ class Company(BaseSDK):
     ) -> operations.CreateHrisCompanyResponse:
         r"""Create a company
 
-        Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped to the provider's API. Returns the created HrisCompany.
+        Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisCompany.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1912,7 +1912,7 @@ class Company(BaseSDK):
     ) -> operations.PatchAtsCompanyResponse:
         r"""Update a company
 
-        Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body.
+        Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2009,7 +2009,7 @@ class Company(BaseSDK):
     ) -> operations.PatchAtsCompanyResponse:
         r"""Update a company
 
-        Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body.
+        Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2106,7 +2106,7 @@ class Company(BaseSDK):
     ) -> operations.PatchCrmCompanyResponse:
         r"""Update a company
 
-        Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body.
+        Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2203,7 +2203,7 @@ class Company(BaseSDK):
     ) -> operations.PatchCrmCompanyResponse:
         r"""Update a company
 
-        Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body.
+        Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2300,7 +2300,7 @@ class Company(BaseSDK):
     ) -> operations.PatchHrisCompanyResponse:
         r"""Update a company
 
-        Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body.
+        Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2397,7 +2397,7 @@ class Company(BaseSDK):
     ) -> operations.PatchHrisCompanyResponse:
         r"""Update a company
 
-        Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body.
+        Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3276,7 +3276,7 @@ class Company(BaseSDK):
     ) -> operations.UpdateAtsCompanyResponse:
         r"""Update a company
 
-        Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body.
+        Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3373,7 +3373,7 @@ class Company(BaseSDK):
     ) -> operations.UpdateAtsCompanyResponse:
         r"""Update a company
 
-        Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body.
+        Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3470,7 +3470,7 @@ class Company(BaseSDK):
     ) -> operations.UpdateCrmCompanyResponse:
         r"""Update a company
 
-        Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body.
+        Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3567,7 +3567,7 @@ class Company(BaseSDK):
     ) -> operations.UpdateCrmCompanyResponse:
         r"""Update a company
 
-        Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body.
+        Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3664,7 +3664,7 @@ class Company(BaseSDK):
     ) -> operations.UpdateHrisCompanyResponse:
         r"""Update a company
 
-        Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body.
+        Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3761,7 +3761,7 @@ class Company(BaseSDK):
     ) -> operations.UpdateHrisCompanyResponse:
         r"""Update a company
 
-        Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body.
+        Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

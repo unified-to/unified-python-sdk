@@ -12,7 +12,7 @@
 
 ## create_qms_audit
 
-Creates a QmsAudit. Provide the unified QmsAudit fields in the request body; they are mapped to the provider's API. Returns the created QmsAudit.
+Creates a QmsAudit. Provide the unified QmsAudit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsAudit.
 
 ### Example Usage
 
@@ -32,9 +32,9 @@ with UnifiedTo(
     res = unified_to.audit.create_qms_audit(request={
         "qms_audit": {
             "created_at": parse_datetime("2021-02-20T23:02:37.667Z"),
-            "end_at": parse_datetime("2026-04-26T16:43:32.066Z"),
+            "end_at": parse_datetime("2026-04-27T14:18:18.645Z"),
             "file_ids": [],
-            "id": "d23599cf-9e46-40b3-917f-2e2853672788",
+            "id": "a014aae7-b3b1-40ba-9198-c9febe8c1924",
             "issue_ids": [],
             "lifecycle_state": "In Review",
             "metadata": [],
@@ -43,10 +43,10 @@ with UnifiedTo(
             "scheduled_at": parse_datetime("2021-02-20T23:02:37.667Z"),
             "scope": "Calibration",
             "standard": "ISO 9001:2015",
-            "start_at": parse_datetime("2023-02-05T11:32:21.527Z"),
+            "start_at": parse_datetime("2023-02-05T19:41:39.747Z"),
             "status": shared.QmsAuditStatus.IN_REVIEW,
             "type": shared.QmsAuditType.CERTIFICATION,
-            "updated_at": parse_datetime("2024-02-26T04:36:27.470Z"),
+            "updated_at": parse_datetime("2024-02-26T17:09:53.787Z"),
             "url": "https://mushy-obesity.name/",
         },
         "connection_id": "<id>",
@@ -171,7 +171,7 @@ with UnifiedTo(
 
 ## patch_qms_audit
 
-Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body.
+Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -191,9 +191,9 @@ with UnifiedTo(
     res = unified_to.audit.patch_qms_audit(request={
         "qms_audit": {
             "created_at": parse_datetime("2021-02-20T23:02:37.667Z"),
-            "end_at": parse_datetime("2026-04-26T16:43:32.074Z"),
+            "end_at": parse_datetime("2026-04-27T14:18:18.651Z"),
             "file_ids": [],
-            "id": "131c2d8b-3f45-416c-9a40-174d4c5e911d",
+            "id": "18c4dac6-e242-49e4-9f8d-a2124e935ac3",
             "issue_ids": [],
             "lifecycle_state": "In Review",
             "metadata": [],
@@ -202,10 +202,10 @@ with UnifiedTo(
             "scheduled_at": parse_datetime("2021-02-20T23:02:37.667Z"),
             "scope": "Calibration",
             "standard": "ISO 9001:2015",
-            "start_at": parse_datetime("2023-02-05T11:32:21.530Z"),
+            "start_at": parse_datetime("2023-02-05T19:41:39.749Z"),
             "status": shared.QmsAuditStatus.IN_REVIEW,
             "type": shared.QmsAuditType.CERTIFICATION,
-            "updated_at": parse_datetime("2024-02-26T04:36:27.474Z"),
+            "updated_at": parse_datetime("2024-02-26T17:09:53.791Z"),
             "url": "https://mushy-obesity.name/",
         },
         "connection_id": "<id>",
@@ -238,7 +238,7 @@ with UnifiedTo(
 
 ## update_qms_audit
 
-Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body.
+Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -258,9 +258,9 @@ with UnifiedTo(
     res = unified_to.audit.update_qms_audit(request={
         "qms_audit": {
             "created_at": parse_datetime("2021-02-20T23:02:37.667Z"),
-            "end_at": parse_datetime("2026-04-26T16:43:32.074Z"),
+            "end_at": parse_datetime("2026-04-27T14:18:18.651Z"),
             "file_ids": [],
-            "id": "131c2d8b-3f45-416c-9a40-174d4c5e911d",
+            "id": "18c4dac6-e242-49e4-9f8d-a2124e935ac3",
             "issue_ids": [],
             "lifecycle_state": "In Review",
             "metadata": [],
@@ -269,10 +269,10 @@ with UnifiedTo(
             "scheduled_at": parse_datetime("2021-02-20T23:02:37.667Z"),
             "scope": "Calibration",
             "standard": "ISO 9001:2015",
-            "start_at": parse_datetime("2023-02-05T11:32:21.530Z"),
+            "start_at": parse_datetime("2023-02-05T19:41:39.749Z"),
             "status": shared.QmsAuditStatus.IN_REVIEW,
             "type": shared.QmsAuditType.CERTIFICATION,
-            "updated_at": parse_datetime("2024-02-26T04:36:27.474Z"),
+            "updated_at": parse_datetime("2024-02-26T17:09:53.791Z"),
             "url": "https://mushy-obesity.name/",
         },
         "connection_id": "<id>",

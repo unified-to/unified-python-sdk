@@ -24,7 +24,7 @@ class Healthcare(BaseSDK):
     ) -> operations.CreateHealthcareAppointmentResponse:
         r"""Create an appointment
 
-        Creates a HealthcareAppointment. Provide the unified HealthcareAppointment fields in the request body; they are mapped to the provider's API. Returns the created HealthcareAppointment.
+        Creates a HealthcareAppointment. Provide the unified HealthcareAppointment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareAppointment.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -127,7 +127,7 @@ class Healthcare(BaseSDK):
     ) -> operations.CreateHealthcareAppointmentResponse:
         r"""Create an appointment
 
-        Creates a HealthcareAppointment. Provide the unified HealthcareAppointment fields in the request body; they are mapped to the provider's API. Returns the created HealthcareAppointment.
+        Creates a HealthcareAppointment. Provide the unified HealthcareAppointment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareAppointment.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -230,7 +230,7 @@ class Healthcare(BaseSDK):
     ) -> operations.CreateHealthcareDocumentResponse:
         r"""Create a document
 
-        Creates a HealthcareDocument. Provide the unified HealthcareDocument fields in the request body; they are mapped to the provider's API. Returns the created HealthcareDocument.
+        Creates a HealthcareDocument. Provide the unified HealthcareDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareDocument.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -333,7 +333,7 @@ class Healthcare(BaseSDK):
     ) -> operations.CreateHealthcareDocumentResponse:
         r"""Create a document
 
-        Creates a HealthcareDocument. Provide the unified HealthcareDocument fields in the request body; they are mapped to the provider's API. Returns the created HealthcareDocument.
+        Creates a HealthcareDocument. Provide the unified HealthcareDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareDocument.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -436,7 +436,7 @@ class Healthcare(BaseSDK):
     ) -> operations.CreateHealthcareObservationResponse:
         r"""Create an observation
 
-        Creates a HealthcareObservation. Provide the unified HealthcareObservation fields in the request body; they are mapped to the provider's API. Returns the created HealthcareObservation.
+        Creates a HealthcareObservation. Provide the unified HealthcareObservation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareObservation.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -539,7 +539,7 @@ class Healthcare(BaseSDK):
     ) -> operations.CreateHealthcareObservationResponse:
         r"""Create an observation
 
-        Creates a HealthcareObservation. Provide the unified HealthcareObservation fields in the request body; they are mapped to the provider's API. Returns the created HealthcareObservation.
+        Creates a HealthcareObservation. Provide the unified HealthcareObservation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareObservation.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -642,7 +642,7 @@ class Healthcare(BaseSDK):
     ) -> operations.CreateHealthcarePatientResponse:
         r"""Create a patient
 
-        Creates a HealthcarePatient. Provide the unified HealthcarePatient fields in the request body; they are mapped to the provider's API. Returns the created HealthcarePatient.
+        Creates a HealthcarePatient. Provide the unified HealthcarePatient fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcarePatient.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -745,7 +745,7 @@ class Healthcare(BaseSDK):
     ) -> operations.CreateHealthcarePatientResponse:
         r"""Create a patient
 
-        Creates a HealthcarePatient. Provide the unified HealthcarePatient fields in the request body; they are mapped to the provider's API. Returns the created HealthcarePatient.
+        Creates a HealthcarePatient. Provide the unified HealthcarePatient fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcarePatient.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -7504,7 +7504,7 @@ class Healthcare(BaseSDK):
     ) -> operations.PatchHealthcareAppointmentResponse:
         r"""Update an appointment
 
-        Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body.
+        Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -7607,7 +7607,7 @@ class Healthcare(BaseSDK):
     ) -> operations.PatchHealthcareAppointmentResponse:
         r"""Update an appointment
 
-        Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body.
+        Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -7710,7 +7710,7 @@ class Healthcare(BaseSDK):
     ) -> operations.PatchHealthcarePatientResponse:
         r"""Update a patient
 
-        Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body.
+        Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -7811,7 +7811,7 @@ class Healthcare(BaseSDK):
     ) -> operations.PatchHealthcarePatientResponse:
         r"""Update a patient
 
-        Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body.
+        Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -8114,7 +8114,7 @@ class Healthcare(BaseSDK):
     ) -> operations.UpdateHealthcareAppointmentResponse:
         r"""Update an appointment
 
-        Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body.
+        Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -8217,7 +8217,7 @@ class Healthcare(BaseSDK):
     ) -> operations.UpdateHealthcareAppointmentResponse:
         r"""Update an appointment
 
-        Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body.
+        Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -8320,7 +8320,7 @@ class Healthcare(BaseSDK):
     ) -> operations.UpdateHealthcarePatientResponse:
         r"""Update a patient
 
-        Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body.
+        Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -8423,7 +8423,7 @@ class Healthcare(BaseSDK):
     ) -> operations.UpdateHealthcarePatientResponse:
         r"""Update a patient
 
-        Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body.
+        Updates the HealthcarePatient identified by `id`. Provide the unified HealthcarePatient fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

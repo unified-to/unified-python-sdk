@@ -27,7 +27,7 @@
 
 ## create_ads_organization
 
-Creates a AdsOrganization. Provide the unified AdsOrganization fields in the request body; they are mapped to the provider's API. Returns the created AdsOrganization.
+Creates a AdsOrganization. Provide the unified AdsOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsOrganization.
 
 ### Example Usage
 
@@ -49,13 +49,13 @@ with UnifiedTo(
             "account_number": "TgWQyrQXzW",
             "created_at": parse_datetime("2020-07-23T21:47:11.440Z"),
             "currency": "USD",
-            "id": "2c0a20dc-8b2d-48a0-8619-4809b83cc24e",
+            "id": "e979767a-1735-46f8-95f9-c5d0d01f637d",
             "managers": [],
             "metadata": [],
             "name": "Ullrich, Collier and Metz",
             "status": shared.AdsOrganizationStatus.PROCESSING,
             "timezone": "Pacific/Kanton",
-            "updated_at": parse_datetime("2026-05-20T20:35:53.474Z"),
+            "updated_at": parse_datetime("2026-05-21T18:40:19.994Z"),
         },
         "connection_id": "<id>",
     })
@@ -86,7 +86,7 @@ with UnifiedTo(
 
 ## create_genai_organization
 
-Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they are mapped to the provider's API. Returns the created GenaiOrganization.
+Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiOrganization.
 
 ### Example Usage
 
@@ -107,10 +107,10 @@ with UnifiedTo(
         "genai_organization": {
             "created_at": parse_datetime("2020-10-27T16:03:47.122Z"),
             "description": "Subito teneo arbor.",
-            "id": "3564de78-9262-4832-9f70-7d2799917f0e",
+            "id": "4c11d067-9a79-4baa-9363-8ed5f6c5a323",
             "is_active": False,
             "name": "yum yuck",
-            "updated_at": parse_datetime("2023-02-17T05:21:56.621Z"),
+            "updated_at": parse_datetime("2023-02-17T14:29:00.295Z"),
         },
         "connection_id": "<id>",
     })
@@ -141,7 +141,7 @@ with UnifiedTo(
 
 ## create_repo_organization
 
-Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they are mapped to the provider's API. Returns the created RepoOrganization.
+Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoOrganization.
 
 ### Example Usage
 
@@ -163,10 +163,10 @@ with UnifiedTo(
             "avatar_url": "https://picsum.photos/seed/lrhLYL/442/3048",
             "created_at": parse_datetime("2022-07-07T00:18:40.748Z"),
             "description": "Stella coniuratio.",
-            "id": "11e29102-62da-42b4-bffd-bab563f0f544",
+            "id": "e993fd09-7c3f-4a75-a6bb-35e1b614f125",
             "metadata": [],
             "name": "Reilly, Schamberger and Dickens",
-            "updated_at": parse_datetime("2023-09-05T19:40:25.979Z"),
+            "updated_at": parse_datetime("2023-09-06T02:01:56.420Z"),
             "web_url": "https://authorized-convection.name/",
         },
         "connection_id": "<id>",
@@ -570,7 +570,7 @@ with UnifiedTo(
 
 ## patch_ads_organization
 
-Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body.
+Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -592,13 +592,13 @@ with UnifiedTo(
             "account_number": "TgWQyrQXzW",
             "created_at": parse_datetime("2020-07-23T21:47:11.440Z"),
             "currency": "USD",
-            "id": "6f0a084d-3aa1-41f5-85e9-89dd1bbf056d",
+            "id": "091e2ba7-0aa0-4e2c-8bbd-6214eaa4a9aa",
             "managers": [],
             "metadata": [],
             "name": "Ullrich, Collier and Metz",
             "status": shared.AdsOrganizationStatus.PROCESSING,
             "timezone": "Pacific/Kanton",
-            "updated_at": parse_datetime("2026-05-20T20:35:53.480Z"),
+            "updated_at": parse_datetime("2026-05-21T18:40:19.999Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -630,7 +630,7 @@ with UnifiedTo(
 
 ## patch_genai_organization
 
-Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body.
+Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -651,10 +651,10 @@ with UnifiedTo(
         "genai_organization": {
             "created_at": parse_datetime("2020-10-27T16:03:47.122Z"),
             "description": "Subito teneo arbor.",
-            "id": "0da13eed-d92f-41e5-99ac-cfca644ea201",
+            "id": "d7d708c5-5841-4436-b51a-4fff96fe43ba",
             "is_active": False,
             "name": "yum yuck",
-            "updated_at": parse_datetime("2023-02-17T05:21:56.622Z"),
+            "updated_at": parse_datetime("2023-02-17T14:29:00.295Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -686,7 +686,7 @@ with UnifiedTo(
 
 ## patch_repo_organization
 
-Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body.
+Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -708,10 +708,10 @@ with UnifiedTo(
             "avatar_url": "https://picsum.photos/seed/lrhLYL/442/3048",
             "created_at": parse_datetime("2022-07-07T00:18:40.748Z"),
             "description": "Stella coniuratio.",
-            "id": "019c4846-51e9-4947-b883-cbd675b60da6",
+            "id": "f2dcfa63-5577-40d9-815d-b52e61f57055",
             "metadata": [],
             "name": "Reilly, Schamberger and Dickens",
-            "updated_at": parse_datetime("2023-09-05T19:40:25.980Z"),
+            "updated_at": parse_datetime("2023-09-06T02:01:56.422Z"),
             "web_url": "https://authorized-convection.name/",
         },
         "connection_id": "<id>",
@@ -885,7 +885,7 @@ with UnifiedTo(
 
 ## update_ads_organization
 
-Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body.
+Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -907,13 +907,13 @@ with UnifiedTo(
             "account_number": "TgWQyrQXzW",
             "created_at": parse_datetime("2020-07-23T21:47:11.440Z"),
             "currency": "USD",
-            "id": "6f0a084d-3aa1-41f5-85e9-89dd1bbf056d",
+            "id": "091e2ba7-0aa0-4e2c-8bbd-6214eaa4a9aa",
             "managers": [],
             "metadata": [],
             "name": "Ullrich, Collier and Metz",
             "status": shared.AdsOrganizationStatus.PROCESSING,
             "timezone": "Pacific/Kanton",
-            "updated_at": parse_datetime("2026-05-20T20:35:53.480Z"),
+            "updated_at": parse_datetime("2026-05-21T18:40:19.999Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -945,7 +945,7 @@ with UnifiedTo(
 
 ## update_genai_organization
 
-Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body.
+Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -966,10 +966,10 @@ with UnifiedTo(
         "genai_organization": {
             "created_at": parse_datetime("2020-10-27T16:03:47.122Z"),
             "description": "Subito teneo arbor.",
-            "id": "0da13eed-d92f-41e5-99ac-cfca644ea201",
+            "id": "d7d708c5-5841-4436-b51a-4fff96fe43ba",
             "is_active": False,
             "name": "yum yuck",
-            "updated_at": parse_datetime("2023-02-17T05:21:56.622Z"),
+            "updated_at": parse_datetime("2023-02-17T14:29:00.295Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1001,7 +1001,7 @@ with UnifiedTo(
 
 ## update_repo_organization
 
-Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body.
+Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1023,10 +1023,10 @@ with UnifiedTo(
             "avatar_url": "https://picsum.photos/seed/lrhLYL/442/3048",
             "created_at": parse_datetime("2022-07-07T00:18:40.748Z"),
             "description": "Stella coniuratio.",
-            "id": "019c4846-51e9-4947-b883-cbd675b60da6",
+            "id": "f2dcfa63-5577-40d9-815d-b52e61f57055",
             "metadata": [],
             "name": "Reilly, Schamberger and Dickens",
-            "updated_at": parse_datetime("2023-09-05T19:40:25.980Z"),
+            "updated_at": parse_datetime("2023-09-06T02:01:56.422Z"),
             "web_url": "https://authorized-convection.name/",
         },
         "connection_id": "<id>",

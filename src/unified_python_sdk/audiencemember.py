@@ -24,7 +24,7 @@ class Audiencemember(BaseSDK):
     ) -> operations.CreateAdsAudiencememberResponse:
         r"""Create an audiencemember
 
-        Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they are mapped to the provider's API. Returns the created AdsAudiencemember.
+        Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAudiencemember.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -127,7 +127,7 @@ class Audiencemember(BaseSDK):
     ) -> operations.CreateAdsAudiencememberResponse:
         r"""Create an audiencemember
 
-        Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they are mapped to the provider's API. Returns the created AdsAudiencemember.
+        Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAudiencemember.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

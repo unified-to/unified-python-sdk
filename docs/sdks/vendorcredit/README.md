@@ -13,7 +13,7 @@
 
 ## create_accounting_vendorcredit
 
-Creates a AccountingVendorcredit. Provide the unified AccountingVendorcredit fields in the request body; they are mapped to the provider's API. Returns the created AccountingVendorcredit.
+Creates a AccountingVendorcredit. Provide the unified AccountingVendorcredit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingVendorcredit.
 
 ### Example Usage
 
@@ -36,7 +36,7 @@ with UnifiedTo(
             "balance_amount": 0.0,
             "created_at": parse_datetime("2023-04-15T21:14:08.197Z"),
             "currency": "USD",
-            "id": "3020ebf2-6b09-4c3c-9c50-46fc260b63c1",
+            "id": "b5de45f5-ca0c-4889-a69f-0d0c47a639d4",
             "issued_at": parse_datetime("2023-04-15T21:14:08.197Z"),
             "lineitems": [],
             "metadata": [],
@@ -44,7 +44,7 @@ with UnifiedTo(
             "posted_at": parse_datetime("2023-04-15T21:14:08.197Z"),
             "status": shared.AccountingVendorcreditStatus.AUTHORIZED,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2023-10-10T18:04:21.469Z"),
+            "updated_at": parse_datetime("2023-10-10T21:17:18.714Z"),
         },
         "connection_id": "<id>",
     })
@@ -168,7 +168,7 @@ with UnifiedTo(
 
 ## patch_accounting_vendorcredit
 
-Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body.
+Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -191,7 +191,7 @@ with UnifiedTo(
             "balance_amount": 0.0,
             "created_at": parse_datetime("2023-04-15T21:14:08.197Z"),
             "currency": "USD",
-            "id": "950c76b3-50df-46ab-bf28-c607306ccffe",
+            "id": "719b2c4f-3ee2-41bf-bd99-d20d8fe1a13d",
             "issued_at": parse_datetime("2023-04-15T21:14:08.197Z"),
             "lineitems": [],
             "metadata": [],
@@ -199,7 +199,7 @@ with UnifiedTo(
             "posted_at": parse_datetime("2023-04-15T21:14:08.197Z"),
             "status": shared.AccountingVendorcreditStatus.AUTHORIZED,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2023-10-10T18:04:21.472Z"),
+            "updated_at": parse_datetime("2023-10-10T21:17:18.716Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -278,7 +278,7 @@ with UnifiedTo(
 
 ## update_accounting_vendorcredit
 
-Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body.
+Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -301,7 +301,7 @@ with UnifiedTo(
             "balance_amount": 0.0,
             "created_at": parse_datetime("2023-04-15T21:14:08.197Z"),
             "currency": "USD",
-            "id": "950c76b3-50df-46ab-bf28-c607306ccffe",
+            "id": "719b2c4f-3ee2-41bf-bd99-d20d8fe1a13d",
             "issued_at": parse_datetime("2023-04-15T21:14:08.197Z"),
             "lineitems": [],
             "metadata": [],
@@ -309,7 +309,7 @@ with UnifiedTo(
             "posted_at": parse_datetime("2023-04-15T21:14:08.197Z"),
             "status": shared.AccountingVendorcreditStatus.AUTHORIZED,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2023-10-10T18:04:21.472Z"),
+            "updated_at": parse_datetime("2023-10-10T21:17:18.716Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

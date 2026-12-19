@@ -24,7 +24,7 @@ class Pipeline(BaseSDK):
     ) -> operations.CreateCrmPipelineResponse:
         r"""Create a pipeline
 
-        Creates a CrmPipeline. Provide the unified CrmPipeline fields in the request body; they are mapped to the provider's API. Returns the created CrmPipeline.
+        Creates a CrmPipeline. Provide the unified CrmPipeline fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmPipeline.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Pipeline(BaseSDK):
     ) -> operations.CreateCrmPipelineResponse:
         r"""Create a pipeline
 
-        Creates a CrmPipeline. Provide the unified CrmPipeline fields in the request body; they are mapped to the provider's API. Returns the created CrmPipeline.
+        Creates a CrmPipeline. Provide the unified CrmPipeline fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmPipeline.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -592,7 +592,7 @@ class Pipeline(BaseSDK):
     ) -> operations.PatchCrmPipelineResponse:
         r"""Update a pipeline
 
-        Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body.
+        Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -689,7 +689,7 @@ class Pipeline(BaseSDK):
     ) -> operations.PatchCrmPipelineResponse:
         r"""Update a pipeline
 
-        Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body.
+        Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -984,7 +984,7 @@ class Pipeline(BaseSDK):
     ) -> operations.UpdateCrmPipelineResponse:
         r"""Update a pipeline
 
-        Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body.
+        Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1081,7 +1081,7 @@ class Pipeline(BaseSDK):
     ) -> operations.UpdateCrmPipelineResponse:
         r"""Update a pipeline
 
-        Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body.
+        Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

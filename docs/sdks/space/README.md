@@ -13,7 +13,7 @@
 
 ## create_kms_space
 
-Creates a KmsSpace. Provide the unified KmsSpace fields in the request body; they are mapped to the provider's API. Returns the created KmsSpace.
+Creates a KmsSpace. Provide the unified KmsSpace fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created KmsSpace.
 
 ### Example Usage
 
@@ -34,11 +34,11 @@ with UnifiedTo(
         "kms_space": {
             "created_at": parse_datetime("2022-10-31T00:56:54.246Z"),
             "description": "Ante statua defluo virga autem.",
-            "id": "acf5f36d-27cf-4f02-9c91-abb3d0b89f7c",
+            "id": "83b58a90-ed26-4f23-88f4-50bf4b47e214",
             "is_active": False,
             "metadata": [],
             "name": "remark",
-            "updated_at": parse_datetime("2026-02-14T03:07:28.757Z"),
+            "updated_at": parse_datetime("2026-02-14T22:27:19.751Z"),
         },
         "connection_id": "<id>",
     })
@@ -162,7 +162,7 @@ with UnifiedTo(
 
 ## patch_kms_space
 
-Updates the KmsSpace identified by `id`. Provide the unified KmsSpace fields to change in the request body.
+Updates the KmsSpace identified by `id`. Provide the unified KmsSpace fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -183,11 +183,11 @@ with UnifiedTo(
         "kms_space": {
             "created_at": parse_datetime("2022-10-31T00:56:54.246Z"),
             "description": "Ante statua defluo virga autem.",
-            "id": "2650bcc7-2634-4773-a8a4-bc97e081f8c3",
+            "id": "d94aff5e-f2dc-4a61-98c8-3758eb0cfd9f",
             "is_active": False,
             "metadata": [],
             "name": "remark",
-            "updated_at": parse_datetime("2026-02-14T03:07:28.763Z"),
+            "updated_at": parse_datetime("2026-02-14T22:27:19.757Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -266,7 +266,7 @@ with UnifiedTo(
 
 ## update_kms_space
 
-Updates the KmsSpace identified by `id`. Provide the unified KmsSpace fields to change in the request body.
+Updates the KmsSpace identified by `id`. Provide the unified KmsSpace fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -287,11 +287,11 @@ with UnifiedTo(
         "kms_space": {
             "created_at": parse_datetime("2022-10-31T00:56:54.246Z"),
             "description": "Ante statua defluo virga autem.",
-            "id": "2650bcc7-2634-4773-a8a4-bc97e081f8c3",
+            "id": "d94aff5e-f2dc-4a61-98c8-3758eb0cfd9f",
             "is_active": False,
             "metadata": [],
             "name": "remark",
-            "updated_at": parse_datetime("2026-02-14T03:07:28.763Z"),
+            "updated_at": parse_datetime("2026-02-14T22:27:19.757Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

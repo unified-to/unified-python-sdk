@@ -13,7 +13,7 @@
 
 ## create_property_listing
 
-Creates a PropertyListing. Provide the unified PropertyListing fields in the request body; they are mapped to the provider's API. Returns the created PropertyListing.
+Creates a PropertyListing. Provide the unified PropertyListing fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyListing.
 
 ### Example Usage
 
@@ -63,7 +63,7 @@ with UnifiedTo(
             "currency": "USD",
             "description": "Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.",
             "house_rules": "No smoking. No parties or events.",
-            "id": "605ae016-c3a3-4fa2-8cf5-c871977598f6",
+            "id": "fe81d423-144f-42f8-94a3-7c6afcb3dc37",
             "image_urls": [
                 "https://picsum.photos/seed/cCdY57x3Vw/2822/2061",
                 "https://picsum.photos/seed/nH6zsBCr/1004/2259",
@@ -80,7 +80,7 @@ with UnifiedTo(
             "start_price_amount": 470.0,
             "timezone": "America/Los_Angeles",
             "type": shared.PropertyListingType.ROOM,
-            "updated_at": parse_datetime("2026-10-24T14:25:58.610Z"),
+            "updated_at": parse_datetime("2026-10-25T14:05:23.145Z"),
             "web_url": "https://oval-junior.info",
         },
         "connection_id": "<id>",
@@ -205,7 +205,7 @@ with UnifiedTo(
 
 ## patch_property_listing
 
-Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body.
+Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -255,7 +255,7 @@ with UnifiedTo(
             "currency": "USD",
             "description": "Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.",
             "house_rules": "No smoking. No parties or events.",
-            "id": "6a0216b3-4344-4b26-899b-0071c81e3bfe",
+            "id": "04dc2688-09ad-4305-a505-920a9d785f4e",
             "image_urls": [
                 "https://picsum.photos/seed/cCdY57x3Vw/2822/2061",
                 "https://picsum.photos/seed/nH6zsBCr/1004/2259",
@@ -272,7 +272,7 @@ with UnifiedTo(
             "start_price_amount": 470.0,
             "timezone": "America/Los_Angeles",
             "type": shared.PropertyListingType.ROOM,
-            "updated_at": parse_datetime("2026-10-24T14:25:58.626Z"),
+            "updated_at": parse_datetime("2026-10-25T14:05:23.168Z"),
             "web_url": "https://oval-junior.info",
         },
         "connection_id": "<id>",
@@ -352,7 +352,7 @@ with UnifiedTo(
 
 ## update_property_listing
 
-Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body.
+Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -402,7 +402,7 @@ with UnifiedTo(
             "currency": "USD",
             "description": "Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.",
             "house_rules": "No smoking. No parties or events.",
-            "id": "6a0216b3-4344-4b26-899b-0071c81e3bfe",
+            "id": "04dc2688-09ad-4305-a505-920a9d785f4e",
             "image_urls": [
                 "https://picsum.photos/seed/cCdY57x3Vw/2822/2061",
                 "https://picsum.photos/seed/nH6zsBCr/1004/2259",
@@ -419,7 +419,7 @@ with UnifiedTo(
             "start_price_amount": 470.0,
             "timezone": "America/Los_Angeles",
             "type": shared.PropertyListingType.ROOM,
-            "updated_at": parse_datetime("2026-10-24T14:25:58.626Z"),
+            "updated_at": parse_datetime("2026-10-25T14:05:23.168Z"),
             "web_url": "https://oval-junior.info",
         },
         "connection_id": "<id>",

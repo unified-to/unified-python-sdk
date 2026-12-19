@@ -24,7 +24,7 @@ class Legal(BaseSDK):
     ) -> operations.CreateLegalExpenseResponse:
         r"""Create an expense
 
-        Creates a LegalExpense. Provide the unified LegalExpense fields in the request body; they are mapped to the provider's API. Returns the created LegalExpense.
+        Creates a LegalExpense. Provide the unified LegalExpense fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalExpense.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Legal(BaseSDK):
     ) -> operations.CreateLegalExpenseResponse:
         r"""Create an expense
 
-        Creates a LegalExpense. Provide the unified LegalExpense fields in the request body; they are mapped to the provider's API. Returns the created LegalExpense.
+        Creates a LegalExpense. Provide the unified LegalExpense fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalExpense.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -218,7 +218,7 @@ class Legal(BaseSDK):
     ) -> operations.CreateLegalMatterResponse:
         r"""Create a matter
 
-        Creates a LegalMatter. Provide the unified LegalMatter fields in the request body; they are mapped to the provider's API. Returns the created LegalMatter.
+        Creates a LegalMatter. Provide the unified LegalMatter fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalMatter.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -315,7 +315,7 @@ class Legal(BaseSDK):
     ) -> operations.CreateLegalMatterResponse:
         r"""Create a matter
 
-        Creates a LegalMatter. Provide the unified LegalMatter fields in the request body; they are mapped to the provider's API. Returns the created LegalMatter.
+        Creates a LegalMatter. Provide the unified LegalMatter fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalMatter.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -412,7 +412,7 @@ class Legal(BaseSDK):
     ) -> operations.CreateLegalPracticeareaResponse:
         r"""Create a practicearea
 
-        Creates a LegalPracticearea. Provide the unified LegalPracticearea fields in the request body; they are mapped to the provider's API. Returns the created LegalPracticearea.
+        Creates a LegalPracticearea. Provide the unified LegalPracticearea fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalPracticearea.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -515,7 +515,7 @@ class Legal(BaseSDK):
     ) -> operations.CreateLegalPracticeareaResponse:
         r"""Create a practicearea
 
-        Creates a LegalPracticearea. Provide the unified LegalPracticearea fields in the request body; they are mapped to the provider's API. Returns the created LegalPracticearea.
+        Creates a LegalPracticearea. Provide the unified LegalPracticearea fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalPracticearea.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -618,7 +618,7 @@ class Legal(BaseSDK):
     ) -> operations.CreateLegalTimeentryResponse:
         r"""Create a timeentry
 
-        Creates a LegalTimeentry. Provide the unified LegalTimeentry fields in the request body; they are mapped to the provider's API. Returns the created LegalTimeentry.
+        Creates a LegalTimeentry. Provide the unified LegalTimeentry fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalTimeentry.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -715,7 +715,7 @@ class Legal(BaseSDK):
     ) -> operations.CreateLegalTimeentryResponse:
         r"""Create a timeentry
 
-        Creates a LegalTimeentry. Provide the unified LegalTimeentry fields in the request body; they are mapped to the provider's API. Returns the created LegalTimeentry.
+        Creates a LegalTimeentry. Provide the unified LegalTimeentry fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalTimeentry.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2314,7 +2314,7 @@ class Legal(BaseSDK):
     ) -> operations.PatchLegalExpenseResponse:
         r"""Update an expense
 
-        Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body.
+        Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2411,7 +2411,7 @@ class Legal(BaseSDK):
     ) -> operations.PatchLegalExpenseResponse:
         r"""Update an expense
 
-        Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body.
+        Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2508,7 +2508,7 @@ class Legal(BaseSDK):
     ) -> operations.PatchLegalMatterResponse:
         r"""Update a matter
 
-        Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body.
+        Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2605,7 +2605,7 @@ class Legal(BaseSDK):
     ) -> operations.PatchLegalMatterResponse:
         r"""Update a matter
 
-        Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body.
+        Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2702,7 +2702,7 @@ class Legal(BaseSDK):
     ) -> operations.PatchLegalPracticeareaResponse:
         r"""Update a practicearea
 
-        Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body.
+        Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2803,7 +2803,7 @@ class Legal(BaseSDK):
     ) -> operations.PatchLegalPracticeareaResponse:
         r"""Update a practicearea
 
-        Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body.
+        Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2904,7 +2904,7 @@ class Legal(BaseSDK):
     ) -> operations.PatchLegalTimeentryResponse:
         r"""Update a timeentry
 
-        Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body.
+        Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3001,7 +3001,7 @@ class Legal(BaseSDK):
     ) -> operations.PatchLegalTimeentryResponse:
         r"""Update a timeentry
 
-        Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body.
+        Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3894,7 +3894,7 @@ class Legal(BaseSDK):
     ) -> operations.UpdateLegalExpenseResponse:
         r"""Update an expense
 
-        Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body.
+        Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3991,7 +3991,7 @@ class Legal(BaseSDK):
     ) -> operations.UpdateLegalExpenseResponse:
         r"""Update an expense
 
-        Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body.
+        Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4088,7 +4088,7 @@ class Legal(BaseSDK):
     ) -> operations.UpdateLegalMatterResponse:
         r"""Update a matter
 
-        Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body.
+        Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4185,7 +4185,7 @@ class Legal(BaseSDK):
     ) -> operations.UpdateLegalMatterResponse:
         r"""Update a matter
 
-        Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body.
+        Updates the LegalMatter identified by `id`. Provide the unified LegalMatter fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4282,7 +4282,7 @@ class Legal(BaseSDK):
     ) -> operations.UpdateLegalPracticeareaResponse:
         r"""Update a practicearea
 
-        Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body.
+        Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4385,7 +4385,7 @@ class Legal(BaseSDK):
     ) -> operations.UpdateLegalPracticeareaResponse:
         r"""Update a practicearea
 
-        Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body.
+        Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4488,7 +4488,7 @@ class Legal(BaseSDK):
     ) -> operations.UpdateLegalTimeentryResponse:
         r"""Update a timeentry
 
-        Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body.
+        Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4585,7 +4585,7 @@ class Legal(BaseSDK):
     ) -> operations.UpdateLegalTimeentryResponse:
         r"""Update a timeentry
 
-        Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body.
+        Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

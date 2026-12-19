@@ -24,7 +24,7 @@ class Request(BaseSDK):
     ) -> operations.CreateVerificationRequestResponse:
         r"""Create a request
 
-        Creates a VerificationRequest. Provide the unified VerificationRequest fields in the request body; they are mapped to the provider's API. Returns the created VerificationRequest.
+        Creates a VerificationRequest. Provide the unified VerificationRequest fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created VerificationRequest.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -127,7 +127,7 @@ class Request(BaseSDK):
     ) -> operations.CreateVerificationRequestResponse:
         r"""Create a request
 
-        Creates a VerificationRequest. Provide the unified VerificationRequest fields in the request body; they are mapped to the provider's API. Returns the created VerificationRequest.
+        Creates a VerificationRequest. Provide the unified VerificationRequest fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created VerificationRequest.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -610,7 +610,7 @@ class Request(BaseSDK):
     ) -> operations.PatchVerificationRequestResponse:
         r"""Update a request
 
-        Updates the VerificationRequest identified by `id`. Provide the unified VerificationRequest fields to change in the request body.
+        Updates the VerificationRequest identified by `id`. Provide the unified VerificationRequest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -713,7 +713,7 @@ class Request(BaseSDK):
     ) -> operations.PatchVerificationRequestResponse:
         r"""Update a request
 
-        Updates the VerificationRequest identified by `id`. Provide the unified VerificationRequest fields to change in the request body.
+        Updates the VerificationRequest identified by `id`. Provide the unified VerificationRequest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1018,7 +1018,7 @@ class Request(BaseSDK):
     ) -> operations.UpdateVerificationRequestResponse:
         r"""Update a request
 
-        Updates the VerificationRequest identified by `id`. Provide the unified VerificationRequest fields to change in the request body.
+        Updates the VerificationRequest identified by `id`. Provide the unified VerificationRequest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1121,7 +1121,7 @@ class Request(BaseSDK):
     ) -> operations.UpdateVerificationRequestResponse:
         r"""Update a request
 
-        Updates the VerificationRequest identified by `id`. Provide the unified VerificationRequest fields to change in the request body.
+        Updates the VerificationRequest identified by `id`. Provide the unified VerificationRequest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

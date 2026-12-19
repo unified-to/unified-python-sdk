@@ -24,7 +24,7 @@ class Document(BaseSDK):
     ) -> operations.CreateAtsDocumentResponse:
         r"""Create a document
 
-        Creates a AtsDocument. Provide the unified AtsDocument fields in the request body; they are mapped to the provider's API. Returns the created AtsDocument.
+        Creates a AtsDocument. Provide the unified AtsDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsDocument.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Document(BaseSDK):
     ) -> operations.CreateAtsDocumentResponse:
         r"""Create a document
 
-        Creates a AtsDocument. Provide the unified AtsDocument fields in the request body; they are mapped to the provider's API. Returns the created AtsDocument.
+        Creates a AtsDocument. Provide the unified AtsDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsDocument.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -218,7 +218,7 @@ class Document(BaseSDK):
     ) -> operations.CreateHealthcareDocumentResponse:
         r"""Create a document
 
-        Creates a HealthcareDocument. Provide the unified HealthcareDocument fields in the request body; they are mapped to the provider's API. Returns the created HealthcareDocument.
+        Creates a HealthcareDocument. Provide the unified HealthcareDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareDocument.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -321,7 +321,7 @@ class Document(BaseSDK):
     ) -> operations.CreateHealthcareDocumentResponse:
         r"""Create a document
 
-        Creates a HealthcareDocument. Provide the unified HealthcareDocument fields in the request body; they are mapped to the provider's API. Returns the created HealthcareDocument.
+        Creates a HealthcareDocument. Provide the unified HealthcareDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareDocument.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -424,7 +424,7 @@ class Document(BaseSDK):
     ) -> operations.CreateHrisDocumentResponse:
         r"""Create a document
 
-        Creates a HrisDocument. Provide the unified HrisDocument fields in the request body; they are mapped to the provider's API. Returns the created HrisDocument.
+        Creates a HrisDocument. Provide the unified HrisDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDocument.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -521,7 +521,7 @@ class Document(BaseSDK):
     ) -> operations.CreateHrisDocumentResponse:
         r"""Create a document
 
-        Creates a HrisDocument. Provide the unified HrisDocument fields in the request body; they are mapped to the provider's API. Returns the created HrisDocument.
+        Creates a HrisDocument. Provide the unified HrisDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDocument.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -618,7 +618,7 @@ class Document(BaseSDK):
     ) -> operations.CreatePlmDocumentResponse:
         r"""Create a document
 
-        Creates a PlmDocument. Provide the unified PlmDocument fields in the request body; they are mapped to the provider's API. Returns the created PlmDocument.
+        Creates a PlmDocument. Provide the unified PlmDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmDocument.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -715,7 +715,7 @@ class Document(BaseSDK):
     ) -> operations.CreatePlmDocumentResponse:
         r"""Create a document
 
-        Creates a PlmDocument. Provide the unified PlmDocument fields in the request body; they are mapped to the provider's API. Returns the created PlmDocument.
+        Creates a PlmDocument. Provide the unified PlmDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmDocument.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -812,7 +812,7 @@ class Document(BaseSDK):
     ) -> operations.CreateSigningDocumentResponse:
         r"""Create a document
 
-        Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider's API. Returns the created SigningDocument.
+        Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SigningDocument.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -909,7 +909,7 @@ class Document(BaseSDK):
     ) -> operations.CreateSigningDocumentResponse:
         r"""Create a document
 
-        Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider's API. Returns the created SigningDocument.
+        Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SigningDocument.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2886,7 +2886,7 @@ class Document(BaseSDK):
     ) -> operations.PatchAtsDocumentResponse:
         r"""Update a document
 
-        Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body.
+        Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2983,7 +2983,7 @@ class Document(BaseSDK):
     ) -> operations.PatchAtsDocumentResponse:
         r"""Update a document
 
-        Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body.
+        Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3080,7 +3080,7 @@ class Document(BaseSDK):
     ) -> operations.PatchHrisDocumentResponse:
         r"""Update a document
 
-        Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body.
+        Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3177,7 +3177,7 @@ class Document(BaseSDK):
     ) -> operations.PatchHrisDocumentResponse:
         r"""Update a document
 
-        Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body.
+        Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3274,7 +3274,7 @@ class Document(BaseSDK):
     ) -> operations.PatchPlmDocumentResponse:
         r"""Update a document
 
-        Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body.
+        Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3371,7 +3371,7 @@ class Document(BaseSDK):
     ) -> operations.PatchPlmDocumentResponse:
         r"""Update a document
 
-        Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body.
+        Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3468,7 +3468,7 @@ class Document(BaseSDK):
     ) -> operations.PatchSigningDocumentResponse:
         r"""Update a document
 
-        Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body.
+        Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3565,7 +3565,7 @@ class Document(BaseSDK):
     ) -> operations.PatchSigningDocumentResponse:
         r"""Update a document
 
-        Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body.
+        Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4256,7 +4256,7 @@ class Document(BaseSDK):
     ) -> operations.UpdateAtsDocumentResponse:
         r"""Update a document
 
-        Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body.
+        Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4353,7 +4353,7 @@ class Document(BaseSDK):
     ) -> operations.UpdateAtsDocumentResponse:
         r"""Update a document
 
-        Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body.
+        Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4450,7 +4450,7 @@ class Document(BaseSDK):
     ) -> operations.UpdateHrisDocumentResponse:
         r"""Update a document
 
-        Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body.
+        Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4547,7 +4547,7 @@ class Document(BaseSDK):
     ) -> operations.UpdateHrisDocumentResponse:
         r"""Update a document
 
-        Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body.
+        Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4644,7 +4644,7 @@ class Document(BaseSDK):
     ) -> operations.UpdatePlmDocumentResponse:
         r"""Update a document
 
-        Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body.
+        Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4741,7 +4741,7 @@ class Document(BaseSDK):
     ) -> operations.UpdatePlmDocumentResponse:
         r"""Update a document
 
-        Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body.
+        Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4838,7 +4838,7 @@ class Document(BaseSDK):
     ) -> operations.UpdateSigningDocumentResponse:
         r"""Update a document
 
-        Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body.
+        Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4935,7 +4935,7 @@ class Document(BaseSDK):
     ) -> operations.UpdateSigningDocumentResponse:
         r"""Update a document
 
-        Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body.
+        Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

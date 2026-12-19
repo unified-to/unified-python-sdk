@@ -24,7 +24,7 @@ class Lms(BaseSDK):
     ) -> operations.CreateLmsActivityResponse:
         r"""Create an activity
 
-        Creates a LmsActivity. Provide the unified LmsActivity fields in the request body; they are mapped to the provider's API. Returns the created LmsActivity.
+        Creates a LmsActivity. Provide the unified LmsActivity fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsActivity.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Lms(BaseSDK):
     ) -> operations.CreateLmsActivityResponse:
         r"""Create an activity
 
-        Creates a LmsActivity. Provide the unified LmsActivity fields in the request body; they are mapped to the provider's API. Returns the created LmsActivity.
+        Creates a LmsActivity. Provide the unified LmsActivity fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsActivity.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -217,7 +217,7 @@ class Lms(BaseSDK):
     ) -> operations.CreateLmsClassResponse:
         r"""Create a class
 
-        Creates a LmsClass. Provide the unified LmsClass fields in the request body; they are mapped to the provider's API. Returns the created LmsClass.
+        Creates a LmsClass. Provide the unified LmsClass fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsClass.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -311,7 +311,7 @@ class Lms(BaseSDK):
     ) -> operations.CreateLmsClassResponse:
         r"""Create a class
 
-        Creates a LmsClass. Provide the unified LmsClass fields in the request body; they are mapped to the provider's API. Returns the created LmsClass.
+        Creates a LmsClass. Provide the unified LmsClass fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsClass.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -406,7 +406,7 @@ class Lms(BaseSDK):
     ) -> operations.CreateLmsCollectionResponse:
         r"""Create a collection
 
-        Creates a LmsCollection. Provide the unified LmsCollection fields in the request body; they are mapped to the provider's API. Returns the created LmsCollection.
+        Creates a LmsCollection. Provide the unified LmsCollection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsCollection.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -503,7 +503,7 @@ class Lms(BaseSDK):
     ) -> operations.CreateLmsCollectionResponse:
         r"""Create a collection
 
-        Creates a LmsCollection. Provide the unified LmsCollection fields in the request body; they are mapped to the provider's API. Returns the created LmsCollection.
+        Creates a LmsCollection. Provide the unified LmsCollection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsCollection.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -600,7 +600,7 @@ class Lms(BaseSDK):
     ) -> operations.CreateLmsContentResponse:
         r"""Create a content
 
-        Creates a LmsContent. Provide the unified LmsContent fields in the request body; they are mapped to the provider's API. Returns the created LmsContent.
+        Creates a LmsContent. Provide the unified LmsContent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsContent.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -697,7 +697,7 @@ class Lms(BaseSDK):
     ) -> operations.CreateLmsContentResponse:
         r"""Create a content
 
-        Creates a LmsContent. Provide the unified LmsContent fields in the request body; they are mapped to the provider's API. Returns the created LmsContent.
+        Creates a LmsContent. Provide the unified LmsContent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsContent.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -794,7 +794,7 @@ class Lms(BaseSDK):
     ) -> operations.CreateLmsCourseResponse:
         r"""Create a course
 
-        Creates a LmsCourse. Provide the unified LmsCourse fields in the request body; they are mapped to the provider's API. Returns the created LmsCourse.
+        Creates a LmsCourse. Provide the unified LmsCourse fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsCourse.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -891,7 +891,7 @@ class Lms(BaseSDK):
     ) -> operations.CreateLmsCourseResponse:
         r"""Create a course
 
-        Creates a LmsCourse. Provide the unified LmsCourse fields in the request body; they are mapped to the provider's API. Returns the created LmsCourse.
+        Creates a LmsCourse. Provide the unified LmsCourse fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsCourse.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -988,7 +988,7 @@ class Lms(BaseSDK):
     ) -> operations.CreateLmsInstructorResponse:
         r"""Create an instructor
 
-        Creates a LmsInstructor. Provide the unified LmsInstructor fields in the request body; they are mapped to the provider's API. Returns the created LmsInstructor.
+        Creates a LmsInstructor. Provide the unified LmsInstructor fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsInstructor.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1085,7 +1085,7 @@ class Lms(BaseSDK):
     ) -> operations.CreateLmsInstructorResponse:
         r"""Create an instructor
 
-        Creates a LmsInstructor. Provide the unified LmsInstructor fields in the request body; they are mapped to the provider's API. Returns the created LmsInstructor.
+        Creates a LmsInstructor. Provide the unified LmsInstructor fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsInstructor.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1182,7 +1182,7 @@ class Lms(BaseSDK):
     ) -> operations.CreateLmsStudentResponse:
         r"""Create a student
 
-        Creates a LmsStudent. Provide the unified LmsStudent fields in the request body; they are mapped to the provider's API. Returns the created LmsStudent.
+        Creates a LmsStudent. Provide the unified LmsStudent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsStudent.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1279,7 +1279,7 @@ class Lms(BaseSDK):
     ) -> operations.CreateLmsStudentResponse:
         r"""Create a student
 
-        Creates a LmsStudent. Provide the unified LmsStudent fields in the request body; they are mapped to the provider's API. Returns the created LmsStudent.
+        Creates a LmsStudent. Provide the unified LmsStudent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsStudent.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3990,7 +3990,7 @@ class Lms(BaseSDK):
     ) -> operations.PatchLmsActivityResponse:
         r"""Update an activity
 
-        Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body.
+        Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4087,7 +4087,7 @@ class Lms(BaseSDK):
     ) -> operations.PatchLmsActivityResponse:
         r"""Update an activity
 
-        Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body.
+        Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4183,7 +4183,7 @@ class Lms(BaseSDK):
     ) -> operations.PatchLmsClassResponse:
         r"""Update a class
 
-        Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body.
+        Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4277,7 +4277,7 @@ class Lms(BaseSDK):
     ) -> operations.PatchLmsClassResponse:
         r"""Update a class
 
-        Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body.
+        Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4372,7 +4372,7 @@ class Lms(BaseSDK):
     ) -> operations.PatchLmsCollectionResponse:
         r"""Update a collection
 
-        Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body.
+        Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4469,7 +4469,7 @@ class Lms(BaseSDK):
     ) -> operations.PatchLmsCollectionResponse:
         r"""Update a collection
 
-        Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body.
+        Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4566,7 +4566,7 @@ class Lms(BaseSDK):
     ) -> operations.PatchLmsContentResponse:
         r"""Update a content
 
-        Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body.
+        Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4663,7 +4663,7 @@ class Lms(BaseSDK):
     ) -> operations.PatchLmsContentResponse:
         r"""Update a content
 
-        Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body.
+        Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4759,7 +4759,7 @@ class Lms(BaseSDK):
     ) -> operations.PatchLmsCourseResponse:
         r"""Update a course
 
-        Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body.
+        Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4855,7 +4855,7 @@ class Lms(BaseSDK):
     ) -> operations.PatchLmsCourseResponse:
         r"""Update a course
 
-        Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body.
+        Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4952,7 +4952,7 @@ class Lms(BaseSDK):
     ) -> operations.PatchLmsInstructorResponse:
         r"""Update an instructor
 
-        Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body.
+        Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5049,7 +5049,7 @@ class Lms(BaseSDK):
     ) -> operations.PatchLmsInstructorResponse:
         r"""Update an instructor
 
-        Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body.
+        Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5146,7 +5146,7 @@ class Lms(BaseSDK):
     ) -> operations.PatchLmsStudentResponse:
         r"""Update a student
 
-        Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body.
+        Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5243,7 +5243,7 @@ class Lms(BaseSDK):
     ) -> operations.PatchLmsStudentResponse:
         r"""Update a student
 
-        Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body.
+        Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6724,7 +6724,7 @@ class Lms(BaseSDK):
     ) -> operations.UpdateLmsActivityResponse:
         r"""Update an activity
 
-        Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body.
+        Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6821,7 +6821,7 @@ class Lms(BaseSDK):
     ) -> operations.UpdateLmsActivityResponse:
         r"""Update an activity
 
-        Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body.
+        Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6917,7 +6917,7 @@ class Lms(BaseSDK):
     ) -> operations.UpdateLmsClassResponse:
         r"""Update a class
 
-        Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body.
+        Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -7011,7 +7011,7 @@ class Lms(BaseSDK):
     ) -> operations.UpdateLmsClassResponse:
         r"""Update a class
 
-        Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body.
+        Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -7106,7 +7106,7 @@ class Lms(BaseSDK):
     ) -> operations.UpdateLmsCollectionResponse:
         r"""Update a collection
 
-        Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body.
+        Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -7203,7 +7203,7 @@ class Lms(BaseSDK):
     ) -> operations.UpdateLmsCollectionResponse:
         r"""Update a collection
 
-        Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body.
+        Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -7300,7 +7300,7 @@ class Lms(BaseSDK):
     ) -> operations.UpdateLmsContentResponse:
         r"""Update a content
 
-        Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body.
+        Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -7397,7 +7397,7 @@ class Lms(BaseSDK):
     ) -> operations.UpdateLmsContentResponse:
         r"""Update a content
 
-        Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body.
+        Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -7494,7 +7494,7 @@ class Lms(BaseSDK):
     ) -> operations.UpdateLmsCourseResponse:
         r"""Update a course
 
-        Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body.
+        Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -7591,7 +7591,7 @@ class Lms(BaseSDK):
     ) -> operations.UpdateLmsCourseResponse:
         r"""Update a course
 
-        Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body.
+        Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -7688,7 +7688,7 @@ class Lms(BaseSDK):
     ) -> operations.UpdateLmsInstructorResponse:
         r"""Update an instructor
 
-        Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body.
+        Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -7785,7 +7785,7 @@ class Lms(BaseSDK):
     ) -> operations.UpdateLmsInstructorResponse:
         r"""Update an instructor
 
-        Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body.
+        Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -7882,7 +7882,7 @@ class Lms(BaseSDK):
     ) -> operations.UpdateLmsStudentResponse:
         r"""Update a student
 
-        Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body.
+        Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -7979,7 +7979,7 @@ class Lms(BaseSDK):
     ) -> operations.UpdateLmsStudentResponse:
         r"""Update a student
 
-        Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body.
+        Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

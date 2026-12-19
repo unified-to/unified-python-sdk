@@ -13,7 +13,7 @@
 
 ## create_repo_branch
 
-Creates a RepoBranch. Provide the unified RepoBranch fields in the request body; they are mapped to the provider's API. Returns the created RepoBranch.
+Creates a RepoBranch. Provide the unified RepoBranch fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoBranch.
 
 ### Example Usage
 
@@ -33,11 +33,11 @@ with UnifiedTo(
     res = unified_to.branch.create_repo_branch(request={
         "repo_branch": {
             "created_at": parse_datetime("2019-02-24T09:33:48.540Z"),
-            "id": "a5bc77f9-3452-4a0e-a9e1-3454c155ea29",
+            "id": "90d831c1-471d-4214-9b9a-bb82bead210f",
             "metadata": [],
             "name": "feed-generate",
             "repo_id": "<id>",
-            "updated_at": parse_datetime("2020-01-13T21:45:36.886Z"),
+            "updated_at": parse_datetime("2020-01-14T00:30:40.133Z"),
         },
         "connection_id": "<id>",
     })
@@ -161,7 +161,7 @@ with UnifiedTo(
 
 ## patch_repo_branch
 
-Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body.
+Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -181,11 +181,11 @@ with UnifiedTo(
     res = unified_to.branch.patch_repo_branch(request={
         "repo_branch": {
             "created_at": parse_datetime("2019-02-24T09:33:48.540Z"),
-            "id": "1ce9929c-4456-4aea-926b-4916ec2c0339",
+            "id": "5626a9a0-4056-49a9-9158-77644cba25b8",
             "metadata": [],
             "name": "feed-generate",
             "repo_id": "<id>",
-            "updated_at": parse_datetime("2020-01-13T21:45:36.886Z"),
+            "updated_at": parse_datetime("2020-01-14T00:30:40.133Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -264,7 +264,7 @@ with UnifiedTo(
 
 ## update_repo_branch
 
-Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body.
+Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -284,11 +284,11 @@ with UnifiedTo(
     res = unified_to.branch.update_repo_branch(request={
         "repo_branch": {
             "created_at": parse_datetime("2019-02-24T09:33:48.540Z"),
-            "id": "1ce9929c-4456-4aea-926b-4916ec2c0339",
+            "id": "5626a9a0-4056-49a9-9158-77644cba25b8",
             "metadata": [],
             "name": "feed-generate",
             "repo_id": "<id>",
-            "updated_at": parse_datetime("2020-01-13T21:45:36.886Z"),
+            "updated_at": parse_datetime("2020-01-14T00:30:40.133Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

@@ -24,7 +24,7 @@ class Analytics(BaseSDK):
     ) -> operations.CreateAnalyticsEventResponse:
         r"""Create an event
 
-        Creates a AnalyticsEvent. Provide the unified AnalyticsEvent fields in the request body; they are mapped to the provider's API. Returns the created AnalyticsEvent.
+        Creates a AnalyticsEvent. Provide the unified AnalyticsEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AnalyticsEvent.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Analytics(BaseSDK):
     ) -> operations.CreateAnalyticsEventResponse:
         r"""Create an event
 
-        Creates a AnalyticsEvent. Provide the unified AnalyticsEvent fields in the request body; they are mapped to the provider's API. Returns the created AnalyticsEvent.
+        Creates a AnalyticsEvent. Provide the unified AnalyticsEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AnalyticsEvent.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -218,7 +218,7 @@ class Analytics(BaseSDK):
     ) -> operations.CreateAnalyticsPropertyResponse:
         r"""Create a property
 
-        Creates a AnalyticsProperty. Provide the unified AnalyticsProperty fields in the request body; they are mapped to the provider's API. Returns the created AnalyticsProperty.
+        Creates a AnalyticsProperty. Provide the unified AnalyticsProperty fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AnalyticsProperty.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -321,7 +321,7 @@ class Analytics(BaseSDK):
     ) -> operations.CreateAnalyticsPropertyResponse:
         r"""Create a property
 
-        Creates a AnalyticsProperty. Provide the unified AnalyticsProperty fields in the request body; they are mapped to the provider's API. Returns the created AnalyticsProperty.
+        Creates a AnalyticsProperty. Provide the unified AnalyticsProperty fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AnalyticsProperty.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -424,7 +424,7 @@ class Analytics(BaseSDK):
     ) -> operations.CreateAnalyticsVisitorResponse:
         r"""Create a visitor
 
-        Creates a AnalyticsVisitor. Provide the unified AnalyticsVisitor fields in the request body; they are mapped to the provider's API. Returns the created AnalyticsVisitor.
+        Creates a AnalyticsVisitor. Provide the unified AnalyticsVisitor fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AnalyticsVisitor.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -521,7 +521,7 @@ class Analytics(BaseSDK):
     ) -> operations.CreateAnalyticsVisitorResponse:
         r"""Create a visitor
 
-        Creates a AnalyticsVisitor. Provide the unified AnalyticsVisitor fields in the request body; they are mapped to the provider's API. Returns the created AnalyticsVisitor.
+        Creates a AnalyticsVisitor. Provide the unified AnalyticsVisitor fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AnalyticsVisitor.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2314,7 +2314,7 @@ class Analytics(BaseSDK):
     ) -> operations.PatchAnalyticsPropertyResponse:
         r"""Update a property
 
-        Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body.
+        Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2415,7 +2415,7 @@ class Analytics(BaseSDK):
     ) -> operations.PatchAnalyticsPropertyResponse:
         r"""Update a property
 
-        Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body.
+        Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2516,7 +2516,7 @@ class Analytics(BaseSDK):
     ) -> operations.PatchAnalyticsVisitorResponse:
         r"""Update a visitor
 
-        Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body.
+        Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2613,7 +2613,7 @@ class Analytics(BaseSDK):
     ) -> operations.PatchAnalyticsVisitorResponse:
         r"""Update a visitor
 
-        Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body.
+        Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3110,7 +3110,7 @@ class Analytics(BaseSDK):
     ) -> operations.UpdateAnalyticsPropertyResponse:
         r"""Update a property
 
-        Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body.
+        Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3213,7 +3213,7 @@ class Analytics(BaseSDK):
     ) -> operations.UpdateAnalyticsPropertyResponse:
         r"""Update a property
 
-        Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body.
+        Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3316,7 +3316,7 @@ class Analytics(BaseSDK):
     ) -> operations.UpdateAnalyticsVisitorResponse:
         r"""Update a visitor
 
-        Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body.
+        Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3413,7 +3413,7 @@ class Analytics(BaseSDK):
     ) -> operations.UpdateAnalyticsVisitorResponse:
         r"""Update a visitor
 
-        Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body.
+        Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

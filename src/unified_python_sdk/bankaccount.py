@@ -24,7 +24,7 @@ class Bankaccount(BaseSDK):
     ) -> operations.CreateHrisBankaccountResponse:
         r"""Create a bankaccount
 
-        Creates a HrisBankaccount. Provide the unified HrisBankaccount fields in the request body; they are mapped to the provider's API. Returns the created HrisBankaccount.
+        Creates a HrisBankaccount. Provide the unified HrisBankaccount fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisBankaccount.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Bankaccount(BaseSDK):
     ) -> operations.CreateHrisBankaccountResponse:
         r"""Create a bankaccount
 
-        Creates a HrisBankaccount. Provide the unified HrisBankaccount fields in the request body; they are mapped to the provider's API. Returns the created HrisBankaccount.
+        Creates a HrisBankaccount. Provide the unified HrisBankaccount fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisBankaccount.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -594,7 +594,7 @@ class Bankaccount(BaseSDK):
     ) -> operations.PatchHrisBankaccountResponse:
         r"""Update a bankaccount
 
-        Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body.
+        Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -691,7 +691,7 @@ class Bankaccount(BaseSDK):
     ) -> operations.PatchHrisBankaccountResponse:
         r"""Update a bankaccount
 
-        Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body.
+        Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -986,7 +986,7 @@ class Bankaccount(BaseSDK):
     ) -> operations.UpdateHrisBankaccountResponse:
         r"""Update a bankaccount
 
-        Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body.
+        Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1083,7 +1083,7 @@ class Bankaccount(BaseSDK):
     ) -> operations.UpdateHrisBankaccountResponse:
         r"""Update a bankaccount
 
-        Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body.
+        Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

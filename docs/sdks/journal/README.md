@@ -13,7 +13,7 @@
 
 ## create_accounting_journal
 
-Creates a AccountingJournal. Provide the unified AccountingJournal fields in the request body; they are mapped to the provider's API. Returns the created AccountingJournal.
+Creates a AccountingJournal. Provide the unified AccountingJournal fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingJournal.
 
 ### Example Usage
 
@@ -37,16 +37,16 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-02-20T15:14:55.881Z"),
             "currency": "CAD",
             "description": "Constans adipisci.",
-            "id": "f2d00eba-edaa-48e8-8043-28d8d04a2569",
+            "id": "997cc0c9-b7a1-4496-9ede-2544db09b1f0",
             "is_inclusive_of_tax": True,
             "lineitems": [],
             "metadata": [],
-            "posted_at": parse_datetime("2023-12-08T16:53:27.383Z"),
+            "posted_at": parse_datetime("2023-12-09T06:23:42.982Z"),
             "reference": "JE-78884",
             "source": "crustulum",
             "status": shared.AccountingJournalStatus.VOID,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2022-01-27T06:07:23.319Z"),
+            "updated_at": parse_datetime("2022-01-27T13:00:09.756Z"),
         },
         "connection_id": "<id>",
     })
@@ -170,7 +170,7 @@ with UnifiedTo(
 
 ## patch_accounting_journal
 
-Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body.
+Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -194,16 +194,16 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-02-20T15:14:55.881Z"),
             "currency": "CAD",
             "description": "Constans adipisci.",
-            "id": "f7eb8b1b-8200-4fa8-8149-e49fa931bfd7",
+            "id": "20a36a17-b037-4576-bb51-f191eca474ae",
             "is_inclusive_of_tax": True,
             "lineitems": [],
             "metadata": [],
-            "posted_at": parse_datetime("2023-12-08T16:53:27.390Z"),
+            "posted_at": parse_datetime("2023-12-09T06:23:42.989Z"),
             "reference": "JE-78884",
             "source": "crustulum",
             "status": shared.AccountingJournalStatus.VOID,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2022-01-27T06:07:23.322Z"),
+            "updated_at": parse_datetime("2022-01-27T13:00:09.760Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -282,7 +282,7 @@ with UnifiedTo(
 
 ## update_accounting_journal
 
-Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body.
+Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -306,16 +306,16 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-02-20T15:14:55.881Z"),
             "currency": "CAD",
             "description": "Constans adipisci.",
-            "id": "f7eb8b1b-8200-4fa8-8149-e49fa931bfd7",
+            "id": "20a36a17-b037-4576-bb51-f191eca474ae",
             "is_inclusive_of_tax": True,
             "lineitems": [],
             "metadata": [],
-            "posted_at": parse_datetime("2023-12-08T16:53:27.390Z"),
+            "posted_at": parse_datetime("2023-12-09T06:23:42.989Z"),
             "reference": "JE-78884",
             "source": "crustulum",
             "status": shared.AccountingJournalStatus.VOID,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2022-01-27T06:07:23.322Z"),
+            "updated_at": parse_datetime("2022-01-27T13:00:09.760Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

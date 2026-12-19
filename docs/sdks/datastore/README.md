@@ -26,7 +26,7 @@
 
 ## create_datastore_database
 
-Creates a DatastoreDatabase. Provide the unified DatastoreDatabase fields in the request body; they are mapped to the provider's API. Returns the created DatastoreDatabase.
+Creates a DatastoreDatabase. Provide the unified DatastoreDatabase fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DatastoreDatabase.
 
 ### Example Usage
 
@@ -47,13 +47,13 @@ with UnifiedTo(
         "datastore_database": {
             "created_at": parse_datetime("2019-03-05T14:31:00.223Z"),
             "description": "Coerceo amet vito vorago subseco natus tonsor eius.",
-            "id": "d3c89394-27fb-440d-8698-1b3dbb06be31",
+            "id": "c24fba2a-3303-4236-8768-6215d6b5057f",
             "is_active": True,
             "metadata": [],
             "name": "Aufderhar - Wiza",
             "password": "hYwOHm0NLDvI_ch",
             "region": "Greece",
-            "updated_at": parse_datetime("2023-08-02T15:44:51.342Z"),
+            "updated_at": parse_datetime("2023-08-03T05:29:28.535Z"),
             "web_url": "https://dependable-government.org/",
         },
         "connection_id": "<id>",
@@ -85,7 +85,7 @@ with UnifiedTo(
 
 ## create_datastore_query
 
-Creates a DatastoreQuery. Provide the unified DatastoreQuery fields in the request body; they are mapped to the provider's API. Returns the created DatastoreQuery.
+Creates a DatastoreQuery. Provide the unified DatastoreQuery fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DatastoreQuery.
 
 ### Example Usage
 
@@ -143,7 +143,7 @@ with UnifiedTo(
 
 ## create_datastore_record
 
-Creates a DatastoreRecord. Provide the unified DatastoreRecord fields in the request body; they are mapped to the provider's API. Returns the created DatastoreRecord.
+Creates a DatastoreRecord. Provide the unified DatastoreRecord fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DatastoreRecord.
 
 ### Example Usage
 
@@ -166,10 +166,10 @@ with UnifiedTo(
             "fields": {
 
             },
-            "id": "7a786473-6b1f-4f23-a8b2-cc4e96d8155b",
+            "id": "e6b30658-5726-435a-9a40-de634817da54",
             "metadata": [],
             "row_number": 33.0,
-            "updated_at": parse_datetime("2025-04-10T01:07:11.732Z"),
+            "updated_at": parse_datetime("2025-04-10T16:09:16.318Z"),
         },
         "connection_id": "<id>",
     })
@@ -200,7 +200,7 @@ with UnifiedTo(
 
 ## create_datastore_table
 
-Creates a DatastoreTable. Provide the unified DatastoreTable fields in the request body; they are mapped to the provider's API. Returns the created DatastoreTable.
+Creates a DatastoreTable. Provide the unified DatastoreTable fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DatastoreTable.
 
 ### Example Usage
 
@@ -224,7 +224,7 @@ with UnifiedTo(
             "fields": [
                 {
                     "description": "Basium accendo conservo curto thesis amet supellex.",
-                    "id": "49d3da8d-6b35-4856-996f-1192f7f67bc6",
+                    "id": "df97578d-3a11-4888-ad9b-6822568bfad9",
                     "is_indexed": True,
                     "is_unique": True,
                     "name": "Cassin - Greenfelder",
@@ -234,7 +234,7 @@ with UnifiedTo(
                 },
                 {
                     "description": "Alo admiratio vallum decet tamquam utilis callide adhuc verumtamen.",
-                    "id": "60beaf86-0b76-491e-b378-68a57d612c9d",
+                    "id": "78109d3b-5455-4952-898d-c6749985ff97",
                     "is_nullable": True,
                     "is_unique": True,
                     "name": "Gerhold, Hermiston and Schmidt",
@@ -244,7 +244,7 @@ with UnifiedTo(
                 },
                 {
                     "description": "Celer charisma coniuratio usus audax articulus triumphus tametsi cura.",
-                    "id": "d554844b-4510-46fa-ac68-601b061ee0af",
+                    "id": "9857bb0e-8041-4d20-ad97-4ef940f31348",
                     "is_indexed": True,
                     "is_nullable": True,
                     "is_unique": True,
@@ -256,7 +256,7 @@ with UnifiedTo(
                 },
                 {
                     "description": "Adficio voluptatibus ciminatio.",
-                    "id": "422eb97b-29e6-4e51-9ca2-ab1d3e02d360",
+                    "id": "9c75cf26-8dfd-4693-baa5-26906bc7564d",
                     "name": "Koch - Krajcik",
                     "original_type": "umbra",
                     "precision": 94.0,
@@ -265,7 +265,7 @@ with UnifiedTo(
                 },
                 {
                     "description": "Demitto ullam solium bellicus urbs concedo.",
-                    "id": "58694ab4-a574-4bb8-a96e-136824190018",
+                    "id": "b806206a-948b-4414-a590-24141f1b290e",
                     "is_indexed": True,
                     "is_primary_key": True,
                     "is_required": True,
@@ -275,18 +275,18 @@ with UnifiedTo(
                     "type": shared.DatastoreFieldType.EMAIL,
                 },
             ],
-            "id": "2f51442d-d383-4294-8068-9f943f6008d4",
+            "id": "f00ff173-7d2f-4cd2-9078-9afc30987661",
             "metadata": [],
             "name": "Bauch LLC",
             "relationships": [
                 {
                     "field": "Nikolaus - Kub",
                     "name": "Brakus and Sons",
-                    "table_id": "2f51442d-d383-4294-8068-9f943f6008d4",
+                    "table_id": "f00ff173-7d2f-4cd2-9078-9afc30987661",
                     "type": shared.DatastoreRelationshipType.MANY,
                 },
             ],
-            "updated_at": parse_datetime("2022-08-15T19:43:16.222Z"),
+            "updated_at": parse_datetime("2022-08-15T20:57:52.809Z"),
             "web_url": "https://torn-bench.biz/",
         },
         "connection_id": "<id>",
@@ -597,7 +597,7 @@ with UnifiedTo(
 
 ## patch_datastore_database
 
-Updates the DatastoreDatabase identified by `id`. Provide the unified DatastoreDatabase fields to change in the request body.
+Updates the DatastoreDatabase identified by `id`. Provide the unified DatastoreDatabase fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -618,13 +618,13 @@ with UnifiedTo(
         "datastore_database": {
             "created_at": parse_datetime("2019-03-05T14:31:00.223Z"),
             "description": "Coerceo amet vito vorago subseco natus tonsor eius.",
-            "id": "063f7c4b-10b7-418a-b776-1a8c634c0e11",
+            "id": "ca648afd-5405-4953-9184-18d1732026d4",
             "is_active": True,
             "metadata": [],
             "name": "Aufderhar - Wiza",
             "password": "hYwOHm0NLDvI_ch",
             "region": "Greece",
-            "updated_at": parse_datetime("2023-08-02T15:44:51.345Z"),
+            "updated_at": parse_datetime("2023-08-03T05:29:28.538Z"),
             "web_url": "https://dependable-government.org/",
         },
         "connection_id": "<id>",
@@ -657,7 +657,7 @@ with UnifiedTo(
 
 ## patch_datastore_record
 
-Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change in the request body.
+Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -680,10 +680,10 @@ with UnifiedTo(
             "fields": {
 
             },
-            "id": "d930e3d4-e238-44c4-b7c5-f93336b28a73",
+            "id": "808b9903-a57d-414f-8887-c78cec8aa775",
             "metadata": [],
             "row_number": 33.0,
-            "updated_at": parse_datetime("2025-04-10T01:07:11.737Z"),
+            "updated_at": parse_datetime("2025-04-10T16:09:16.323Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -715,7 +715,7 @@ with UnifiedTo(
 
 ## patch_datastore_table
 
-Updates the DatastoreTable identified by `id`. Provide the unified DatastoreTable fields to change in the request body.
+Updates the DatastoreTable identified by `id`. Provide the unified DatastoreTable fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -739,7 +739,7 @@ with UnifiedTo(
             "fields": [
                 {
                     "description": "Basium accendo conservo curto thesis amet supellex.",
-                    "id": "f1a75af2-2ea8-496b-9408-2eabc8e702b0",
+                    "id": "146da425-d0ce-481b-8bf6-b4425ec73044",
                     "is_indexed": True,
                     "is_unique": True,
                     "name": "Cassin - Greenfelder",
@@ -749,7 +749,7 @@ with UnifiedTo(
                 },
                 {
                     "description": "Alo admiratio vallum decet tamquam utilis callide adhuc verumtamen.",
-                    "id": "41a089b1-e71f-45f7-ac50-233566e72a41",
+                    "id": "006a3502-d78c-4a34-b85f-9001c5593332",
                     "is_nullable": True,
                     "is_unique": True,
                     "name": "Gerhold, Hermiston and Schmidt",
@@ -759,7 +759,7 @@ with UnifiedTo(
                 },
                 {
                     "description": "Celer charisma coniuratio usus audax articulus triumphus tametsi cura.",
-                    "id": "289485f6-5709-424c-9174-f1e39e1d3b79",
+                    "id": "fcd12dba-4d40-4e55-a66d-da5ae479b89e",
                     "is_indexed": True,
                     "is_nullable": True,
                     "is_unique": True,
@@ -771,7 +771,7 @@ with UnifiedTo(
                 },
                 {
                     "description": "Adficio voluptatibus ciminatio.",
-                    "id": "d5b70e5d-e5f0-468e-b411-e5f6dadce2aa",
+                    "id": "338f79b8-8bc7-4165-b1f3-96dd62b858fd",
                     "name": "Koch - Krajcik",
                     "original_type": "umbra",
                     "precision": 94.0,
@@ -780,7 +780,7 @@ with UnifiedTo(
                 },
                 {
                     "description": "Demitto ullam solium bellicus urbs concedo.",
-                    "id": "0326994e-036f-45bf-83fe-ccac3f0bb7e7",
+                    "id": "afb0e57f-1d3e-45f0-9ab9-d11c6c558096",
                     "is_indexed": True,
                     "is_primary_key": True,
                     "is_required": True,
@@ -790,18 +790,18 @@ with UnifiedTo(
                     "type": shared.DatastoreFieldType.EMAIL,
                 },
             ],
-            "id": "0c3fa07f-9fc8-4927-909a-955bbe3faac9",
+            "id": "d419c003-7f15-4c0f-a5a4-93b95fff68c2",
             "metadata": [],
             "name": "Bauch LLC",
             "relationships": [
                 {
                     "field": "Nikolaus - Kub",
                     "name": "Brakus and Sons",
-                    "table_id": "0c3fa07f-9fc8-4927-909a-955bbe3faac9",
+                    "table_id": "d419c003-7f15-4c0f-a5a4-93b95fff68c2",
                     "type": shared.DatastoreRelationshipType.MANY,
                 },
             ],
-            "updated_at": parse_datetime("2022-08-15T19:43:16.222Z"),
+            "updated_at": parse_datetime("2022-08-15T20:57:52.810Z"),
             "web_url": "https://torn-bench.biz/",
         },
         "connection_id": "<id>",
@@ -975,7 +975,7 @@ with UnifiedTo(
 
 ## update_datastore_database
 
-Updates the DatastoreDatabase identified by `id`. Provide the unified DatastoreDatabase fields to change in the request body.
+Updates the DatastoreDatabase identified by `id`. Provide the unified DatastoreDatabase fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -996,13 +996,13 @@ with UnifiedTo(
         "datastore_database": {
             "created_at": parse_datetime("2019-03-05T14:31:00.223Z"),
             "description": "Coerceo amet vito vorago subseco natus tonsor eius.",
-            "id": "063f7c4b-10b7-418a-b776-1a8c634c0e11",
+            "id": "ca648afd-5405-4953-9184-18d1732026d4",
             "is_active": True,
             "metadata": [],
             "name": "Aufderhar - Wiza",
             "password": "hYwOHm0NLDvI_ch",
             "region": "Greece",
-            "updated_at": parse_datetime("2023-08-02T15:44:51.345Z"),
+            "updated_at": parse_datetime("2023-08-03T05:29:28.538Z"),
             "web_url": "https://dependable-government.org/",
         },
         "connection_id": "<id>",
@@ -1035,7 +1035,7 @@ with UnifiedTo(
 
 ## update_datastore_record
 
-Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change in the request body.
+Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1058,10 +1058,10 @@ with UnifiedTo(
             "fields": {
 
             },
-            "id": "d930e3d4-e238-44c4-b7c5-f93336b28a73",
+            "id": "808b9903-a57d-414f-8887-c78cec8aa775",
             "metadata": [],
             "row_number": 33.0,
-            "updated_at": parse_datetime("2025-04-10T01:07:11.737Z"),
+            "updated_at": parse_datetime("2025-04-10T16:09:16.323Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1093,7 +1093,7 @@ with UnifiedTo(
 
 ## update_datastore_table
 
-Updates the DatastoreTable identified by `id`. Provide the unified DatastoreTable fields to change in the request body.
+Updates the DatastoreTable identified by `id`. Provide the unified DatastoreTable fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1117,7 +1117,7 @@ with UnifiedTo(
             "fields": [
                 {
                     "description": "Basium accendo conservo curto thesis amet supellex.",
-                    "id": "f1a75af2-2ea8-496b-9408-2eabc8e702b0",
+                    "id": "146da425-d0ce-481b-8bf6-b4425ec73044",
                     "is_indexed": True,
                     "is_unique": True,
                     "name": "Cassin - Greenfelder",
@@ -1127,7 +1127,7 @@ with UnifiedTo(
                 },
                 {
                     "description": "Alo admiratio vallum decet tamquam utilis callide adhuc verumtamen.",
-                    "id": "41a089b1-e71f-45f7-ac50-233566e72a41",
+                    "id": "006a3502-d78c-4a34-b85f-9001c5593332",
                     "is_nullable": True,
                     "is_unique": True,
                     "name": "Gerhold, Hermiston and Schmidt",
@@ -1137,7 +1137,7 @@ with UnifiedTo(
                 },
                 {
                     "description": "Celer charisma coniuratio usus audax articulus triumphus tametsi cura.",
-                    "id": "289485f6-5709-424c-9174-f1e39e1d3b79",
+                    "id": "fcd12dba-4d40-4e55-a66d-da5ae479b89e",
                     "is_indexed": True,
                     "is_nullable": True,
                     "is_unique": True,
@@ -1149,7 +1149,7 @@ with UnifiedTo(
                 },
                 {
                     "description": "Adficio voluptatibus ciminatio.",
-                    "id": "d5b70e5d-e5f0-468e-b411-e5f6dadce2aa",
+                    "id": "338f79b8-8bc7-4165-b1f3-96dd62b858fd",
                     "name": "Koch - Krajcik",
                     "original_type": "umbra",
                     "precision": 94.0,
@@ -1158,7 +1158,7 @@ with UnifiedTo(
                 },
                 {
                     "description": "Demitto ullam solium bellicus urbs concedo.",
-                    "id": "0326994e-036f-45bf-83fe-ccac3f0bb7e7",
+                    "id": "afb0e57f-1d3e-45f0-9ab9-d11c6c558096",
                     "is_indexed": True,
                     "is_primary_key": True,
                     "is_required": True,
@@ -1168,18 +1168,18 @@ with UnifiedTo(
                     "type": shared.DatastoreFieldType.EMAIL,
                 },
             ],
-            "id": "0c3fa07f-9fc8-4927-909a-955bbe3faac9",
+            "id": "d419c003-7f15-4c0f-a5a4-93b95fff68c2",
             "metadata": [],
             "name": "Bauch LLC",
             "relationships": [
                 {
                     "field": "Nikolaus - Kub",
                     "name": "Brakus and Sons",
-                    "table_id": "0c3fa07f-9fc8-4927-909a-955bbe3faac9",
+                    "table_id": "d419c003-7f15-4c0f-a5a4-93b95fff68c2",
                     "type": shared.DatastoreRelationshipType.MANY,
                 },
             ],
-            "updated_at": parse_datetime("2022-08-15T19:43:16.222Z"),
+            "updated_at": parse_datetime("2022-08-15T20:57:52.810Z"),
             "web_url": "https://torn-bench.biz/",
         },
         "connection_id": "<id>",

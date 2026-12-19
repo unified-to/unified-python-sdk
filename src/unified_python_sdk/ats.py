@@ -24,7 +24,7 @@ class Ats(BaseSDK):
     ) -> operations.CreateAtsActivityResponse:
         r"""Create an activity
 
-        Creates a AtsActivity. Provide the unified AtsActivity fields in the request body; they are mapped to the provider's API. Returns the created AtsActivity.
+        Creates a AtsActivity. Provide the unified AtsActivity fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsActivity.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Ats(BaseSDK):
     ) -> operations.CreateAtsActivityResponse:
         r"""Create an activity
 
-        Creates a AtsActivity. Provide the unified AtsActivity fields in the request body; they are mapped to the provider's API. Returns the created AtsActivity.
+        Creates a AtsActivity. Provide the unified AtsActivity fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsActivity.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -218,7 +218,7 @@ class Ats(BaseSDK):
     ) -> operations.CreateAtsApplicationResponse:
         r"""Create an application
 
-        Creates a AtsApplication. Provide the unified AtsApplication fields in the request body; they are mapped to the provider's API. Returns the created AtsApplication.
+        Creates a AtsApplication. Provide the unified AtsApplication fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsApplication.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -315,7 +315,7 @@ class Ats(BaseSDK):
     ) -> operations.CreateAtsApplicationResponse:
         r"""Create an application
 
-        Creates a AtsApplication. Provide the unified AtsApplication fields in the request body; they are mapped to the provider's API. Returns the created AtsApplication.
+        Creates a AtsApplication. Provide the unified AtsApplication fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsApplication.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -412,7 +412,7 @@ class Ats(BaseSDK):
     ) -> operations.CreateAtsCandidateResponse:
         r"""Create a candidate
 
-        Creates a AtsCandidate. Provide the unified AtsCandidate fields in the request body; they are mapped to the provider's API. Returns the created AtsCandidate.
+        Creates a AtsCandidate. Provide the unified AtsCandidate fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsCandidate.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -509,7 +509,7 @@ class Ats(BaseSDK):
     ) -> operations.CreateAtsCandidateResponse:
         r"""Create a candidate
 
-        Creates a AtsCandidate. Provide the unified AtsCandidate fields in the request body; they are mapped to the provider's API. Returns the created AtsCandidate.
+        Creates a AtsCandidate. Provide the unified AtsCandidate fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsCandidate.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -606,7 +606,7 @@ class Ats(BaseSDK):
     ) -> operations.CreateAtsCompanyResponse:
         r"""Create a company
 
-        Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to the provider's API. Returns the created AtsCompany.
+        Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsCompany.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -703,7 +703,7 @@ class Ats(BaseSDK):
     ) -> operations.CreateAtsCompanyResponse:
         r"""Create a company
 
-        Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to the provider's API. Returns the created AtsCompany.
+        Creates a AtsCompany. Provide the unified AtsCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsCompany.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -800,7 +800,7 @@ class Ats(BaseSDK):
     ) -> operations.CreateAtsDocumentResponse:
         r"""Create a document
 
-        Creates a AtsDocument. Provide the unified AtsDocument fields in the request body; they are mapped to the provider's API. Returns the created AtsDocument.
+        Creates a AtsDocument. Provide the unified AtsDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsDocument.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -897,7 +897,7 @@ class Ats(BaseSDK):
     ) -> operations.CreateAtsDocumentResponse:
         r"""Create a document
 
-        Creates a AtsDocument. Provide the unified AtsDocument fields in the request body; they are mapped to the provider's API. Returns the created AtsDocument.
+        Creates a AtsDocument. Provide the unified AtsDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsDocument.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -994,7 +994,7 @@ class Ats(BaseSDK):
     ) -> operations.CreateAtsInterviewResponse:
         r"""Create an interview
 
-        Creates a AtsInterview. Provide the unified AtsInterview fields in the request body; they are mapped to the provider's API. Returns the created AtsInterview.
+        Creates a AtsInterview. Provide the unified AtsInterview fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsInterview.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1091,7 +1091,7 @@ class Ats(BaseSDK):
     ) -> operations.CreateAtsInterviewResponse:
         r"""Create an interview
 
-        Creates a AtsInterview. Provide the unified AtsInterview fields in the request body; they are mapped to the provider's API. Returns the created AtsInterview.
+        Creates a AtsInterview. Provide the unified AtsInterview fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsInterview.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1187,7 +1187,7 @@ class Ats(BaseSDK):
     ) -> operations.CreateAtsJobResponse:
         r"""Create a job
 
-        Creates a AtsJob. Provide the unified AtsJob fields in the request body; they are mapped to the provider's API. Returns the created AtsJob.
+        Creates a AtsJob. Provide the unified AtsJob fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsJob.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1281,7 +1281,7 @@ class Ats(BaseSDK):
     ) -> operations.CreateAtsJobResponse:
         r"""Create a job
 
-        Creates a AtsJob. Provide the unified AtsJob fields in the request body; they are mapped to the provider's API. Returns the created AtsJob.
+        Creates a AtsJob. Provide the unified AtsJob fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsJob.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1376,7 +1376,7 @@ class Ats(BaseSDK):
     ) -> operations.CreateAtsScorecardResponse:
         r"""Create a scorecard
 
-        Creates a AtsScorecard. Provide the unified AtsScorecard fields in the request body; they are mapped to the provider's API. Returns the created AtsScorecard.
+        Creates a AtsScorecard. Provide the unified AtsScorecard fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsScorecard.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1473,7 +1473,7 @@ class Ats(BaseSDK):
     ) -> operations.CreateAtsScorecardResponse:
         r"""Create a scorecard
 
-        Creates a AtsScorecard. Provide the unified AtsScorecard fields in the request body; they are mapped to the provider's API. Returns the created AtsScorecard.
+        Creates a AtsScorecard. Provide the unified AtsScorecard fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsScorecard.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4948,7 +4948,7 @@ class Ats(BaseSDK):
     ) -> operations.PatchAtsActivityResponse:
         r"""Update an activity
 
-        Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body.
+        Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5045,7 +5045,7 @@ class Ats(BaseSDK):
     ) -> operations.PatchAtsActivityResponse:
         r"""Update an activity
 
-        Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body.
+        Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5142,7 +5142,7 @@ class Ats(BaseSDK):
     ) -> operations.PatchAtsApplicationResponse:
         r"""Update an application
 
-        Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body.
+        Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5239,7 +5239,7 @@ class Ats(BaseSDK):
     ) -> operations.PatchAtsApplicationResponse:
         r"""Update an application
 
-        Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body.
+        Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5336,7 +5336,7 @@ class Ats(BaseSDK):
     ) -> operations.PatchAtsCandidateResponse:
         r"""Update a candidate
 
-        Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body.
+        Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5433,7 +5433,7 @@ class Ats(BaseSDK):
     ) -> operations.PatchAtsCandidateResponse:
         r"""Update a candidate
 
-        Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body.
+        Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5530,7 +5530,7 @@ class Ats(BaseSDK):
     ) -> operations.PatchAtsCompanyResponse:
         r"""Update a company
 
-        Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body.
+        Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5627,7 +5627,7 @@ class Ats(BaseSDK):
     ) -> operations.PatchAtsCompanyResponse:
         r"""Update a company
 
-        Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body.
+        Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5724,7 +5724,7 @@ class Ats(BaseSDK):
     ) -> operations.PatchAtsDocumentResponse:
         r"""Update a document
 
-        Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body.
+        Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5821,7 +5821,7 @@ class Ats(BaseSDK):
     ) -> operations.PatchAtsDocumentResponse:
         r"""Update a document
 
-        Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body.
+        Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5918,7 +5918,7 @@ class Ats(BaseSDK):
     ) -> operations.PatchAtsInterviewResponse:
         r"""Update an interview
 
-        Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body.
+        Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6015,7 +6015,7 @@ class Ats(BaseSDK):
     ) -> operations.PatchAtsInterviewResponse:
         r"""Update an interview
 
-        Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body.
+        Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6111,7 +6111,7 @@ class Ats(BaseSDK):
     ) -> operations.PatchAtsJobResponse:
         r"""Update a job
 
-        Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body.
+        Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6205,7 +6205,7 @@ class Ats(BaseSDK):
     ) -> operations.PatchAtsJobResponse:
         r"""Update a job
 
-        Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body.
+        Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6300,7 +6300,7 @@ class Ats(BaseSDK):
     ) -> operations.PatchAtsScorecardResponse:
         r"""Update a scorecard
 
-        Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body.
+        Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6397,7 +6397,7 @@ class Ats(BaseSDK):
     ) -> operations.PatchAtsScorecardResponse:
         r"""Update a scorecard
 
-        Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body.
+        Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -8076,7 +8076,7 @@ class Ats(BaseSDK):
     ) -> operations.UpdateAtsActivityResponse:
         r"""Update an activity
 
-        Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body.
+        Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -8173,7 +8173,7 @@ class Ats(BaseSDK):
     ) -> operations.UpdateAtsActivityResponse:
         r"""Update an activity
 
-        Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body.
+        Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -8270,7 +8270,7 @@ class Ats(BaseSDK):
     ) -> operations.UpdateAtsApplicationResponse:
         r"""Update an application
 
-        Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body.
+        Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -8367,7 +8367,7 @@ class Ats(BaseSDK):
     ) -> operations.UpdateAtsApplicationResponse:
         r"""Update an application
 
-        Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body.
+        Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -8464,7 +8464,7 @@ class Ats(BaseSDK):
     ) -> operations.UpdateAtsCandidateResponse:
         r"""Update a candidate
 
-        Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body.
+        Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -8561,7 +8561,7 @@ class Ats(BaseSDK):
     ) -> operations.UpdateAtsCandidateResponse:
         r"""Update a candidate
 
-        Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body.
+        Updates the AtsCandidate identified by `id`. Provide the unified AtsCandidate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -8658,7 +8658,7 @@ class Ats(BaseSDK):
     ) -> operations.UpdateAtsCompanyResponse:
         r"""Update a company
 
-        Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body.
+        Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -8755,7 +8755,7 @@ class Ats(BaseSDK):
     ) -> operations.UpdateAtsCompanyResponse:
         r"""Update a company
 
-        Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body.
+        Updates the AtsCompany identified by `id`. Provide the unified AtsCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -8852,7 +8852,7 @@ class Ats(BaseSDK):
     ) -> operations.UpdateAtsDocumentResponse:
         r"""Update a document
 
-        Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body.
+        Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -8949,7 +8949,7 @@ class Ats(BaseSDK):
     ) -> operations.UpdateAtsDocumentResponse:
         r"""Update a document
 
-        Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body.
+        Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -9046,7 +9046,7 @@ class Ats(BaseSDK):
     ) -> operations.UpdateAtsInterviewResponse:
         r"""Update an interview
 
-        Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body.
+        Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -9143,7 +9143,7 @@ class Ats(BaseSDK):
     ) -> operations.UpdateAtsInterviewResponse:
         r"""Update an interview
 
-        Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body.
+        Updates the AtsInterview identified by `id`. Provide the unified AtsInterview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -9239,7 +9239,7 @@ class Ats(BaseSDK):
     ) -> operations.UpdateAtsJobResponse:
         r"""Update a job
 
-        Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body.
+        Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -9333,7 +9333,7 @@ class Ats(BaseSDK):
     ) -> operations.UpdateAtsJobResponse:
         r"""Update a job
 
-        Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body.
+        Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -9428,7 +9428,7 @@ class Ats(BaseSDK):
     ) -> operations.UpdateAtsScorecardResponse:
         r"""Update a scorecard
 
-        Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body.
+        Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -9525,7 +9525,7 @@ class Ats(BaseSDK):
     ) -> operations.UpdateAtsScorecardResponse:
         r"""Update a scorecard
 
-        Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body.
+        Updates the AtsScorecard identified by `id`. Provide the unified AtsScorecard fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

@@ -24,7 +24,7 @@ class Memory(BaseSDK):
     ) -> operations.CreateGenaiMemoryResponse:
         r"""Create a memory
 
-        Creates a GenaiMemory. Provide the unified GenaiMemory fields in the request body; they are mapped to the provider's API. Returns the created GenaiMemory.
+        Creates a GenaiMemory. Provide the unified GenaiMemory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiMemory.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Memory(BaseSDK):
     ) -> operations.CreateGenaiMemoryResponse:
         r"""Create a memory
 
-        Creates a GenaiMemory. Provide the unified GenaiMemory fields in the request body; they are mapped to the provider's API. Returns the created GenaiMemory.
+        Creates a GenaiMemory. Provide the unified GenaiMemory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiMemory.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -592,7 +592,7 @@ class Memory(BaseSDK):
     ) -> operations.PatchGenaiMemoryResponse:
         r"""Update a memory
 
-        Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body.
+        Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -689,7 +689,7 @@ class Memory(BaseSDK):
     ) -> operations.PatchGenaiMemoryResponse:
         r"""Update a memory
 
-        Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body.
+        Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -984,7 +984,7 @@ class Memory(BaseSDK):
     ) -> operations.UpdateGenaiMemoryResponse:
         r"""Update a memory
 
-        Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body.
+        Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1081,7 +1081,7 @@ class Memory(BaseSDK):
     ) -> operations.UpdateGenaiMemoryResponse:
         r"""Update a memory
 
-        Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body.
+        Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

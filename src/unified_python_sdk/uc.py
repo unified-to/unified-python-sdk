@@ -23,7 +23,7 @@ class Uc(BaseSDK):
     ) -> operations.CreateUcCallResponse:
         r"""Create a call
 
-        Creates a UcCall. Provide the unified UcCall fields in the request body; they are mapped to the provider's API. Returns the created UcCall.
+        Creates a UcCall. Provide the unified UcCall fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcCall.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -117,7 +117,7 @@ class Uc(BaseSDK):
     ) -> operations.CreateUcCallResponse:
         r"""Create a call
 
-        Creates a UcCall. Provide the unified UcCall fields in the request body; they are mapped to the provider's API. Returns the created UcCall.
+        Creates a UcCall. Provide the unified UcCall fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcCall.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -212,7 +212,7 @@ class Uc(BaseSDK):
     ) -> operations.CreateUcCommentResponse:
         r"""Create a comment
 
-        Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to the provider's API. Returns the created UcComment.
+        Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcComment.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -309,7 +309,7 @@ class Uc(BaseSDK):
     ) -> operations.CreateUcCommentResponse:
         r"""Create a comment
 
-        Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to the provider's API. Returns the created UcComment.
+        Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcComment.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -406,7 +406,7 @@ class Uc(BaseSDK):
     ) -> operations.CreateUcContactResponse:
         r"""Create a contact
 
-        Creates a UcContact. Provide the unified UcContact fields in the request body; they are mapped to the provider's API. Returns the created UcContact.
+        Creates a UcContact. Provide the unified UcContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcContact.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -503,7 +503,7 @@ class Uc(BaseSDK):
     ) -> operations.CreateUcContactResponse:
         r"""Create a contact
 
-        Creates a UcContact. Provide the unified UcContact fields in the request body; they are mapped to the provider's API. Returns the created UcContact.
+        Creates a UcContact. Provide the unified UcContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcContact.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -599,7 +599,7 @@ class Uc(BaseSDK):
     ) -> operations.CreateUcFaxResponse:
         r"""Create a fax
 
-        Creates a UcFax. Provide the unified UcFax fields in the request body; they are mapped to the provider's API. Returns the created UcFax.
+        Creates a UcFax. Provide the unified UcFax fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcFax.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -693,7 +693,7 @@ class Uc(BaseSDK):
     ) -> operations.CreateUcFaxResponse:
         r"""Create a fax
 
-        Creates a UcFax. Provide the unified UcFax fields in the request body; they are mapped to the provider's API. Returns the created UcFax.
+        Creates a UcFax. Provide the unified UcFax fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcFax.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -788,7 +788,7 @@ class Uc(BaseSDK):
     ) -> operations.CreateUcRecordingResponse:
         r"""Create a recording
 
-        Creates a UcRecording. Provide the unified UcRecording fields in the request body; they are mapped to the provider's API. Returns the created UcRecording.
+        Creates a UcRecording. Provide the unified UcRecording fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcRecording.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -885,7 +885,7 @@ class Uc(BaseSDK):
     ) -> operations.CreateUcRecordingResponse:
         r"""Create a recording
 
-        Creates a UcRecording. Provide the unified UcRecording fields in the request body; they are mapped to the provider's API. Returns the created UcRecording.
+        Creates a UcRecording. Provide the unified UcRecording fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcRecording.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3585,7 +3585,7 @@ class Uc(BaseSDK):
     ) -> operations.PatchUcCallResponse:
         r"""Update a call
 
-        Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body.
+        Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3679,7 +3679,7 @@ class Uc(BaseSDK):
     ) -> operations.PatchUcCallResponse:
         r"""Update a call
 
-        Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body.
+        Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3773,7 +3773,7 @@ class Uc(BaseSDK):
     ) -> operations.PatchUcCommentResponse:
         r"""Update a comment
 
-        Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body.
+        Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3869,7 +3869,7 @@ class Uc(BaseSDK):
     ) -> operations.PatchUcCommentResponse:
         r"""Update a comment
 
-        Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body.
+        Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3965,7 +3965,7 @@ class Uc(BaseSDK):
     ) -> operations.PatchUcContactResponse:
         r"""Update a contact
 
-        Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body.
+        Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4061,7 +4061,7 @@ class Uc(BaseSDK):
     ) -> operations.PatchUcContactResponse:
         r"""Update a contact
 
-        Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body.
+        Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4158,7 +4158,7 @@ class Uc(BaseSDK):
     ) -> operations.PatchUcRecordingResponse:
         r"""Update a recording
 
-        Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body.
+        Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4255,7 +4255,7 @@ class Uc(BaseSDK):
     ) -> operations.PatchUcRecordingResponse:
         r"""Update a recording
 
-        Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body.
+        Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5141,7 +5141,7 @@ class Uc(BaseSDK):
     ) -> operations.UpdateUcCallResponse:
         r"""Update a call
 
-        Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body.
+        Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5235,7 +5235,7 @@ class Uc(BaseSDK):
     ) -> operations.UpdateUcCallResponse:
         r"""Update a call
 
-        Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body.
+        Updates the UcCall identified by `id`. Provide the unified UcCall fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5330,7 +5330,7 @@ class Uc(BaseSDK):
     ) -> operations.UpdateUcCommentResponse:
         r"""Update a comment
 
-        Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body.
+        Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5427,7 +5427,7 @@ class Uc(BaseSDK):
     ) -> operations.UpdateUcCommentResponse:
         r"""Update a comment
 
-        Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body.
+        Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5524,7 +5524,7 @@ class Uc(BaseSDK):
     ) -> operations.UpdateUcContactResponse:
         r"""Update a contact
 
-        Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body.
+        Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5621,7 +5621,7 @@ class Uc(BaseSDK):
     ) -> operations.UpdateUcContactResponse:
         r"""Update a contact
 
-        Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body.
+        Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5718,7 +5718,7 @@ class Uc(BaseSDK):
     ) -> operations.UpdateUcRecordingResponse:
         r"""Update a recording
 
-        Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body.
+        Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5815,7 +5815,7 @@ class Uc(BaseSDK):
     ) -> operations.UpdateUcRecordingResponse:
         r"""Update a recording
 
-        Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body.
+        Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

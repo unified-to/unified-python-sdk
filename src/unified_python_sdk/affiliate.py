@@ -24,7 +24,7 @@ class Affiliate(BaseSDK):
     ) -> operations.CreateAffiliatePartnerResponse:
         r"""Create a partner
 
-        Creates a AffiliatePartner. Provide the unified AffiliatePartner fields in the request body; they are mapped to the provider's API. Returns the created AffiliatePartner.
+        Creates a AffiliatePartner. Provide the unified AffiliatePartner fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AffiliatePartner.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Affiliate(BaseSDK):
     ) -> operations.CreateAffiliatePartnerResponse:
         r"""Create a partner
 
-        Creates a AffiliatePartner. Provide the unified AffiliatePartner fields in the request body; they are mapped to the provider's API. Returns the created AffiliatePartner.
+        Creates a AffiliatePartner. Provide the unified AffiliatePartner fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AffiliatePartner.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -218,7 +218,7 @@ class Affiliate(BaseSDK):
     ) -> operations.CreateAffiliateProgramResponse:
         r"""Create a program
 
-        Creates a AffiliateProgram. Provide the unified AffiliateProgram fields in the request body; they are mapped to the provider's API. Returns the created AffiliateProgram.
+        Creates a AffiliateProgram. Provide the unified AffiliateProgram fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AffiliateProgram.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -315,7 +315,7 @@ class Affiliate(BaseSDK):
     ) -> operations.CreateAffiliateProgramResponse:
         r"""Create a program
 
-        Creates a AffiliateProgram. Provide the unified AffiliateProgram fields in the request body; they are mapped to the provider's API. Returns the created AffiliateProgram.
+        Creates a AffiliateProgram. Provide the unified AffiliateProgram fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AffiliateProgram.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1732,7 +1732,7 @@ class Affiliate(BaseSDK):
     ) -> operations.PatchAffiliatePartnerResponse:
         r"""Update a partner
 
-        Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body.
+        Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1829,7 +1829,7 @@ class Affiliate(BaseSDK):
     ) -> operations.PatchAffiliatePartnerResponse:
         r"""Update a partner
 
-        Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body.
+        Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1926,7 +1926,7 @@ class Affiliate(BaseSDK):
     ) -> operations.PatchAffiliateProgramResponse:
         r"""Update a program
 
-        Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to change in the request body.
+        Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2023,7 +2023,7 @@ class Affiliate(BaseSDK):
     ) -> operations.PatchAffiliateProgramResponse:
         r"""Update a program
 
-        Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to change in the request body.
+        Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2516,7 +2516,7 @@ class Affiliate(BaseSDK):
     ) -> operations.UpdateAffiliatePartnerResponse:
         r"""Update a partner
 
-        Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body.
+        Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2613,7 +2613,7 @@ class Affiliate(BaseSDK):
     ) -> operations.UpdateAffiliatePartnerResponse:
         r"""Update a partner
 
-        Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body.
+        Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2710,7 +2710,7 @@ class Affiliate(BaseSDK):
     ) -> operations.UpdateAffiliateProgramResponse:
         r"""Update a program
 
-        Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to change in the request body.
+        Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2807,7 +2807,7 @@ class Affiliate(BaseSDK):
     ) -> operations.UpdateAffiliateProgramResponse:
         r"""Update a program
 
-        Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to change in the request body.
+        Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

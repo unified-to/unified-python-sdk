@@ -24,7 +24,7 @@ class Shipment(BaseSDK):
     ) -> operations.CreateShippingShipmentResponse:
         r"""Create a shipment
 
-        Creates a ShippingShipment. Provide the unified ShippingShipment fields in the request body; they are mapped to the provider's API. Returns the created ShippingShipment.
+        Creates a ShippingShipment. Provide the unified ShippingShipment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ShippingShipment.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Shipment(BaseSDK):
     ) -> operations.CreateShippingShipmentResponse:
         r"""Create a shipment
 
-        Creates a ShippingShipment. Provide the unified ShippingShipment fields in the request body; they are mapped to the provider's API. Returns the created ShippingShipment.
+        Creates a ShippingShipment. Provide the unified ShippingShipment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ShippingShipment.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -594,7 +594,7 @@ class Shipment(BaseSDK):
     ) -> operations.PatchShippingShipmentResponse:
         r"""Update a shipment
 
-        Updates the ShippingShipment identified by `id`. Provide the unified ShippingShipment fields to change in the request body.
+        Updates the ShippingShipment identified by `id`. Provide the unified ShippingShipment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -691,7 +691,7 @@ class Shipment(BaseSDK):
     ) -> operations.PatchShippingShipmentResponse:
         r"""Update a shipment
 
-        Updates the ShippingShipment identified by `id`. Provide the unified ShippingShipment fields to change in the request body.
+        Updates the ShippingShipment identified by `id`. Provide the unified ShippingShipment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -986,7 +986,7 @@ class Shipment(BaseSDK):
     ) -> operations.UpdateShippingShipmentResponse:
         r"""Update a shipment
 
-        Updates the ShippingShipment identified by `id`. Provide the unified ShippingShipment fields to change in the request body.
+        Updates the ShippingShipment identified by `id`. Provide the unified ShippingShipment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1083,7 +1083,7 @@ class Shipment(BaseSDK):
     ) -> operations.UpdateShippingShipmentResponse:
         r"""Update a shipment
 
-        Updates the ShippingShipment identified by `id`. Provide the unified ShippingShipment fields to change in the request body.
+        Updates the ShippingShipment identified by `id`. Provide the unified ShippingShipment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

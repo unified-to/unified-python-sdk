@@ -12,7 +12,7 @@
 
 ## create_dms_repairorder
 
-Creates a DmsRepairorder. Provide the unified DmsRepairorder fields in the request body; they are mapped to the provider's API. Returns the created DmsRepairorder.
+Creates a DmsRepairorder. Provide the unified DmsRepairorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsRepairorder.
 
 ### Example Usage
 
@@ -32,23 +32,23 @@ with UnifiedTo(
     res = unified_to.repairorder.create_dms_repairorder(request={
         "dms_repairorder": {
             "balance_amount": 3193.86,
-            "completed_at": parse_datetime("2026-12-04T15:01:25.498Z"),
+            "completed_at": parse_datetime("2026-12-05T15:04:29.539Z"),
             "created_at": parse_datetime("2022-10-25T15:50:48.007Z"),
             "currency": "USD",
             "discount_amount": 0.0,
             "estimate_amount": 3264.0,
-            "id": "e7e3a3a9-9481-480f-a565-f808bad33d72",
+            "id": "a3417c10-7985-4c56-98bd-796d2e72167f",
             "jobs": [
                 {
                     "actual_hours": 3.6,
                     "cause": "Scheduled maintenance",
                     "complaint": "Due for service",
                     "correction": "Aufero cumque vicinus aptus assumenda quis aptus.",
-                    "id": "46f64ed0-1508-4414-8cdc-1b68f4918a4e",
+                    "id": "a41194ba-0de9-47dd-847f-42ea61685f53",
                     "labor_amount": 681.6,
                     "labors": [
                         {
-                            "id": "779c620c-e81a-4d62-bc38-1596ef7269ef",
+                            "id": "b64e8ecd-62e9-41ec-aec5-a0c951027a75",
                             "pay_type": shared.DmsRepairorderLaborPayType.WARRANTY,
                             "rate_amount": 213.0,
                             "sold_hours": 3.2,
@@ -71,11 +71,11 @@ with UnifiedTo(
                     "cause": "Worn brake pads",
                     "complaint": "Vibration at highway speed",
                     "correction": "Somnus avaritia utroque vulnero ullam ancilla.",
-                    "id": "a6c8116a-26a4-428b-8c35-52b3922ffc73",
+                    "id": "53772465-8e3c-4af6-9653-deee5e9fae33",
                     "labor_amount": 446.4,
                     "labors": [
                         {
-                            "id": "0f807633-7190-476a-a9fc-d35220b7d4ec",
+                            "id": "bd324b42-81c1-432f-916b-6a83bfbba6b7",
                             "pay_type": shared.DmsRepairorderLaborPayType.WARRANTY,
                             "rate_amount": 144.0,
                             "sold_hours": 3.1,
@@ -87,7 +87,7 @@ with UnifiedTo(
                     "number": "B",
                     "parts": [
                         {
-                            "id": "162a4bc5-5948-46d8-849e-c467a7279949",
+                            "id": "53c7f993-4cf4-49c5-8c42-69a392f43d95",
                             "pay_type": shared.DmsPartlinePayType.WARRANTY,
                             "quantity": 4.0,
                             "quantity_ordered": 4.0,
@@ -95,7 +95,7 @@ with UnifiedTo(
                             "unit_price_amount": 222.61,
                         },
                         {
-                            "id": "881dad7c-bc56-4356-b0b5-90a9714ce516",
+                            "id": "7ceccef1-876f-45b9-a667-fd5bbdd44947",
                             "pay_type": shared.DmsPartlinePayType.WARRANTY,
                             "quantity": 2.0,
                             "quantity_ordered": 2.0,
@@ -115,11 +115,11 @@ with UnifiedTo(
                     "cause": "Scheduled maintenance",
                     "complaint": "Noise when braking",
                     "correction": "Degero theca natus.",
-                    "id": "634bfc53-d28e-44d6-b547-9d653a31c225",
+                    "id": "4a286e99-01ef-4970-982e-d992d3cf52aa",
                     "labor_amount": 232.4,
                     "labors": [
                         {
-                            "id": "1d4612ae-5278-4f9b-8cdf-128c054db3f1",
+                            "id": "0dbf61de-e9d9-4dbd-b458-d31f8be60f47",
                             "pay_type": shared.DmsRepairorderLaborPayType.CUSTOMER,
                             "rate_amount": 166.0,
                             "sold_hours": 1.4,
@@ -131,7 +131,7 @@ with UnifiedTo(
                     "number": "C",
                     "parts": [
                         {
-                            "id": "d19d25d6-f2fd-4e22-acbe-e60d4bfd4004",
+                            "id": "dc923220-24ae-4ef7-a38a-bc8afcf4e1d9",
                             "pay_type": shared.DmsPartlinePayType.CUSTOMER,
                             "quantity": 1.0,
                             "quantity_ordered": 1.0,
@@ -139,7 +139,7 @@ with UnifiedTo(
                             "unit_price_amount": 216.02,
                         },
                         {
-                            "id": "c9b07f3a-23d2-4897-9edc-06599a56223f",
+                            "id": "6824bdf5-fde8-42c3-860f-b606048d8b72",
                             "pay_type": shared.DmsPartlinePayType.CUSTOMER,
                             "quantity": 2.0,
                             "quantity_ordered": 2.0,
@@ -162,10 +162,10 @@ with UnifiedTo(
             "odometer_in": 7776.0,
             "odometer_out": 7776.0,
             "odometer_unit": shared.DmsRepairorderOdometerUnit.MILES,
-            "opened_at": parse_datetime("2025-02-20T03:16:41.458Z"),
+            "opened_at": parse_datetime("2025-02-20T16:52:26.286Z"),
             "parts_amount": 1680.8000000000002,
             "pay_type": shared.DmsRepairorderPayType.WARRANTY,
-            "promised_at": parse_datetime("2025-02-21T11:16:41.458Z"),
+            "promised_at": parse_datetime("2025-02-22T00:52:26.286Z"),
             "purchase_order_number": "182743",
             "status": shared.DmsRepairorderStatus.COMPLETED,
             "sublet_amount": 0.0,
@@ -192,7 +192,7 @@ with UnifiedTo(
                 },
             ],
             "transport_type": shared.DmsRepairorderTransportType.LOANER,
-            "updated_at": parse_datetime("2025-12-14T13:56:18.452Z"),
+            "updated_at": parse_datetime("2025-12-15T08:18:01.513Z"),
         },
         "connection_id": "<id>",
     })
@@ -316,7 +316,7 @@ with UnifiedTo(
 
 ## patch_dms_repairorder
 
-Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change in the request body.
+Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -336,23 +336,23 @@ with UnifiedTo(
     res = unified_to.repairorder.patch_dms_repairorder(request={
         "dms_repairorder": {
             "balance_amount": 3193.86,
-            "completed_at": parse_datetime("2026-12-04T15:01:25.528Z"),
+            "completed_at": parse_datetime("2026-12-05T15:04:29.566Z"),
             "created_at": parse_datetime("2022-10-25T15:50:48.007Z"),
             "currency": "USD",
             "discount_amount": 0.0,
             "estimate_amount": 3264.0,
-            "id": "89d9aa33-675e-40dd-9d7c-e61098c24e6b",
+            "id": "e540bb50-1240-40eb-af0b-1d659f67be03",
             "jobs": [
                 {
                     "actual_hours": 3.6,
                     "cause": "Scheduled maintenance",
                     "complaint": "Due for service",
                     "correction": "Aufero cumque vicinus aptus assumenda quis aptus.",
-                    "id": "7482b3e8-8aef-4009-9309-fb599202ab02",
+                    "id": "7117135a-c3bf-4198-8656-6fe275fd18b8",
                     "labor_amount": 681.6,
                     "labors": [
                         {
-                            "id": "e60746bc-3bb0-4cd5-a016-f1317c69fef1",
+                            "id": "a0f7bf52-eb4d-4c72-b95a-aae0c21a63d8",
                             "pay_type": shared.DmsRepairorderLaborPayType.WARRANTY,
                             "rate_amount": 213.0,
                             "sold_hours": 3.2,
@@ -375,11 +375,11 @@ with UnifiedTo(
                     "cause": "Worn brake pads",
                     "complaint": "Vibration at highway speed",
                     "correction": "Somnus avaritia utroque vulnero ullam ancilla.",
-                    "id": "ad882580-b68d-4d45-a824-bd7c52dae852",
+                    "id": "eb35a3b0-001f-469f-9633-f03000c6c1f8",
                     "labor_amount": 446.4,
                     "labors": [
                         {
-                            "id": "84b3fcae-c666-43ae-b64d-265956a4548f",
+                            "id": "29eaeb97-d0fa-4148-bd07-9de69327138b",
                             "pay_type": shared.DmsRepairorderLaborPayType.WARRANTY,
                             "rate_amount": 144.0,
                             "sold_hours": 3.1,
@@ -391,7 +391,7 @@ with UnifiedTo(
                     "number": "B",
                     "parts": [
                         {
-                            "id": "8de85845-bef9-4cf0-8a34-755de325e382",
+                            "id": "4d63ee60-0939-401e-b6a0-d378b37ba042",
                             "pay_type": shared.DmsPartlinePayType.WARRANTY,
                             "quantity": 4.0,
                             "quantity_ordered": 4.0,
@@ -399,7 +399,7 @@ with UnifiedTo(
                             "unit_price_amount": 222.61,
                         },
                         {
-                            "id": "6a85643e-f864-44ab-b221-3cff48364507",
+                            "id": "7420752c-cbbb-43f7-8d08-3a4652e700d1",
                             "pay_type": shared.DmsPartlinePayType.WARRANTY,
                             "quantity": 2.0,
                             "quantity_ordered": 2.0,
@@ -419,11 +419,11 @@ with UnifiedTo(
                     "cause": "Scheduled maintenance",
                     "complaint": "Noise when braking",
                     "correction": "Degero theca natus.",
-                    "id": "eae7f162-67c6-49c6-98e9-f639624e2072",
+                    "id": "1cdce9cd-cd23-467b-9221-bc71d930d968",
                     "labor_amount": 232.4,
                     "labors": [
                         {
-                            "id": "ea050fd5-493f-40f4-a426-90e00cdb801e",
+                            "id": "d38ae7e0-2ba1-47f0-b3db-bdcf62c11511",
                             "pay_type": shared.DmsRepairorderLaborPayType.CUSTOMER,
                             "rate_amount": 166.0,
                             "sold_hours": 1.4,
@@ -435,7 +435,7 @@ with UnifiedTo(
                     "number": "C",
                     "parts": [
                         {
-                            "id": "7c46e6df-5d5f-45ec-a958-c50fbd36d000",
+                            "id": "f891113b-4368-4ad1-80a9-48201b8cf26d",
                             "pay_type": shared.DmsPartlinePayType.CUSTOMER,
                             "quantity": 1.0,
                             "quantity_ordered": 1.0,
@@ -443,7 +443,7 @@ with UnifiedTo(
                             "unit_price_amount": 216.02,
                         },
                         {
-                            "id": "92d103b5-eeb8-4a44-b414-ee8b5a5945a2",
+                            "id": "9b171552-e2a7-4300-8c37-ebbef0bcdfeb",
                             "pay_type": shared.DmsPartlinePayType.CUSTOMER,
                             "quantity": 2.0,
                             "quantity_ordered": 2.0,
@@ -466,10 +466,10 @@ with UnifiedTo(
             "odometer_in": 7776.0,
             "odometer_out": 7776.0,
             "odometer_unit": shared.DmsRepairorderOdometerUnit.MILES,
-            "opened_at": parse_datetime("2025-02-20T03:16:41.476Z"),
+            "opened_at": parse_datetime("2025-02-20T16:52:26.301Z"),
             "parts_amount": 1680.8000000000002,
             "pay_type": shared.DmsRepairorderPayType.WARRANTY,
-            "promised_at": parse_datetime("2025-02-21T11:16:41.476Z"),
+            "promised_at": parse_datetime("2025-02-22T00:52:26.301Z"),
             "purchase_order_number": "182743",
             "status": shared.DmsRepairorderStatus.COMPLETED,
             "sublet_amount": 0.0,
@@ -496,7 +496,7 @@ with UnifiedTo(
                 },
             ],
             "transport_type": shared.DmsRepairorderTransportType.LOANER,
-            "updated_at": parse_datetime("2025-12-14T13:56:18.475Z"),
+            "updated_at": parse_datetime("2025-12-15T08:18:01.533Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -528,7 +528,7 @@ with UnifiedTo(
 
 ## update_dms_repairorder
 
-Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change in the request body.
+Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -548,23 +548,23 @@ with UnifiedTo(
     res = unified_to.repairorder.update_dms_repairorder(request={
         "dms_repairorder": {
             "balance_amount": 3193.86,
-            "completed_at": parse_datetime("2026-12-04T15:01:25.528Z"),
+            "completed_at": parse_datetime("2026-12-05T15:04:29.566Z"),
             "created_at": parse_datetime("2022-10-25T15:50:48.007Z"),
             "currency": "USD",
             "discount_amount": 0.0,
             "estimate_amount": 3264.0,
-            "id": "89d9aa33-675e-40dd-9d7c-e61098c24e6b",
+            "id": "e540bb50-1240-40eb-af0b-1d659f67be03",
             "jobs": [
                 {
                     "actual_hours": 3.6,
                     "cause": "Scheduled maintenance",
                     "complaint": "Due for service",
                     "correction": "Aufero cumque vicinus aptus assumenda quis aptus.",
-                    "id": "7482b3e8-8aef-4009-9309-fb599202ab02",
+                    "id": "7117135a-c3bf-4198-8656-6fe275fd18b8",
                     "labor_amount": 681.6,
                     "labors": [
                         {
-                            "id": "e60746bc-3bb0-4cd5-a016-f1317c69fef1",
+                            "id": "a0f7bf52-eb4d-4c72-b95a-aae0c21a63d8",
                             "pay_type": shared.DmsRepairorderLaborPayType.WARRANTY,
                             "rate_amount": 213.0,
                             "sold_hours": 3.2,
@@ -587,11 +587,11 @@ with UnifiedTo(
                     "cause": "Worn brake pads",
                     "complaint": "Vibration at highway speed",
                     "correction": "Somnus avaritia utroque vulnero ullam ancilla.",
-                    "id": "ad882580-b68d-4d45-a824-bd7c52dae852",
+                    "id": "eb35a3b0-001f-469f-9633-f03000c6c1f8",
                     "labor_amount": 446.4,
                     "labors": [
                         {
-                            "id": "84b3fcae-c666-43ae-b64d-265956a4548f",
+                            "id": "29eaeb97-d0fa-4148-bd07-9de69327138b",
                             "pay_type": shared.DmsRepairorderLaborPayType.WARRANTY,
                             "rate_amount": 144.0,
                             "sold_hours": 3.1,
@@ -603,7 +603,7 @@ with UnifiedTo(
                     "number": "B",
                     "parts": [
                         {
-                            "id": "8de85845-bef9-4cf0-8a34-755de325e382",
+                            "id": "4d63ee60-0939-401e-b6a0-d378b37ba042",
                             "pay_type": shared.DmsPartlinePayType.WARRANTY,
                             "quantity": 4.0,
                             "quantity_ordered": 4.0,
@@ -611,7 +611,7 @@ with UnifiedTo(
                             "unit_price_amount": 222.61,
                         },
                         {
-                            "id": "6a85643e-f864-44ab-b221-3cff48364507",
+                            "id": "7420752c-cbbb-43f7-8d08-3a4652e700d1",
                             "pay_type": shared.DmsPartlinePayType.WARRANTY,
                             "quantity": 2.0,
                             "quantity_ordered": 2.0,
@@ -631,11 +631,11 @@ with UnifiedTo(
                     "cause": "Scheduled maintenance",
                     "complaint": "Noise when braking",
                     "correction": "Degero theca natus.",
-                    "id": "eae7f162-67c6-49c6-98e9-f639624e2072",
+                    "id": "1cdce9cd-cd23-467b-9221-bc71d930d968",
                     "labor_amount": 232.4,
                     "labors": [
                         {
-                            "id": "ea050fd5-493f-40f4-a426-90e00cdb801e",
+                            "id": "d38ae7e0-2ba1-47f0-b3db-bdcf62c11511",
                             "pay_type": shared.DmsRepairorderLaborPayType.CUSTOMER,
                             "rate_amount": 166.0,
                             "sold_hours": 1.4,
@@ -647,7 +647,7 @@ with UnifiedTo(
                     "number": "C",
                     "parts": [
                         {
-                            "id": "7c46e6df-5d5f-45ec-a958-c50fbd36d000",
+                            "id": "f891113b-4368-4ad1-80a9-48201b8cf26d",
                             "pay_type": shared.DmsPartlinePayType.CUSTOMER,
                             "quantity": 1.0,
                             "quantity_ordered": 1.0,
@@ -655,7 +655,7 @@ with UnifiedTo(
                             "unit_price_amount": 216.02,
                         },
                         {
-                            "id": "92d103b5-eeb8-4a44-b414-ee8b5a5945a2",
+                            "id": "9b171552-e2a7-4300-8c37-ebbef0bcdfeb",
                             "pay_type": shared.DmsPartlinePayType.CUSTOMER,
                             "quantity": 2.0,
                             "quantity_ordered": 2.0,
@@ -678,10 +678,10 @@ with UnifiedTo(
             "odometer_in": 7776.0,
             "odometer_out": 7776.0,
             "odometer_unit": shared.DmsRepairorderOdometerUnit.MILES,
-            "opened_at": parse_datetime("2025-02-20T03:16:41.476Z"),
+            "opened_at": parse_datetime("2025-02-20T16:52:26.301Z"),
             "parts_amount": 1680.8000000000002,
             "pay_type": shared.DmsRepairorderPayType.WARRANTY,
-            "promised_at": parse_datetime("2025-02-21T11:16:41.476Z"),
+            "promised_at": parse_datetime("2025-02-22T00:52:26.301Z"),
             "purchase_order_number": "182743",
             "status": shared.DmsRepairorderStatus.COMPLETED,
             "sublet_amount": 0.0,
@@ -708,7 +708,7 @@ with UnifiedTo(
                 },
             ],
             "transport_type": shared.DmsRepairorderTransportType.LOANER,
-            "updated_at": parse_datetime("2025-12-14T13:56:18.475Z"),
+            "updated_at": parse_datetime("2025-12-15T08:18:01.533Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

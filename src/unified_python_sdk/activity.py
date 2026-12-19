@@ -24,7 +24,7 @@ class Activity(BaseSDK):
     ) -> operations.CreateAtsActivityResponse:
         r"""Create an activity
 
-        Creates a AtsActivity. Provide the unified AtsActivity fields in the request body; they are mapped to the provider's API. Returns the created AtsActivity.
+        Creates a AtsActivity. Provide the unified AtsActivity fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsActivity.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Activity(BaseSDK):
     ) -> operations.CreateAtsActivityResponse:
         r"""Create an activity
 
-        Creates a AtsActivity. Provide the unified AtsActivity fields in the request body; they are mapped to the provider's API. Returns the created AtsActivity.
+        Creates a AtsActivity. Provide the unified AtsActivity fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsActivity.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -218,7 +218,7 @@ class Activity(BaseSDK):
     ) -> operations.CreateLmsActivityResponse:
         r"""Create an activity
 
-        Creates a LmsActivity. Provide the unified LmsActivity fields in the request body; they are mapped to the provider's API. Returns the created LmsActivity.
+        Creates a LmsActivity. Provide the unified LmsActivity fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsActivity.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -315,7 +315,7 @@ class Activity(BaseSDK):
     ) -> operations.CreateLmsActivityResponse:
         r"""Create an activity
 
-        Creates a LmsActivity. Provide the unified LmsActivity fields in the request body; they are mapped to the provider's API. Returns the created LmsActivity.
+        Creates a LmsActivity. Provide the unified LmsActivity fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsActivity.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1536,7 +1536,7 @@ class Activity(BaseSDK):
     ) -> operations.PatchAtsActivityResponse:
         r"""Update an activity
 
-        Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body.
+        Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1633,7 +1633,7 @@ class Activity(BaseSDK):
     ) -> operations.PatchAtsActivityResponse:
         r"""Update an activity
 
-        Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body.
+        Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1730,7 +1730,7 @@ class Activity(BaseSDK):
     ) -> operations.PatchLmsActivityResponse:
         r"""Update an activity
 
-        Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body.
+        Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1827,7 +1827,7 @@ class Activity(BaseSDK):
     ) -> operations.PatchLmsActivityResponse:
         r"""Update an activity
 
-        Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body.
+        Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2320,7 +2320,7 @@ class Activity(BaseSDK):
     ) -> operations.UpdateAtsActivityResponse:
         r"""Update an activity
 
-        Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body.
+        Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2417,7 +2417,7 @@ class Activity(BaseSDK):
     ) -> operations.UpdateAtsActivityResponse:
         r"""Update an activity
 
-        Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body.
+        Updates the AtsActivity identified by `id`. Provide the unified AtsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2514,7 +2514,7 @@ class Activity(BaseSDK):
     ) -> operations.UpdateLmsActivityResponse:
         r"""Update an activity
 
-        Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body.
+        Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2611,7 +2611,7 @@ class Activity(BaseSDK):
     ) -> operations.UpdateLmsActivityResponse:
         r"""Update an activity
 
-        Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body.
+        Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

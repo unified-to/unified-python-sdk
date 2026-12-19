@@ -24,7 +24,7 @@ class Deduction(BaseSDK):
     ) -> operations.CreateHrisDeductionResponse:
         r"""Create a deduction
 
-        Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are mapped to the provider's API. Returns the created HrisDeduction.
+        Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDeduction.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Deduction(BaseSDK):
     ) -> operations.CreateHrisDeductionResponse:
         r"""Create a deduction
 
-        Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are mapped to the provider's API. Returns the created HrisDeduction.
+        Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDeduction.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -594,7 +594,7 @@ class Deduction(BaseSDK):
     ) -> operations.PatchHrisDeductionResponse:
         r"""Update a deduction
 
-        Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body.
+        Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -691,7 +691,7 @@ class Deduction(BaseSDK):
     ) -> operations.PatchHrisDeductionResponse:
         r"""Update a deduction
 
-        Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body.
+        Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -986,7 +986,7 @@ class Deduction(BaseSDK):
     ) -> operations.UpdateHrisDeductionResponse:
         r"""Update a deduction
 
-        Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body.
+        Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1083,7 +1083,7 @@ class Deduction(BaseSDK):
     ) -> operations.UpdateHrisDeductionResponse:
         r"""Update a deduction
 
-        Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body.
+        Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

@@ -13,7 +13,7 @@
 
 ## create_legal_timeentry
 
-Creates a LegalTimeentry. Provide the unified LegalTimeentry fields in the request body; they are mapped to the provider's API. Returns the created LegalTimeentry.
+Creates a LegalTimeentry. Provide the unified LegalTimeentry fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalTimeentry.
 
 ### Example Usage
 
@@ -36,13 +36,13 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-05-06T03:26:03.756Z"),
             "currency": "JOD",
             "description": "Torrens volaticus comburo.",
-            "id": "816962bd-4c5a-43ed-86a4-00fb2dab9979",
+            "id": "85010be1-9def-4593-9540-59f2034771cf",
             "is_billable": True,
             "metadata": [],
             "minutes": 390.0,
             "rate_amount": 637.0,
             "total_amount": 4140.5,
-            "updated_at": parse_datetime("2022-07-02T00:44:22.448Z"),
+            "updated_at": parse_datetime("2022-07-02T01:33:28.432Z"),
             "worked_at": parse_datetime("2022-05-06T03:26:03.756Z"),
         },
         "connection_id": "<id>",
@@ -167,7 +167,7 @@ with UnifiedTo(
 
 ## patch_legal_timeentry
 
-Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body.
+Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -190,13 +190,13 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-05-06T03:26:03.756Z"),
             "currency": "JOD",
             "description": "Torrens volaticus comburo.",
-            "id": "7b0c9d21-d29b-4e77-af65-535da4301819",
+            "id": "b4643cea-4723-46a3-9eb2-dbc75755b360",
             "is_billable": True,
             "metadata": [],
             "minutes": 390.0,
             "rate_amount": 637.0,
             "total_amount": 4140.5,
-            "updated_at": parse_datetime("2022-07-02T00:44:22.448Z"),
+            "updated_at": parse_datetime("2022-07-02T01:33:28.432Z"),
             "worked_at": parse_datetime("2022-05-06T03:26:03.756Z"),
         },
         "connection_id": "<id>",
@@ -276,7 +276,7 @@ with UnifiedTo(
 
 ## update_legal_timeentry
 
-Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body.
+Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -299,13 +299,13 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-05-06T03:26:03.756Z"),
             "currency": "JOD",
             "description": "Torrens volaticus comburo.",
-            "id": "7b0c9d21-d29b-4e77-af65-535da4301819",
+            "id": "b4643cea-4723-46a3-9eb2-dbc75755b360",
             "is_billable": True,
             "metadata": [],
             "minutes": 390.0,
             "rate_amount": 637.0,
             "total_amount": 4140.5,
-            "updated_at": parse_datetime("2022-07-02T00:44:22.448Z"),
+            "updated_at": parse_datetime("2022-07-02T01:33:28.432Z"),
             "worked_at": parse_datetime("2022-05-06T03:26:03.756Z"),
         },
         "connection_id": "<id>",

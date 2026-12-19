@@ -13,7 +13,7 @@
 
 ## create_kms_page
 
-Creates a KmsPage. Provide the unified KmsPage fields in the request body; they are mapped to the provider's API. Returns the created KmsPage.
+Creates a KmsPage. Provide the unified KmsPage fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created KmsPage.
 
 ### Example Usage
 
@@ -35,12 +35,12 @@ with UnifiedTo(
             "created_at": parse_datetime("2019-05-20T18:06:50.749Z"),
             "download_url": "https://rusty-amnesty.name/",
             "has_children": True,
-            "id": "2800d46c-bcc6-4b3a-8b77-0ae96a510317",
+            "id": "86d816ff-f77f-4570-b6d9-dc1d410348a9",
             "is_active": True,
             "metadata": [],
             "title": "unbearably phooey validity",
             "type": shared.KmsPageType.HTML,
-            "updated_at": parse_datetime("2025-11-28T02:05:09.027Z"),
+            "updated_at": parse_datetime("2025-11-28T22:58:37.551Z"),
             "web_url": "https://spiffy-bend.org/",
         },
         "connection_id": "<id>",
@@ -165,7 +165,7 @@ with UnifiedTo(
 
 ## patch_kms_page
 
-Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body.
+Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -187,12 +187,12 @@ with UnifiedTo(
             "created_at": parse_datetime("2019-05-20T18:06:50.749Z"),
             "download_url": "https://rusty-amnesty.name/",
             "has_children": True,
-            "id": "9571a19c-a34c-4f81-9fd6-c4566401cbaf",
+            "id": "26fb7322-d827-46fd-951b-61bbe63ba245",
             "is_active": True,
             "metadata": [],
             "title": "unbearably phooey validity",
             "type": shared.KmsPageType.HTML,
-            "updated_at": parse_datetime("2025-11-28T02:05:09.032Z"),
+            "updated_at": parse_datetime("2025-11-28T22:58:37.559Z"),
             "web_url": "https://spiffy-bend.org/",
         },
         "connection_id": "<id>",
@@ -272,7 +272,7 @@ with UnifiedTo(
 
 ## update_kms_page
 
-Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body.
+Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -294,12 +294,12 @@ with UnifiedTo(
             "created_at": parse_datetime("2019-05-20T18:06:50.749Z"),
             "download_url": "https://rusty-amnesty.name/",
             "has_children": True,
-            "id": "9571a19c-a34c-4f81-9fd6-c4566401cbaf",
+            "id": "26fb7322-d827-46fd-951b-61bbe63ba245",
             "is_active": True,
             "metadata": [],
             "title": "unbearably phooey validity",
             "type": shared.KmsPageType.HTML,
-            "updated_at": parse_datetime("2025-11-28T02:05:09.032Z"),
+            "updated_at": parse_datetime("2025-11-28T22:58:37.559Z"),
             "web_url": "https://spiffy-bend.org/",
         },
         "connection_id": "<id>",

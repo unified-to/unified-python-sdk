@@ -21,7 +21,7 @@
 
 ## create_dms_appointment
 
-Creates a DmsAppointment. Provide the unified DmsAppointment fields in the request body; they are mapped to the provider's API. Returns the created DmsAppointment.
+Creates a DmsAppointment. Provide the unified DmsAppointment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsAppointment.
 
 ### Example Usage
 
@@ -41,37 +41,37 @@ with UnifiedTo(
     res = unified_to.appointment.create_dms_appointment(request={
         "dms_appointment": {
             "created_at": parse_datetime("2023-10-16T02:56:45.127Z"),
-            "end_at": parse_datetime("2026-05-25T07:36:33.896Z"),
-            "id": "4075ad19-280f-4777-806b-2934b685883e",
+            "end_at": parse_datetime("2026-05-26T03:32:28.520Z"),
+            "id": "1d5fdc6a-9847-4c0b-b874-3b4e6fc7c434",
             "metadata": [],
             "notes": "Soluta conitor timidus confero.",
             "number": "A541909",
             "services": [
                 {
-                    "id": "0e0b6916-2992-439e-be8b-64c640ac9315",
+                    "id": "46d3c4bb-cd77-427b-b939-ffa7c0a53c1e",
                     "name": "Customer concern",
                     "pay_type": shared.PayType.WARRANTY,
                     "technician_user_ids": [],
                 },
                 {
                     "complaint": "Check engine light on",
-                    "id": "52b63186-790b-423b-babb-c094924c1359",
+                    "id": "20e65f71-be8f-40fe-b697-2e7bb7d33593",
                     "name": "Customer concern",
                     "pay_type": shared.PayType.CUSTOMER,
                     "technician_user_ids": [],
                 },
                 {
                     "complaint": "Due for service",
-                    "id": "f7b8ec94-e8c0-4d92-b283-b0ad272f6026",
+                    "id": "e685af4c-d300-4074-8232-d4ffc10016f4",
                     "name": "Customer concern",
                     "pay_type": shared.PayType.CUSTOMER,
                     "technician_user_ids": [],
                 },
             ],
-            "start_at": parse_datetime("2026-05-25T00:36:33.896Z"),
+            "start_at": parse_datetime("2026-05-25T20:32:28.520Z"),
             "status": shared.DmsAppointmentStatus.CANCELLED,
             "transport_type": shared.TransportType.LOANER,
-            "updated_at": parse_datetime("2025-04-16T14:26:29.361Z"),
+            "updated_at": parse_datetime("2025-04-17T01:55:33.824Z"),
         },
         "connection_id": "<id>",
     })
@@ -102,7 +102,7 @@ with UnifiedTo(
 
 ## create_healthcare_appointment
 
-Creates a HealthcareAppointment. Provide the unified HealthcareAppointment fields in the request body; they are mapped to the provider's API. Returns the created HealthcareAppointment.
+Creates a HealthcareAppointment. Provide the unified HealthcareAppointment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareAppointment.
 
 ### Example Usage
 
@@ -124,7 +124,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-04-11T08:16:20.874Z"),
             "description": "cubicularis caput viriliter",
             "end_at": parse_datetime("2023-12-12T13:04:41.451Z"),
-            "id": "25f69bba-b813-4b20-957b-ebf0d4ca37fa",
+            "id": "3c649e88-220b-4543-9789-58d10dbfaccf",
             "is_virtual": True,
             "meeting_url": "https://cautious-cannon.com/",
             "metadata": [],
@@ -140,7 +140,7 @@ with UnifiedTo(
             "slot_ids": [],
             "start_at": parse_datetime("2023-12-12T12:34:41.451Z"),
             "status": shared.HealthcareAppointmentStatus.BOOKED,
-            "updated_at": parse_datetime("2026-11-17T21:35:51.986Z"),
+            "updated_at": parse_datetime("2026-11-18T21:19:15.486Z"),
         },
         "connection_id": "<id>",
     })
@@ -450,7 +450,7 @@ with UnifiedTo(
 
 ## patch_dms_appointment
 
-Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body.
+Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -470,37 +470,37 @@ with UnifiedTo(
     res = unified_to.appointment.patch_dms_appointment(request={
         "dms_appointment": {
             "created_at": parse_datetime("2023-10-16T02:56:45.127Z"),
-            "end_at": parse_datetime("2026-05-25T07:36:33.906Z"),
-            "id": "d4797904-a4ac-4a44-aeb6-bc008d29d9fe",
+            "end_at": parse_datetime("2026-05-26T03:32:28.530Z"),
+            "id": "d93cc656-8d50-47e7-891f-348b1285be17",
             "metadata": [],
             "notes": "Soluta conitor timidus confero.",
             "number": "A541909",
             "services": [
                 {
-                    "id": "0856d5f8-419c-47a0-a2eb-bdb084324b86",
+                    "id": "17e241f1-17c6-4f09-8fe6-bd1de63879cd",
                     "name": "Customer concern",
                     "pay_type": shared.PayType.WARRANTY,
                     "technician_user_ids": [],
                 },
                 {
                     "complaint": "Check engine light on",
-                    "id": "995cbd9a-01f3-403c-9054-756dc76b2ab4",
+                    "id": "2645209b-69e2-42ce-b279-e238423b9611",
                     "name": "Customer concern",
                     "pay_type": shared.PayType.CUSTOMER,
                     "technician_user_ids": [],
                 },
                 {
                     "complaint": "Due for service",
-                    "id": "dd55c22f-c334-4ed3-b4c1-ed4e2ec6581b",
+                    "id": "ad6f7a9a-c24e-41b7-a70a-d18eddd85c51",
                     "name": "Customer concern",
                     "pay_type": shared.PayType.CUSTOMER,
                     "technician_user_ids": [],
                 },
             ],
-            "start_at": parse_datetime("2026-05-25T00:36:33.906Z"),
+            "start_at": parse_datetime("2026-05-25T20:32:28.530Z"),
             "status": shared.DmsAppointmentStatus.CANCELLED,
             "transport_type": shared.TransportType.LOANER,
-            "updated_at": parse_datetime("2025-04-16T14:26:29.367Z"),
+            "updated_at": parse_datetime("2025-04-17T01:55:33.829Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -532,7 +532,7 @@ with UnifiedTo(
 
 ## patch_healthcare_appointment
 
-Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body.
+Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -554,7 +554,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-04-11T08:16:20.874Z"),
             "description": "cubicularis caput viriliter",
             "end_at": parse_datetime("2023-12-12T13:04:41.451Z"),
-            "id": "0d820a88-ec68-48d2-9215-ea500e49ba6f",
+            "id": "32c222c4-c2f8-4e78-9c2b-eb48edfca441",
             "is_virtual": True,
             "meeting_url": "https://cautious-cannon.com/",
             "metadata": [],
@@ -570,7 +570,7 @@ with UnifiedTo(
             "slot_ids": [],
             "start_at": parse_datetime("2023-12-12T12:34:41.451Z"),
             "status": shared.HealthcareAppointmentStatus.BOOKED,
-            "updated_at": parse_datetime("2026-11-17T21:35:51.999Z"),
+            "updated_at": parse_datetime("2026-11-18T21:19:15.494Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -696,7 +696,7 @@ with UnifiedTo(
 
 ## update_dms_appointment
 
-Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body.
+Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -716,37 +716,37 @@ with UnifiedTo(
     res = unified_to.appointment.update_dms_appointment(request={
         "dms_appointment": {
             "created_at": parse_datetime("2023-10-16T02:56:45.127Z"),
-            "end_at": parse_datetime("2026-05-25T07:36:33.906Z"),
-            "id": "d4797904-a4ac-4a44-aeb6-bc008d29d9fe",
+            "end_at": parse_datetime("2026-05-26T03:32:28.530Z"),
+            "id": "d93cc656-8d50-47e7-891f-348b1285be17",
             "metadata": [],
             "notes": "Soluta conitor timidus confero.",
             "number": "A541909",
             "services": [
                 {
-                    "id": "0856d5f8-419c-47a0-a2eb-bdb084324b86",
+                    "id": "17e241f1-17c6-4f09-8fe6-bd1de63879cd",
                     "name": "Customer concern",
                     "pay_type": shared.PayType.WARRANTY,
                     "technician_user_ids": [],
                 },
                 {
                     "complaint": "Check engine light on",
-                    "id": "995cbd9a-01f3-403c-9054-756dc76b2ab4",
+                    "id": "2645209b-69e2-42ce-b279-e238423b9611",
                     "name": "Customer concern",
                     "pay_type": shared.PayType.CUSTOMER,
                     "technician_user_ids": [],
                 },
                 {
                     "complaint": "Due for service",
-                    "id": "dd55c22f-c334-4ed3-b4c1-ed4e2ec6581b",
+                    "id": "ad6f7a9a-c24e-41b7-a70a-d18eddd85c51",
                     "name": "Customer concern",
                     "pay_type": shared.PayType.CUSTOMER,
                     "technician_user_ids": [],
                 },
             ],
-            "start_at": parse_datetime("2026-05-25T00:36:33.906Z"),
+            "start_at": parse_datetime("2026-05-25T20:32:28.530Z"),
             "status": shared.DmsAppointmentStatus.CANCELLED,
             "transport_type": shared.TransportType.LOANER,
-            "updated_at": parse_datetime("2025-04-16T14:26:29.367Z"),
+            "updated_at": parse_datetime("2025-04-17T01:55:33.829Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -778,7 +778,7 @@ with UnifiedTo(
 
 ## update_healthcare_appointment
 
-Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body.
+Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -800,7 +800,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-04-11T08:16:20.874Z"),
             "description": "cubicularis caput viriliter",
             "end_at": parse_datetime("2023-12-12T13:04:41.451Z"),
-            "id": "0d820a88-ec68-48d2-9215-ea500e49ba6f",
+            "id": "32c222c4-c2f8-4e78-9c2b-eb48edfca441",
             "is_virtual": True,
             "meeting_url": "https://cautious-cannon.com/",
             "metadata": [],
@@ -816,7 +816,7 @@ with UnifiedTo(
             "slot_ids": [],
             "start_at": parse_datetime("2023-12-12T12:34:41.451Z"),
             "status": shared.HealthcareAppointmentStatus.BOOKED,
-            "updated_at": parse_datetime("2026-11-17T21:35:51.999Z"),
+            "updated_at": parse_datetime("2026-11-18T21:19:15.494Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

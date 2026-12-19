@@ -23,7 +23,7 @@
 
 ## ~~create_accounting_order~~
 
-Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are mapped to the provider's API. Returns the created AccountingOrder.
+Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingOrder.
 
 > :warning: **DEPRECATED**: This will be removed in a future release, please migrate away from it as soon as possible.
 
@@ -54,7 +54,7 @@ with UnifiedTo(
             },
             "created_at": parse_datetime("2020-11-20T03:46:49.837Z"),
             "currency": "GBP",
-            "id": "dbea37c3-6129-4ec5-95de-60c4f00b0fc8",
+            "id": "453471f3-815b-468c-b9c1-cee5ac3279e1",
             "lineitems": [],
             "metadata": [],
             "posted_at": parse_datetime("2020-11-20T03:46:49.837Z"),
@@ -69,7 +69,7 @@ with UnifiedTo(
             "status": shared.AccountingOrderStatus.AUTHORIZED,
             "total_amount": 0.0,
             "type": shared.AccountingOrderType.SALES,
-            "updated_at": parse_datetime("2022-02-20T05:53:42.879Z"),
+            "updated_at": parse_datetime("2022-02-20T10:53:38.365Z"),
         },
         "connection_id": "<id>",
     })
@@ -100,7 +100,7 @@ with UnifiedTo(
 
 ## create_assessment_order
 
-Creates a AssessmentOrder. Provide the unified AssessmentOrder fields in the request body; they are mapped to the provider's API. Returns the created AssessmentOrder.
+Creates a AssessmentOrder. Provide the unified AssessmentOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AssessmentOrder.
 
 ### Example Usage
 
@@ -121,7 +121,7 @@ with UnifiedTo(
         "assessment_order": {
             "connection_id": "",
             "created_at": parse_datetime("2021-09-18T10:33:57.803Z"),
-            "id": "9e73f681-eb7a-4f24-94bf-887d20072fad",
+            "id": "c82740e8-d138-445f-9ded-a0f410b7dc6c",
             "metadata": [],
             "parameters": [],
             "profile_addresses": [],
@@ -148,7 +148,7 @@ with UnifiedTo(
             "response_url": "https://nervous-daughter.info/",
             "status": shared.AssessmentOrderStatus.REJECTED,
             "target_url": "https://idolized-suv.info",
-            "updated_at": parse_datetime("2023-02-10T06:38:57.821Z"),
+            "updated_at": parse_datetime("2023-02-10T13:06:16.012Z"),
             "workspace_id": "<id>",
         },
         "connection_id": "<id>",
@@ -180,7 +180,7 @@ with UnifiedTo(
 
 ## create_printing_order
 
-Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are mapped to the provider's API. Returns the created PrintingOrder.
+Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingOrder.
 
 ### Example Usage
 
@@ -202,7 +202,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-03-14T11:16:15.147Z"),
             "currency": "USD",
             "discount_amount": 0.0,
-            "id": "39498565-0415-4759-897f-a1b72189d85a",
+            "id": "79574080-a8b4-43df-809e-a3375cc12541",
             "lineitems": [
                 {
                     "files": [
@@ -252,7 +252,7 @@ with UnifiedTo(
             "subtotal_amount": 62.78,
             "tax_amount": 5.02,
             "total_amount": 72.49,
-            "updated_at": parse_datetime("2025-02-05T10:00:40.257Z"),
+            "updated_at": parse_datetime("2025-02-06T00:46:58.103Z"),
         },
         "connection_id": "<id>",
     })
@@ -520,7 +520,7 @@ with UnifiedTo(
 
 ## ~~patch_accounting_order~~
 
-Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body.
+Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 > :warning: **DEPRECATED**: This will be removed in a future release, please migrate away from it as soon as possible.
 
@@ -551,7 +551,7 @@ with UnifiedTo(
             },
             "created_at": parse_datetime("2020-11-20T03:46:49.837Z"),
             "currency": "GBP",
-            "id": "80993b8d-6bf9-4788-9757-cdebd1752722",
+            "id": "d4d060dc-0084-4625-a7b7-4601f9721788",
             "lineitems": [],
             "metadata": [],
             "posted_at": parse_datetime("2020-11-20T03:46:49.837Z"),
@@ -566,7 +566,7 @@ with UnifiedTo(
             "status": shared.AccountingOrderStatus.AUTHORIZED,
             "total_amount": 0.0,
             "type": shared.AccountingOrderType.SALES,
-            "updated_at": parse_datetime("2022-02-20T05:53:42.884Z"),
+            "updated_at": parse_datetime("2022-02-20T10:53:38.368Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -598,7 +598,7 @@ with UnifiedTo(
 
 ## patch_assessment_order
 
-Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body.
+Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -619,7 +619,7 @@ with UnifiedTo(
         "assessment_order": {
             "connection_id": "",
             "created_at": parse_datetime("2021-09-18T10:33:57.803Z"),
-            "id": "0d609789-b0a4-420f-89c7-e2a2cb0102ad",
+            "id": "e47c15e7-c3bf-4611-aefb-c46c5763102d",
             "metadata": [],
             "parameters": [],
             "profile_addresses": [],
@@ -646,7 +646,7 @@ with UnifiedTo(
             "response_url": "https://nervous-daughter.info/",
             "status": shared.AssessmentOrderStatus.REJECTED,
             "target_url": "https://idolized-suv.info",
-            "updated_at": parse_datetime("2023-02-10T06:38:57.827Z"),
+            "updated_at": parse_datetime("2023-02-10T13:06:16.019Z"),
             "workspace_id": "<id>",
         },
         "connection_id": "<id>",
@@ -679,7 +679,7 @@ with UnifiedTo(
 
 ## patch_printing_order
 
-Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body.
+Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -701,7 +701,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-03-14T11:16:15.147Z"),
             "currency": "USD",
             "discount_amount": 0.0,
-            "id": "156dc492-cb44-4bea-8dde-0b7dc050720b",
+            "id": "11f33510-031f-48d5-8cf9-1117f6fd2cb9",
             "lineitems": [
                 {
                     "files": [
@@ -751,7 +751,7 @@ with UnifiedTo(
             "subtotal_amount": 62.78,
             "tax_amount": 5.02,
             "total_amount": 72.49,
-            "updated_at": parse_datetime("2025-02-05T10:00:40.268Z"),
+            "updated_at": parse_datetime("2025-02-06T00:46:58.111Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -879,7 +879,7 @@ with UnifiedTo(
 
 ## ~~update_accounting_order~~
 
-Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body.
+Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 > :warning: **DEPRECATED**: This will be removed in a future release, please migrate away from it as soon as possible.
 
@@ -910,7 +910,7 @@ with UnifiedTo(
             },
             "created_at": parse_datetime("2020-11-20T03:46:49.837Z"),
             "currency": "GBP",
-            "id": "80993b8d-6bf9-4788-9757-cdebd1752722",
+            "id": "d4d060dc-0084-4625-a7b7-4601f9721788",
             "lineitems": [],
             "metadata": [],
             "posted_at": parse_datetime("2020-11-20T03:46:49.837Z"),
@@ -925,7 +925,7 @@ with UnifiedTo(
             "status": shared.AccountingOrderStatus.AUTHORIZED,
             "total_amount": 0.0,
             "type": shared.AccountingOrderType.SALES,
-            "updated_at": parse_datetime("2022-02-20T05:53:42.884Z"),
+            "updated_at": parse_datetime("2022-02-20T10:53:38.368Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -957,7 +957,7 @@ with UnifiedTo(
 
 ## update_assessment_order
 
-Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body.
+Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -978,7 +978,7 @@ with UnifiedTo(
         "assessment_order": {
             "connection_id": "",
             "created_at": parse_datetime("2021-09-18T10:33:57.803Z"),
-            "id": "0d609789-b0a4-420f-89c7-e2a2cb0102ad",
+            "id": "e47c15e7-c3bf-4611-aefb-c46c5763102d",
             "metadata": [],
             "parameters": [],
             "profile_addresses": [],
@@ -1005,7 +1005,7 @@ with UnifiedTo(
             "response_url": "https://nervous-daughter.info/",
             "status": shared.AssessmentOrderStatus.REJECTED,
             "target_url": "https://idolized-suv.info",
-            "updated_at": parse_datetime("2023-02-10T06:38:57.827Z"),
+            "updated_at": parse_datetime("2023-02-10T13:06:16.019Z"),
             "workspace_id": "<id>",
         },
         "connection_id": "<id>",
@@ -1038,7 +1038,7 @@ with UnifiedTo(
 
 ## update_printing_order
 
-Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body.
+Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1060,7 +1060,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-03-14T11:16:15.147Z"),
             "currency": "USD",
             "discount_amount": 0.0,
-            "id": "156dc492-cb44-4bea-8dde-0b7dc050720b",
+            "id": "11f33510-031f-48d5-8cf9-1117f6fd2cb9",
             "lineitems": [
                 {
                     "files": [
@@ -1110,7 +1110,7 @@ with UnifiedTo(
             "subtotal_amount": 62.78,
             "tax_amount": 5.02,
             "total_amount": 72.49,
-            "updated_at": parse_datetime("2025-02-05T10:00:40.268Z"),
+            "updated_at": parse_datetime("2025-02-06T00:46:58.111Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

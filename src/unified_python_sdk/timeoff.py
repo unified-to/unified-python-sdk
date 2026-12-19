@@ -24,7 +24,7 @@ class Timeoff(BaseSDK):
     ) -> operations.CreateHrisTimeoffResponse:
         r"""Create a timeoff
 
-        Creates a HrisTimeoff. Provide the unified HrisTimeoff fields in the request body; they are mapped to the provider's API. Returns the created HrisTimeoff.
+        Creates a HrisTimeoff. Provide the unified HrisTimeoff fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTimeoff.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Timeoff(BaseSDK):
     ) -> operations.CreateHrisTimeoffResponse:
         r"""Create a timeoff
 
-        Creates a HrisTimeoff. Provide the unified HrisTimeoff fields in the request body; they are mapped to the provider's API. Returns the created HrisTimeoff.
+        Creates a HrisTimeoff. Provide the unified HrisTimeoff fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTimeoff.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -592,7 +592,7 @@ class Timeoff(BaseSDK):
     ) -> operations.PatchHrisTimeoffResponse:
         r"""Update a timeoff
 
-        Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body.
+        Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -689,7 +689,7 @@ class Timeoff(BaseSDK):
     ) -> operations.PatchHrisTimeoffResponse:
         r"""Update a timeoff
 
-        Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body.
+        Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -984,7 +984,7 @@ class Timeoff(BaseSDK):
     ) -> operations.UpdateHrisTimeoffResponse:
         r"""Update a timeoff
 
-        Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body.
+        Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1081,7 +1081,7 @@ class Timeoff(BaseSDK):
     ) -> operations.UpdateHrisTimeoffResponse:
         r"""Update a timeoff
 
-        Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body.
+        Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

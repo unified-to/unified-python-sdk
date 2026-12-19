@@ -24,7 +24,7 @@ class Event(BaseSDK):
     ) -> operations.CreateAnalyticsEventResponse:
         r"""Create an event
 
-        Creates a AnalyticsEvent. Provide the unified AnalyticsEvent fields in the request body; they are mapped to the provider's API. Returns the created AnalyticsEvent.
+        Creates a AnalyticsEvent. Provide the unified AnalyticsEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AnalyticsEvent.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Event(BaseSDK):
     ) -> operations.CreateAnalyticsEventResponse:
         r"""Create an event
 
-        Creates a AnalyticsEvent. Provide the unified AnalyticsEvent fields in the request body; they are mapped to the provider's API. Returns the created AnalyticsEvent.
+        Creates a AnalyticsEvent. Provide the unified AnalyticsEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AnalyticsEvent.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -218,7 +218,7 @@ class Event(BaseSDK):
     ) -> operations.CreateCalendarEventResponse:
         r"""Create an event
 
-        Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are mapped to the provider's API. Returns the created CalendarEvent.
+        Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarEvent.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -315,7 +315,7 @@ class Event(BaseSDK):
     ) -> operations.CreateCalendarEventResponse:
         r"""Create an event
 
-        Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are mapped to the provider's API. Returns the created CalendarEvent.
+        Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarEvent.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -411,7 +411,7 @@ class Event(BaseSDK):
     ) -> operations.CreateCdpEventResponse:
         r"""Create an event
 
-        Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the provider's API. Returns the created CdpEvent.
+        Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpEvent.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -505,7 +505,7 @@ class Event(BaseSDK):
     ) -> operations.CreateCdpEventResponse:
         r"""Create an event
 
-        Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the provider's API. Returns the created CdpEvent.
+        Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpEvent.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -599,7 +599,7 @@ class Event(BaseSDK):
     ) -> operations.CreateCrmEventResponse:
         r"""Create an event
 
-        Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the provider's API. Returns the created CrmEvent.
+        Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmEvent.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -693,7 +693,7 @@ class Event(BaseSDK):
     ) -> operations.CreateCrmEventResponse:
         r"""Create an event
 
-        Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the provider's API. Returns the created CrmEvent.
+        Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmEvent.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2650,7 +2650,7 @@ class Event(BaseSDK):
     ) -> operations.PatchCalendarEventResponse:
         r"""Update an event
 
-        Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body.
+        Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2747,7 +2747,7 @@ class Event(BaseSDK):
     ) -> operations.PatchCalendarEventResponse:
         r"""Update an event
 
-        Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body.
+        Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2843,7 +2843,7 @@ class Event(BaseSDK):
     ) -> operations.PatchCdpEventResponse:
         r"""Update an event
 
-        Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body.
+        Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2937,7 +2937,7 @@ class Event(BaseSDK):
     ) -> operations.PatchCdpEventResponse:
         r"""Update an event
 
-        Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body.
+        Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3031,7 +3031,7 @@ class Event(BaseSDK):
     ) -> operations.PatchCrmEventResponse:
         r"""Update an event
 
-        Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body.
+        Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3125,7 +3125,7 @@ class Event(BaseSDK):
     ) -> operations.PatchCrmEventResponse:
         r"""Update an event
 
-        Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body.
+        Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3220,7 +3220,7 @@ class Event(BaseSDK):
     ) -> operations.PatchMessagingEventResponse:
         r"""Update an event
 
-        Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body.
+        Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3317,7 +3317,7 @@ class Event(BaseSDK):
     ) -> operations.PatchMessagingEventResponse:
         r"""Update an event
 
-        Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body.
+        Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4004,7 +4004,7 @@ class Event(BaseSDK):
     ) -> operations.UpdateCalendarEventResponse:
         r"""Update an event
 
-        Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body.
+        Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4101,7 +4101,7 @@ class Event(BaseSDK):
     ) -> operations.UpdateCalendarEventResponse:
         r"""Update an event
 
-        Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body.
+        Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4197,7 +4197,7 @@ class Event(BaseSDK):
     ) -> operations.UpdateCdpEventResponse:
         r"""Update an event
 
-        Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body.
+        Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4291,7 +4291,7 @@ class Event(BaseSDK):
     ) -> operations.UpdateCdpEventResponse:
         r"""Update an event
 
-        Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body.
+        Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4385,7 +4385,7 @@ class Event(BaseSDK):
     ) -> operations.UpdateCrmEventResponse:
         r"""Update an event
 
-        Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body.
+        Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4479,7 +4479,7 @@ class Event(BaseSDK):
     ) -> operations.UpdateCrmEventResponse:
         r"""Update an event
 
-        Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body.
+        Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4574,7 +4574,7 @@ class Event(BaseSDK):
     ) -> operations.UpdateMessagingEventResponse:
         r"""Update an event
 
-        Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body.
+        Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4671,7 +4671,7 @@ class Event(BaseSDK):
     ) -> operations.UpdateMessagingEventResponse:
         r"""Update an event
 
-        Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body.
+        Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

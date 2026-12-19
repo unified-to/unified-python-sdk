@@ -24,7 +24,7 @@ class Commerce(BaseSDK):
     ) -> operations.CreateCommerceCollectionResponse:
         r"""Create a collection
 
-        Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body; they are mapped to the provider's API. Returns the created CommerceCollection.
+        Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceCollection.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -127,7 +127,7 @@ class Commerce(BaseSDK):
     ) -> operations.CreateCommerceCollectionResponse:
         r"""Create a collection
 
-        Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body; they are mapped to the provider's API. Returns the created CommerceCollection.
+        Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceCollection.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -230,7 +230,7 @@ class Commerce(BaseSDK):
     ) -> operations.CreateCommerceInventoryResponse:
         r"""Create an inventory
 
-        Creates a CommerceInventory. Provide the unified CommerceInventory fields in the request body; they are mapped to the provider's API. Returns the created CommerceInventory.
+        Creates a CommerceInventory. Provide the unified CommerceInventory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceInventory.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -333,7 +333,7 @@ class Commerce(BaseSDK):
     ) -> operations.CreateCommerceInventoryResponse:
         r"""Create an inventory
 
-        Creates a CommerceInventory. Provide the unified CommerceInventory fields in the request body; they are mapped to the provider's API. Returns the created CommerceInventory.
+        Creates a CommerceInventory. Provide the unified CommerceInventory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceInventory.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -436,7 +436,7 @@ class Commerce(BaseSDK):
     ) -> operations.CreateCommerceItemResponse:
         r"""Create an item
 
-        Creates a CommerceItem. Provide the unified CommerceItem fields in the request body; they are mapped to the provider's API. Returns the created CommerceItem.
+        Creates a CommerceItem. Provide the unified CommerceItem fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceItem.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -533,7 +533,7 @@ class Commerce(BaseSDK):
     ) -> operations.CreateCommerceItemResponse:
         r"""Create an item
 
-        Creates a CommerceItem. Provide the unified CommerceItem fields in the request body; they are mapped to the provider's API. Returns the created CommerceItem.
+        Creates a CommerceItem. Provide the unified CommerceItem fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceItem.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -630,7 +630,7 @@ class Commerce(BaseSDK):
     ) -> operations.CreateCommerceItemvariantResponse:
         r"""Create an itemvariant
 
-        Creates a CommerceItemvariant. Provide the unified CommerceItemvariant fields in the request body; they are mapped to the provider's API. Returns the created CommerceItemvariant.
+        Creates a CommerceItemvariant. Provide the unified CommerceItemvariant fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceItemvariant.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -733,7 +733,7 @@ class Commerce(BaseSDK):
     ) -> operations.CreateCommerceItemvariantResponse:
         r"""Create an itemvariant
 
-        Creates a CommerceItemvariant. Provide the unified CommerceItemvariant fields in the request body; they are mapped to the provider's API. Returns the created CommerceItemvariant.
+        Creates a CommerceItemvariant. Provide the unified CommerceItemvariant fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceItemvariant.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -836,7 +836,7 @@ class Commerce(BaseSDK):
     ) -> operations.CreateCommerceLocationResponse:
         r"""Create a location
 
-        Creates a CommerceLocation. Provide the unified CommerceLocation fields in the request body; they are mapped to the provider's API. Returns the created CommerceLocation.
+        Creates a CommerceLocation. Provide the unified CommerceLocation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceLocation.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -933,7 +933,7 @@ class Commerce(BaseSDK):
     ) -> operations.CreateCommerceLocationResponse:
         r"""Create a location
 
-        Creates a CommerceLocation. Provide the unified CommerceLocation fields in the request body; they are mapped to the provider's API. Returns the created CommerceLocation.
+        Creates a CommerceLocation. Provide the unified CommerceLocation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceLocation.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1030,7 +1030,7 @@ class Commerce(BaseSDK):
     ) -> operations.CreateCommerceReservationResponse:
         r"""Create a reservation
 
-        Creates a CommerceReservation. Provide the unified CommerceReservation fields in the request body; they are mapped to the provider's API. Returns the created CommerceReservation.
+        Creates a CommerceReservation. Provide the unified CommerceReservation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceReservation.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1133,7 +1133,7 @@ class Commerce(BaseSDK):
     ) -> operations.CreateCommerceReservationResponse:
         r"""Create a reservation
 
-        Creates a CommerceReservation. Provide the unified CommerceReservation fields in the request body; they are mapped to the provider's API. Returns the created CommerceReservation.
+        Creates a CommerceReservation. Provide the unified CommerceReservation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceReservation.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1236,7 +1236,7 @@ class Commerce(BaseSDK):
     ) -> operations.CreateCommerceReviewResponse:
         r"""Create a review
 
-        Creates a CommerceReview. Provide the unified CommerceReview fields in the request body; they are mapped to the provider's API. Returns the created CommerceReview.
+        Creates a CommerceReview. Provide the unified CommerceReview fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceReview.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1333,7 +1333,7 @@ class Commerce(BaseSDK):
     ) -> operations.CreateCommerceReviewResponse:
         r"""Create a review
 
-        Creates a CommerceReview. Provide the unified CommerceReview fields in the request body; they are mapped to the provider's API. Returns the created CommerceReview.
+        Creates a CommerceReview. Provide the unified CommerceReview fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceReview.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1430,7 +1430,7 @@ class Commerce(BaseSDK):
     ) -> operations.CreateCommerceSaleschannelResponse:
         r"""Create a saleschannel
 
-        Creates a CommerceSaleschannel. Provide the unified CommerceSaleschannel fields in the request body; they are mapped to the provider's API. Returns the created CommerceSaleschannel.
+        Creates a CommerceSaleschannel. Provide the unified CommerceSaleschannel fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceSaleschannel.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1533,7 +1533,7 @@ class Commerce(BaseSDK):
     ) -> operations.CreateCommerceSaleschannelResponse:
         r"""Create a saleschannel
 
-        Creates a CommerceSaleschannel. Provide the unified CommerceSaleschannel fields in the request body; they are mapped to the provider's API. Returns the created CommerceSaleschannel.
+        Creates a CommerceSaleschannel. Provide the unified CommerceSaleschannel fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceSaleschannel.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5612,7 +5612,7 @@ class Commerce(BaseSDK):
     ) -> operations.PatchCommerceCollectionResponse:
         r"""Update a collection
 
-        Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body.
+        Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5715,7 +5715,7 @@ class Commerce(BaseSDK):
     ) -> operations.PatchCommerceCollectionResponse:
         r"""Update a collection
 
-        Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body.
+        Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5818,7 +5818,7 @@ class Commerce(BaseSDK):
     ) -> operations.PatchCommerceInventoryResponse:
         r"""Update an inventory
 
-        Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body.
+        Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5919,7 +5919,7 @@ class Commerce(BaseSDK):
     ) -> operations.PatchCommerceInventoryResponse:
         r"""Update an inventory
 
-        Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body.
+        Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6020,7 +6020,7 @@ class Commerce(BaseSDK):
     ) -> operations.PatchCommerceItemResponse:
         r"""Update an item
 
-        Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body.
+        Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6117,7 +6117,7 @@ class Commerce(BaseSDK):
     ) -> operations.PatchCommerceItemResponse:
         r"""Update an item
 
-        Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body.
+        Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6214,7 +6214,7 @@ class Commerce(BaseSDK):
     ) -> operations.PatchCommerceItemvariantResponse:
         r"""Update an itemvariant
 
-        Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields to change in the request body.
+        Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6317,7 +6317,7 @@ class Commerce(BaseSDK):
     ) -> operations.PatchCommerceItemvariantResponse:
         r"""Update an itemvariant
 
-        Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields to change in the request body.
+        Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6420,7 +6420,7 @@ class Commerce(BaseSDK):
     ) -> operations.PatchCommerceLocationResponse:
         r"""Update a location
 
-        Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body.
+        Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6517,7 +6517,7 @@ class Commerce(BaseSDK):
     ) -> operations.PatchCommerceLocationResponse:
         r"""Update a location
 
-        Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body.
+        Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6614,7 +6614,7 @@ class Commerce(BaseSDK):
     ) -> operations.PatchCommerceReservationResponse:
         r"""Update a reservation
 
-        Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body.
+        Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6717,7 +6717,7 @@ class Commerce(BaseSDK):
     ) -> operations.PatchCommerceReservationResponse:
         r"""Update a reservation
 
-        Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body.
+        Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6820,7 +6820,7 @@ class Commerce(BaseSDK):
     ) -> operations.PatchCommerceReviewResponse:
         r"""Update a review
 
-        Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body.
+        Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6917,7 +6917,7 @@ class Commerce(BaseSDK):
     ) -> operations.PatchCommerceReviewResponse:
         r"""Update a review
 
-        Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body.
+        Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -7014,7 +7014,7 @@ class Commerce(BaseSDK):
     ) -> operations.PatchCommerceSaleschannelResponse:
         r"""Update a saleschannel
 
-        Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body.
+        Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -7117,7 +7117,7 @@ class Commerce(BaseSDK):
     ) -> operations.PatchCommerceSaleschannelResponse:
         r"""Update a saleschannel
 
-        Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body.
+        Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -8824,7 +8824,7 @@ class Commerce(BaseSDK):
     ) -> operations.UpdateCommerceCollectionResponse:
         r"""Update a collection
 
-        Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body.
+        Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -8927,7 +8927,7 @@ class Commerce(BaseSDK):
     ) -> operations.UpdateCommerceCollectionResponse:
         r"""Update a collection
 
-        Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body.
+        Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -9030,7 +9030,7 @@ class Commerce(BaseSDK):
     ) -> operations.UpdateCommerceInventoryResponse:
         r"""Update an inventory
 
-        Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body.
+        Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -9133,7 +9133,7 @@ class Commerce(BaseSDK):
     ) -> operations.UpdateCommerceInventoryResponse:
         r"""Update an inventory
 
-        Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body.
+        Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -9236,7 +9236,7 @@ class Commerce(BaseSDK):
     ) -> operations.UpdateCommerceItemResponse:
         r"""Update an item
 
-        Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body.
+        Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -9333,7 +9333,7 @@ class Commerce(BaseSDK):
     ) -> operations.UpdateCommerceItemResponse:
         r"""Update an item
 
-        Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body.
+        Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -9430,7 +9430,7 @@ class Commerce(BaseSDK):
     ) -> operations.UpdateCommerceItemvariantResponse:
         r"""Update an itemvariant
 
-        Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields to change in the request body.
+        Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -9533,7 +9533,7 @@ class Commerce(BaseSDK):
     ) -> operations.UpdateCommerceItemvariantResponse:
         r"""Update an itemvariant
 
-        Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields to change in the request body.
+        Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -9636,7 +9636,7 @@ class Commerce(BaseSDK):
     ) -> operations.UpdateCommerceLocationResponse:
         r"""Update a location
 
-        Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body.
+        Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -9733,7 +9733,7 @@ class Commerce(BaseSDK):
     ) -> operations.UpdateCommerceLocationResponse:
         r"""Update a location
 
-        Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body.
+        Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -9830,7 +9830,7 @@ class Commerce(BaseSDK):
     ) -> operations.UpdateCommerceReservationResponse:
         r"""Update a reservation
 
-        Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body.
+        Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -9933,7 +9933,7 @@ class Commerce(BaseSDK):
     ) -> operations.UpdateCommerceReservationResponse:
         r"""Update a reservation
 
-        Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body.
+        Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10036,7 +10036,7 @@ class Commerce(BaseSDK):
     ) -> operations.UpdateCommerceReviewResponse:
         r"""Update a review
 
-        Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body.
+        Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10133,7 +10133,7 @@ class Commerce(BaseSDK):
     ) -> operations.UpdateCommerceReviewResponse:
         r"""Update a review
 
-        Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body.
+        Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10230,7 +10230,7 @@ class Commerce(BaseSDK):
     ) -> operations.UpdateCommerceSaleschannelResponse:
         r"""Update a saleschannel
 
-        Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body.
+        Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10333,7 +10333,7 @@ class Commerce(BaseSDK):
     ) -> operations.UpdateCommerceSaleschannelResponse:
         r"""Update a saleschannel
 
-        Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body.
+        Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

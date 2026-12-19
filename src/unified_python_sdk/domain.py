@@ -24,7 +24,7 @@ class Domain(BaseSDK):
     ) -> operations.CreateComputeDomainResponse:
         r"""Create a domain
 
-        Creates a ComputeDomain. Provide the unified ComputeDomain fields in the request body; they are mapped to the provider's API. Returns the created ComputeDomain.
+        Creates a ComputeDomain. Provide the unified ComputeDomain fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeDomain.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Domain(BaseSDK):
     ) -> operations.CreateComputeDomainResponse:
         r"""Create a domain
 
-        Creates a ComputeDomain. Provide the unified ComputeDomain fields in the request body; they are mapped to the provider's API. Returns the created ComputeDomain.
+        Creates a ComputeDomain. Provide the unified ComputeDomain fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeDomain.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -594,7 +594,7 @@ class Domain(BaseSDK):
     ) -> operations.PatchComputeDomainResponse:
         r"""Update a domain
 
-        Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body.
+        Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -691,7 +691,7 @@ class Domain(BaseSDK):
     ) -> operations.PatchComputeDomainResponse:
         r"""Update a domain
 
-        Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body.
+        Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -986,7 +986,7 @@ class Domain(BaseSDK):
     ) -> operations.UpdateComputeDomainResponse:
         r"""Update a domain
 
-        Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body.
+        Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1083,7 +1083,7 @@ class Domain(BaseSDK):
     ) -> operations.UpdateComputeDomainResponse:
         r"""Update a domain
 
-        Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body.
+        Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

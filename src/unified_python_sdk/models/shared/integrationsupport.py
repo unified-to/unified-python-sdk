@@ -232,6 +232,12 @@ class NativeWebhookVisitorID(str, Enum, metaclass=utils.OpenEnumMeta):
     NOT_SUPPORTED = "not-supported"
 
 
+class SearchCountry(str, Enum, metaclass=utils.OpenEnumMeta):
+    SUPPORTED_REQUIRED = "supported-required"
+    SUPPORTED = "supported"
+    NOT_SUPPORTED = "not-supported"
+
+
 class SearchDomain(str, Enum, metaclass=utils.OpenEnumMeta):
     SUPPORTED_REQUIRED = "supported-required"
     SUPPORTED = "supported"
@@ -939,6 +945,7 @@ class IntegrationSupportTypedDict(TypedDict):
     native_webhook_updated_gte: NotRequired[NativeWebhookUpdatedGte]
     native_webhook_visitor_id: NotRequired[NativeWebhookVisitorID]
     outbound_fields: NotRequired[Dict[str, str]]
+    search_country: NotRequired[SearchCountry]
     search_domain: NotRequired[SearchDomain]
     search_email: NotRequired[SearchEmail]
     search_id: NotRequired[SearchID]
@@ -1363,6 +1370,8 @@ class IntegrationSupport(BaseModel):
     native_webhook_visitor_id: Optional[NativeWebhookVisitorID] = None
 
     outbound_fields: Optional[Dict[str, str]] = None
+
+    search_country: Optional[SearchCountry] = None
 
     search_domain: Optional[SearchDomain] = None
 
@@ -2988,6 +2997,15 @@ class IntegrationSupport(BaseModel):
                 return value
         return value
 
+    @field_serializer("search_country")
+    def serialize_search_country(self, value):
+        if isinstance(value, str):
+            try:
+                return shared.SearchCountry(value)
+            except ValueError:
+                return value
+        return value
+
     @field_serializer("search_domain")
     def serialize_search_domain(self, value):
         if isinstance(value, str):
@@ -3968,6 +3986,7 @@ class IntegrationSupport(BaseModel):
                 "native_webhook_updated_gte",
                 "native_webhook_visitor_id",
                 "outbound_fields",
+                "search_country",
                 "search_domain",
                 "search_email",
                 "search_id",

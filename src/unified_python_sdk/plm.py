@@ -24,7 +24,7 @@ class Plm(BaseSDK):
     ) -> operations.CreatePlmBomlineResponse:
         r"""Create a bomline
 
-        Creates a PlmBomline. Provide the unified PlmBomline fields in the request body; they are mapped to the provider's API. Returns the created PlmBomline.
+        Creates a PlmBomline. Provide the unified PlmBomline fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmBomline.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Plm(BaseSDK):
     ) -> operations.CreatePlmBomlineResponse:
         r"""Create a bomline
 
-        Creates a PlmBomline. Provide the unified PlmBomline fields in the request body; they are mapped to the provider's API. Returns the created PlmBomline.
+        Creates a PlmBomline. Provide the unified PlmBomline fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmBomline.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -218,7 +218,7 @@ class Plm(BaseSDK):
     ) -> operations.CreatePlmChangeResponse:
         r"""Create a change
 
-        Creates a PlmChange. Provide the unified PlmChange fields in the request body; they are mapped to the provider's API. Returns the created PlmChange.
+        Creates a PlmChange. Provide the unified PlmChange fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmChange.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -315,7 +315,7 @@ class Plm(BaseSDK):
     ) -> operations.CreatePlmChangeResponse:
         r"""Create a change
 
-        Creates a PlmChange. Provide the unified PlmChange fields in the request body; they are mapped to the provider's API. Returns the created PlmChange.
+        Creates a PlmChange. Provide the unified PlmChange fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmChange.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -412,7 +412,7 @@ class Plm(BaseSDK):
     ) -> operations.CreatePlmDocumentResponse:
         r"""Create a document
 
-        Creates a PlmDocument. Provide the unified PlmDocument fields in the request body; they are mapped to the provider's API. Returns the created PlmDocument.
+        Creates a PlmDocument. Provide the unified PlmDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmDocument.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -509,7 +509,7 @@ class Plm(BaseSDK):
     ) -> operations.CreatePlmDocumentResponse:
         r"""Create a document
 
-        Creates a PlmDocument. Provide the unified PlmDocument fields in the request body; they are mapped to the provider's API. Returns the created PlmDocument.
+        Creates a PlmDocument. Provide the unified PlmDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmDocument.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -605,7 +605,7 @@ class Plm(BaseSDK):
     ) -> operations.CreatePlmPartResponse:
         r"""Create a part
 
-        Creates a PlmPart. Provide the unified PlmPart fields in the request body; they are mapped to the provider's API. Returns the created PlmPart.
+        Creates a PlmPart. Provide the unified PlmPart fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmPart.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -699,7 +699,7 @@ class Plm(BaseSDK):
     ) -> operations.CreatePlmPartResponse:
         r"""Create a part
 
-        Creates a PlmPart. Provide the unified PlmPart fields in the request body; they are mapped to the provider's API. Returns the created PlmPart.
+        Creates a PlmPart. Provide the unified PlmPart fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmPart.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2656,7 +2656,7 @@ class Plm(BaseSDK):
     ) -> operations.PatchPlmBomlineResponse:
         r"""Update a bomline
 
-        Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body.
+        Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2753,7 +2753,7 @@ class Plm(BaseSDK):
     ) -> operations.PatchPlmBomlineResponse:
         r"""Update a bomline
 
-        Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body.
+        Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2849,7 +2849,7 @@ class Plm(BaseSDK):
     ) -> operations.PatchPlmChangeResponse:
         r"""Update a change
 
-        Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body.
+        Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2945,7 +2945,7 @@ class Plm(BaseSDK):
     ) -> operations.PatchPlmChangeResponse:
         r"""Update a change
 
-        Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body.
+        Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3042,7 +3042,7 @@ class Plm(BaseSDK):
     ) -> operations.PatchPlmDocumentResponse:
         r"""Update a document
 
-        Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body.
+        Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3139,7 +3139,7 @@ class Plm(BaseSDK):
     ) -> operations.PatchPlmDocumentResponse:
         r"""Update a document
 
-        Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body.
+        Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3235,7 +3235,7 @@ class Plm(BaseSDK):
     ) -> operations.PatchPlmPartResponse:
         r"""Update a part
 
-        Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body.
+        Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3329,7 +3329,7 @@ class Plm(BaseSDK):
     ) -> operations.PatchPlmPartResponse:
         r"""Update a part
 
-        Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body.
+        Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3818,7 +3818,7 @@ class Plm(BaseSDK):
     ) -> operations.UpdatePlmBomlineResponse:
         r"""Update a bomline
 
-        Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body.
+        Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3915,7 +3915,7 @@ class Plm(BaseSDK):
     ) -> operations.UpdatePlmBomlineResponse:
         r"""Update a bomline
 
-        Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body.
+        Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4012,7 +4012,7 @@ class Plm(BaseSDK):
     ) -> operations.UpdatePlmChangeResponse:
         r"""Update a change
 
-        Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body.
+        Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4109,7 +4109,7 @@ class Plm(BaseSDK):
     ) -> operations.UpdatePlmChangeResponse:
         r"""Update a change
 
-        Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body.
+        Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4206,7 +4206,7 @@ class Plm(BaseSDK):
     ) -> operations.UpdatePlmDocumentResponse:
         r"""Update a document
 
-        Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body.
+        Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4303,7 +4303,7 @@ class Plm(BaseSDK):
     ) -> operations.UpdatePlmDocumentResponse:
         r"""Update a document
 
-        Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body.
+        Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4399,7 +4399,7 @@ class Plm(BaseSDK):
     ) -> operations.UpdatePlmPartResponse:
         r"""Update a part
 
-        Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body.
+        Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4493,7 +4493,7 @@ class Plm(BaseSDK):
     ) -> operations.UpdatePlmPartResponse:
         r"""Update a part
 
-        Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body.
+        Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

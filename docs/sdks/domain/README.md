@@ -13,7 +13,7 @@
 
 ## create_compute_domain
 
-Creates a ComputeDomain. Provide the unified ComputeDomain fields in the request body; they are mapped to the provider's API. Returns the created ComputeDomain.
+Creates a ComputeDomain. Provide the unified ComputeDomain fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeDomain.
 
 ### Example Usage
 
@@ -33,12 +33,12 @@ with UnifiedTo(
     res = unified_to.domain.create_compute_domain(request={
         "compute_domain": {
             "created_at": parse_datetime("2019-11-22T16:38:26.009Z"),
-            "id": "c483fee0-bc26-4d70-9400-d51f1e744a4f",
+            "id": "13fe0582-1ff2-4e51-ab61-37159d07e8b3",
             "is_primary": False,
             "metadata": [],
             "name": "steel-hovercraft.humiliating-lender.com",
             "status": shared.ComputeDomainStatus.PENDING,
-            "updated_at": parse_datetime("2023-12-06T17:50:15.856Z"),
+            "updated_at": parse_datetime("2023-12-07T07:41:53.981Z"),
         },
         "connection_id": "<id>",
     })
@@ -162,7 +162,7 @@ with UnifiedTo(
 
 ## patch_compute_domain
 
-Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body.
+Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -182,12 +182,12 @@ with UnifiedTo(
     res = unified_to.domain.patch_compute_domain(request={
         "compute_domain": {
             "created_at": parse_datetime("2019-11-22T16:38:26.009Z"),
-            "id": "94b3b396-9539-47d1-8cda-ebcb3fb0d954",
+            "id": "e8f93526-817f-47b1-a7cb-51773b114c32",
             "is_primary": False,
             "metadata": [],
             "name": "steel-hovercraft.humiliating-lender.com",
             "status": shared.ComputeDomainStatus.PENDING,
-            "updated_at": parse_datetime("2023-12-06T17:50:15.859Z"),
+            "updated_at": parse_datetime("2023-12-07T07:41:53.984Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -266,7 +266,7 @@ with UnifiedTo(
 
 ## update_compute_domain
 
-Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body.
+Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -286,12 +286,12 @@ with UnifiedTo(
     res = unified_to.domain.update_compute_domain(request={
         "compute_domain": {
             "created_at": parse_datetime("2019-11-22T16:38:26.009Z"),
-            "id": "94b3b396-9539-47d1-8cda-ebcb3fb0d954",
+            "id": "e8f93526-817f-47b1-a7cb-51773b114c32",
             "is_primary": False,
             "metadata": [],
             "name": "steel-hovercraft.humiliating-lender.com",
             "status": shared.ComputeDomainStatus.PENDING,
-            "updated_at": parse_datetime("2023-12-06T17:50:15.859Z"),
+            "updated_at": parse_datetime("2023-12-07T07:41:53.984Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

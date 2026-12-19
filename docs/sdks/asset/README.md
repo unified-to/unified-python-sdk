@@ -12,7 +12,7 @@
 
 ## create_ads_asset
 
-Creates a AdsAsset. Provide the unified AdsAsset fields in the request body; they are mapped to the provider's API. Returns the created AdsAsset.
+Creates a AdsAsset. Provide the unified AdsAsset fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAsset.
 
 ### Example Usage
 
@@ -37,13 +37,13 @@ with UnifiedTo(
                 "talus coma alienus",
             ],
             "final_url": "https://distant-rosemary.org/",
-            "id": "650bd986-2247-47ac-b69f-9f724109cffc",
+            "id": "d8d21e64-8dbe-489e-a6ed-fd77217a1c08",
             "is_organization_level": False,
             "metadata": [],
             "name": "Gibson and Sons",
             "text": "Shop now",
             "type": shared.AdsAssetType.SITELINK,
-            "updated_at": parse_datetime("2020-07-11T12:00:39.540Z"),
+            "updated_at": parse_datetime("2020-07-11T13:03:17.307Z"),
         },
         "connection_id": "<id>",
     })
@@ -167,7 +167,7 @@ with UnifiedTo(
 
 ## patch_ads_asset
 
-Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body.
+Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -192,13 +192,13 @@ with UnifiedTo(
                 "talus coma alienus",
             ],
             "final_url": "https://distant-rosemary.org/",
-            "id": "2ac2578d-b8ac-49b5-9432-22134e27c5e2",
+            "id": "1a2c5bb3-09b8-4f18-bc7a-5d7df29209dd",
             "is_organization_level": False,
             "metadata": [],
             "name": "Gibson and Sons",
             "text": "Shop now",
             "type": shared.AdsAssetType.SITELINK,
-            "updated_at": parse_datetime("2020-07-11T12:00:39.541Z"),
+            "updated_at": parse_datetime("2020-07-11T13:03:17.308Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -230,7 +230,7 @@ with UnifiedTo(
 
 ## update_ads_asset
 
-Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body.
+Updates the AdsAsset identified by `id`. Provide the unified AdsAsset fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -255,13 +255,13 @@ with UnifiedTo(
                 "talus coma alienus",
             ],
             "final_url": "https://distant-rosemary.org/",
-            "id": "2ac2578d-b8ac-49b5-9432-22134e27c5e2",
+            "id": "1a2c5bb3-09b8-4f18-bc7a-5d7df29209dd",
             "is_organization_level": False,
             "metadata": [],
             "name": "Gibson and Sons",
             "text": "Shop now",
             "type": shared.AdsAssetType.SITELINK,
-            "updated_at": parse_datetime("2020-07-11T12:00:39.541Z"),
+            "updated_at": parse_datetime("2020-07-11T13:03:17.308Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

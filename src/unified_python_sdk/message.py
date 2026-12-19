@@ -24,7 +24,7 @@ class Message(BaseSDK):
     ) -> operations.CreateMessagingMessageResponse:
         r"""Create a message
 
-        Creates a MessagingMessage. Provide the unified MessagingMessage fields in the request body; they are mapped to the provider's API. Returns the created MessagingMessage.
+        Creates a MessagingMessage. Provide the unified MessagingMessage fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MessagingMessage.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Message(BaseSDK):
     ) -> operations.CreateMessagingMessageResponse:
         r"""Create a message
 
-        Creates a MessagingMessage. Provide the unified MessagingMessage fields in the request body; they are mapped to the provider's API. Returns the created MessagingMessage.
+        Creates a MessagingMessage. Provide the unified MessagingMessage fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MessagingMessage.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -594,7 +594,7 @@ class Message(BaseSDK):
     ) -> operations.PatchMessagingMessageResponse:
         r"""Update a message
 
-        Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to change in the request body.
+        Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -691,7 +691,7 @@ class Message(BaseSDK):
     ) -> operations.PatchMessagingMessageResponse:
         r"""Update a message
 
-        Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to change in the request body.
+        Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -986,7 +986,7 @@ class Message(BaseSDK):
     ) -> operations.UpdateMessagingMessageResponse:
         r"""Update a message
 
-        Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to change in the request body.
+        Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1083,7 +1083,7 @@ class Message(BaseSDK):
     ) -> operations.UpdateMessagingMessageResponse:
         r"""Update a message
 
-        Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to change in the request body.
+        Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

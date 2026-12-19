@@ -8,7 +8,7 @@
 
 ## create_ads_audiencemember
 
-Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they are mapped to the provider's API. Returns the created AdsAudiencemember.
+Creates a AdsAudiencemember. Provide the unified AdsAudiencemember fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAudiencemember.
 
 ### Example Usage
 
@@ -29,7 +29,7 @@ with UnifiedTo(
         "ads_audiencemember": {
             "action": shared.Action.ADD,
             "created_at": parse_datetime("2021-05-06T13:32:24.653Z"),
-            "id": "e8c4c509-0d9a-4221-8642-eb9ee176aaab",
+            "id": "18bcc98d-42d0-4db0-9f41-79cff24fa4ff",
             "is_hashed": False,
             "member_count": 4.0,
             "members": [
@@ -83,7 +83,7 @@ with UnifiedTo(
                 },
             ],
             "metadata": [],
-            "updated_at": parse_datetime("2025-07-05T12:59:52.031Z"),
+            "updated_at": parse_datetime("2025-07-06T06:59:19.052Z"),
         },
         "connection_id": "<id>",
     })

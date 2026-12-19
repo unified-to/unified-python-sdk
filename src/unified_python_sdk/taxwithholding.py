@@ -24,7 +24,7 @@ class Taxwithholding(BaseSDK):
     ) -> operations.CreateHrisTaxwithholdingResponse:
         r"""Create a taxwithholding
 
-        Creates a HrisTaxwithholding. Provide the unified HrisTaxwithholding fields in the request body; they are mapped to the provider's API. Returns the created HrisTaxwithholding.
+        Creates a HrisTaxwithholding. Provide the unified HrisTaxwithholding fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTaxwithholding.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -127,7 +127,7 @@ class Taxwithholding(BaseSDK):
     ) -> operations.CreateHrisTaxwithholdingResponse:
         r"""Create a taxwithholding
 
-        Creates a HrisTaxwithholding. Provide the unified HrisTaxwithholding fields in the request body; they are mapped to the provider's API. Returns the created HrisTaxwithholding.
+        Creates a HrisTaxwithholding. Provide the unified HrisTaxwithholding fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTaxwithholding.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -610,7 +610,7 @@ class Taxwithholding(BaseSDK):
     ) -> operations.PatchHrisTaxwithholdingResponse:
         r"""Update a taxwithholding
 
-        Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body.
+        Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -713,7 +713,7 @@ class Taxwithholding(BaseSDK):
     ) -> operations.PatchHrisTaxwithholdingResponse:
         r"""Update a taxwithholding
 
-        Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body.
+        Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1018,7 +1018,7 @@ class Taxwithholding(BaseSDK):
     ) -> operations.UpdateHrisTaxwithholdingResponse:
         r"""Update a taxwithholding
 
-        Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body.
+        Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1121,7 +1121,7 @@ class Taxwithholding(BaseSDK):
     ) -> operations.UpdateHrisTaxwithholdingResponse:
         r"""Update a taxwithholding
 
-        Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body.
+        Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

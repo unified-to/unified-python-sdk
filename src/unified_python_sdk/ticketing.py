@@ -24,7 +24,7 @@ class Ticketing(BaseSDK):
     ) -> operations.CreateTicketingCategoryResponse:
         r"""Create a category
 
-        Creates a TicketingCategory. Provide the unified TicketingCategory fields in the request body; they are mapped to the provider's API. Returns the created TicketingCategory.
+        Creates a TicketingCategory. Provide the unified TicketingCategory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingCategory.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -127,7 +127,7 @@ class Ticketing(BaseSDK):
     ) -> operations.CreateTicketingCategoryResponse:
         r"""Create a category
 
-        Creates a TicketingCategory. Provide the unified TicketingCategory fields in the request body; they are mapped to the provider's API. Returns the created TicketingCategory.
+        Creates a TicketingCategory. Provide the unified TicketingCategory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingCategory.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -230,7 +230,7 @@ class Ticketing(BaseSDK):
     ) -> operations.CreateTicketingCustomerResponse:
         r"""Create a customer
 
-        Creates a TicketingCustomer. Provide the unified TicketingCustomer fields in the request body; they are mapped to the provider's API. Returns the created TicketingCustomer.
+        Creates a TicketingCustomer. Provide the unified TicketingCustomer fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingCustomer.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -333,7 +333,7 @@ class Ticketing(BaseSDK):
     ) -> operations.CreateTicketingCustomerResponse:
         r"""Create a customer
 
-        Creates a TicketingCustomer. Provide the unified TicketingCustomer fields in the request body; they are mapped to the provider's API. Returns the created TicketingCustomer.
+        Creates a TicketingCustomer. Provide the unified TicketingCustomer fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingCustomer.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -436,7 +436,7 @@ class Ticketing(BaseSDK):
     ) -> operations.CreateTicketingNoteResponse:
         r"""Create a note
 
-        Creates a TicketingNote. Provide the unified TicketingNote fields in the request body; they are mapped to the provider's API. Returns the created TicketingNote.
+        Creates a TicketingNote. Provide the unified TicketingNote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingNote.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -533,7 +533,7 @@ class Ticketing(BaseSDK):
     ) -> operations.CreateTicketingNoteResponse:
         r"""Create a note
 
-        Creates a TicketingNote. Provide the unified TicketingNote fields in the request body; they are mapped to the provider's API. Returns the created TicketingNote.
+        Creates a TicketingNote. Provide the unified TicketingNote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingNote.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -630,7 +630,7 @@ class Ticketing(BaseSDK):
     ) -> operations.CreateTicketingTicketResponse:
         r"""Create a ticket
 
-        Creates a TicketingTicket. Provide the unified TicketingTicket fields in the request body; they are mapped to the provider's API. Returns the created TicketingTicket.
+        Creates a TicketingTicket. Provide the unified TicketingTicket fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingTicket.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -727,7 +727,7 @@ class Ticketing(BaseSDK):
     ) -> operations.CreateTicketingTicketResponse:
         r"""Create a ticket
 
-        Creates a TicketingTicket. Provide the unified TicketingTicket fields in the request body; they are mapped to the provider's API. Returns the created TicketingTicket.
+        Creates a TicketingTicket. Provide the unified TicketingTicket fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingTicket.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2332,7 +2332,7 @@ class Ticketing(BaseSDK):
     ) -> operations.PatchTicketingCategoryResponse:
         r"""Update a category
 
-        Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body.
+        Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2433,7 +2433,7 @@ class Ticketing(BaseSDK):
     ) -> operations.PatchTicketingCategoryResponse:
         r"""Update a category
 
-        Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body.
+        Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2534,7 +2534,7 @@ class Ticketing(BaseSDK):
     ) -> operations.PatchTicketingCustomerResponse:
         r"""Update a customer
 
-        Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body.
+        Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2635,7 +2635,7 @@ class Ticketing(BaseSDK):
     ) -> operations.PatchTicketingCustomerResponse:
         r"""Update a customer
 
-        Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body.
+        Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2736,7 +2736,7 @@ class Ticketing(BaseSDK):
     ) -> operations.PatchTicketingNoteResponse:
         r"""Update a note
 
-        Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body.
+        Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2833,7 +2833,7 @@ class Ticketing(BaseSDK):
     ) -> operations.PatchTicketingNoteResponse:
         r"""Update a note
 
-        Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body.
+        Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2930,7 +2930,7 @@ class Ticketing(BaseSDK):
     ) -> operations.PatchTicketingTicketResponse:
         r"""Update a ticket
 
-        Updates the TicketingTicket identified by `id`. Provide the unified TicketingTicket fields to change in the request body.
+        Updates the TicketingTicket identified by `id`. Provide the unified TicketingTicket fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3027,7 +3027,7 @@ class Ticketing(BaseSDK):
     ) -> operations.PatchTicketingTicketResponse:
         r"""Update a ticket
 
-        Updates the TicketingTicket identified by `id`. Provide the unified TicketingTicket fields to change in the request body.
+        Updates the TicketingTicket identified by `id`. Provide the unified TicketingTicket fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3924,7 +3924,7 @@ class Ticketing(BaseSDK):
     ) -> operations.UpdateTicketingCategoryResponse:
         r"""Update a category
 
-        Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body.
+        Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4027,7 +4027,7 @@ class Ticketing(BaseSDK):
     ) -> operations.UpdateTicketingCategoryResponse:
         r"""Update a category
 
-        Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body.
+        Updates the TicketingCategory identified by `id`. Provide the unified TicketingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4130,7 +4130,7 @@ class Ticketing(BaseSDK):
     ) -> operations.UpdateTicketingCustomerResponse:
         r"""Update a customer
 
-        Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body.
+        Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4233,7 +4233,7 @@ class Ticketing(BaseSDK):
     ) -> operations.UpdateTicketingCustomerResponse:
         r"""Update a customer
 
-        Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body.
+        Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4336,7 +4336,7 @@ class Ticketing(BaseSDK):
     ) -> operations.UpdateTicketingNoteResponse:
         r"""Update a note
 
-        Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body.
+        Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4433,7 +4433,7 @@ class Ticketing(BaseSDK):
     ) -> operations.UpdateTicketingNoteResponse:
         r"""Update a note
 
-        Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body.
+        Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4530,7 +4530,7 @@ class Ticketing(BaseSDK):
     ) -> operations.UpdateTicketingTicketResponse:
         r"""Update a ticket
 
-        Updates the TicketingTicket identified by `id`. Provide the unified TicketingTicket fields to change in the request body.
+        Updates the TicketingTicket identified by `id`. Provide the unified TicketingTicket fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4627,7 +4627,7 @@ class Ticketing(BaseSDK):
     ) -> operations.UpdateTicketingTicketResponse:
         r"""Update a ticket
 
-        Updates the TicketingTicket identified by `id`. Provide the unified TicketingTicket fields to change in the request body.
+        Updates the TicketingTicket identified by `id`. Provide the unified TicketingTicket fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

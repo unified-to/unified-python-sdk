@@ -13,7 +13,7 @@
 
 ## create_payment_subscription
 
-Creates a PaymentSubscription. Provide the unified PaymentSubscription fields in the request body; they are mapped to the provider's API. Returns the created PaymentSubscription.
+Creates a PaymentSubscription. Provide the unified PaymentSubscription fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PaymentSubscription.
 
 ### Example Usage
 
@@ -38,7 +38,7 @@ with UnifiedTo(
             "current_period_start_at": parse_datetime("2023-05-08T10:11:03.414Z"),
             "day_of_month": 8.0,
             "description": "New Bike model with 94 GB RAM, 813 GB storage, and narrow features",
-            "id": "b30a3638-c196-4193-b6e8-164711c46d85",
+            "id": "50b4a76a-2596-4426-914b-092107ec6421",
             "interval": 1.0,
             "interval_unit": shared.IntervalUnit.YEAR,
             "lineitems": [],
@@ -47,7 +47,7 @@ with UnifiedTo(
             "start_at": parse_datetime("2023-05-08T10:11:03.414Z"),
             "status": shared.PaymentSubscriptionStatus.ACTIVE,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2023-10-11T09:18:24.278Z"),
+            "updated_at": parse_datetime("2023-10-11T12:10:29.143Z"),
         },
         "connection_id": "<id>",
     })
@@ -171,7 +171,7 @@ with UnifiedTo(
 
 ## patch_payment_subscription
 
-Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body.
+Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -196,7 +196,7 @@ with UnifiedTo(
             "current_period_start_at": parse_datetime("2023-05-08T10:11:03.414Z"),
             "day_of_month": 8.0,
             "description": "New Bike model with 94 GB RAM, 813 GB storage, and narrow features",
-            "id": "a351f041-9ead-4317-86fd-e2733db7a14c",
+            "id": "b4f95440-c36f-402b-b963-147fa3f31be4",
             "interval": 1.0,
             "interval_unit": shared.IntervalUnit.YEAR,
             "lineitems": [],
@@ -205,7 +205,7 @@ with UnifiedTo(
             "start_at": parse_datetime("2023-05-08T10:11:03.414Z"),
             "status": shared.PaymentSubscriptionStatus.ACTIVE,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2023-10-11T09:18:24.279Z"),
+            "updated_at": parse_datetime("2023-10-11T12:10:29.144Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -284,7 +284,7 @@ with UnifiedTo(
 
 ## update_payment_subscription
 
-Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body.
+Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -309,7 +309,7 @@ with UnifiedTo(
             "current_period_start_at": parse_datetime("2023-05-08T10:11:03.414Z"),
             "day_of_month": 8.0,
             "description": "New Bike model with 94 GB RAM, 813 GB storage, and narrow features",
-            "id": "a351f041-9ead-4317-86fd-e2733db7a14c",
+            "id": "b4f95440-c36f-402b-b963-147fa3f31be4",
             "interval": 1.0,
             "interval_unit": shared.IntervalUnit.YEAR,
             "lineitems": [],
@@ -318,7 +318,7 @@ with UnifiedTo(
             "start_at": parse_datetime("2023-05-08T10:11:03.414Z"),
             "status": shared.PaymentSubscriptionStatus.ACTIVE,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2023-10-11T09:18:24.279Z"),
+            "updated_at": parse_datetime("2023-10-11T12:10:29.144Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

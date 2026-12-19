@@ -24,7 +24,7 @@ class Repo(BaseSDK):
     ) -> operations.CreateRepoBranchResponse:
         r"""Create a branch
 
-        Creates a RepoBranch. Provide the unified RepoBranch fields in the request body; they are mapped to the provider's API. Returns the created RepoBranch.
+        Creates a RepoBranch. Provide the unified RepoBranch fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoBranch.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Repo(BaseSDK):
     ) -> operations.CreateRepoBranchResponse:
         r"""Create a branch
 
-        Creates a RepoBranch. Provide the unified RepoBranch fields in the request body; they are mapped to the provider's API. Returns the created RepoBranch.
+        Creates a RepoBranch. Provide the unified RepoBranch fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoBranch.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -218,7 +218,7 @@ class Repo(BaseSDK):
     ) -> operations.CreateRepoCommitResponse:
         r"""Create a commit
 
-        Creates a RepoCommit. Provide the unified RepoCommit fields in the request body; they are mapped to the provider's API. Returns the created RepoCommit.
+        Creates a RepoCommit. Provide the unified RepoCommit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoCommit.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -315,7 +315,7 @@ class Repo(BaseSDK):
     ) -> operations.CreateRepoCommitResponse:
         r"""Create a commit
 
-        Creates a RepoCommit. Provide the unified RepoCommit fields in the request body; they are mapped to the provider's API. Returns the created RepoCommit.
+        Creates a RepoCommit. Provide the unified RepoCommit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoCommit.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -412,7 +412,7 @@ class Repo(BaseSDK):
     ) -> operations.CreateRepoOrganizationResponse:
         r"""Create an organization
 
-        Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they are mapped to the provider's API. Returns the created RepoOrganization.
+        Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoOrganization.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -509,7 +509,7 @@ class Repo(BaseSDK):
     ) -> operations.CreateRepoOrganizationResponse:
         r"""Create an organization
 
-        Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they are mapped to the provider's API. Returns the created RepoOrganization.
+        Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoOrganization.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -606,7 +606,7 @@ class Repo(BaseSDK):
     ) -> operations.CreateRepoPullrequestResponse:
         r"""Create a pullrequest
 
-        Creates a RepoPullrequest. Provide the unified RepoPullrequest fields in the request body; they are mapped to the provider's API. Returns the created RepoPullrequest.
+        Creates a RepoPullrequest. Provide the unified RepoPullrequest fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoPullrequest.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -703,7 +703,7 @@ class Repo(BaseSDK):
     ) -> operations.CreateRepoPullrequestResponse:
         r"""Create a pullrequest
 
-        Creates a RepoPullrequest. Provide the unified RepoPullrequest fields in the request body; they are mapped to the provider's API. Returns the created RepoPullrequest.
+        Creates a RepoPullrequest. Provide the unified RepoPullrequest fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoPullrequest.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -800,7 +800,7 @@ class Repo(BaseSDK):
     ) -> operations.CreateRepoRepositoryResponse:
         r"""Create a repository
 
-        Creates a RepoRepository. Provide the unified RepoRepository fields in the request body; they are mapped to the provider's API. Returns the created RepoRepository.
+        Creates a RepoRepository. Provide the unified RepoRepository fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoRepository.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -897,7 +897,7 @@ class Repo(BaseSDK):
     ) -> operations.CreateRepoRepositoryResponse:
         r"""Create a repository
 
-        Creates a RepoRepository. Provide the unified RepoRepository fields in the request body; they are mapped to the provider's API. Returns the created RepoRepository.
+        Creates a RepoRepository. Provide the unified RepoRepository fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoRepository.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2870,7 +2870,7 @@ class Repo(BaseSDK):
     ) -> operations.PatchRepoBranchResponse:
         r"""Update a branch
 
-        Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body.
+        Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2967,7 +2967,7 @@ class Repo(BaseSDK):
     ) -> operations.PatchRepoBranchResponse:
         r"""Update a branch
 
-        Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body.
+        Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3064,7 +3064,7 @@ class Repo(BaseSDK):
     ) -> operations.PatchRepoCommitResponse:
         r"""Update a commit
 
-        Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body.
+        Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3161,7 +3161,7 @@ class Repo(BaseSDK):
     ) -> operations.PatchRepoCommitResponse:
         r"""Update a commit
 
-        Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body.
+        Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3258,7 +3258,7 @@ class Repo(BaseSDK):
     ) -> operations.PatchRepoOrganizationResponse:
         r"""Update an organization
 
-        Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body.
+        Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3355,7 +3355,7 @@ class Repo(BaseSDK):
     ) -> operations.PatchRepoOrganizationResponse:
         r"""Update an organization
 
-        Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body.
+        Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3452,7 +3452,7 @@ class Repo(BaseSDK):
     ) -> operations.PatchRepoPullrequestResponse:
         r"""Update a pullrequest
 
-        Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body.
+        Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3549,7 +3549,7 @@ class Repo(BaseSDK):
     ) -> operations.PatchRepoPullrequestResponse:
         r"""Update a pullrequest
 
-        Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body.
+        Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3646,7 +3646,7 @@ class Repo(BaseSDK):
     ) -> operations.PatchRepoRepositoryResponse:
         r"""Update a repository
 
-        Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body.
+        Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3743,7 +3743,7 @@ class Repo(BaseSDK):
     ) -> operations.PatchRepoRepositoryResponse:
         r"""Update a repository
 
-        Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body.
+        Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4830,7 +4830,7 @@ class Repo(BaseSDK):
     ) -> operations.UpdateRepoBranchResponse:
         r"""Update a branch
 
-        Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body.
+        Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4927,7 +4927,7 @@ class Repo(BaseSDK):
     ) -> operations.UpdateRepoBranchResponse:
         r"""Update a branch
 
-        Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body.
+        Updates the RepoBranch identified by `id`. Provide the unified RepoBranch fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5024,7 +5024,7 @@ class Repo(BaseSDK):
     ) -> operations.UpdateRepoCommitResponse:
         r"""Update a commit
 
-        Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body.
+        Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5121,7 +5121,7 @@ class Repo(BaseSDK):
     ) -> operations.UpdateRepoCommitResponse:
         r"""Update a commit
 
-        Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body.
+        Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5218,7 +5218,7 @@ class Repo(BaseSDK):
     ) -> operations.UpdateRepoOrganizationResponse:
         r"""Update an organization
 
-        Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body.
+        Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5315,7 +5315,7 @@ class Repo(BaseSDK):
     ) -> operations.UpdateRepoOrganizationResponse:
         r"""Update an organization
 
-        Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body.
+        Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5412,7 +5412,7 @@ class Repo(BaseSDK):
     ) -> operations.UpdateRepoPullrequestResponse:
         r"""Update a pullrequest
 
-        Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body.
+        Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5509,7 +5509,7 @@ class Repo(BaseSDK):
     ) -> operations.UpdateRepoPullrequestResponse:
         r"""Update a pullrequest
 
-        Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body.
+        Updates the RepoPullrequest identified by `id`. Provide the unified RepoPullrequest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5606,7 +5606,7 @@ class Repo(BaseSDK):
     ) -> operations.UpdateRepoRepositoryResponse:
         r"""Update a repository
 
-        Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body.
+        Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5703,7 +5703,7 @@ class Repo(BaseSDK):
     ) -> operations.UpdateRepoRepositoryResponse:
         r"""Update a repository
 
-        Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body.
+        Updates the RepoRepository identified by `id`. Provide the unified RepoRepository fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

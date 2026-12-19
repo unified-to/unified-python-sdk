@@ -13,7 +13,7 @@
 
 ## create_commerce_saleschannel
 
-Creates a CommerceSaleschannel. Provide the unified CommerceSaleschannel fields in the request body; they are mapped to the provider's API. Returns the created CommerceSaleschannel.
+Creates a CommerceSaleschannel. Provide the unified CommerceSaleschannel fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceSaleschannel.
 
 ### Example Usage
 
@@ -35,11 +35,11 @@ with UnifiedTo(
             "collections": [],
             "created_at": parse_datetime("2021-12-12T06:19:55.421Z"),
             "description": "Solus speciosus caveo aegrus.",
-            "id": "c484ba09-8799-4f26-87d6-1eebeadd244b",
+            "id": "1369bc0c-3127-40d4-8333-65ed744bbfe3",
             "is_active": False,
             "metadata": [],
             "slug": "dapifer-utroque-denuncio",
-            "updated_at": parse_datetime("2025-03-06T08:16:17.494Z"),
+            "updated_at": parse_datetime("2025-03-06T23:54:15.689Z"),
         },
         "connection_id": "<id>",
     })
@@ -163,7 +163,7 @@ with UnifiedTo(
 
 ## patch_commerce_saleschannel
 
-Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body.
+Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -185,11 +185,11 @@ with UnifiedTo(
             "collections": [],
             "created_at": parse_datetime("2021-12-12T06:19:55.421Z"),
             "description": "Solus speciosus caveo aegrus.",
-            "id": "a8d4ceca-ddc3-4fae-95be-928508722faf",
+            "id": "814f6007-1d60-4c7b-a176-0359a30fbd1e",
             "is_active": False,
             "metadata": [],
             "slug": "dapifer-utroque-denuncio",
-            "updated_at": parse_datetime("2025-03-06T08:16:17.498Z"),
+            "updated_at": parse_datetime("2025-03-06T23:54:15.692Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -268,7 +268,7 @@ with UnifiedTo(
 
 ## update_commerce_saleschannel
 
-Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body.
+Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -290,11 +290,11 @@ with UnifiedTo(
             "collections": [],
             "created_at": parse_datetime("2021-12-12T06:19:55.421Z"),
             "description": "Solus speciosus caveo aegrus.",
-            "id": "a8d4ceca-ddc3-4fae-95be-928508722faf",
+            "id": "814f6007-1d60-4c7b-a176-0359a30fbd1e",
             "is_active": False,
             "metadata": [],
             "slug": "dapifer-utroque-denuncio",
-            "updated_at": parse_datetime("2025-03-06T08:16:17.498Z"),
+            "updated_at": parse_datetime("2025-03-06T23:54:15.692Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

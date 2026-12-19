@@ -24,7 +24,7 @@ class Performance(BaseSDK):
     ) -> operations.CreatePerformanceFeedbackResponse:
         r"""Create a feedback
 
-        Creates a PerformanceFeedback. Provide the unified PerformanceFeedback fields in the request body; they are mapped to the provider's API. Returns the created PerformanceFeedback.
+        Creates a PerformanceFeedback. Provide the unified PerformanceFeedback fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PerformanceFeedback.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -127,7 +127,7 @@ class Performance(BaseSDK):
     ) -> operations.CreatePerformanceFeedbackResponse:
         r"""Create a feedback
 
-        Creates a PerformanceFeedback. Provide the unified PerformanceFeedback fields in the request body; they are mapped to the provider's API. Returns the created PerformanceFeedback.
+        Creates a PerformanceFeedback. Provide the unified PerformanceFeedback fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PerformanceFeedback.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -230,7 +230,7 @@ class Performance(BaseSDK):
     ) -> operations.CreatePerformanceGoalResponse:
         r"""Create a goal
 
-        Creates a PerformanceGoal. Provide the unified PerformanceGoal fields in the request body; they are mapped to the provider's API. Returns the created PerformanceGoal.
+        Creates a PerformanceGoal. Provide the unified PerformanceGoal fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PerformanceGoal.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -327,7 +327,7 @@ class Performance(BaseSDK):
     ) -> operations.CreatePerformanceGoalResponse:
         r"""Create a goal
 
-        Creates a PerformanceGoal. Provide the unified PerformanceGoal fields in the request body; they are mapped to the provider's API. Returns the created PerformanceGoal.
+        Creates a PerformanceGoal. Provide the unified PerformanceGoal fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PerformanceGoal.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1932,7 +1932,7 @@ class Performance(BaseSDK):
     ) -> operations.PatchPerformanceGoalResponse:
         r"""Update a goal
 
-        Updates the PerformanceGoal identified by `id`. Provide the unified PerformanceGoal fields to change in the request body.
+        Updates the PerformanceGoal identified by `id`. Provide the unified PerformanceGoal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2029,7 +2029,7 @@ class Performance(BaseSDK):
     ) -> operations.PatchPerformanceGoalResponse:
         r"""Update a goal
 
-        Updates the PerformanceGoal identified by `id`. Provide the unified PerformanceGoal fields to change in the request body.
+        Updates the PerformanceGoal identified by `id`. Provide the unified PerformanceGoal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2324,7 +2324,7 @@ class Performance(BaseSDK):
     ) -> operations.UpdatePerformanceGoalResponse:
         r"""Update a goal
 
-        Updates the PerformanceGoal identified by `id`. Provide the unified PerformanceGoal fields to change in the request body.
+        Updates the PerformanceGoal identified by `id`. Provide the unified PerformanceGoal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2421,7 +2421,7 @@ class Performance(BaseSDK):
     ) -> operations.UpdatePerformanceGoalResponse:
         r"""Update a goal
 
-        Updates the PerformanceGoal identified by `id`. Provide the unified PerformanceGoal fields to change in the request body.
+        Updates the PerformanceGoal identified by `id`. Provide the unified PerformanceGoal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

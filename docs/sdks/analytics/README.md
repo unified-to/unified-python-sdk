@@ -25,7 +25,7 @@
 
 ## create_analytics_event
 
-Creates a AnalyticsEvent. Provide the unified AnalyticsEvent fields in the request body; they are mapped to the provider's API. Returns the created AnalyticsEvent.
+Creates a AnalyticsEvent. Provide the unified AnalyticsEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AnalyticsEvent.
 
 ### Example Usage
 
@@ -46,13 +46,13 @@ with UnifiedTo(
         "analytics_event": {
             "created_at": parse_datetime("2023-06-21T03:13:22.954Z"),
             "event_type": shared.EventType.SCREEN_VIEW,
-            "id": "a470cadb-a284-49c7-82af-140248cf59a9",
+            "id": "705e72a9-01fb-4143-a8ec-1eea886ef849",
             "metadata": {
                 "key": {},
             },
             "name": "page_view",
             "page_url": "https://colossal-intellect.info/",
-            "updated_at": parse_datetime("2023-09-29T05:31:35.161Z"),
+            "updated_at": parse_datetime("2023-09-29T07:25:48.563Z"),
         },
         "connection_id": "<id>",
     })
@@ -83,7 +83,7 @@ with UnifiedTo(
 
 ## create_analytics_property
 
-Creates a AnalyticsProperty. Provide the unified AnalyticsProperty fields in the request body; they are mapped to the provider's API. Returns the created AnalyticsProperty.
+Creates a AnalyticsProperty. Provide the unified AnalyticsProperty fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AnalyticsProperty.
 
 ### Example Usage
 
@@ -104,10 +104,10 @@ with UnifiedTo(
         "analytics_property": {
             "created_at": parse_datetime("2021-09-05T19:04:58.430Z"),
             "currency": "USD",
-            "id": "a29e3a93-3b97-45ce-912d-5e9f2e35aab7",
+            "id": "735c2063-c98c-4970-8534-712c1550cbb5",
             "name": "Graham - Glover",
             "timezone": "UTC",
-            "updated_at": parse_datetime("2021-09-15T03:10:16.880Z"),
+            "updated_at": parse_datetime("2021-09-15T03:17:19.664Z"),
         },
         "connection_id": "<id>",
     })
@@ -138,7 +138,7 @@ with UnifiedTo(
 
 ## create_analytics_visitor
 
-Creates a AnalyticsVisitor. Provide the unified AnalyticsVisitor fields in the request body; they are mapped to the provider's API. Returns the created AnalyticsVisitor.
+Creates a AnalyticsVisitor. Provide the unified AnalyticsVisitor fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AnalyticsVisitor.
 
 ### Example Usage
 
@@ -160,13 +160,13 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-04-16T20:29:48.281Z"),
             "email": "madisen.jenkins@icloud.com",
             "first_seen_at": parse_datetime("2020-04-16T20:29:48.281Z"),
-            "id": "8153fcb0-ca1e-4720-97c9-a4120fd48043",
-            "last_seen_at": parse_datetime("2025-02-22T11:47:02.406Z"),
+            "id": "a0b14b9d-11e4-4ed4-9773-ea6d15ae3f81",
+            "last_seen_at": parse_datetime("2025-02-23T05:26:25.182Z"),
             "metadata": {
                 "segment": {},
             },
             "total_events": 2916.0,
-            "updated_at": parse_datetime("2025-08-15T00:35:43.836Z"),
+            "updated_at": parse_datetime("2025-08-15T19:58:49.144Z"),
         },
         "connection_id": "<id>",
     })
@@ -615,7 +615,7 @@ with UnifiedTo(
 
 ## patch_analytics_property
 
-Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body.
+Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -636,10 +636,10 @@ with UnifiedTo(
         "analytics_property": {
             "created_at": parse_datetime("2021-09-05T19:04:58.430Z"),
             "currency": "USD",
-            "id": "2dfc38c0-da96-44d9-8ac5-ec4d6e963473",
+            "id": "04b8e555-1778-4475-b8bb-66398c3b6b71",
             "name": "Graham - Glover",
             "timezone": "UTC",
-            "updated_at": parse_datetime("2021-09-15T03:10:16.880Z"),
+            "updated_at": parse_datetime("2021-09-15T03:17:19.664Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -671,7 +671,7 @@ with UnifiedTo(
 
 ## patch_analytics_visitor
 
-Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body.
+Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -693,13 +693,13 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-04-16T20:29:48.281Z"),
             "email": "madisen.jenkins@icloud.com",
             "first_seen_at": parse_datetime("2020-04-16T20:29:48.281Z"),
-            "id": "41c13775-e324-4368-90ac-e0d3018483a1",
-            "last_seen_at": parse_datetime("2025-02-22T11:47:02.413Z"),
+            "id": "e3308552-9b64-4d81-b6b4-43e5da1fe540",
+            "last_seen_at": parse_datetime("2025-02-23T05:26:25.188Z"),
             "metadata": {
                 "segment": {},
             },
             "total_events": 2916.0,
-            "updated_at": parse_datetime("2025-08-15T00:35:43.844Z"),
+            "updated_at": parse_datetime("2025-08-15T19:58:49.151Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -825,7 +825,7 @@ with UnifiedTo(
 
 ## update_analytics_property
 
-Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body.
+Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -846,10 +846,10 @@ with UnifiedTo(
         "analytics_property": {
             "created_at": parse_datetime("2021-09-05T19:04:58.430Z"),
             "currency": "USD",
-            "id": "2dfc38c0-da96-44d9-8ac5-ec4d6e963473",
+            "id": "04b8e555-1778-4475-b8bb-66398c3b6b71",
             "name": "Graham - Glover",
             "timezone": "UTC",
-            "updated_at": parse_datetime("2021-09-15T03:10:16.880Z"),
+            "updated_at": parse_datetime("2021-09-15T03:17:19.664Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -881,7 +881,7 @@ with UnifiedTo(
 
 ## update_analytics_visitor
 
-Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body.
+Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -903,13 +903,13 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-04-16T20:29:48.281Z"),
             "email": "madisen.jenkins@icloud.com",
             "first_seen_at": parse_datetime("2020-04-16T20:29:48.281Z"),
-            "id": "41c13775-e324-4368-90ac-e0d3018483a1",
-            "last_seen_at": parse_datetime("2025-02-22T11:47:02.413Z"),
+            "id": "e3308552-9b64-4d81-b6b4-43e5da1fe540",
+            "last_seen_at": parse_datetime("2025-02-23T05:26:25.188Z"),
             "metadata": {
                 "segment": {},
             },
             "total_events": 2916.0,
-            "updated_at": parse_datetime("2025-08-15T00:35:43.844Z"),
+            "updated_at": parse_datetime("2025-08-15T19:58:49.151Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

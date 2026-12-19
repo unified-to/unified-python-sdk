@@ -18,7 +18,7 @@
 
 ## create_dms_part
 
-Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the provider's API. Returns the created DmsPart.
+Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsPart.
 
 ### Example Usage
 
@@ -45,8 +45,8 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-07-02T08:18:03.858Z"),
             "currency": "USD",
             "description": "Cabin filter",
-            "id": "995dd8f2-4f7c-4b11-bb53-50fafb640d9c",
-            "last_sold_at": parse_datetime("2020-11-24T11:28:27.061Z"),
+            "id": "94f988d0-b3bb-4ffe-a61d-993f9de5360d",
+            "last_sold_at": parse_datetime("2020-11-24T12:57:59.860Z"),
             "list_price_amount": 39.61,
             "manufacturer_code": "TOY",
             "max_stock_quantity": 21.0,
@@ -59,7 +59,7 @@ with UnifiedTo(
             "quantity_on_order": 14.0,
             "source_code": "30",
             "trade_price_amount": 29.05,
-            "updated_at": parse_datetime("2023-12-04T09:25:18.017Z"),
+            "updated_at": parse_datetime("2023-12-04T22:16:34.785Z"),
         },
         "connection_id": "<id>",
     })
@@ -90,7 +90,7 @@ with UnifiedTo(
 
 ## create_plm_part
 
-Creates a PlmPart. Provide the unified PlmPart fields in the request body; they are mapped to the provider's API. Returns the created PlmPart.
+Creates a PlmPart. Provide the unified PlmPart fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmPart.
 
 ### Example Usage
 
@@ -113,10 +113,10 @@ with UnifiedTo(
             "description": "Aestivus talis tero ullam cruciamentum voluptatibus cumque degusto cui.",
             "document_ids": [],
             "file_ids": [],
-            "id": "43539c14-c7e2-4485-bd1d-1d0aa15addb6",
+            "id": "5141d268-3ba2-4b6b-ac22-bf6b2b5fcd0d",
             "is_assembly": False,
             "lifecycle_state": "Design",
-            "master_identifier": "4f3eaef8-3a75-4271-96e7-716e8bbf485d",
+            "master_identifier": "1bb3b705-2626-4515-ba4c-4619152f7723",
             "metadata": [],
             "name": "speedy PCB",
             "number": "PRT-009154",
@@ -126,7 +126,7 @@ with UnifiedTo(
             "status": shared.PlmPartStatus.IN_WORK,
             "type": shared.PlmPartType.SOFTWARE,
             "unit_of_measure": "EA",
-            "updated_at": parse_datetime("2021-04-21T08:58:32.969Z"),
+            "updated_at": parse_datetime("2021-04-21T15:22:04.453Z"),
             "url": "https://digital-pop.com",
         },
         "connection_id": "<id>",
@@ -344,7 +344,7 @@ with UnifiedTo(
 
 ## patch_dms_part
 
-Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body.
+Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -371,8 +371,8 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-07-02T08:18:03.858Z"),
             "currency": "USD",
             "description": "Cabin filter",
-            "id": "2d274fad-c028-419e-aeab-cccc42994dca",
-            "last_sold_at": parse_datetime("2020-11-24T11:28:27.062Z"),
+            "id": "8b3b7cf1-ab2f-4411-b903-e7b03ca8572e",
+            "last_sold_at": parse_datetime("2020-11-24T12:57:59.860Z"),
             "list_price_amount": 39.61,
             "manufacturer_code": "TOY",
             "max_stock_quantity": 21.0,
@@ -385,7 +385,7 @@ with UnifiedTo(
             "quantity_on_order": 14.0,
             "source_code": "30",
             "trade_price_amount": 29.05,
-            "updated_at": parse_datetime("2023-12-04T09:25:18.023Z"),
+            "updated_at": parse_datetime("2023-12-04T22:16:34.789Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -417,7 +417,7 @@ with UnifiedTo(
 
 ## patch_plm_part
 
-Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body.
+Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -440,10 +440,10 @@ with UnifiedTo(
             "description": "Aestivus talis tero ullam cruciamentum voluptatibus cumque degusto cui.",
             "document_ids": [],
             "file_ids": [],
-            "id": "cb971ace-84a5-46c1-9bdb-c489500099bf",
+            "id": "51697e1a-65c6-4775-a9cb-27f7aa093cee",
             "is_assembly": False,
             "lifecycle_state": "Design",
-            "master_identifier": "6bacdee2-0b5e-4822-9881-eb311fbabf55",
+            "master_identifier": "35148e90-b084-4699-8b34-c31d4f76cf73",
             "metadata": [],
             "name": "speedy PCB",
             "number": "PRT-009154",
@@ -453,7 +453,7 @@ with UnifiedTo(
             "status": shared.PlmPartStatus.IN_WORK,
             "type": shared.PlmPartType.SOFTWARE,
             "unit_of_measure": "EA",
-            "updated_at": parse_datetime("2021-04-21T08:58:32.972Z"),
+            "updated_at": parse_datetime("2021-04-21T15:22:04.455Z"),
             "url": "https://digital-pop.com",
         },
         "connection_id": "<id>",
@@ -533,7 +533,7 @@ with UnifiedTo(
 
 ## update_dms_part
 
-Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body.
+Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -560,8 +560,8 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-07-02T08:18:03.858Z"),
             "currency": "USD",
             "description": "Cabin filter",
-            "id": "2d274fad-c028-419e-aeab-cccc42994dca",
-            "last_sold_at": parse_datetime("2020-11-24T11:28:27.062Z"),
+            "id": "8b3b7cf1-ab2f-4411-b903-e7b03ca8572e",
+            "last_sold_at": parse_datetime("2020-11-24T12:57:59.860Z"),
             "list_price_amount": 39.61,
             "manufacturer_code": "TOY",
             "max_stock_quantity": 21.0,
@@ -574,7 +574,7 @@ with UnifiedTo(
             "quantity_on_order": 14.0,
             "source_code": "30",
             "trade_price_amount": 29.05,
-            "updated_at": parse_datetime("2023-12-04T09:25:18.023Z"),
+            "updated_at": parse_datetime("2023-12-04T22:16:34.789Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -606,7 +606,7 @@ with UnifiedTo(
 
 ## update_plm_part
 
-Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body.
+Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -629,10 +629,10 @@ with UnifiedTo(
             "description": "Aestivus talis tero ullam cruciamentum voluptatibus cumque degusto cui.",
             "document_ids": [],
             "file_ids": [],
-            "id": "cb971ace-84a5-46c1-9bdb-c489500099bf",
+            "id": "51697e1a-65c6-4775-a9cb-27f7aa093cee",
             "is_assembly": False,
             "lifecycle_state": "Design",
-            "master_identifier": "6bacdee2-0b5e-4822-9881-eb311fbabf55",
+            "master_identifier": "35148e90-b084-4699-8b34-c31d4f76cf73",
             "metadata": [],
             "name": "speedy PCB",
             "number": "PRT-009154",
@@ -642,7 +642,7 @@ with UnifiedTo(
             "status": shared.PlmPartStatus.IN_WORK,
             "type": shared.PlmPartType.SOFTWARE,
             "unit_of_measure": "EA",
-            "updated_at": parse_datetime("2021-04-21T08:58:32.972Z"),
+            "updated_at": parse_datetime("2021-04-21T15:22:04.455Z"),
             "url": "https://digital-pop.com",
         },
         "connection_id": "<id>",

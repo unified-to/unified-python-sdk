@@ -49,7 +49,7 @@
 
 ## create_lms_activity
 
-Creates a LmsActivity. Provide the unified LmsActivity fields in the request body; they are mapped to the provider's API. Returns the created LmsActivity.
+Creates a LmsActivity. Provide the unified LmsActivity fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsActivity.
 
 ### Example Usage
 
@@ -69,15 +69,15 @@ with UnifiedTo(
     res = unified_to.lms.create_lms_activity(request={
         "lms_activity": {
             "assigned_grade": "deserunt",
-            "completed_at": parse_datetime("2024-01-05T05:19:04.376Z"),
+            "completed_at": parse_datetime("2024-01-05T17:58:29.840Z"),
             "created_at": parse_datetime("2020-10-17T01:25:21.745Z"),
             "duration_minutes": 55.0,
-            "id": "28c95821-9b6c-4494-95f7-af05bfbc0d23",
+            "id": "c7031473-48b0-4069-9201-0cdb759ebbb9",
             "is_completed": True,
             "metadata": [],
             "progress_percentage": 100.0,
-            "started_at": parse_datetime("2021-04-30T04:53:25.343Z"),
-            "updated_at": parse_datetime("2022-02-12T10:09:25.528Z"),
+            "started_at": parse_datetime("2021-04-30T06:59:31.829Z"),
+            "updated_at": parse_datetime("2022-02-12T15:21:47.367Z"),
         },
         "connection_id": "<id>",
     })
@@ -108,7 +108,7 @@ with UnifiedTo(
 
 ## create_lms_class
 
-Creates a LmsClass. Provide the unified LmsClass fields in the request body; they are mapped to the provider's API. Returns the created LmsClass.
+Creates a LmsClass. Provide the unified LmsClass fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsClass.
 
 ### Example Usage
 
@@ -129,7 +129,7 @@ with UnifiedTo(
         "lms_class": {
             "created_at": parse_datetime("2020-02-20T14:48:51.845Z"),
             "description": "Animus callide corpus.",
-            "id": "0a5c5377-3876-4d97-9ecf-638b61c388c3",
+            "id": "77f9f84e-e032-459e-be3c-b38cb94bdc31",
             "instructors": [],
             "languages": [
                 "in",
@@ -151,7 +151,7 @@ with UnifiedTo(
             "metadata": [],
             "name": "sperno",
             "students": [],
-            "updated_at": parse_datetime("2025-09-20T07:25:31.267Z"),
+            "updated_at": parse_datetime("2025-09-21T03:16:24.798Z"),
         },
         "connection_id": "<id>",
     })
@@ -182,7 +182,7 @@ with UnifiedTo(
 
 ## create_lms_collection
 
-Creates a LmsCollection. Provide the unified LmsCollection fields in the request body; they are mapped to the provider's API. Returns the created LmsCollection.
+Creates a LmsCollection. Provide the unified LmsCollection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsCollection.
 
 ### Example Usage
 
@@ -203,7 +203,7 @@ with UnifiedTo(
         "lms_collection": {
             "created_at": parse_datetime("2019-08-19T14:40:29.227Z"),
             "description": "Defluo.",
-            "id": "49a09795-32bc-4114-b66a-abfb8890aa0c",
+            "id": "2461d7a6-5d5f-4efc-ae5f-1b9df56fc60d",
             "is_active": True,
             "media": [
                 {
@@ -220,7 +220,7 @@ with UnifiedTo(
             ],
             "metadata": [],
             "name": "spargo",
-            "updated_at": parse_datetime("2026-09-24T10:16:57.065Z"),
+            "updated_at": parse_datetime("2026-09-25T09:46:52.440Z"),
         },
         "connection_id": "<id>",
     })
@@ -251,7 +251,7 @@ with UnifiedTo(
 
 ## create_lms_content
 
-Creates a LmsContent. Provide the unified LmsContent fields in the request body; they are mapped to the provider's API. Returns the created LmsContent.
+Creates a LmsContent. Provide the unified LmsContent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsContent.
 
 ### Example Usage
 
@@ -277,7 +277,7 @@ with UnifiedTo(
             "description": "Adflicto despecto suppellex socius cresco.",
             "difficulty": "Beginner",
             "duration_minutes": 19.0,
-            "id": "6eb95b6f-f813-4ca0-9c59-caf2f5f2a539",
+            "id": "b0d141a3-412c-45f9-be1d-746e3e98196c",
             "instructors": [],
             "is_active": True,
             "languages": [
@@ -337,7 +337,7 @@ with UnifiedTo(
             "metadata": [],
             "name": "laboriosam",
             "provider_name": "Mraz - Keeling",
-            "published_at": parse_datetime("2022-09-21T06:38:54.636Z"),
+            "published_at": parse_datetime("2022-09-21T14:11:22.703Z"),
             "short_description": "Videlicet pauci.",
             "skills": [
                 "soleo",
@@ -352,7 +352,7 @@ with UnifiedTo(
             "tags": [
                 "audio",
             ],
-            "updated_at": parse_datetime("2022-10-23T00:34:29.609Z"),
+            "updated_at": parse_datetime("2022-10-23T08:27:31.843Z"),
         },
         "connection_id": "<id>",
     })
@@ -383,7 +383,7 @@ with UnifiedTo(
 
 ## create_lms_course
 
-Creates a LmsCourse. Provide the unified LmsCourse fields in the request body; they are mapped to the provider's API. Returns the created LmsCourse.
+Creates a LmsCourse. Provide the unified LmsCourse fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsCourse.
 
 ### Example Usage
 
@@ -410,7 +410,7 @@ with UnifiedTo(
             "currency": "DZD",
             "description": "Aut.",
             "duration_minutes": 148.0,
-            "id": "e9945466-fd97-4525-ae8e-29ca37601e8b",
+            "id": "848166d7-2836-4d0a-8ccd-f41865b19dbc",
             "instructors": [],
             "is_active": True,
             "is_private": False,
@@ -437,14 +437,14 @@ with UnifiedTo(
             "name": "vinco",
             "price_amount": 84.0,
             "provider_name": "Roberts Group",
-            "published_at": parse_datetime("2022-11-06T22:47:24.865Z"),
+            "published_at": parse_datetime("2022-11-06T23:17:21.085Z"),
             "skills": [
                 "aveho",
                 "via",
             ],
             "students": [],
             "time_estimate_minutes": 100.0,
-            "updated_at": parse_datetime("2023-02-14T17:27:08.294Z"),
+            "updated_at": parse_datetime("2023-02-14T19:31:48.038Z"),
         },
         "connection_id": "<id>",
     })
@@ -475,7 +475,7 @@ with UnifiedTo(
 
 ## create_lms_instructor
 
-Creates a LmsInstructor. Provide the unified LmsInstructor fields in the request body; they are mapped to the provider's API. Returns the created LmsInstructor.
+Creates a LmsInstructor. Provide the unified LmsInstructor fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsInstructor.
 
 ### Example Usage
 
@@ -499,7 +499,7 @@ with UnifiedTo(
                 {},
             ],
             "first_name": "Miranda",
-            "id": "d9e6c942-108e-4963-9578-a7918c28f8a2",
+            "id": "88150744-a6bb-4f1f-9ceb-eb631a10dd6b",
             "image_url": "https://avatars.githubusercontent.com/u/96902788",
             "last_name": "Turcotte",
             "metadata": [],
@@ -515,7 +515,7 @@ with UnifiedTo(
                 },
             ],
             "title": "Customer Brand Planner",
-            "updated_at": parse_datetime("2025-09-06T01:28:21.334Z"),
+            "updated_at": parse_datetime("2025-09-06T19:44:15.036Z"),
         },
         "connection_id": "<id>",
     })
@@ -546,7 +546,7 @@ with UnifiedTo(
 
 ## create_lms_student
 
-Creates a LmsStudent. Provide the unified LmsStudent fields in the request body; they are mapped to the provider's API. Returns the created LmsStudent.
+Creates a LmsStudent. Provide the unified LmsStudent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsStudent.
 
 ### Example Usage
 
@@ -578,7 +578,7 @@ with UnifiedTo(
                 {},
             ],
             "first_name": "Lazaro",
-            "id": "f1817ccf-bf9b-460b-a21f-161fa50695ff",
+            "id": "9026add9-0fcf-4336-956d-10e5b4813f4e",
             "image_url": "https://avatars.githubusercontent.com/u/3245424",
             "last_name": "Zulauf-Schowalter",
             "metadata": [],
@@ -597,7 +597,7 @@ with UnifiedTo(
                     "type": shared.LmsTelephoneType.FAX,
                 },
             ],
-            "updated_at": parse_datetime("2022-07-20T23:49:09.538Z"),
+            "updated_at": parse_datetime("2022-07-21T08:11:53.811Z"),
         },
         "connection_id": "<id>",
     })
@@ -1279,7 +1279,7 @@ with UnifiedTo(
 
 ## patch_lms_activity
 
-Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body.
+Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1299,15 +1299,15 @@ with UnifiedTo(
     res = unified_to.lms.patch_lms_activity(request={
         "lms_activity": {
             "assigned_grade": "deserunt",
-            "completed_at": parse_datetime("2024-01-05T05:19:04.378Z"),
+            "completed_at": parse_datetime("2024-01-05T17:58:29.843Z"),
             "created_at": parse_datetime("2020-10-17T01:25:21.745Z"),
             "duration_minutes": 55.0,
-            "id": "128664a2-2f37-42e5-8772-04bac9cf33f5",
+            "id": "6f34c14c-f48b-4512-8b92-da0a9bae6ba8",
             "is_completed": True,
             "metadata": [],
             "progress_percentage": 100.0,
-            "started_at": parse_datetime("2021-04-30T04:53:25.343Z"),
-            "updated_at": parse_datetime("2022-02-12T10:09:25.529Z"),
+            "started_at": parse_datetime("2021-04-30T06:59:31.829Z"),
+            "updated_at": parse_datetime("2022-02-12T15:21:47.368Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1339,7 +1339,7 @@ with UnifiedTo(
 
 ## patch_lms_class
 
-Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body.
+Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1360,7 +1360,7 @@ with UnifiedTo(
         "lms_class": {
             "created_at": parse_datetime("2020-02-20T14:48:51.845Z"),
             "description": "Animus callide corpus.",
-            "id": "d78bbab5-e920-41ed-9290-81c2d75a4c69",
+            "id": "72b9c9e8-8dfa-4646-8fd4-ee14b144042f",
             "instructors": [],
             "languages": [
                 "in",
@@ -1382,7 +1382,7 @@ with UnifiedTo(
             "metadata": [],
             "name": "sperno",
             "students": [],
-            "updated_at": parse_datetime("2025-09-20T07:25:31.277Z"),
+            "updated_at": parse_datetime("2025-09-21T03:16:24.804Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1414,7 +1414,7 @@ with UnifiedTo(
 
 ## patch_lms_collection
 
-Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body.
+Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1435,7 +1435,7 @@ with UnifiedTo(
         "lms_collection": {
             "created_at": parse_datetime("2019-08-19T14:40:29.227Z"),
             "description": "Defluo.",
-            "id": "2c055126-a936-4f57-9b16-d05a9df9f480",
+            "id": "a1d413d7-5ec1-4dff-bcca-da4e6d6faa56",
             "is_active": True,
             "media": [
                 {
@@ -1452,7 +1452,7 @@ with UnifiedTo(
             ],
             "metadata": [],
             "name": "spargo",
-            "updated_at": parse_datetime("2026-09-24T10:16:57.075Z"),
+            "updated_at": parse_datetime("2026-09-25T09:46:52.449Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1484,7 +1484,7 @@ with UnifiedTo(
 
 ## patch_lms_content
 
-Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body.
+Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1510,7 +1510,7 @@ with UnifiedTo(
             "description": "Adflicto despecto suppellex socius cresco.",
             "difficulty": "Beginner",
             "duration_minutes": 19.0,
-            "id": "a5f26883-ccdd-4a8b-b37b-96d3c71dd30b",
+            "id": "1bc2d88f-5b3c-4fb6-91c3-58810b2e8a0a",
             "instructors": [],
             "is_active": True,
             "languages": [
@@ -1570,7 +1570,7 @@ with UnifiedTo(
             "metadata": [],
             "name": "laboriosam",
             "provider_name": "Mraz - Keeling",
-            "published_at": parse_datetime("2022-09-21T06:38:54.641Z"),
+            "published_at": parse_datetime("2022-09-21T14:11:22.708Z"),
             "short_description": "Videlicet pauci.",
             "skills": [
                 "soleo",
@@ -1585,7 +1585,7 @@ with UnifiedTo(
             "tags": [
                 "audio",
             ],
-            "updated_at": parse_datetime("2022-10-23T00:34:29.613Z"),
+            "updated_at": parse_datetime("2022-10-23T08:27:31.849Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1617,7 +1617,7 @@ with UnifiedTo(
 
 ## patch_lms_course
 
-Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body.
+Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1644,7 +1644,7 @@ with UnifiedTo(
             "currency": "DZD",
             "description": "Aut.",
             "duration_minutes": 148.0,
-            "id": "18e92dd4-1165-4133-8caa-1ab750ba3fcb",
+            "id": "b7e8623c-7a1d-4973-808d-e059229f3acb",
             "instructors": [],
             "is_active": True,
             "is_private": False,
@@ -1671,14 +1671,14 @@ with UnifiedTo(
             "name": "vinco",
             "price_amount": 84.0,
             "provider_name": "Roberts Group",
-            "published_at": parse_datetime("2022-11-06T22:47:24.865Z"),
+            "published_at": parse_datetime("2022-11-06T23:17:21.086Z"),
             "skills": [
                 "aveho",
                 "via",
             ],
             "students": [],
             "time_estimate_minutes": 100.0,
-            "updated_at": parse_datetime("2023-02-14T17:27:08.295Z"),
+            "updated_at": parse_datetime("2023-02-14T19:31:48.039Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1710,7 +1710,7 @@ with UnifiedTo(
 
 ## patch_lms_instructor
 
-Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body.
+Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1734,7 +1734,7 @@ with UnifiedTo(
                 {},
             ],
             "first_name": "Miranda",
-            "id": "49ee0ad5-ae82-4044-aeeb-8c5b964e774e",
+            "id": "cf6afc3e-44eb-42af-8e1a-fd8299ab91e0",
             "image_url": "https://avatars.githubusercontent.com/u/96902788",
             "last_name": "Turcotte",
             "metadata": [],
@@ -1750,7 +1750,7 @@ with UnifiedTo(
                 },
             ],
             "title": "Customer Brand Planner",
-            "updated_at": parse_datetime("2025-09-06T01:28:21.339Z"),
+            "updated_at": parse_datetime("2025-09-06T19:44:15.040Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1782,7 +1782,7 @@ with UnifiedTo(
 
 ## patch_lms_student
 
-Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body.
+Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1814,7 +1814,7 @@ with UnifiedTo(
                 {},
             ],
             "first_name": "Lazaro",
-            "id": "c6270e9d-4ae3-4f99-8cd5-cfc3b8ff0168",
+            "id": "acb7f9d4-b851-4b4e-a645-f925281bdba9",
             "image_url": "https://avatars.githubusercontent.com/u/3245424",
             "last_name": "Zulauf-Schowalter",
             "metadata": [],
@@ -1833,7 +1833,7 @@ with UnifiedTo(
                     "type": shared.LmsTelephoneType.FAX,
                 },
             ],
-            "updated_at": parse_datetime("2022-07-20T23:49:09.541Z"),
+            "updated_at": parse_datetime("2022-07-21T08:11:53.814Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2194,7 +2194,7 @@ with UnifiedTo(
 
 ## update_lms_activity
 
-Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body.
+Updates the LmsActivity identified by `id`. Provide the unified LmsActivity fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2214,15 +2214,15 @@ with UnifiedTo(
     res = unified_to.lms.update_lms_activity(request={
         "lms_activity": {
             "assigned_grade": "deserunt",
-            "completed_at": parse_datetime("2024-01-05T05:19:04.378Z"),
+            "completed_at": parse_datetime("2024-01-05T17:58:29.843Z"),
             "created_at": parse_datetime("2020-10-17T01:25:21.745Z"),
             "duration_minutes": 55.0,
-            "id": "128664a2-2f37-42e5-8772-04bac9cf33f5",
+            "id": "6f34c14c-f48b-4512-8b92-da0a9bae6ba8",
             "is_completed": True,
             "metadata": [],
             "progress_percentage": 100.0,
-            "started_at": parse_datetime("2021-04-30T04:53:25.343Z"),
-            "updated_at": parse_datetime("2022-02-12T10:09:25.529Z"),
+            "started_at": parse_datetime("2021-04-30T06:59:31.829Z"),
+            "updated_at": parse_datetime("2022-02-12T15:21:47.368Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2254,7 +2254,7 @@ with UnifiedTo(
 
 ## update_lms_class
 
-Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body.
+Updates the LmsClass identified by `id`. Provide the unified LmsClass fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2275,7 +2275,7 @@ with UnifiedTo(
         "lms_class": {
             "created_at": parse_datetime("2020-02-20T14:48:51.845Z"),
             "description": "Animus callide corpus.",
-            "id": "d78bbab5-e920-41ed-9290-81c2d75a4c69",
+            "id": "72b9c9e8-8dfa-4646-8fd4-ee14b144042f",
             "instructors": [],
             "languages": [
                 "in",
@@ -2297,7 +2297,7 @@ with UnifiedTo(
             "metadata": [],
             "name": "sperno",
             "students": [],
-            "updated_at": parse_datetime("2025-09-20T07:25:31.277Z"),
+            "updated_at": parse_datetime("2025-09-21T03:16:24.804Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2329,7 +2329,7 @@ with UnifiedTo(
 
 ## update_lms_collection
 
-Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body.
+Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2350,7 +2350,7 @@ with UnifiedTo(
         "lms_collection": {
             "created_at": parse_datetime("2019-08-19T14:40:29.227Z"),
             "description": "Defluo.",
-            "id": "2c055126-a936-4f57-9b16-d05a9df9f480",
+            "id": "a1d413d7-5ec1-4dff-bcca-da4e6d6faa56",
             "is_active": True,
             "media": [
                 {
@@ -2367,7 +2367,7 @@ with UnifiedTo(
             ],
             "metadata": [],
             "name": "spargo",
-            "updated_at": parse_datetime("2026-09-24T10:16:57.075Z"),
+            "updated_at": parse_datetime("2026-09-25T09:46:52.449Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2399,7 +2399,7 @@ with UnifiedTo(
 
 ## update_lms_content
 
-Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body.
+Updates the LmsContent identified by `id`. Provide the unified LmsContent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2425,7 +2425,7 @@ with UnifiedTo(
             "description": "Adflicto despecto suppellex socius cresco.",
             "difficulty": "Beginner",
             "duration_minutes": 19.0,
-            "id": "a5f26883-ccdd-4a8b-b37b-96d3c71dd30b",
+            "id": "1bc2d88f-5b3c-4fb6-91c3-58810b2e8a0a",
             "instructors": [],
             "is_active": True,
             "languages": [
@@ -2485,7 +2485,7 @@ with UnifiedTo(
             "metadata": [],
             "name": "laboriosam",
             "provider_name": "Mraz - Keeling",
-            "published_at": parse_datetime("2022-09-21T06:38:54.641Z"),
+            "published_at": parse_datetime("2022-09-21T14:11:22.708Z"),
             "short_description": "Videlicet pauci.",
             "skills": [
                 "soleo",
@@ -2500,7 +2500,7 @@ with UnifiedTo(
             "tags": [
                 "audio",
             ],
-            "updated_at": parse_datetime("2022-10-23T00:34:29.613Z"),
+            "updated_at": parse_datetime("2022-10-23T08:27:31.849Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2532,7 +2532,7 @@ with UnifiedTo(
 
 ## update_lms_course
 
-Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body.
+Updates the LmsCourse identified by `id`. Provide the unified LmsCourse fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2559,7 +2559,7 @@ with UnifiedTo(
             "currency": "DZD",
             "description": "Aut.",
             "duration_minutes": 148.0,
-            "id": "18e92dd4-1165-4133-8caa-1ab750ba3fcb",
+            "id": "b7e8623c-7a1d-4973-808d-e059229f3acb",
             "instructors": [],
             "is_active": True,
             "is_private": False,
@@ -2586,14 +2586,14 @@ with UnifiedTo(
             "name": "vinco",
             "price_amount": 84.0,
             "provider_name": "Roberts Group",
-            "published_at": parse_datetime("2022-11-06T22:47:24.865Z"),
+            "published_at": parse_datetime("2022-11-06T23:17:21.086Z"),
             "skills": [
                 "aveho",
                 "via",
             ],
             "students": [],
             "time_estimate_minutes": 100.0,
-            "updated_at": parse_datetime("2023-02-14T17:27:08.295Z"),
+            "updated_at": parse_datetime("2023-02-14T19:31:48.039Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2625,7 +2625,7 @@ with UnifiedTo(
 
 ## update_lms_instructor
 
-Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body.
+Updates the LmsInstructor identified by `id`. Provide the unified LmsInstructor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2649,7 +2649,7 @@ with UnifiedTo(
                 {},
             ],
             "first_name": "Miranda",
-            "id": "49ee0ad5-ae82-4044-aeeb-8c5b964e774e",
+            "id": "cf6afc3e-44eb-42af-8e1a-fd8299ab91e0",
             "image_url": "https://avatars.githubusercontent.com/u/96902788",
             "last_name": "Turcotte",
             "metadata": [],
@@ -2665,7 +2665,7 @@ with UnifiedTo(
                 },
             ],
             "title": "Customer Brand Planner",
-            "updated_at": parse_datetime("2025-09-06T01:28:21.339Z"),
+            "updated_at": parse_datetime("2025-09-06T19:44:15.040Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2697,7 +2697,7 @@ with UnifiedTo(
 
 ## update_lms_student
 
-Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body.
+Updates the LmsStudent identified by `id`. Provide the unified LmsStudent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2729,7 +2729,7 @@ with UnifiedTo(
                 {},
             ],
             "first_name": "Lazaro",
-            "id": "c6270e9d-4ae3-4f99-8cd5-cfc3b8ff0168",
+            "id": "acb7f9d4-b851-4b4e-a645-f925281bdba9",
             "image_url": "https://avatars.githubusercontent.com/u/3245424",
             "last_name": "Zulauf-Schowalter",
             "metadata": [],
@@ -2748,7 +2748,7 @@ with UnifiedTo(
                     "type": shared.LmsTelephoneType.FAX,
                 },
             ],
-            "updated_at": parse_datetime("2022-07-20T23:49:09.541Z"),
+            "updated_at": parse_datetime("2022-07-21T08:11:53.814Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

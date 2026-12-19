@@ -31,7 +31,7 @@
 
 ## create_plm_bomline
 
-Creates a PlmBomline. Provide the unified PlmBomline fields in the request body; they are mapped to the provider's API. Returns the created PlmBomline.
+Creates a PlmBomline. Provide the unified PlmBomline fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmBomline.
 
 ### Example Usage
 
@@ -52,11 +52,11 @@ with UnifiedTo(
         "plm_bomline": {
             "created_at": parse_datetime("2022-04-02T07:09:29.598Z"),
             "effective_at": parse_datetime("2022-04-02T07:09:29.598Z"),
-            "id": "74fc1fbc-498f-4a5d-9d6f-d80b222f291f",
+            "id": "9c16be40-584e-4e64-a01b-e09274bcbab8",
             "quantity": 7.0,
             "reference_designators": [],
             "unit_of_measure": "EA",
-            "updated_at": parse_datetime("2023-04-27T16:15:08.846Z"),
+            "updated_at": parse_datetime("2023-04-27T21:45:27.296Z"),
         },
         "connection_id": "<id>",
     })
@@ -87,7 +87,7 @@ with UnifiedTo(
 
 ## create_plm_change
 
-Creates a PlmChange. Provide the unified PlmChange fields in the request body; they are mapped to the provider's API. Returns the created PlmChange.
+Creates a PlmChange. Provide the unified PlmChange fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmChange.
 
 ### Example Usage
 
@@ -109,14 +109,14 @@ with UnifiedTo(
             "affected_items": [],
             "created_at": parse_datetime("2021-08-02T05:58:32.287Z"),
             "description": "Adipiscor callide caelestis vigilo.",
-            "id": "bcbdad86-1187-4089-b1e9-7ad3646f34a0",
+            "id": "052265f3-56a9-4aed-821a-3c73749872c4",
             "metadata": [],
             "name": "Update planula",
             "number": "ECO-6591",
             "priority": "Medium",
             "status": shared.PlmChangeStatus.IN_REVIEW,
             "type": shared.PlmChangeType.ORDER,
-            "updated_at": parse_datetime("2026-10-30T13:01:01.260Z"),
+            "updated_at": parse_datetime("2026-10-31T12:41:00.589Z"),
             "url": "https://candid-integer.org/",
         },
         "connection_id": "<id>",
@@ -148,7 +148,7 @@ with UnifiedTo(
 
 ## create_plm_document
 
-Creates a PlmDocument. Provide the unified PlmDocument fields in the request body; they are mapped to the provider's API. Returns the created PlmDocument.
+Creates a PlmDocument. Provide the unified PlmDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmDocument.
 
 ### Example Usage
 
@@ -169,9 +169,9 @@ with UnifiedTo(
         "plm_document": {
             "created_at": parse_datetime("2020-10-16T01:44:30.293Z"),
             "file_ids": [],
-            "id": "237a8dc3-851a-4c7c-bed8-c51a5e99ed17",
+            "id": "1dfb08f6-4743-47d3-8733-39de1f92db9a",
             "lifecycle_state": "Under Review",
-            "master_identifier": "325b9b31-5c52-4572-b509-12ee515f0d72",
+            "master_identifier": "1bac6a4d-22a2-4875-9339-2a07aba92849",
             "metadata": [],
             "name": "Procedure going",
             "number": "DOC-086886",
@@ -179,7 +179,7 @@ with UnifiedTo(
             "revision": "C",
             "status": shared.PlmDocumentStatus.IN_REVIEW,
             "type": shared.PlmDocumentType.PROCEDURE,
-            "updated_at": parse_datetime("2026-10-11T02:00:09.947Z"),
+            "updated_at": parse_datetime("2026-10-12T01:32:12.350Z"),
             "url": "https://young-corporation.name",
         },
         "connection_id": "<id>",
@@ -211,7 +211,7 @@ with UnifiedTo(
 
 ## create_plm_part
 
-Creates a PlmPart. Provide the unified PlmPart fields in the request body; they are mapped to the provider's API. Returns the created PlmPart.
+Creates a PlmPart. Provide the unified PlmPart fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmPart.
 
 ### Example Usage
 
@@ -234,10 +234,10 @@ with UnifiedTo(
             "description": "Aestivus talis tero ullam cruciamentum voluptatibus cumque degusto cui.",
             "document_ids": [],
             "file_ids": [],
-            "id": "43539c14-c7e2-4485-bd1d-1d0aa15addb6",
+            "id": "5141d268-3ba2-4b6b-ac22-bf6b2b5fcd0d",
             "is_assembly": False,
             "lifecycle_state": "Design",
-            "master_identifier": "4f3eaef8-3a75-4271-96e7-716e8bbf485d",
+            "master_identifier": "1bb3b705-2626-4515-ba4c-4619152f7723",
             "metadata": [],
             "name": "speedy PCB",
             "number": "PRT-009154",
@@ -247,7 +247,7 @@ with UnifiedTo(
             "status": shared.PlmPartStatus.IN_WORK,
             "type": shared.PlmPartType.SOFTWARE,
             "unit_of_measure": "EA",
-            "updated_at": parse_datetime("2021-04-21T08:58:32.969Z"),
+            "updated_at": parse_datetime("2021-04-21T15:22:04.453Z"),
             "url": "https://digital-pop.com",
         },
         "connection_id": "<id>",
@@ -744,7 +744,7 @@ with UnifiedTo(
 
 ## patch_plm_bomline
 
-Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body.
+Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -765,11 +765,11 @@ with UnifiedTo(
         "plm_bomline": {
             "created_at": parse_datetime("2022-04-02T07:09:29.598Z"),
             "effective_at": parse_datetime("2022-04-02T07:09:29.598Z"),
-            "id": "f98d6c3f-d9ed-445a-8ac6-5d20d3a244d8",
+            "id": "6d4531d0-1508-476b-911d-eeac1c311119",
             "quantity": 7.0,
             "reference_designators": [],
             "unit_of_measure": "EA",
-            "updated_at": parse_datetime("2023-04-27T16:15:08.847Z"),
+            "updated_at": parse_datetime("2023-04-27T21:45:27.297Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -801,7 +801,7 @@ with UnifiedTo(
 
 ## patch_plm_change
 
-Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body.
+Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -823,14 +823,14 @@ with UnifiedTo(
             "affected_items": [],
             "created_at": parse_datetime("2021-08-02T05:58:32.287Z"),
             "description": "Adipiscor callide caelestis vigilo.",
-            "id": "b6b76413-6127-48a3-a886-2932af78b240",
+            "id": "2261195d-3d18-48b7-bc8a-a1db356a2e53",
             "metadata": [],
             "name": "Update planula",
             "number": "ECO-6591",
             "priority": "Medium",
             "status": shared.PlmChangeStatus.IN_REVIEW,
             "type": shared.PlmChangeType.ORDER,
-            "updated_at": parse_datetime("2026-10-30T13:01:01.269Z"),
+            "updated_at": parse_datetime("2026-10-31T12:41:00.596Z"),
             "url": "https://candid-integer.org/",
         },
         "connection_id": "<id>",
@@ -863,7 +863,7 @@ with UnifiedTo(
 
 ## patch_plm_document
 
-Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body.
+Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -884,9 +884,9 @@ with UnifiedTo(
         "plm_document": {
             "created_at": parse_datetime("2020-10-16T01:44:30.293Z"),
             "file_ids": [],
-            "id": "bfe88a21-7dc2-46b6-9105-78a279b9c3c1",
+            "id": "e508e294-9bda-4ce6-8064-2552937efdc3",
             "lifecycle_state": "Under Review",
-            "master_identifier": "2a572317-87a8-487f-8a1b-a1fc7ec7cac2",
+            "master_identifier": "87069310-ced3-4175-a735-221c6b2d9cb8",
             "metadata": [],
             "name": "Procedure going",
             "number": "DOC-086886",
@@ -894,7 +894,7 @@ with UnifiedTo(
             "revision": "C",
             "status": shared.PlmDocumentStatus.IN_REVIEW,
             "type": shared.PlmDocumentType.PROCEDURE,
-            "updated_at": parse_datetime("2026-10-11T02:00:09.954Z"),
+            "updated_at": parse_datetime("2026-10-12T01:32:12.356Z"),
             "url": "https://young-corporation.name",
         },
         "connection_id": "<id>",
@@ -927,7 +927,7 @@ with UnifiedTo(
 
 ## patch_plm_part
 
-Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body.
+Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -950,10 +950,10 @@ with UnifiedTo(
             "description": "Aestivus talis tero ullam cruciamentum voluptatibus cumque degusto cui.",
             "document_ids": [],
             "file_ids": [],
-            "id": "cb971ace-84a5-46c1-9bdb-c489500099bf",
+            "id": "51697e1a-65c6-4775-a9cb-27f7aa093cee",
             "is_assembly": False,
             "lifecycle_state": "Design",
-            "master_identifier": "6bacdee2-0b5e-4822-9881-eb311fbabf55",
+            "master_identifier": "35148e90-b084-4699-8b34-c31d4f76cf73",
             "metadata": [],
             "name": "speedy PCB",
             "number": "PRT-009154",
@@ -963,7 +963,7 @@ with UnifiedTo(
             "status": shared.PlmPartStatus.IN_WORK,
             "type": shared.PlmPartType.SOFTWARE,
             "unit_of_measure": "EA",
-            "updated_at": parse_datetime("2021-04-21T08:58:32.972Z"),
+            "updated_at": parse_datetime("2021-04-21T15:22:04.455Z"),
             "url": "https://digital-pop.com",
         },
         "connection_id": "<id>",
@@ -1090,7 +1090,7 @@ with UnifiedTo(
 
 ## update_plm_bomline
 
-Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body.
+Updates the PlmBomline identified by `id`. Provide the unified PlmBomline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1111,11 +1111,11 @@ with UnifiedTo(
         "plm_bomline": {
             "created_at": parse_datetime("2022-04-02T07:09:29.598Z"),
             "effective_at": parse_datetime("2022-04-02T07:09:29.598Z"),
-            "id": "f98d6c3f-d9ed-445a-8ac6-5d20d3a244d8",
+            "id": "6d4531d0-1508-476b-911d-eeac1c311119",
             "quantity": 7.0,
             "reference_designators": [],
             "unit_of_measure": "EA",
-            "updated_at": parse_datetime("2023-04-27T16:15:08.847Z"),
+            "updated_at": parse_datetime("2023-04-27T21:45:27.297Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1147,7 +1147,7 @@ with UnifiedTo(
 
 ## update_plm_change
 
-Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body.
+Updates the PlmChange identified by `id`. Provide the unified PlmChange fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1169,14 +1169,14 @@ with UnifiedTo(
             "affected_items": [],
             "created_at": parse_datetime("2021-08-02T05:58:32.287Z"),
             "description": "Adipiscor callide caelestis vigilo.",
-            "id": "b6b76413-6127-48a3-a886-2932af78b240",
+            "id": "2261195d-3d18-48b7-bc8a-a1db356a2e53",
             "metadata": [],
             "name": "Update planula",
             "number": "ECO-6591",
             "priority": "Medium",
             "status": shared.PlmChangeStatus.IN_REVIEW,
             "type": shared.PlmChangeType.ORDER,
-            "updated_at": parse_datetime("2026-10-30T13:01:01.269Z"),
+            "updated_at": parse_datetime("2026-10-31T12:41:00.596Z"),
             "url": "https://candid-integer.org/",
         },
         "connection_id": "<id>",
@@ -1209,7 +1209,7 @@ with UnifiedTo(
 
 ## update_plm_document
 
-Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body.
+Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1230,9 +1230,9 @@ with UnifiedTo(
         "plm_document": {
             "created_at": parse_datetime("2020-10-16T01:44:30.293Z"),
             "file_ids": [],
-            "id": "bfe88a21-7dc2-46b6-9105-78a279b9c3c1",
+            "id": "e508e294-9bda-4ce6-8064-2552937efdc3",
             "lifecycle_state": "Under Review",
-            "master_identifier": "2a572317-87a8-487f-8a1b-a1fc7ec7cac2",
+            "master_identifier": "87069310-ced3-4175-a735-221c6b2d9cb8",
             "metadata": [],
             "name": "Procedure going",
             "number": "DOC-086886",
@@ -1240,7 +1240,7 @@ with UnifiedTo(
             "revision": "C",
             "status": shared.PlmDocumentStatus.IN_REVIEW,
             "type": shared.PlmDocumentType.PROCEDURE,
-            "updated_at": parse_datetime("2026-10-11T02:00:09.954Z"),
+            "updated_at": parse_datetime("2026-10-12T01:32:12.356Z"),
             "url": "https://young-corporation.name",
         },
         "connection_id": "<id>",
@@ -1273,7 +1273,7 @@ with UnifiedTo(
 
 ## update_plm_part
 
-Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body.
+Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1296,10 +1296,10 @@ with UnifiedTo(
             "description": "Aestivus talis tero ullam cruciamentum voluptatibus cumque degusto cui.",
             "document_ids": [],
             "file_ids": [],
-            "id": "cb971ace-84a5-46c1-9bdb-c489500099bf",
+            "id": "51697e1a-65c6-4775-a9cb-27f7aa093cee",
             "is_assembly": False,
             "lifecycle_state": "Design",
-            "master_identifier": "6bacdee2-0b5e-4822-9881-eb311fbabf55",
+            "master_identifier": "35148e90-b084-4699-8b34-c31d4f76cf73",
             "metadata": [],
             "name": "speedy PCB",
             "number": "PRT-009154",
@@ -1309,7 +1309,7 @@ with UnifiedTo(
             "status": shared.PlmPartStatus.IN_WORK,
             "type": shared.PlmPartType.SOFTWARE,
             "unit_of_measure": "EA",
-            "updated_at": parse_datetime("2021-04-21T08:58:32.972Z"),
+            "updated_at": parse_datetime("2021-04-21T15:22:04.455Z"),
             "url": "https://digital-pop.com",
         },
         "connection_id": "<id>",

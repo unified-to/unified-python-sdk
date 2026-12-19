@@ -44,7 +44,7 @@
 
 ## create_crm_company
 
-Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to the provider's API. Returns the created CrmCompany.
+Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmCompany.
 
 ### Example Usage
 
@@ -92,7 +92,7 @@ with UnifiedTo(
                 },
             ],
             "employees": 4177.0,
-            "id": "c2366d8b-bad7-4643-ad33-a49b165a368e",
+            "id": "c0437c3f-b956-4b6f-96ec-09381beeceeb",
             "industry": "Accounts",
             "is_active": True,
             "link_urls": [
@@ -105,7 +105,7 @@ with UnifiedTo(
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CrmMetadataFormat.TEXT,
-                    "id": "ba57805d-eeae-409f-b170-56eee9b771ce",
+                    "id": "6445804b-058b-45c5-9405-f43b40c3ea24",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "crur",
@@ -124,7 +124,7 @@ with UnifiedTo(
                 },
             ],
             "timezone": "Australia/Hobart",
-            "updated_at": parse_datetime("2025-04-15T10:02:16.387Z"),
+            "updated_at": parse_datetime("2025-04-16T04:08:55.244Z"),
             "websites": [
                 "https://www.muellergroup.com",
             ],
@@ -158,7 +158,7 @@ with UnifiedTo(
 
 ## create_crm_contact
 
-Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to the provider's API. Returns the created CrmContact.
+Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmContact.
 
 ### Example Usage
 
@@ -195,7 +195,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Alexandro",
-            "id": "6a33137b-00f7-4970-a096-d8bd0ef2129c",
+            "id": "2be10452-ea90-4ba6-925e-20d1de779190",
             "image_url": "https://avatars.githubusercontent.com/u/26594214",
             "last_name": "Kuphal",
             "link_urls": [
@@ -207,7 +207,7 @@ with UnifiedTo(
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CrmMetadataFormat.TEXT,
-                    "id": "f4073024-7568-43b2-bc52-455e0aa8b3d2",
+                    "id": "49cc283f-49b5-4a95-a914-05455031c3ae",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "amplus",
@@ -225,7 +225,7 @@ with UnifiedTo(
                 },
             ],
             "title": "Direct Infrastructure Administrator",
-            "updated_at": parse_datetime("2021-02-25T16:02:28.462Z"),
+            "updated_at": parse_datetime("2021-02-25T16:39:02.001Z"),
         },
         "connection_id": "<id>",
     })
@@ -256,7 +256,7 @@ with UnifiedTo(
 
 ## create_crm_deal
 
-Creates a CrmDeal. Provide the unified CrmDeal fields in the request body; they are mapped to the provider's API. Returns the created CrmDeal.
+Creates a CrmDeal. Provide the unified CrmDeal fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmDeal.
 
 ### Example Usage
 
@@ -276,19 +276,19 @@ with UnifiedTo(
     res = unified_to.crm.create_crm_deal(request={
         "crm_deal": {
             "amount": 98162.0,
-            "closed_at": parse_datetime("2024-03-22T10:43:28.441Z"),
-            "closing_at": parse_datetime("2025-10-08T11:54:04.399Z"),
+            "closed_at": parse_datetime("2024-03-22T15:45:31.709Z"),
+            "closing_at": parse_datetime("2025-10-09T03:47:46.667Z"),
             "created_at": parse_datetime("2023-07-04T12:48:48.470Z"),
             "currency": "USD",
             "description": "Trans tubineus adfectus cubo causa suus.",
-            "id": "7857c75e-f4ad-49c1-ba84-179c44d64cbc",
+            "id": "66ad2a00-5858-462e-9dcc-919122e6b59b",
             "metadata": [
                 {
                     "extra_data": {
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CrmMetadataFormat.TEXT,
-                    "id": "d99a844c-4eb3-4112-bf5e-dedde803680b",
+                    "id": "9b58ad5c-cf48-4489-971a-61a532fa3b53",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "tandem",
@@ -301,7 +301,7 @@ with UnifiedTo(
                 "sol",
                 "odit",
             ],
-            "updated_at": parse_datetime("2024-11-03T06:41:08.958Z"),
+            "updated_at": parse_datetime("2024-11-03T16:03:38.824Z"),
             "won_reason": "Libero soleo cetera unus caterva.",
         },
         "connection_id": "<id>",
@@ -333,7 +333,7 @@ with UnifiedTo(
 
 ## create_crm_event
 
-Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the provider's API. Returns the created CrmEvent.
+Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmEvent.
 
 ### Example Usage
 
@@ -355,13 +355,13 @@ with UnifiedTo(
             "call": {
                 "description": "Accusantium attero deludo.",
                 "duration": 64.0,
-                "start_at": parse_datetime("2025-01-20T19:26:12.618Z"),
+                "start_at": parse_datetime("2025-01-21T12:30:24.783Z"),
             },
             "created_at": parse_datetime("2020-07-14T04:53:23.784Z"),
-            "id": "438a3cf7-4193-4014-8bff-87b93aaf5d52",
+            "id": "91957d92-2cdd-4d44-8b99-81737aaf43a9",
             "metadata": [],
             "type": shared.CrmEventType.CALL,
-            "updated_at": parse_datetime("2026-12-08T06:18:22.285Z"),
+            "updated_at": parse_datetime("2026-12-09T06:28:15.658Z"),
         },
         "connection_id": "<id>",
     })
@@ -392,7 +392,7 @@ with UnifiedTo(
 
 ## create_crm_lead
 
-Creates a CrmLead. Provide the unified CrmLead fields in the request body; they are mapped to the provider's API. Returns the created CrmLead.
+Creates a CrmLead. Provide the unified CrmLead fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmLead.
 
 ### Example Usage
 
@@ -428,7 +428,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Robbie",
-            "id": "d5cc13a0-32e8-43c6-b91a-f7bcfdc91438",
+            "id": "6a276d57-8db7-43d5-8c4e-d9609d1dd1d5",
             "is_active": True,
             "last_name": "Wiegand",
             "link_urls": [
@@ -440,7 +440,7 @@ with UnifiedTo(
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CrmMetadataFormat.TEXT,
-                    "id": "8a0b45b8-c060-4bcd-985c-56ea407bf7d3",
+                    "id": "cabc2f0d-67b2-4db3-9ca6-a56f4a08928c",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "tripudio",
@@ -464,7 +464,7 @@ with UnifiedTo(
                 },
             ],
             "title": "Future Response Specialist",
-            "updated_at": parse_datetime("2020-05-22T20:01:01.296Z"),
+            "updated_at": parse_datetime("2020-05-22T22:04:58.394Z"),
         },
         "connection_id": "<id>",
     })
@@ -495,7 +495,7 @@ with UnifiedTo(
 
 ## create_crm_pipeline
 
-Creates a CrmPipeline. Provide the unified CrmPipeline fields in the request body; they are mapped to the provider's API. Returns the created CrmPipeline.
+Creates a CrmPipeline. Provide the unified CrmPipeline fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmPipeline.
 
 ### Example Usage
 
@@ -517,7 +517,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-12-28T13:45:38.446Z"),
             "deal_probability": 99.0,
             "display_order": 8.0,
-            "id": "ec4d68cd-d1b4-4dbd-9993-6d8c88ba6b5a",
+            "id": "ac0ce5aa-f8b7-4583-9e01-03b573fd1c2c",
             "is_active": True,
             "metadata": [],
             "name": "Bespoke Steel Chicken",
@@ -527,13 +527,13 @@ with UnifiedTo(
                     "created_at": parse_datetime("2022-12-28T13:45:38.446Z"),
                     "deal_probability": 84.0,
                     "display_order": 72.0,
-                    "id": "c2ffbc58-704a-442f-b789-c2abe2f5612b",
+                    "id": "d3bd18a2-fd61-449c-bd02-21e61bfee5b7",
                     "is_closed": True,
                     "name": "Barba.",
-                    "updated_at": parse_datetime("2025-11-21T20:28:32.031Z"),
+                    "updated_at": parse_datetime("2025-11-22T14:11:50.720Z"),
                 },
             ],
-            "updated_at": parse_datetime("2025-12-14T11:37:14.687Z"),
+            "updated_at": parse_datetime("2025-12-15T05:43:16.407Z"),
         },
         "connection_id": "<id>",
     })
@@ -1168,7 +1168,7 @@ with UnifiedTo(
 
 ## patch_crm_company
 
-Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body.
+Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1216,7 +1216,7 @@ with UnifiedTo(
                 },
             ],
             "employees": 4177.0,
-            "id": "da3a0e1b-3aa4-4ddb-8059-ef5f5eb42579",
+            "id": "b296c3a5-e942-4d56-bd52-354fcf08f53e",
             "industry": "Accounts",
             "is_active": True,
             "link_urls": [
@@ -1229,7 +1229,7 @@ with UnifiedTo(
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CrmMetadataFormat.TEXT,
-                    "id": "27ab01a2-5f36-47ec-9f72-9d998711bf6e",
+                    "id": "4d4922f5-f7c3-4214-afc6-05afd92e4ab7",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "crur",
@@ -1248,7 +1248,7 @@ with UnifiedTo(
                 },
             ],
             "timezone": "Australia/Hobart",
-            "updated_at": parse_datetime("2025-04-15T10:02:16.397Z"),
+            "updated_at": parse_datetime("2025-04-16T04:08:55.251Z"),
             "websites": [
                 "https://www.muellergroup.com",
             ],
@@ -1283,7 +1283,7 @@ with UnifiedTo(
 
 ## patch_crm_contact
 
-Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body.
+Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1320,7 +1320,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Alexandro",
-            "id": "91174b51-31c3-4196-8a24-62ec7ec8b840",
+            "id": "bf3e4a71-2016-436d-9942-59e1c6f10d68",
             "image_url": "https://avatars.githubusercontent.com/u/26594214",
             "last_name": "Kuphal",
             "link_urls": [
@@ -1332,7 +1332,7 @@ with UnifiedTo(
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CrmMetadataFormat.TEXT,
-                    "id": "f868252c-3d9e-4f7b-b77a-b21a12e77f82",
+                    "id": "33ebf844-0044-42bb-b25c-6aef805e110f",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "amplus",
@@ -1350,7 +1350,7 @@ with UnifiedTo(
                 },
             ],
             "title": "Direct Infrastructure Administrator",
-            "updated_at": parse_datetime("2021-02-25T16:02:28.463Z"),
+            "updated_at": parse_datetime("2021-02-25T16:39:02.001Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1382,7 +1382,7 @@ with UnifiedTo(
 
 ## patch_crm_deal
 
-Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body.
+Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1402,19 +1402,19 @@ with UnifiedTo(
     res = unified_to.crm.patch_crm_deal(request={
         "crm_deal": {
             "amount": 98162.0,
-            "closed_at": parse_datetime("2024-03-22T10:43:28.443Z"),
-            "closing_at": parse_datetime("2025-10-08T11:54:04.406Z"),
+            "closed_at": parse_datetime("2024-03-22T15:45:31.711Z"),
+            "closing_at": parse_datetime("2025-10-09T03:47:46.673Z"),
             "created_at": parse_datetime("2023-07-04T12:48:48.470Z"),
             "currency": "USD",
             "description": "Trans tubineus adfectus cubo causa suus.",
-            "id": "1dc9daa1-eb78-462c-be02-77f518ac9e52",
+            "id": "a4cc1a0d-d828-44a7-972d-b4b88efa43a8",
             "metadata": [
                 {
                     "extra_data": {
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CrmMetadataFormat.TEXT,
-                    "id": "5f2d9ce5-53bc-48e9-bd89-91395a0be221",
+                    "id": "524b2f4f-57b3-4dc2-9d28-cfd317d8d4af",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "tandem",
@@ -1427,7 +1427,7 @@ with UnifiedTo(
                 "sol",
                 "odit",
             ],
-            "updated_at": parse_datetime("2024-11-03T06:41:08.961Z"),
+            "updated_at": parse_datetime("2024-11-03T16:03:38.828Z"),
             "won_reason": "Libero soleo cetera unus caterva.",
         },
         "connection_id": "<id>",
@@ -1460,7 +1460,7 @@ with UnifiedTo(
 
 ## patch_crm_event
 
-Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body.
+Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1482,13 +1482,13 @@ with UnifiedTo(
             "call": {
                 "description": "Accusantium attero deludo.",
                 "duration": 64.0,
-                "start_at": parse_datetime("2025-01-20T19:26:12.632Z"),
+                "start_at": parse_datetime("2025-01-21T12:30:24.795Z"),
             },
             "created_at": parse_datetime("2020-07-14T04:53:23.784Z"),
-            "id": "d48b7f0f-0af0-48c0-96f6-d4d4b007cbcb",
+            "id": "95f8240b-cc16-4b5a-9157-3f15b1c62ef6",
             "metadata": [],
             "type": shared.CrmEventType.CALL,
-            "updated_at": parse_datetime("2026-12-08T06:18:22.305Z"),
+            "updated_at": parse_datetime("2026-12-09T06:28:15.675Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1520,7 +1520,7 @@ with UnifiedTo(
 
 ## patch_crm_lead
 
-Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request body.
+Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1556,7 +1556,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Robbie",
-            "id": "e6feb2b3-a828-4e16-b2c5-5e5267e994a2",
+            "id": "87b88812-26dc-4117-a2be-3c75bf4cea2c",
             "is_active": True,
             "last_name": "Wiegand",
             "link_urls": [
@@ -1568,7 +1568,7 @@ with UnifiedTo(
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CrmMetadataFormat.TEXT,
-                    "id": "9601f398-a457-4763-bc9d-1069b64ae033",
+                    "id": "5758ab07-3362-4899-8806-3c6038a1da63",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "tripudio",
@@ -1592,7 +1592,7 @@ with UnifiedTo(
                 },
             ],
             "title": "Future Response Specialist",
-            "updated_at": parse_datetime("2020-05-22T20:01:01.297Z"),
+            "updated_at": parse_datetime("2020-05-22T22:04:58.395Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1624,7 +1624,7 @@ with UnifiedTo(
 
 ## patch_crm_pipeline
 
-Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body.
+Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1646,7 +1646,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-12-28T13:45:38.446Z"),
             "deal_probability": 99.0,
             "display_order": 8.0,
-            "id": "71b9e800-3384-409a-b2b7-123b53f055a4",
+            "id": "0227136a-ed01-4a15-ba0d-fb8721ad89ea",
             "is_active": True,
             "metadata": [],
             "name": "Bespoke Steel Chicken",
@@ -1656,13 +1656,13 @@ with UnifiedTo(
                     "created_at": parse_datetime("2022-12-28T13:45:38.446Z"),
                     "deal_probability": 84.0,
                     "display_order": 72.0,
-                    "id": "8948509e-ab19-4619-b02f-309b3e67fdbf",
+                    "id": "1ac4a6e3-2017-4599-96ab-b7387294d53a",
                     "is_closed": True,
                     "name": "Barba.",
-                    "updated_at": parse_datetime("2025-11-21T20:28:32.035Z"),
+                    "updated_at": parse_datetime("2025-11-22T14:11:50.725Z"),
                 },
             ],
-            "updated_at": parse_datetime("2025-12-14T11:37:14.691Z"),
+            "updated_at": parse_datetime("2025-12-15T05:43:16.412Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1976,7 +1976,7 @@ with UnifiedTo(
 
 ## update_crm_company
 
-Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body.
+Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2024,7 +2024,7 @@ with UnifiedTo(
                 },
             ],
             "employees": 4177.0,
-            "id": "da3a0e1b-3aa4-4ddb-8059-ef5f5eb42579",
+            "id": "b296c3a5-e942-4d56-bd52-354fcf08f53e",
             "industry": "Accounts",
             "is_active": True,
             "link_urls": [
@@ -2037,7 +2037,7 @@ with UnifiedTo(
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CrmMetadataFormat.TEXT,
-                    "id": "27ab01a2-5f36-47ec-9f72-9d998711bf6e",
+                    "id": "4d4922f5-f7c3-4214-afc6-05afd92e4ab7",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "crur",
@@ -2056,7 +2056,7 @@ with UnifiedTo(
                 },
             ],
             "timezone": "Australia/Hobart",
-            "updated_at": parse_datetime("2025-04-15T10:02:16.397Z"),
+            "updated_at": parse_datetime("2025-04-16T04:08:55.251Z"),
             "websites": [
                 "https://www.muellergroup.com",
             ],
@@ -2091,7 +2091,7 @@ with UnifiedTo(
 
 ## update_crm_contact
 
-Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body.
+Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2128,7 +2128,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Alexandro",
-            "id": "91174b51-31c3-4196-8a24-62ec7ec8b840",
+            "id": "bf3e4a71-2016-436d-9942-59e1c6f10d68",
             "image_url": "https://avatars.githubusercontent.com/u/26594214",
             "last_name": "Kuphal",
             "link_urls": [
@@ -2140,7 +2140,7 @@ with UnifiedTo(
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CrmMetadataFormat.TEXT,
-                    "id": "f868252c-3d9e-4f7b-b77a-b21a12e77f82",
+                    "id": "33ebf844-0044-42bb-b25c-6aef805e110f",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "amplus",
@@ -2158,7 +2158,7 @@ with UnifiedTo(
                 },
             ],
             "title": "Direct Infrastructure Administrator",
-            "updated_at": parse_datetime("2021-02-25T16:02:28.463Z"),
+            "updated_at": parse_datetime("2021-02-25T16:39:02.001Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2190,7 +2190,7 @@ with UnifiedTo(
 
 ## update_crm_deal
 
-Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body.
+Updates the CrmDeal identified by `id`. Provide the unified CrmDeal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2210,19 +2210,19 @@ with UnifiedTo(
     res = unified_to.crm.update_crm_deal(request={
         "crm_deal": {
             "amount": 98162.0,
-            "closed_at": parse_datetime("2024-03-22T10:43:28.443Z"),
-            "closing_at": parse_datetime("2025-10-08T11:54:04.406Z"),
+            "closed_at": parse_datetime("2024-03-22T15:45:31.711Z"),
+            "closing_at": parse_datetime("2025-10-09T03:47:46.673Z"),
             "created_at": parse_datetime("2023-07-04T12:48:48.470Z"),
             "currency": "USD",
             "description": "Trans tubineus adfectus cubo causa suus.",
-            "id": "1dc9daa1-eb78-462c-be02-77f518ac9e52",
+            "id": "a4cc1a0d-d828-44a7-972d-b4b88efa43a8",
             "metadata": [
                 {
                     "extra_data": {
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CrmMetadataFormat.TEXT,
-                    "id": "5f2d9ce5-53bc-48e9-bd89-91395a0be221",
+                    "id": "524b2f4f-57b3-4dc2-9d28-cfd317d8d4af",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "tandem",
@@ -2235,7 +2235,7 @@ with UnifiedTo(
                 "sol",
                 "odit",
             ],
-            "updated_at": parse_datetime("2024-11-03T06:41:08.961Z"),
+            "updated_at": parse_datetime("2024-11-03T16:03:38.828Z"),
             "won_reason": "Libero soleo cetera unus caterva.",
         },
         "connection_id": "<id>",
@@ -2268,7 +2268,7 @@ with UnifiedTo(
 
 ## update_crm_event
 
-Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body.
+Updates the CrmEvent identified by `id`. Provide the unified CrmEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2290,13 +2290,13 @@ with UnifiedTo(
             "call": {
                 "description": "Accusantium attero deludo.",
                 "duration": 64.0,
-                "start_at": parse_datetime("2025-01-20T19:26:12.632Z"),
+                "start_at": parse_datetime("2025-01-21T12:30:24.795Z"),
             },
             "created_at": parse_datetime("2020-07-14T04:53:23.784Z"),
-            "id": "d48b7f0f-0af0-48c0-96f6-d4d4b007cbcb",
+            "id": "95f8240b-cc16-4b5a-9157-3f15b1c62ef6",
             "metadata": [],
             "type": shared.CrmEventType.CALL,
-            "updated_at": parse_datetime("2026-12-08T06:18:22.305Z"),
+            "updated_at": parse_datetime("2026-12-09T06:28:15.675Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2328,7 +2328,7 @@ with UnifiedTo(
 
 ## update_crm_lead
 
-Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request body.
+Updates the CrmLead identified by `id`. Provide the unified CrmLead fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2364,7 +2364,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Robbie",
-            "id": "e6feb2b3-a828-4e16-b2c5-5e5267e994a2",
+            "id": "87b88812-26dc-4117-a2be-3c75bf4cea2c",
             "is_active": True,
             "last_name": "Wiegand",
             "link_urls": [
@@ -2376,7 +2376,7 @@ with UnifiedTo(
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CrmMetadataFormat.TEXT,
-                    "id": "9601f398-a457-4763-bc9d-1069b64ae033",
+                    "id": "5758ab07-3362-4899-8806-3c6038a1da63",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "tripudio",
@@ -2400,7 +2400,7 @@ with UnifiedTo(
                 },
             ],
             "title": "Future Response Specialist",
-            "updated_at": parse_datetime("2020-05-22T20:01:01.297Z"),
+            "updated_at": parse_datetime("2020-05-22T22:04:58.395Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2432,7 +2432,7 @@ with UnifiedTo(
 
 ## update_crm_pipeline
 
-Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body.
+Updates the CrmPipeline identified by `id`. Provide the unified CrmPipeline fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2454,7 +2454,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-12-28T13:45:38.446Z"),
             "deal_probability": 99.0,
             "display_order": 8.0,
-            "id": "71b9e800-3384-409a-b2b7-123b53f055a4",
+            "id": "0227136a-ed01-4a15-ba0d-fb8721ad89ea",
             "is_active": True,
             "metadata": [],
             "name": "Bespoke Steel Chicken",
@@ -2464,13 +2464,13 @@ with UnifiedTo(
                     "created_at": parse_datetime("2022-12-28T13:45:38.446Z"),
                     "deal_probability": 84.0,
                     "display_order": 72.0,
-                    "id": "8948509e-ab19-4619-b02f-309b3e67fdbf",
+                    "id": "1ac4a6e3-2017-4599-96ab-b7387294d53a",
                     "is_closed": True,
                     "name": "Barba.",
-                    "updated_at": parse_datetime("2025-11-21T20:28:32.035Z"),
+                    "updated_at": parse_datetime("2025-11-22T14:11:50.725Z"),
                 },
             ],
-            "updated_at": parse_datetime("2025-12-14T11:37:14.691Z"),
+            "updated_at": parse_datetime("2025-12-15T05:43:16.412Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

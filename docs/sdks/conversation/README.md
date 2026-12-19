@@ -10,7 +10,7 @@
 
 ## create_property_conversation
 
-Creates a PropertyConversation. Provide the unified PropertyConversation fields in the request body; they are mapped to the provider's API. Returns the created PropertyConversation.
+Creates a PropertyConversation. Provide the unified PropertyConversation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyConversation.
 
 ### Example Usage
 
@@ -31,13 +31,13 @@ with UnifiedTo(
         "property_conversation": {
             "created_at": parse_datetime("2022-06-20T00:02:46.530Z"),
             "guest_name": "Maida Funk",
-            "id": "82059d15-84d7-436c-a86b-6c38c4d51453",
+            "id": "a836e1f8-7cf9-4e30-9a38-0be381fd83be",
             "is_unread": False,
             "messages": [
                 {
                     "attachments": [],
-                    "created_at": parse_datetime("2025-05-24T06:44:13.819Z"),
-                    "id": "e8eff439-fd71-4413-af67-d383ee3fbebe",
+                    "created_at": parse_datetime("2025-05-24T22:32:20.172Z"),
+                    "id": "6aa4f459-3129-4fb5-a542-14dc0ade3cc8",
                     "is_automatic": False,
                     "message": "Sophismata admitto colo.",
                     "sender_name": "Maida Funk",
@@ -45,8 +45,8 @@ with UnifiedTo(
                 },
                 {
                     "attachments": [],
-                    "created_at": parse_datetime("2026-06-18T04:06:23.503Z"),
-                    "id": "27248702-c486-4adb-8a0e-d3554dbee254",
+                    "created_at": parse_datetime("2026-06-19T01:40:12.288Z"),
+                    "id": "8e692320-397a-4684-83a6-8eaa0d8a325a",
                     "message": "Aufero torrens tonsor aequitas torqueo curiositas cimentarius repellendus auditor.",
                     "sender_name": "Alysson Sanford",
                     "sender_type": shared.SenderType.HOST,
@@ -54,7 +54,7 @@ with UnifiedTo(
             ],
             "metadata": [],
             "source": "Airbnb",
-            "updated_at": parse_datetime("2026-06-18T04:06:23.503Z"),
+            "updated_at": parse_datetime("2026-06-19T01:40:12.288Z"),
         },
         "connection_id": "<id>",
     })

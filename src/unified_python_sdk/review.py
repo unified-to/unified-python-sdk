@@ -24,7 +24,7 @@ class Review(BaseSDK):
     ) -> operations.CreateCommerceReviewResponse:
         r"""Create a review
 
-        Creates a CommerceReview. Provide the unified CommerceReview fields in the request body; they are mapped to the provider's API. Returns the created CommerceReview.
+        Creates a CommerceReview. Provide the unified CommerceReview fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceReview.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Review(BaseSDK):
     ) -> operations.CreateCommerceReviewResponse:
         r"""Create a review
 
-        Creates a CommerceReview. Provide the unified CommerceReview fields in the request body; they are mapped to the provider's API. Returns the created CommerceReview.
+        Creates a CommerceReview. Provide the unified CommerceReview fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceReview.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1722,7 +1722,7 @@ class Review(BaseSDK):
     ) -> operations.PatchCommerceReviewResponse:
         r"""Update a review
 
-        Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body.
+        Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1819,7 +1819,7 @@ class Review(BaseSDK):
     ) -> operations.PatchCommerceReviewResponse:
         r"""Update a review
 
-        Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body.
+        Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1916,7 +1916,7 @@ class Review(BaseSDK):
     ) -> operations.PatchPropertyReviewResponse:
         r"""Update a review
 
-        Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body.
+        Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2013,7 +2013,7 @@ class Review(BaseSDK):
     ) -> operations.PatchPropertyReviewResponse:
         r"""Update a review
 
-        Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body.
+        Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2110,7 +2110,7 @@ class Review(BaseSDK):
     ) -> operations.PatchSocialReviewResponse:
         r"""Update a review
 
-        Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body.
+        Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2207,7 +2207,7 @@ class Review(BaseSDK):
     ) -> operations.PatchSocialReviewResponse:
         r"""Update a review
 
-        Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body.
+        Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2502,7 +2502,7 @@ class Review(BaseSDK):
     ) -> operations.UpdateCommerceReviewResponse:
         r"""Update a review
 
-        Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body.
+        Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2599,7 +2599,7 @@ class Review(BaseSDK):
     ) -> operations.UpdateCommerceReviewResponse:
         r"""Update a review
 
-        Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body.
+        Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2696,7 +2696,7 @@ class Review(BaseSDK):
     ) -> operations.UpdatePropertyReviewResponse:
         r"""Update a review
 
-        Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body.
+        Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2793,7 +2793,7 @@ class Review(BaseSDK):
     ) -> operations.UpdatePropertyReviewResponse:
         r"""Update a review
 
-        Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body.
+        Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2890,7 +2890,7 @@ class Review(BaseSDK):
     ) -> operations.UpdateSocialReviewResponse:
         r"""Update a review
 
-        Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body.
+        Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2987,7 +2987,7 @@ class Review(BaseSDK):
     ) -> operations.UpdateSocialReviewResponse:
         r"""Update a review
 
-        Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body.
+        Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

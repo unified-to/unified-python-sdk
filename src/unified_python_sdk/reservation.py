@@ -24,7 +24,7 @@ class Reservation(BaseSDK):
     ) -> operations.CreateCommerceReservationResponse:
         r"""Create a reservation
 
-        Creates a CommerceReservation. Provide the unified CommerceReservation fields in the request body; they are mapped to the provider's API. Returns the created CommerceReservation.
+        Creates a CommerceReservation. Provide the unified CommerceReservation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceReservation.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -127,7 +127,7 @@ class Reservation(BaseSDK):
     ) -> operations.CreateCommerceReservationResponse:
         r"""Create a reservation
 
-        Creates a CommerceReservation. Provide the unified CommerceReservation fields in the request body; they are mapped to the provider's API. Returns the created CommerceReservation.
+        Creates a CommerceReservation. Provide the unified CommerceReservation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceReservation.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -230,7 +230,7 @@ class Reservation(BaseSDK):
     ) -> operations.CreatePropertyReservationResponse:
         r"""Create a reservation
 
-        Creates a PropertyReservation. Provide the unified PropertyReservation fields in the request body; they are mapped to the provider's API. Returns the created PropertyReservation.
+        Creates a PropertyReservation. Provide the unified PropertyReservation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyReservation.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -333,7 +333,7 @@ class Reservation(BaseSDK):
     ) -> operations.CreatePropertyReservationResponse:
         r"""Create a reservation
 
-        Creates a PropertyReservation. Provide the unified PropertyReservation fields in the request body; they are mapped to the provider's API. Returns the created PropertyReservation.
+        Creates a PropertyReservation. Provide the unified PropertyReservation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyReservation.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1196,7 +1196,7 @@ class Reservation(BaseSDK):
     ) -> operations.PatchCommerceReservationResponse:
         r"""Update a reservation
 
-        Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body.
+        Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1299,7 +1299,7 @@ class Reservation(BaseSDK):
     ) -> operations.PatchCommerceReservationResponse:
         r"""Update a reservation
 
-        Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body.
+        Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1402,7 +1402,7 @@ class Reservation(BaseSDK):
     ) -> operations.PatchPropertyReservationResponse:
         r"""Update a reservation
 
-        Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body.
+        Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1505,7 +1505,7 @@ class Reservation(BaseSDK):
     ) -> operations.PatchPropertyReservationResponse:
         r"""Update a reservation
 
-        Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body.
+        Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2012,7 +2012,7 @@ class Reservation(BaseSDK):
     ) -> operations.UpdateCommerceReservationResponse:
         r"""Update a reservation
 
-        Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body.
+        Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2115,7 +2115,7 @@ class Reservation(BaseSDK):
     ) -> operations.UpdateCommerceReservationResponse:
         r"""Update a reservation
 
-        Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body.
+        Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2218,7 +2218,7 @@ class Reservation(BaseSDK):
     ) -> operations.UpdatePropertyReservationResponse:
         r"""Update a reservation
 
-        Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body.
+        Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2321,7 +2321,7 @@ class Reservation(BaseSDK):
     ) -> operations.UpdatePropertyReservationResponse:
         r"""Update a reservation
 
-        Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body.
+        Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

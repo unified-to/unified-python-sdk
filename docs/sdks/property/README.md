@@ -92,7 +92,7 @@
 
 ## create_analytics_property
 
-Creates a AnalyticsProperty. Provide the unified AnalyticsProperty fields in the request body; they are mapped to the provider's API. Returns the created AnalyticsProperty.
+Creates a AnalyticsProperty. Provide the unified AnalyticsProperty fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AnalyticsProperty.
 
 ### Example Usage
 
@@ -113,10 +113,10 @@ with UnifiedTo(
         "analytics_property": {
             "created_at": parse_datetime("2021-09-05T19:04:58.430Z"),
             "currency": "USD",
-            "id": "a29e3a93-3b97-45ce-912d-5e9f2e35aab7",
+            "id": "735c2063-c98c-4970-8534-712c1550cbb5",
             "name": "Graham - Glover",
             "timezone": "UTC",
-            "updated_at": parse_datetime("2021-09-15T03:10:16.880Z"),
+            "updated_at": parse_datetime("2021-09-15T03:17:19.664Z"),
         },
         "connection_id": "<id>",
     })
@@ -147,7 +147,7 @@ with UnifiedTo(
 
 ## create_property_building
 
-Creates a PropertyBuilding. Provide the unified PropertyBuilding fields in the request body; they are mapped to the provider's API. Returns the created PropertyBuilding.
+Creates a PropertyBuilding. Provide the unified PropertyBuilding fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyBuilding.
 
 ### Example Usage
 
@@ -183,7 +183,7 @@ with UnifiedTo(
                     "type": shared.PropertyEmailType.WORK,
                 },
             ],
-            "id": "d721418d-c778-4655-a8f6-b495505fbb63",
+            "id": "39c88194-6598-47d2-9f56-14f8c9ac031a",
             "image_urls": [
                 "https://picsum.photos/seed/iKwTH/3933/54",
             ],
@@ -201,7 +201,7 @@ with UnifiedTo(
             "timezone": "America/Los_Angeles",
             "type": shared.PropertyBuildingType.STUDENT,
             "unit_count": 132.0,
-            "updated_at": parse_datetime("2026-10-02T22:16:21.305Z"),
+            "updated_at": parse_datetime("2026-10-03T21:08:23.807Z"),
             "year_built": 1963.0,
         },
         "connection_id": "<id>",
@@ -233,7 +233,7 @@ with UnifiedTo(
 
 ## create_property_charge
 
-Creates a PropertyCharge. Provide the unified PropertyCharge fields in the request body; they are mapped to the provider's API. Returns the created PropertyCharge.
+Creates a PropertyCharge. Provide the unified PropertyCharge fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyCharge.
 
 ### Example Usage
 
@@ -256,14 +256,14 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-02-13T15:06:35.052Z"),
             "currency": "USD",
             "due_at": parse_datetime("2023-06-13T08:54:02.758Z"),
-            "id": "27159435-ec8d-4cbf-bebc-2508f0aaa83e",
+            "id": "fb41ed11-1a8a-43b5-8017-acbbf492be99",
             "is_recurring": True,
             "metadata": [],
             "name": "Rent",
             "posted_at": parse_datetime("2023-06-13T08:54:02.758Z"),
             "total_amount": 2174.0,
             "type": shared.PropertyChargeType.RENT,
-            "updated_at": parse_datetime("2021-08-07T20:26:11.405Z"),
+            "updated_at": parse_datetime("2021-08-08T01:41:27.426Z"),
         },
         "connection_id": "<id>",
     })
@@ -294,7 +294,7 @@ with UnifiedTo(
 
 ## create_property_conversation
 
-Creates a PropertyConversation. Provide the unified PropertyConversation fields in the request body; they are mapped to the provider's API. Returns the created PropertyConversation.
+Creates a PropertyConversation. Provide the unified PropertyConversation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyConversation.
 
 ### Example Usage
 
@@ -315,13 +315,13 @@ with UnifiedTo(
         "property_conversation": {
             "created_at": parse_datetime("2022-06-20T00:02:46.530Z"),
             "guest_name": "Maida Funk",
-            "id": "82059d15-84d7-436c-a86b-6c38c4d51453",
+            "id": "a836e1f8-7cf9-4e30-9a38-0be381fd83be",
             "is_unread": False,
             "messages": [
                 {
                     "attachments": [],
-                    "created_at": parse_datetime("2025-05-24T06:44:13.819Z"),
-                    "id": "e8eff439-fd71-4413-af67-d383ee3fbebe",
+                    "created_at": parse_datetime("2025-05-24T22:32:20.172Z"),
+                    "id": "6aa4f459-3129-4fb5-a542-14dc0ade3cc8",
                     "is_automatic": False,
                     "message": "Sophismata admitto colo.",
                     "sender_name": "Maida Funk",
@@ -329,8 +329,8 @@ with UnifiedTo(
                 },
                 {
                     "attachments": [],
-                    "created_at": parse_datetime("2026-06-18T04:06:23.503Z"),
-                    "id": "27248702-c486-4adb-8a0e-d3554dbee254",
+                    "created_at": parse_datetime("2026-06-19T01:40:12.288Z"),
+                    "id": "8e692320-397a-4684-83a6-8eaa0d8a325a",
                     "message": "Aufero torrens tonsor aequitas torqueo curiositas cimentarius repellendus auditor.",
                     "sender_name": "Alysson Sanford",
                     "sender_type": shared.SenderType.HOST,
@@ -338,7 +338,7 @@ with UnifiedTo(
             ],
             "metadata": [],
             "source": "Airbnb",
-            "updated_at": parse_datetime("2026-06-18T04:06:23.503Z"),
+            "updated_at": parse_datetime("2026-06-19T01:40:12.288Z"),
         },
         "connection_id": "<id>",
     })
@@ -369,7 +369,7 @@ with UnifiedTo(
 
 ## create_property_guest
 
-Creates a PropertyGuest. Provide the unified PropertyGuest fields in the request body; they are mapped to the provider's API. Returns the created PropertyGuest.
+Creates a PropertyGuest. Provide the unified PropertyGuest fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyGuest.
 
 ### Example Usage
 
@@ -405,7 +405,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Ed",
-            "id": "8a88679a-322a-456d-baed-5b9f4524841d",
+            "id": "b1119402-82ab-45a6-8684-2896f4a74dbd",
             "image_url": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg",
             "language": "es",
             "last_name": "Pacocha",
@@ -419,7 +419,7 @@ with UnifiedTo(
                     "type": shared.PropertyTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2025-08-08T15:16:50.010Z"),
+            "updated_at": parse_datetime("2025-08-09T09:09:56.041Z"),
         },
         "connection_id": "<id>",
     })
@@ -450,7 +450,7 @@ with UnifiedTo(
 
 ## create_property_lease
 
-Creates a PropertyLease. Provide the unified PropertyLease fields in the request body; they are mapped to the provider's API. Returns the created PropertyLease.
+Creates a PropertyLease. Provide the unified PropertyLease fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyLease.
 
 ### Example Usage
 
@@ -473,7 +473,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-06-18T17:26:45.443Z"),
             "currency": "USD",
             "end_at": parse_datetime("2023-10-11T17:49:50.467Z"),
-            "id": "b363925d-72a5-4258-9e64-1912716369c1",
+            "id": "b2365acc-5ab7-445e-902a-0c1de14b50a5",
             "is_month_to_month": True,
             "metadata": [],
             "move_in_at": parse_datetime("2022-10-11T17:49:50.467Z"),
@@ -481,7 +481,7 @@ with UnifiedTo(
             "rent_amount": 974.0,
             "start_at": parse_datetime("2022-10-11T17:49:50.467Z"),
             "status": shared.PropertyLeaseStatus.ACTIVE,
-            "updated_at": parse_datetime("2024-01-26T11:23:05.181Z"),
+            "updated_at": parse_datetime("2024-01-26T15:35:39.221Z"),
         },
         "connection_id": "<id>",
     })
@@ -512,7 +512,7 @@ with UnifiedTo(
 
 ## create_property_listing
 
-Creates a PropertyListing. Provide the unified PropertyListing fields in the request body; they are mapped to the provider's API. Returns the created PropertyListing.
+Creates a PropertyListing. Provide the unified PropertyListing fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyListing.
 
 ### Example Usage
 
@@ -562,7 +562,7 @@ with UnifiedTo(
             "currency": "USD",
             "description": "Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.",
             "house_rules": "No smoking. No parties or events.",
-            "id": "605ae016-c3a3-4fa2-8cf5-c871977598f6",
+            "id": "fe81d423-144f-42f8-94a3-7c6afcb3dc37",
             "image_urls": [
                 "https://picsum.photos/seed/cCdY57x3Vw/2822/2061",
                 "https://picsum.photos/seed/nH6zsBCr/1004/2259",
@@ -579,7 +579,7 @@ with UnifiedTo(
             "start_price_amount": 470.0,
             "timezone": "America/Los_Angeles",
             "type": shared.PropertyListingType.ROOM,
-            "updated_at": parse_datetime("2026-10-24T14:25:58.610Z"),
+            "updated_at": parse_datetime("2026-10-25T14:05:23.145Z"),
             "web_url": "https://oval-junior.info",
         },
         "connection_id": "<id>",
@@ -611,7 +611,7 @@ with UnifiedTo(
 
 ## create_property_payment
 
-Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are mapped to the provider's API. Returns the created PropertyPayment.
+Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyPayment.
 
 ### Example Usage
 
@@ -632,14 +632,14 @@ with UnifiedTo(
         "property_payment": {
             "created_at": parse_datetime("2021-04-12T17:20:54.352Z"),
             "currency": "USD",
-            "id": "d2378f55-4b3a-4699-b9bd-0b741f6c14e1",
+            "id": "cc8418d9-2437-4360-ad7e-fe2935707ea1",
             "metadata": [],
             "method": shared.Method.DEBIT_CARD,
             "notes": "Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.",
             "paid_at": parse_datetime("2023-12-18T07:11:07.579Z"),
             "status": shared.PropertyPaymentStatus.OTHER,
             "total_amount": 4484.0,
-            "updated_at": parse_datetime("2021-12-23T11:28:26.447Z"),
+            "updated_at": parse_datetime("2021-12-23T14:27:09.880Z"),
         },
         "connection_id": "<id>",
     })
@@ -670,7 +670,7 @@ with UnifiedTo(
 
 ## create_property_prospect
 
-Creates a PropertyProspect. Provide the unified PropertyProspect fields in the request body; they are mapped to the provider's API. Returns the created PropertyProspect.
+Creates a PropertyProspect. Provide the unified PropertyProspect fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyProspect.
 
 ### Example Usage
 
@@ -699,7 +699,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Kristian",
-            "id": "8ab312aa-d246-4ed3-a00a-5084859a51e4",
+            "id": "049b34bd-27cb-4346-b4e9-643ea2ca6b70",
             "last_name": "Howe",
             "max_rent_amount": 1113.0,
             "metadata": [],
@@ -712,7 +712,7 @@ with UnifiedTo(
                     "type": shared.PropertyTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2026-11-12T19:03:40.058Z"),
+            "updated_at": parse_datetime("2026-11-13T18:56:40.574Z"),
         },
         "connection_id": "<id>",
     })
@@ -743,7 +743,7 @@ with UnifiedTo(
 
 ## create_property_quote
 
-Creates a PropertyQuote. Provide the unified PropertyQuote fields in the request body; they are mapped to the provider's API. Returns the created PropertyQuote.
+Creates a PropertyQuote. Provide the unified PropertyQuote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyQuote.
 
 ### Example Usage
 
@@ -767,9 +767,9 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-12-18T19:14:11.415Z"),
             "currency": "USD",
             "deposit_amount": 594.54,
-            "end_at": parse_datetime("2027-01-01"),
+            "end_at": parse_datetime("2027-01-02"),
             "guests": 2.0,
-            "id": "9bd87c6f-ebca-41fe-83b4-6dac8ae80a5f",
+            "id": "e39358a2-1c0c-4921-bdaf-407401265ac3",
             "line_items": [
                 {
                     "amount": 1665.0,
@@ -791,7 +791,7 @@ with UnifiedTo(
                     "type": shared.PropertyLineitemType.TAX,
                 },
             ],
-            "start_at": parse_datetime("2026-12-23"),
+            "start_at": parse_datetime("2026-12-24"),
             "total_amount": 1981.8,
         },
         "connection_id": "<id>",
@@ -823,7 +823,7 @@ with UnifiedTo(
 
 ## create_property_reservation
 
-Creates a PropertyReservation. Provide the unified PropertyReservation fields in the request body; they are mapped to the provider's API. Returns the created PropertyReservation.
+Creates a PropertyReservation. Provide the unified PropertyReservation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyReservation.
 
 ### Example Usage
 
@@ -853,7 +853,7 @@ with UnifiedTo(
             "guest_email": "mariam.metz@hotmail.com",
             "guest_name": "Mariam Metz",
             "guests": 6.0,
-            "id": "910bd203-5d4e-49da-955e-95dfbfdb2a85",
+            "id": "9507cb24-b636-409e-aef0-1901fc34e972",
             "line_items": [
                 {
                     "amount": 1980.0,
@@ -890,7 +890,7 @@ with UnifiedTo(
             "start_at": parse_datetime("2022-09-25T17:17:08.838Z"),
             "status": shared.PropertyReservationStatus.PENDING,
             "total_amount": 2181.6,
-            "updated_at": parse_datetime("2022-11-21T12:10:17.155Z"),
+            "updated_at": parse_datetime("2022-11-21T14:40:44.662Z"),
             "web_url": "https://winged-lox.name/",
         },
         "connection_id": "<id>",
@@ -922,7 +922,7 @@ with UnifiedTo(
 
 ## create_property_resident
 
-Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they are mapped to the provider's API. Returns the created PropertyResident.
+Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyResident.
 
 ### Example Usage
 
@@ -951,7 +951,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Sallie",
-            "id": "72934e24-94a0-4083-9c8b-30243e60cd5e",
+            "id": "d601c741-0575-4f98-b0aa-7bb740d03abb",
             "last_name": "Daniel",
             "metadata": [],
             "move_in_at": parse_datetime("2022-12-15T17:17:10.101Z"),
@@ -965,7 +965,7 @@ with UnifiedTo(
                 },
             ],
             "type": shared.PropertyResidentType.CO_RESIDENT,
-            "updated_at": parse_datetime("2021-12-31T12:29:37.274Z"),
+            "updated_at": parse_datetime("2021-12-31T18:03:59.418Z"),
         },
         "connection_id": "<id>",
     })
@@ -996,7 +996,7 @@ with UnifiedTo(
 
 ## create_property_unit
 
-Creates a PropertyUnit. Provide the unified PropertyUnit fields in the request body; they are mapped to the provider's API. Returns the created PropertyUnit.
+Creates a PropertyUnit. Provide the unified PropertyUnit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyUnit.
 
 ### Example Usage
 
@@ -1026,7 +1026,7 @@ with UnifiedTo(
             "currency": "USD",
             "description": "Conqueror optio vix fuga voveo.",
             "floor": "2",
-            "id": "08e94d97-83c9-4261-a00d-7e38d103fc8c",
+            "id": "e00836f0-2399-456a-8a56-d96b138aa30a",
             "image_urls": [],
             "is_available": False,
             "market_rent_amount": 3829.0,
@@ -1034,7 +1034,7 @@ with UnifiedTo(
             "name": "1946",
             "square_feet": 598.0,
             "status": shared.PropertyUnitStatus.UNAVAILABLE,
-            "updated_at": parse_datetime("2026-04-22T17:00:09.964Z"),
+            "updated_at": parse_datetime("2026-04-23T13:46:28.368Z"),
         },
         "connection_id": "<id>",
     })
@@ -1065,7 +1065,7 @@ with UnifiedTo(
 
 ## create_property_workorder
 
-Creates a PropertyWorkorder. Provide the unified PropertyWorkorder fields in the request body; they are mapped to the provider's API. Returns the created PropertyWorkorder.
+Creates a PropertyWorkorder. Provide the unified PropertyWorkorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyWorkorder.
 
 ### Example Usage
 
@@ -1085,20 +1085,20 @@ with UnifiedTo(
     res = unified_to.property.create_property_workorder(request={
         "property_workorder": {
             "category": "General",
-            "completed_at": parse_datetime("2021-12-14T23:57:12.391Z"),
+            "completed_at": parse_datetime("2021-12-15T06:20:52.557Z"),
             "cost_amount": 1363.0,
             "created_at": parse_datetime("2020-02-29T13:01:14.602Z"),
             "currency": "USD",
             "description": "Substantia confido accommodo verumtamen valetudo numquam.",
             "due_at": parse_datetime("2024-01-05T21:50:39.334Z"),
-            "id": "9698bf8e-834e-4af7-8898-70bbed9f1b6e",
+            "id": "2ebafa37-6e70-42bb-82d7-f6a86512874d",
             "is_entry_permitted": False,
             "metadata": [],
             "name": "Broken dishwasher",
             "priority": shared.Priority.HIGH,
             "scheduled_at": parse_datetime("2024-01-02T03:43:37.840Z"),
             "status": shared.PropertyWorkorderStatus.COMPLETED,
-            "updated_at": parse_datetime("2020-11-28T18:42:44.877Z"),
+            "updated_at": parse_datetime("2020-11-28T21:22:55.866Z"),
         },
         "connection_id": "<id>",
     })
@@ -2663,7 +2663,7 @@ with UnifiedTo(
 
 ## patch_analytics_property
 
-Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body.
+Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2684,10 +2684,10 @@ with UnifiedTo(
         "analytics_property": {
             "created_at": parse_datetime("2021-09-05T19:04:58.430Z"),
             "currency": "USD",
-            "id": "2dfc38c0-da96-44d9-8ac5-ec4d6e963473",
+            "id": "04b8e555-1778-4475-b8bb-66398c3b6b71",
             "name": "Graham - Glover",
             "timezone": "UTC",
-            "updated_at": parse_datetime("2021-09-15T03:10:16.880Z"),
+            "updated_at": parse_datetime("2021-09-15T03:17:19.664Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2719,7 +2719,7 @@ with UnifiedTo(
 
 ## patch_property_building
 
-Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body.
+Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2755,7 +2755,7 @@ with UnifiedTo(
                     "type": shared.PropertyEmailType.WORK,
                 },
             ],
-            "id": "2d9ac759-4b35-4eb3-a83b-5a48b2926a28",
+            "id": "1aef16b7-ce69-41bf-a964-e21649045f00",
             "image_urls": [
                 "https://picsum.photos/seed/iKwTH/3933/54",
             ],
@@ -2773,7 +2773,7 @@ with UnifiedTo(
             "timezone": "America/Los_Angeles",
             "type": shared.PropertyBuildingType.STUDENT,
             "unit_count": 132.0,
-            "updated_at": parse_datetime("2026-10-02T22:16:21.317Z"),
+            "updated_at": parse_datetime("2026-10-03T21:08:23.816Z"),
             "year_built": 1963.0,
         },
         "connection_id": "<id>",
@@ -2806,7 +2806,7 @@ with UnifiedTo(
 
 ## patch_property_charge
 
-Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body.
+Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2829,14 +2829,14 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-02-13T15:06:35.052Z"),
             "currency": "USD",
             "due_at": parse_datetime("2023-06-13T08:54:02.758Z"),
-            "id": "61419811-d586-444e-8100-0b29fda4d8d5",
+            "id": "ae3a5a7d-b83b-4fd3-a721-cf9d61b02f67",
             "is_recurring": True,
             "metadata": [],
             "name": "Rent",
             "posted_at": parse_datetime("2023-06-13T08:54:02.758Z"),
             "total_amount": 2174.0,
             "type": shared.PropertyChargeType.RENT,
-            "updated_at": parse_datetime("2021-08-07T20:26:11.406Z"),
+            "updated_at": parse_datetime("2021-08-08T01:41:27.428Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2868,7 +2868,7 @@ with UnifiedTo(
 
 ## patch_property_guest
 
-Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body.
+Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2904,7 +2904,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Ed",
-            "id": "f4b8bc25-8d9e-4410-8f18-196d32128b07",
+            "id": "37aab846-a60c-4996-8f87-f7f6e3682d47",
             "image_url": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg",
             "language": "es",
             "last_name": "Pacocha",
@@ -2918,7 +2918,7 @@ with UnifiedTo(
                     "type": shared.PropertyTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2025-08-08T15:16:50.019Z"),
+            "updated_at": parse_datetime("2025-08-09T09:09:56.048Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2950,7 +2950,7 @@ with UnifiedTo(
 
 ## patch_property_lease
 
-Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body.
+Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2973,7 +2973,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-06-18T17:26:45.443Z"),
             "currency": "USD",
             "end_at": parse_datetime("2023-10-11T17:49:50.467Z"),
-            "id": "31401b09-d7bb-444d-aa58-ae4e776e8f73",
+            "id": "080e1667-c165-43eb-85c8-1b1d682928ca",
             "is_month_to_month": True,
             "metadata": [],
             "move_in_at": parse_datetime("2022-10-11T17:49:50.467Z"),
@@ -2981,7 +2981,7 @@ with UnifiedTo(
             "rent_amount": 974.0,
             "start_at": parse_datetime("2022-10-11T17:49:50.467Z"),
             "status": shared.PropertyLeaseStatus.ACTIVE,
-            "updated_at": parse_datetime("2024-01-26T11:23:05.183Z"),
+            "updated_at": parse_datetime("2024-01-26T15:35:39.223Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3013,7 +3013,7 @@ with UnifiedTo(
 
 ## patch_property_listing
 
-Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body.
+Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3063,7 +3063,7 @@ with UnifiedTo(
             "currency": "USD",
             "description": "Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.",
             "house_rules": "No smoking. No parties or events.",
-            "id": "6a0216b3-4344-4b26-899b-0071c81e3bfe",
+            "id": "04dc2688-09ad-4305-a505-920a9d785f4e",
             "image_urls": [
                 "https://picsum.photos/seed/cCdY57x3Vw/2822/2061",
                 "https://picsum.photos/seed/nH6zsBCr/1004/2259",
@@ -3080,7 +3080,7 @@ with UnifiedTo(
             "start_price_amount": 470.0,
             "timezone": "America/Los_Angeles",
             "type": shared.PropertyListingType.ROOM,
-            "updated_at": parse_datetime("2026-10-24T14:25:58.626Z"),
+            "updated_at": parse_datetime("2026-10-25T14:05:23.168Z"),
             "web_url": "https://oval-junior.info",
         },
         "connection_id": "<id>",
@@ -3113,7 +3113,7 @@ with UnifiedTo(
 
 ## patch_property_payment
 
-Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3134,14 +3134,14 @@ with UnifiedTo(
         "property_payment": {
             "created_at": parse_datetime("2021-04-12T17:20:54.352Z"),
             "currency": "USD",
-            "id": "660d953b-db7c-4bd9-9799-89a5dbfe00bd",
+            "id": "926ade1a-e9e4-4b8c-a754-90463177733d",
             "metadata": [],
             "method": shared.Method.DEBIT_CARD,
             "notes": "Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.",
             "paid_at": parse_datetime("2023-12-18T07:11:07.579Z"),
             "status": shared.PropertyPaymentStatus.OTHER,
             "total_amount": 4484.0,
-            "updated_at": parse_datetime("2021-12-23T11:28:26.448Z"),
+            "updated_at": parse_datetime("2021-12-23T14:27:09.880Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3173,7 +3173,7 @@ with UnifiedTo(
 
 ## patch_property_prospect
 
-Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body.
+Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3202,7 +3202,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Kristian",
-            "id": "54a3c5d0-968e-4831-a85d-f664041b8b00",
+            "id": "9e7033d7-de99-4f19-9fde-242dcfcc55b0",
             "last_name": "Howe",
             "max_rent_amount": 1113.0,
             "metadata": [],
@@ -3215,7 +3215,7 @@ with UnifiedTo(
                     "type": shared.PropertyTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2026-11-12T19:03:40.067Z"),
+            "updated_at": parse_datetime("2026-11-13T18:56:40.581Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3247,7 +3247,7 @@ with UnifiedTo(
 
 ## patch_property_reservation
 
-Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body.
+Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3277,7 +3277,7 @@ with UnifiedTo(
             "guest_email": "mariam.metz@hotmail.com",
             "guest_name": "Mariam Metz",
             "guests": 6.0,
-            "id": "9889a11a-6301-43c4-9f65-985e43fdb21b",
+            "id": "cc9441f9-3f62-4d55-ba5e-b4e243031936",
             "line_items": [
                 {
                     "amount": 1980.0,
@@ -3314,7 +3314,7 @@ with UnifiedTo(
             "start_at": parse_datetime("2022-09-25T17:17:08.838Z"),
             "status": shared.PropertyReservationStatus.PENDING,
             "total_amount": 2181.6,
-            "updated_at": parse_datetime("2022-11-21T12:10:17.157Z"),
+            "updated_at": parse_datetime("2022-11-21T14:40:44.664Z"),
             "web_url": "https://winged-lox.name/",
         },
         "connection_id": "<id>",
@@ -3347,7 +3347,7 @@ with UnifiedTo(
 
 ## patch_property_resident
 
-Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body.
+Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3376,7 +3376,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Sallie",
-            "id": "7ec14b44-0816-4233-9e8b-2ae14abfc544",
+            "id": "2b115fc6-a9b4-4b9a-a03e-1620c20ebfdd",
             "last_name": "Daniel",
             "metadata": [],
             "move_in_at": parse_datetime("2022-12-15T17:17:10.101Z"),
@@ -3390,7 +3390,7 @@ with UnifiedTo(
                 },
             ],
             "type": shared.PropertyResidentType.CO_RESIDENT,
-            "updated_at": parse_datetime("2021-12-31T12:29:37.277Z"),
+            "updated_at": parse_datetime("2021-12-31T18:03:59.421Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3422,7 +3422,7 @@ with UnifiedTo(
 
 ## patch_property_review
 
-Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body.
+Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3473,13 +3473,13 @@ with UnifiedTo(
             ],
             "content": "Attonbitus comitatus auditor. Tergo nostrum deleo vomica comprehendo tertius summopere. Apparatus incidunt tabula pauci confido colo fugiat umquam perferendis amitto.",
             "created_at": parse_datetime("2022-10-17T11:17:07.682Z"),
-            "id": "9fae6051-8f70-4262-8ece-6fe4e956d83b",
+            "id": "0547f01e-13de-4cf8-b2c3-b0b8079daea3",
             "is_public": True,
             "metadata": [],
             "private_feedback": "Patria stella magni.",
             "rating": 3.0,
             "source": "Airbnb",
-            "updated_at": parse_datetime("2026-03-30T21:56:01.606Z"),
+            "updated_at": parse_datetime("2026-03-31T18:01:19.959Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3511,7 +3511,7 @@ with UnifiedTo(
 
 ## patch_property_unit
 
-Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body.
+Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3541,7 +3541,7 @@ with UnifiedTo(
             "currency": "USD",
             "description": "Conqueror optio vix fuga voveo.",
             "floor": "2",
-            "id": "b5cd2e81-74d7-46bb-a769-cdcef4418221",
+            "id": "a4d466bd-74d2-418e-a5f3-e99d0eddf637",
             "image_urls": [],
             "is_available": False,
             "market_rent_amount": 3829.0,
@@ -3549,7 +3549,7 @@ with UnifiedTo(
             "name": "1946",
             "square_feet": 598.0,
             "status": shared.PropertyUnitStatus.UNAVAILABLE,
-            "updated_at": parse_datetime("2026-04-22T17:00:09.973Z"),
+            "updated_at": parse_datetime("2026-04-23T13:46:28.377Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3581,7 +3581,7 @@ with UnifiedTo(
 
 ## patch_property_workorder
 
-Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body.
+Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3601,20 +3601,20 @@ with UnifiedTo(
     res = unified_to.property.patch_property_workorder(request={
         "property_workorder": {
             "category": "General",
-            "completed_at": parse_datetime("2021-12-14T23:57:12.393Z"),
+            "completed_at": parse_datetime("2021-12-15T06:20:52.559Z"),
             "cost_amount": 1363.0,
             "created_at": parse_datetime("2020-02-29T13:01:14.602Z"),
             "currency": "USD",
             "description": "Substantia confido accommodo verumtamen valetudo numquam.",
             "due_at": parse_datetime("2024-01-05T21:50:39.334Z"),
-            "id": "c37eb549-e127-4ee3-9d46-1589eb8a878c",
+            "id": "df6a3c5f-fc28-4bb6-ae81-7428fb2fc8de",
             "is_entry_permitted": False,
             "metadata": [],
             "name": "Broken dishwasher",
             "priority": shared.Priority.HIGH,
             "scheduled_at": parse_datetime("2024-01-02T03:43:37.840Z"),
             "status": shared.PropertyWorkorderStatus.COMPLETED,
-            "updated_at": parse_datetime("2020-11-28T18:42:44.878Z"),
+            "updated_at": parse_datetime("2020-11-28T21:22:55.866Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -4210,7 +4210,7 @@ with UnifiedTo(
 
 ## update_analytics_property
 
-Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body.
+Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4231,10 +4231,10 @@ with UnifiedTo(
         "analytics_property": {
             "created_at": parse_datetime("2021-09-05T19:04:58.430Z"),
             "currency": "USD",
-            "id": "2dfc38c0-da96-44d9-8ac5-ec4d6e963473",
+            "id": "04b8e555-1778-4475-b8bb-66398c3b6b71",
             "name": "Graham - Glover",
             "timezone": "UTC",
-            "updated_at": parse_datetime("2021-09-15T03:10:16.880Z"),
+            "updated_at": parse_datetime("2021-09-15T03:17:19.664Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -4266,7 +4266,7 @@ with UnifiedTo(
 
 ## update_property_building
 
-Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body.
+Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4302,7 +4302,7 @@ with UnifiedTo(
                     "type": shared.PropertyEmailType.WORK,
                 },
             ],
-            "id": "2d9ac759-4b35-4eb3-a83b-5a48b2926a28",
+            "id": "1aef16b7-ce69-41bf-a964-e21649045f00",
             "image_urls": [
                 "https://picsum.photos/seed/iKwTH/3933/54",
             ],
@@ -4320,7 +4320,7 @@ with UnifiedTo(
             "timezone": "America/Los_Angeles",
             "type": shared.PropertyBuildingType.STUDENT,
             "unit_count": 132.0,
-            "updated_at": parse_datetime("2026-10-02T22:16:21.317Z"),
+            "updated_at": parse_datetime("2026-10-03T21:08:23.816Z"),
             "year_built": 1963.0,
         },
         "connection_id": "<id>",
@@ -4353,7 +4353,7 @@ with UnifiedTo(
 
 ## update_property_charge
 
-Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body.
+Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4376,14 +4376,14 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-02-13T15:06:35.052Z"),
             "currency": "USD",
             "due_at": parse_datetime("2023-06-13T08:54:02.758Z"),
-            "id": "61419811-d586-444e-8100-0b29fda4d8d5",
+            "id": "ae3a5a7d-b83b-4fd3-a721-cf9d61b02f67",
             "is_recurring": True,
             "metadata": [],
             "name": "Rent",
             "posted_at": parse_datetime("2023-06-13T08:54:02.758Z"),
             "total_amount": 2174.0,
             "type": shared.PropertyChargeType.RENT,
-            "updated_at": parse_datetime("2021-08-07T20:26:11.406Z"),
+            "updated_at": parse_datetime("2021-08-08T01:41:27.428Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -4415,7 +4415,7 @@ with UnifiedTo(
 
 ## update_property_guest
 
-Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body.
+Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4451,7 +4451,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Ed",
-            "id": "f4b8bc25-8d9e-4410-8f18-196d32128b07",
+            "id": "37aab846-a60c-4996-8f87-f7f6e3682d47",
             "image_url": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg",
             "language": "es",
             "last_name": "Pacocha",
@@ -4465,7 +4465,7 @@ with UnifiedTo(
                     "type": shared.PropertyTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2025-08-08T15:16:50.019Z"),
+            "updated_at": parse_datetime("2025-08-09T09:09:56.048Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -4497,7 +4497,7 @@ with UnifiedTo(
 
 ## update_property_lease
 
-Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body.
+Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4520,7 +4520,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-06-18T17:26:45.443Z"),
             "currency": "USD",
             "end_at": parse_datetime("2023-10-11T17:49:50.467Z"),
-            "id": "31401b09-d7bb-444d-aa58-ae4e776e8f73",
+            "id": "080e1667-c165-43eb-85c8-1b1d682928ca",
             "is_month_to_month": True,
             "metadata": [],
             "move_in_at": parse_datetime("2022-10-11T17:49:50.467Z"),
@@ -4528,7 +4528,7 @@ with UnifiedTo(
             "rent_amount": 974.0,
             "start_at": parse_datetime("2022-10-11T17:49:50.467Z"),
             "status": shared.PropertyLeaseStatus.ACTIVE,
-            "updated_at": parse_datetime("2024-01-26T11:23:05.183Z"),
+            "updated_at": parse_datetime("2024-01-26T15:35:39.223Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -4560,7 +4560,7 @@ with UnifiedTo(
 
 ## update_property_listing
 
-Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body.
+Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4610,7 +4610,7 @@ with UnifiedTo(
             "currency": "USD",
             "description": "Cruentus demoror censura caveo sponte statim. Cursim angulus arbitro barba summopere subnecto curto vulticulus comparo surgo. Carmen deputo defluo abscido conatus arbustum sequi abbas complectus demum.",
             "house_rules": "No smoking. No parties or events.",
-            "id": "6a0216b3-4344-4b26-899b-0071c81e3bfe",
+            "id": "04dc2688-09ad-4305-a505-920a9d785f4e",
             "image_urls": [
                 "https://picsum.photos/seed/cCdY57x3Vw/2822/2061",
                 "https://picsum.photos/seed/nH6zsBCr/1004/2259",
@@ -4627,7 +4627,7 @@ with UnifiedTo(
             "start_price_amount": 470.0,
             "timezone": "America/Los_Angeles",
             "type": shared.PropertyListingType.ROOM,
-            "updated_at": parse_datetime("2026-10-24T14:25:58.626Z"),
+            "updated_at": parse_datetime("2026-10-25T14:05:23.168Z"),
             "web_url": "https://oval-junior.info",
         },
         "connection_id": "<id>",
@@ -4660,7 +4660,7 @@ with UnifiedTo(
 
 ## update_property_payment
 
-Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4681,14 +4681,14 @@ with UnifiedTo(
         "property_payment": {
             "created_at": parse_datetime("2021-04-12T17:20:54.352Z"),
             "currency": "USD",
-            "id": "660d953b-db7c-4bd9-9799-89a5dbfe00bd",
+            "id": "926ade1a-e9e4-4b8c-a754-90463177733d",
             "metadata": [],
             "method": shared.Method.DEBIT_CARD,
             "notes": "Velum sequi sumptus acquiro totus cruciamentum conscendo dolor cruciamentum.",
             "paid_at": parse_datetime("2023-12-18T07:11:07.579Z"),
             "status": shared.PropertyPaymentStatus.OTHER,
             "total_amount": 4484.0,
-            "updated_at": parse_datetime("2021-12-23T11:28:26.448Z"),
+            "updated_at": parse_datetime("2021-12-23T14:27:09.880Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -4720,7 +4720,7 @@ with UnifiedTo(
 
 ## update_property_prospect
 
-Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body.
+Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4749,7 +4749,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Kristian",
-            "id": "54a3c5d0-968e-4831-a85d-f664041b8b00",
+            "id": "9e7033d7-de99-4f19-9fde-242dcfcc55b0",
             "last_name": "Howe",
             "max_rent_amount": 1113.0,
             "metadata": [],
@@ -4762,7 +4762,7 @@ with UnifiedTo(
                     "type": shared.PropertyTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2026-11-12T19:03:40.067Z"),
+            "updated_at": parse_datetime("2026-11-13T18:56:40.581Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -4794,7 +4794,7 @@ with UnifiedTo(
 
 ## update_property_reservation
 
-Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body.
+Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4824,7 +4824,7 @@ with UnifiedTo(
             "guest_email": "mariam.metz@hotmail.com",
             "guest_name": "Mariam Metz",
             "guests": 6.0,
-            "id": "9889a11a-6301-43c4-9f65-985e43fdb21b",
+            "id": "cc9441f9-3f62-4d55-ba5e-b4e243031936",
             "line_items": [
                 {
                     "amount": 1980.0,
@@ -4861,7 +4861,7 @@ with UnifiedTo(
             "start_at": parse_datetime("2022-09-25T17:17:08.838Z"),
             "status": shared.PropertyReservationStatus.PENDING,
             "total_amount": 2181.6,
-            "updated_at": parse_datetime("2022-11-21T12:10:17.157Z"),
+            "updated_at": parse_datetime("2022-11-21T14:40:44.664Z"),
             "web_url": "https://winged-lox.name/",
         },
         "connection_id": "<id>",
@@ -4894,7 +4894,7 @@ with UnifiedTo(
 
 ## update_property_resident
 
-Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body.
+Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -4923,7 +4923,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Sallie",
-            "id": "7ec14b44-0816-4233-9e8b-2ae14abfc544",
+            "id": "2b115fc6-a9b4-4b9a-a03e-1620c20ebfdd",
             "last_name": "Daniel",
             "metadata": [],
             "move_in_at": parse_datetime("2022-12-15T17:17:10.101Z"),
@@ -4937,7 +4937,7 @@ with UnifiedTo(
                 },
             ],
             "type": shared.PropertyResidentType.CO_RESIDENT,
-            "updated_at": parse_datetime("2021-12-31T12:29:37.277Z"),
+            "updated_at": parse_datetime("2021-12-31T18:03:59.421Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -4969,7 +4969,7 @@ with UnifiedTo(
 
 ## update_property_review
 
-Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body.
+Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5020,13 +5020,13 @@ with UnifiedTo(
             ],
             "content": "Attonbitus comitatus auditor. Tergo nostrum deleo vomica comprehendo tertius summopere. Apparatus incidunt tabula pauci confido colo fugiat umquam perferendis amitto.",
             "created_at": parse_datetime("2022-10-17T11:17:07.682Z"),
-            "id": "9fae6051-8f70-4262-8ece-6fe4e956d83b",
+            "id": "0547f01e-13de-4cf8-b2c3-b0b8079daea3",
             "is_public": True,
             "metadata": [],
             "private_feedback": "Patria stella magni.",
             "rating": 3.0,
             "source": "Airbnb",
-            "updated_at": parse_datetime("2026-03-30T21:56:01.606Z"),
+            "updated_at": parse_datetime("2026-03-31T18:01:19.959Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -5058,7 +5058,7 @@ with UnifiedTo(
 
 ## update_property_unit
 
-Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body.
+Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5088,7 +5088,7 @@ with UnifiedTo(
             "currency": "USD",
             "description": "Conqueror optio vix fuga voveo.",
             "floor": "2",
-            "id": "b5cd2e81-74d7-46bb-a769-cdcef4418221",
+            "id": "a4d466bd-74d2-418e-a5f3-e99d0eddf637",
             "image_urls": [],
             "is_available": False,
             "market_rent_amount": 3829.0,
@@ -5096,7 +5096,7 @@ with UnifiedTo(
             "name": "1946",
             "square_feet": 598.0,
             "status": shared.PropertyUnitStatus.UNAVAILABLE,
-            "updated_at": parse_datetime("2026-04-22T17:00:09.973Z"),
+            "updated_at": parse_datetime("2026-04-23T13:46:28.377Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -5128,7 +5128,7 @@ with UnifiedTo(
 
 ## update_property_workorder
 
-Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body.
+Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -5148,20 +5148,20 @@ with UnifiedTo(
     res = unified_to.property.update_property_workorder(request={
         "property_workorder": {
             "category": "General",
-            "completed_at": parse_datetime("2021-12-14T23:57:12.393Z"),
+            "completed_at": parse_datetime("2021-12-15T06:20:52.559Z"),
             "cost_amount": 1363.0,
             "created_at": parse_datetime("2020-02-29T13:01:14.602Z"),
             "currency": "USD",
             "description": "Substantia confido accommodo verumtamen valetudo numquam.",
             "due_at": parse_datetime("2024-01-05T21:50:39.334Z"),
-            "id": "c37eb549-e127-4ee3-9d46-1589eb8a878c",
+            "id": "df6a3c5f-fc28-4bb6-ae81-7428fb2fc8de",
             "is_entry_permitted": False,
             "metadata": [],
             "name": "Broken dishwasher",
             "priority": shared.Priority.HIGH,
             "scheduled_at": parse_datetime("2024-01-02T03:43:37.840Z"),
             "status": shared.PropertyWorkorderStatus.COMPLETED,
-            "updated_at": parse_datetime("2020-11-28T18:42:44.878Z"),
+            "updated_at": parse_datetime("2020-11-28T21:22:55.866Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

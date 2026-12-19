@@ -24,7 +24,7 @@ class Messaging(BaseSDK):
     ) -> operations.CreateMessagingChannelResponse:
         r"""Create a channel
 
-        Creates a MessagingChannel. Provide the unified MessagingChannel fields in the request body; they are mapped to the provider's API. Returns the created MessagingChannel.
+        Creates a MessagingChannel. Provide the unified MessagingChannel fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MessagingChannel.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Messaging(BaseSDK):
     ) -> operations.CreateMessagingChannelResponse:
         r"""Create a channel
 
-        Creates a MessagingChannel. Provide the unified MessagingChannel fields in the request body; they are mapped to the provider's API. Returns the created MessagingChannel.
+        Creates a MessagingChannel. Provide the unified MessagingChannel fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MessagingChannel.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -218,7 +218,7 @@ class Messaging(BaseSDK):
     ) -> operations.CreateMessagingMessageResponse:
         r"""Create a message
 
-        Creates a MessagingMessage. Provide the unified MessagingMessage fields in the request body; they are mapped to the provider's API. Returns the created MessagingMessage.
+        Creates a MessagingMessage. Provide the unified MessagingMessage fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MessagingMessage.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -315,7 +315,7 @@ class Messaging(BaseSDK):
     ) -> operations.CreateMessagingMessageResponse:
         r"""Create a message
 
-        Creates a MessagingMessage. Provide the unified MessagingMessage fields in the request body; they are mapped to the provider's API. Returns the created MessagingMessage.
+        Creates a MessagingMessage. Provide the unified MessagingMessage fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MessagingMessage.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1164,7 +1164,7 @@ class Messaging(BaseSDK):
     ) -> operations.PatchMessagingChannelResponse:
         r"""Update a channel
 
-        Updates the MessagingChannel identified by `id`. Provide the unified MessagingChannel fields to change in the request body.
+        Updates the MessagingChannel identified by `id`. Provide the unified MessagingChannel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1261,7 +1261,7 @@ class Messaging(BaseSDK):
     ) -> operations.PatchMessagingChannelResponse:
         r"""Update a channel
 
-        Updates the MessagingChannel identified by `id`. Provide the unified MessagingChannel fields to change in the request body.
+        Updates the MessagingChannel identified by `id`. Provide the unified MessagingChannel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1358,7 +1358,7 @@ class Messaging(BaseSDK):
     ) -> operations.PatchMessagingEventResponse:
         r"""Update an event
 
-        Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body.
+        Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1455,7 +1455,7 @@ class Messaging(BaseSDK):
     ) -> operations.PatchMessagingEventResponse:
         r"""Update an event
 
-        Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body.
+        Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1552,7 +1552,7 @@ class Messaging(BaseSDK):
     ) -> operations.PatchMessagingMessageResponse:
         r"""Update a message
 
-        Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to change in the request body.
+        Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1649,7 +1649,7 @@ class Messaging(BaseSDK):
     ) -> operations.PatchMessagingMessageResponse:
         r"""Update a message
 
-        Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to change in the request body.
+        Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2142,7 +2142,7 @@ class Messaging(BaseSDK):
     ) -> operations.UpdateMessagingChannelResponse:
         r"""Update a channel
 
-        Updates the MessagingChannel identified by `id`. Provide the unified MessagingChannel fields to change in the request body.
+        Updates the MessagingChannel identified by `id`. Provide the unified MessagingChannel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2239,7 +2239,7 @@ class Messaging(BaseSDK):
     ) -> operations.UpdateMessagingChannelResponse:
         r"""Update a channel
 
-        Updates the MessagingChannel identified by `id`. Provide the unified MessagingChannel fields to change in the request body.
+        Updates the MessagingChannel identified by `id`. Provide the unified MessagingChannel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2336,7 +2336,7 @@ class Messaging(BaseSDK):
     ) -> operations.UpdateMessagingEventResponse:
         r"""Update an event
 
-        Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body.
+        Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2433,7 +2433,7 @@ class Messaging(BaseSDK):
     ) -> operations.UpdateMessagingEventResponse:
         r"""Update an event
 
-        Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body.
+        Updates the MessagingEvent identified by `id`. Provide the unified MessagingEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2530,7 +2530,7 @@ class Messaging(BaseSDK):
     ) -> operations.UpdateMessagingMessageResponse:
         r"""Update a message
 
-        Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to change in the request body.
+        Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2627,7 +2627,7 @@ class Messaging(BaseSDK):
     ) -> operations.UpdateMessagingMessageResponse:
         r"""Update a message
 
-        Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to change in the request body.
+        Updates the MessagingMessage identified by `id`. Provide the unified MessagingMessage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

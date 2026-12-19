@@ -13,7 +13,7 @@
 
 ## create_analytics_visitor
 
-Creates a AnalyticsVisitor. Provide the unified AnalyticsVisitor fields in the request body; they are mapped to the provider's API. Returns the created AnalyticsVisitor.
+Creates a AnalyticsVisitor. Provide the unified AnalyticsVisitor fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AnalyticsVisitor.
 
 ### Example Usage
 
@@ -35,13 +35,13 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-04-16T20:29:48.281Z"),
             "email": "madisen.jenkins@icloud.com",
             "first_seen_at": parse_datetime("2020-04-16T20:29:48.281Z"),
-            "id": "8153fcb0-ca1e-4720-97c9-a4120fd48043",
-            "last_seen_at": parse_datetime("2025-02-22T11:47:02.406Z"),
+            "id": "a0b14b9d-11e4-4ed4-9773-ea6d15ae3f81",
+            "last_seen_at": parse_datetime("2025-02-23T05:26:25.182Z"),
             "metadata": {
                 "segment": {},
             },
             "total_events": 2916.0,
-            "updated_at": parse_datetime("2025-08-15T00:35:43.836Z"),
+            "updated_at": parse_datetime("2025-08-15T19:58:49.144Z"),
         },
         "connection_id": "<id>",
     })
@@ -165,7 +165,7 @@ with UnifiedTo(
 
 ## patch_analytics_visitor
 
-Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body.
+Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -187,13 +187,13 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-04-16T20:29:48.281Z"),
             "email": "madisen.jenkins@icloud.com",
             "first_seen_at": parse_datetime("2020-04-16T20:29:48.281Z"),
-            "id": "41c13775-e324-4368-90ac-e0d3018483a1",
-            "last_seen_at": parse_datetime("2025-02-22T11:47:02.413Z"),
+            "id": "e3308552-9b64-4d81-b6b4-43e5da1fe540",
+            "last_seen_at": parse_datetime("2025-02-23T05:26:25.188Z"),
             "metadata": {
                 "segment": {},
             },
             "total_events": 2916.0,
-            "updated_at": parse_datetime("2025-08-15T00:35:43.844Z"),
+            "updated_at": parse_datetime("2025-08-15T19:58:49.151Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -272,7 +272,7 @@ with UnifiedTo(
 
 ## update_analytics_visitor
 
-Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body.
+Updates the AnalyticsVisitor identified by `id`. Provide the unified AnalyticsVisitor fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -294,13 +294,13 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-04-16T20:29:48.281Z"),
             "email": "madisen.jenkins@icloud.com",
             "first_seen_at": parse_datetime("2020-04-16T20:29:48.281Z"),
-            "id": "41c13775-e324-4368-90ac-e0d3018483a1",
-            "last_seen_at": parse_datetime("2025-02-22T11:47:02.413Z"),
+            "id": "e3308552-9b64-4d81-b6b4-43e5da1fe540",
+            "last_seen_at": parse_datetime("2025-02-23T05:26:25.188Z"),
             "metadata": {
                 "segment": {},
             },
             "total_events": 2916.0,
-            "updated_at": parse_datetime("2025-08-15T00:35:43.844Z"),
+            "updated_at": parse_datetime("2025-08-15T19:58:49.151Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

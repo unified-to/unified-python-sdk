@@ -24,7 +24,7 @@ class Application(BaseSDK):
     ) -> operations.CreateAtsApplicationResponse:
         r"""Create an application
 
-        Creates a AtsApplication. Provide the unified AtsApplication fields in the request body; they are mapped to the provider's API. Returns the created AtsApplication.
+        Creates a AtsApplication. Provide the unified AtsApplication fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsApplication.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Application(BaseSDK):
     ) -> operations.CreateAtsApplicationResponse:
         r"""Create an application
 
-        Creates a AtsApplication. Provide the unified AtsApplication fields in the request body; they are mapped to the provider's API. Returns the created AtsApplication.
+        Creates a AtsApplication. Provide the unified AtsApplication fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsApplication.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -594,7 +594,7 @@ class Application(BaseSDK):
     ) -> operations.PatchAtsApplicationResponse:
         r"""Update an application
 
-        Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body.
+        Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -691,7 +691,7 @@ class Application(BaseSDK):
     ) -> operations.PatchAtsApplicationResponse:
         r"""Update an application
 
-        Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body.
+        Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -986,7 +986,7 @@ class Application(BaseSDK):
     ) -> operations.UpdateAtsApplicationResponse:
         r"""Update an application
 
-        Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body.
+        Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1083,7 +1083,7 @@ class Application(BaseSDK):
     ) -> operations.UpdateAtsApplicationResponse:
         r"""Update an application
 
-        Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body.
+        Updates the AtsApplication identified by `id`. Provide the unified AtsApplication fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

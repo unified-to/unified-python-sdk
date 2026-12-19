@@ -24,7 +24,7 @@ class Contact(BaseSDK):
     ) -> operations.CreateAccountingContactResponse:
         r"""Create a contact
 
-        Creates a AccountingContact. Provide the unified AccountingContact fields in the request body; they are mapped to the provider's API. Returns the created AccountingContact.
+        Creates a AccountingContact. Provide the unified AccountingContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingContact.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -127,7 +127,7 @@ class Contact(BaseSDK):
     ) -> operations.CreateAccountingContactResponse:
         r"""Create a contact
 
-        Creates a AccountingContact. Provide the unified AccountingContact fields in the request body; they are mapped to the provider's API. Returns the created AccountingContact.
+        Creates a AccountingContact. Provide the unified AccountingContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingContact.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -230,7 +230,7 @@ class Contact(BaseSDK):
     ) -> operations.CreateCrmContactResponse:
         r"""Create a contact
 
-        Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to the provider's API. Returns the created CrmContact.
+        Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmContact.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -327,7 +327,7 @@ class Contact(BaseSDK):
     ) -> operations.CreateCrmContactResponse:
         r"""Create a contact
 
-        Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to the provider's API. Returns the created CrmContact.
+        Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmContact.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -424,7 +424,7 @@ class Contact(BaseSDK):
     ) -> operations.CreateUcContactResponse:
         r"""Create a contact
 
-        Creates a UcContact. Provide the unified UcContact fields in the request body; they are mapped to the provider's API. Returns the created UcContact.
+        Creates a UcContact. Provide the unified UcContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcContact.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -521,7 +521,7 @@ class Contact(BaseSDK):
     ) -> operations.CreateUcContactResponse:
         r"""Create a contact
 
-        Creates a UcContact. Provide the unified UcContact fields in the request body; they are mapped to the provider's API. Returns the created UcContact.
+        Creates a UcContact. Provide the unified UcContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcContact.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1740,7 +1740,7 @@ class Contact(BaseSDK):
     ) -> operations.PatchAccountingContactResponse:
         r"""Update a contact
 
-        Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body.
+        Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1841,7 +1841,7 @@ class Contact(BaseSDK):
     ) -> operations.PatchAccountingContactResponse:
         r"""Update a contact
 
-        Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body.
+        Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1942,7 +1942,7 @@ class Contact(BaseSDK):
     ) -> operations.PatchCrmContactResponse:
         r"""Update a contact
 
-        Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body.
+        Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2039,7 +2039,7 @@ class Contact(BaseSDK):
     ) -> operations.PatchCrmContactResponse:
         r"""Update a contact
 
-        Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body.
+        Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2135,7 +2135,7 @@ class Contact(BaseSDK):
     ) -> operations.PatchUcContactResponse:
         r"""Update a contact
 
-        Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body.
+        Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2231,7 +2231,7 @@ class Contact(BaseSDK):
     ) -> operations.PatchUcContactResponse:
         r"""Update a contact
 
-        Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body.
+        Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2926,7 +2926,7 @@ class Contact(BaseSDK):
     ) -> operations.UpdateAccountingContactResponse:
         r"""Update a contact
 
-        Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body.
+        Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3029,7 +3029,7 @@ class Contact(BaseSDK):
     ) -> operations.UpdateAccountingContactResponse:
         r"""Update a contact
 
-        Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body.
+        Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3132,7 +3132,7 @@ class Contact(BaseSDK):
     ) -> operations.UpdateCrmContactResponse:
         r"""Update a contact
 
-        Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body.
+        Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3229,7 +3229,7 @@ class Contact(BaseSDK):
     ) -> operations.UpdateCrmContactResponse:
         r"""Update a contact
 
-        Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body.
+        Updates the CrmContact identified by `id`. Provide the unified CrmContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3326,7 +3326,7 @@ class Contact(BaseSDK):
     ) -> operations.UpdateUcContactResponse:
         r"""Update a contact
 
-        Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body.
+        Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3423,7 +3423,7 @@ class Contact(BaseSDK):
     ) -> operations.UpdateUcContactResponse:
         r"""Update a contact
 
-        Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body.
+        Updates the UcContact identified by `id`. Provide the unified UcContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

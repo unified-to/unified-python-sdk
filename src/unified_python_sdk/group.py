@@ -23,7 +23,7 @@ class Group(BaseSDK):
     ) -> operations.CreateAdsGroupResponse:
         r"""Create a group
 
-        Creates a AdsGroup. Provide the unified AdsGroup fields in the request body; they are mapped to the provider's API. Returns the created AdsGroup.
+        Creates a AdsGroup. Provide the unified AdsGroup fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsGroup.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -117,7 +117,7 @@ class Group(BaseSDK):
     ) -> operations.CreateAdsGroupResponse:
         r"""Create a group
 
-        Creates a AdsGroup. Provide the unified AdsGroup fields in the request body; they are mapped to the provider's API. Returns the created AdsGroup.
+        Creates a AdsGroup. Provide the unified AdsGroup fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsGroup.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -212,7 +212,7 @@ class Group(BaseSDK):
     ) -> operations.CreateHrisGroupResponse:
         r"""Create a group
 
-        Creates a HrisGroup. Provide the unified HrisGroup fields in the request body; they are mapped to the provider's API. Returns the created HrisGroup.
+        Creates a HrisGroup. Provide the unified HrisGroup fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisGroup.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -309,7 +309,7 @@ class Group(BaseSDK):
     ) -> operations.CreateHrisGroupResponse:
         r"""Create a group
 
-        Creates a HrisGroup. Provide the unified HrisGroup fields in the request body; they are mapped to the provider's API. Returns the created HrisGroup.
+        Creates a HrisGroup. Provide the unified HrisGroup fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisGroup.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2073,7 +2073,7 @@ class Group(BaseSDK):
     ) -> operations.PatchAdsGroupResponse:
         r"""Update a group
 
-        Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body.
+        Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2167,7 +2167,7 @@ class Group(BaseSDK):
     ) -> operations.PatchAdsGroupResponse:
         r"""Update a group
 
-        Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body.
+        Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2261,7 +2261,7 @@ class Group(BaseSDK):
     ) -> operations.PatchHrisGroupResponse:
         r"""Update a group
 
-        Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body.
+        Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2357,7 +2357,7 @@ class Group(BaseSDK):
     ) -> operations.PatchHrisGroupResponse:
         r"""Update a group
 
-        Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body.
+        Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3231,7 +3231,7 @@ class Group(BaseSDK):
     ) -> operations.UpdateAdsGroupResponse:
         r"""Update a group
 
-        Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body.
+        Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3325,7 +3325,7 @@ class Group(BaseSDK):
     ) -> operations.UpdateAdsGroupResponse:
         r"""Update a group
 
-        Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body.
+        Updates the AdsGroup identified by `id`. Provide the unified AdsGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3420,7 +3420,7 @@ class Group(BaseSDK):
     ) -> operations.UpdateHrisGroupResponse:
         r"""Update a group
 
-        Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body.
+        Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3517,7 +3517,7 @@ class Group(BaseSDK):
     ) -> operations.UpdateHrisGroupResponse:
         r"""Update a group
 
-        Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body.
+        Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

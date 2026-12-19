@@ -24,7 +24,7 @@ class Segment(BaseSDK):
     ) -> operations.CreateCdpSegmentResponse:
         r"""Create a segment
 
-        Creates a CdpSegment. Provide the unified CdpSegment fields in the request body; they are mapped to the provider's API. Returns the created CdpSegment.
+        Creates a CdpSegment. Provide the unified CdpSegment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpSegment.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Segment(BaseSDK):
     ) -> operations.CreateCdpSegmentResponse:
         r"""Create a segment
 
-        Creates a CdpSegment. Provide the unified CdpSegment fields in the request body; they are mapped to the provider's API. Returns the created CdpSegment.
+        Creates a CdpSegment. Provide the unified CdpSegment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpSegment.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -592,7 +592,7 @@ class Segment(BaseSDK):
     ) -> operations.PatchCdpSegmentResponse:
         r"""Update a segment
 
-        Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body.
+        Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -689,7 +689,7 @@ class Segment(BaseSDK):
     ) -> operations.PatchCdpSegmentResponse:
         r"""Update a segment
 
-        Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body.
+        Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -984,7 +984,7 @@ class Segment(BaseSDK):
     ) -> operations.UpdateCdpSegmentResponse:
         r"""Update a segment
 
-        Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body.
+        Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1081,7 +1081,7 @@ class Segment(BaseSDK):
     ) -> operations.UpdateCdpSegmentResponse:
         r"""Update a segment
 
-        Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body.
+        Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

@@ -12,7 +12,7 @@
 
 ## create_dms_opcode
 
-Creates a DmsOpcode. Provide the unified DmsOpcode fields in the request body; they are mapped to the provider's API. Returns the created DmsOpcode.
+Creates a DmsOpcode. Provide the unified DmsOpcode fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsOpcode.
 
 ### Example Usage
 
@@ -38,7 +38,7 @@ with UnifiedTo(
             "description": "Oil and filter change",
             "estimated_hours": 3.2,
             "flat_rate_hours": 3.5,
-            "id": "ac09728b-9327-44e9-810c-395cbb9ff69e",
+            "id": "4270a98b-e460-4d00-be8c-8679479e5069",
             "is_active": True,
             "labor_rate_amount": 216.0,
             "metadata": [],
@@ -47,7 +47,7 @@ with UnifiedTo(
             "pay_type": shared.DmsOpcodePayType.CUSTOMER,
             "skill_code": "A",
             "type": shared.DmsOpcodeType.LABOR,
-            "updated_at": parse_datetime("2021-11-06T12:56:52.157Z"),
+            "updated_at": parse_datetime("2021-11-06T16:17:04.616Z"),
         },
         "connection_id": "<id>",
     })
@@ -171,7 +171,7 @@ with UnifiedTo(
 
 ## patch_dms_opcode
 
-Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body.
+Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -197,7 +197,7 @@ with UnifiedTo(
             "description": "Oil and filter change",
             "estimated_hours": 3.2,
             "flat_rate_hours": 3.5,
-            "id": "d6df43e2-10e3-4b27-bc97-e034522ffa67",
+            "id": "5e20f17a-1434-40be-9187-cd02f63dbbd5",
             "is_active": True,
             "labor_rate_amount": 216.0,
             "metadata": [],
@@ -206,7 +206,7 @@ with UnifiedTo(
             "pay_type": shared.DmsOpcodePayType.CUSTOMER,
             "skill_code": "A",
             "type": shared.DmsOpcodeType.LABOR,
-            "updated_at": parse_datetime("2021-11-06T12:56:52.158Z"),
+            "updated_at": parse_datetime("2021-11-06T16:17:04.617Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -238,7 +238,7 @@ with UnifiedTo(
 
 ## update_dms_opcode
 
-Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body.
+Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -264,7 +264,7 @@ with UnifiedTo(
             "description": "Oil and filter change",
             "estimated_hours": 3.2,
             "flat_rate_hours": 3.5,
-            "id": "d6df43e2-10e3-4b27-bc97-e034522ffa67",
+            "id": "5e20f17a-1434-40be-9187-cd02f63dbbd5",
             "is_active": True,
             "labor_rate_amount": 216.0,
             "metadata": [],
@@ -273,7 +273,7 @@ with UnifiedTo(
             "pay_type": shared.DmsOpcodePayType.CUSTOMER,
             "skill_code": "A",
             "type": shared.DmsOpcodeType.LABOR,
-            "updated_at": parse_datetime("2021-11-06T12:56:52.158Z"),
+            "updated_at": parse_datetime("2021-11-06T16:17:04.617Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

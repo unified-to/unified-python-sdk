@@ -27,7 +27,7 @@
 
 ## create_social_comment
 
-Creates a SocialComment. Provide the unified SocialComment fields in the request body; they are mapped to the provider's API. Returns the created SocialComment.
+Creates a SocialComment. Provide the unified SocialComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SocialComment.
 
 ### Example Usage
 
@@ -74,7 +74,7 @@ with UnifiedTo(
 
 ## create_social_post
 
-Creates a SocialPost. Provide the unified SocialPost fields in the request body; they are mapped to the provider's API. Returns the created SocialPost.
+Creates a SocialPost. Provide the unified SocialPost fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SocialPost.
 
 ### Example Usage
 
@@ -586,7 +586,7 @@ with UnifiedTo(
 
 ## patch_social_comment
 
-Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body.
+Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -634,7 +634,7 @@ with UnifiedTo(
 
 ## patch_social_post
 
-Updates the SocialPost identified by `id`. Provide the unified SocialPost fields to change in the request body.
+Updates the SocialPost identified by `id`. Provide the unified SocialPost fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -682,7 +682,7 @@ with UnifiedTo(
 
 ## patch_social_review
 
-Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body.
+Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -824,7 +824,7 @@ with UnifiedTo(
 
 ## update_social_comment
 
-Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body.
+Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -872,7 +872,7 @@ with UnifiedTo(
 
 ## update_social_post
 
-Updates the SocialPost identified by `id`. Provide the unified SocialPost fields to change in the request body.
+Updates the SocialPost identified by `id`. Provide the unified SocialPost fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -920,7 +920,7 @@ with UnifiedTo(
 
 ## update_social_review
 
-Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body.
+Updates the SocialReview identified by `id`. Provide the unified SocialReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 

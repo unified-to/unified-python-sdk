@@ -24,7 +24,7 @@ class Payment(BaseSDK):
     ) -> operations.CreatePaymentLinkResponse:
         r"""Create a link
 
-        Creates a PaymentLink. Provide the unified PaymentLink fields in the request body; they are mapped to the provider's API. Returns the created PaymentLink.
+        Creates a PaymentLink. Provide the unified PaymentLink fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PaymentLink.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Payment(BaseSDK):
     ) -> operations.CreatePaymentLinkResponse:
         r"""Create a link
 
-        Creates a PaymentLink. Provide the unified PaymentLink fields in the request body; they are mapped to the provider's API. Returns the created PaymentLink.
+        Creates a PaymentLink. Provide the unified PaymentLink fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PaymentLink.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -218,7 +218,7 @@ class Payment(BaseSDK):
     ) -> operations.CreatePaymentPaymentResponse:
         r"""Create a payment
 
-        Creates a PaymentPayment. Provide the unified PaymentPayment fields in the request body; they are mapped to the provider's API. Returns the created PaymentPayment.
+        Creates a PaymentPayment. Provide the unified PaymentPayment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PaymentPayment.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -315,7 +315,7 @@ class Payment(BaseSDK):
     ) -> operations.CreatePaymentPaymentResponse:
         r"""Create a payment
 
-        Creates a PaymentPayment. Provide the unified PaymentPayment fields in the request body; they are mapped to the provider's API. Returns the created PaymentPayment.
+        Creates a PaymentPayment. Provide the unified PaymentPayment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PaymentPayment.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -412,7 +412,7 @@ class Payment(BaseSDK):
     ) -> operations.CreatePaymentSubscriptionResponse:
         r"""Create a subscription
 
-        Creates a PaymentSubscription. Provide the unified PaymentSubscription fields in the request body; they are mapped to the provider's API. Returns the created PaymentSubscription.
+        Creates a PaymentSubscription. Provide the unified PaymentSubscription fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PaymentSubscription.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -515,7 +515,7 @@ class Payment(BaseSDK):
     ) -> operations.CreatePaymentSubscriptionResponse:
         r"""Create a subscription
 
-        Creates a PaymentSubscription. Provide the unified PaymentSubscription fields in the request body; they are mapped to the provider's API. Returns the created PaymentSubscription.
+        Creates a PaymentSubscription. Provide the unified PaymentSubscription fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PaymentSubscription.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -618,7 +618,7 @@ class Payment(BaseSDK):
     ) -> operations.CreatePropertyPaymentResponse:
         r"""Create a payment
 
-        Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are mapped to the provider's API. Returns the created PropertyPayment.
+        Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyPayment.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -715,7 +715,7 @@ class Payment(BaseSDK):
     ) -> operations.CreatePropertyPaymentResponse:
         r"""Create a payment
 
-        Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are mapped to the provider's API. Returns the created PropertyPayment.
+        Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyPayment.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3070,7 +3070,7 @@ class Payment(BaseSDK):
     ) -> operations.PatchPaymentLinkResponse:
         r"""Update a link
 
-        Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
+        Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3167,7 +3167,7 @@ class Payment(BaseSDK):
     ) -> operations.PatchPaymentLinkResponse:
         r"""Update a link
 
-        Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
+        Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3264,7 +3264,7 @@ class Payment(BaseSDK):
     ) -> operations.PatchPaymentPaymentResponse:
         r"""Update a payment
 
-        Updates the PaymentPayment identified by `id`. Provide the unified PaymentPayment fields to change in the request body.
+        Updates the PaymentPayment identified by `id`. Provide the unified PaymentPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3361,7 +3361,7 @@ class Payment(BaseSDK):
     ) -> operations.PatchPaymentPaymentResponse:
         r"""Update a payment
 
-        Updates the PaymentPayment identified by `id`. Provide the unified PaymentPayment fields to change in the request body.
+        Updates the PaymentPayment identified by `id`. Provide the unified PaymentPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3458,7 +3458,7 @@ class Payment(BaseSDK):
     ) -> operations.PatchPaymentSubscriptionResponse:
         r"""Update a subscription
 
-        Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body.
+        Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3561,7 +3561,7 @@ class Payment(BaseSDK):
     ) -> operations.PatchPaymentSubscriptionResponse:
         r"""Update a subscription
 
-        Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body.
+        Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3664,7 +3664,7 @@ class Payment(BaseSDK):
     ) -> operations.PatchPropertyPaymentResponse:
         r"""Update a payment
 
-        Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+        Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3761,7 +3761,7 @@ class Payment(BaseSDK):
     ) -> operations.PatchPropertyPaymentResponse:
         r"""Update a payment
 
-        Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+        Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4654,7 +4654,7 @@ class Payment(BaseSDK):
     ) -> operations.UpdatePaymentLinkResponse:
         r"""Update a link
 
-        Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
+        Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4751,7 +4751,7 @@ class Payment(BaseSDK):
     ) -> operations.UpdatePaymentLinkResponse:
         r"""Update a link
 
-        Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
+        Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4848,7 +4848,7 @@ class Payment(BaseSDK):
     ) -> operations.UpdatePaymentPaymentResponse:
         r"""Update a payment
 
-        Updates the PaymentPayment identified by `id`. Provide the unified PaymentPayment fields to change in the request body.
+        Updates the PaymentPayment identified by `id`. Provide the unified PaymentPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4945,7 +4945,7 @@ class Payment(BaseSDK):
     ) -> operations.UpdatePaymentPaymentResponse:
         r"""Update a payment
 
-        Updates the PaymentPayment identified by `id`. Provide the unified PaymentPayment fields to change in the request body.
+        Updates the PaymentPayment identified by `id`. Provide the unified PaymentPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5042,7 +5042,7 @@ class Payment(BaseSDK):
     ) -> operations.UpdatePaymentSubscriptionResponse:
         r"""Update a subscription
 
-        Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body.
+        Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5145,7 +5145,7 @@ class Payment(BaseSDK):
     ) -> operations.UpdatePaymentSubscriptionResponse:
         r"""Update a subscription
 
-        Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body.
+        Updates the PaymentSubscription identified by `id`. Provide the unified PaymentSubscription fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5248,7 +5248,7 @@ class Payment(BaseSDK):
     ) -> operations.UpdatePropertyPaymentResponse:
         r"""Update a payment
 
-        Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+        Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5345,7 +5345,7 @@ class Payment(BaseSDK):
     ) -> operations.UpdatePropertyPaymentResponse:
         r"""Update a payment
 
-        Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+        Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

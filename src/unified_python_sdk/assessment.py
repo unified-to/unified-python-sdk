@@ -24,7 +24,7 @@ class Assessment(BaseSDK):
     ) -> operations.CreateAssessmentOrderResponse:
         r"""Create an order
 
-        Creates a AssessmentOrder. Provide the unified AssessmentOrder fields in the request body; they are mapped to the provider's API. Returns the created AssessmentOrder.
+        Creates a AssessmentOrder. Provide the unified AssessmentOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AssessmentOrder.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Assessment(BaseSDK):
     ) -> operations.CreateAssessmentOrderResponse:
         r"""Create an order
 
-        Creates a AssessmentOrder. Provide the unified AssessmentOrder fields in the request body; they are mapped to the provider's API. Returns the created AssessmentOrder.
+        Creates a AssessmentOrder. Provide the unified AssessmentOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AssessmentOrder.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -976,7 +976,7 @@ class Assessment(BaseSDK):
     ) -> operations.PatchAssessmentOrderResponse:
         r"""Update an order
 
-        Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body.
+        Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1073,7 +1073,7 @@ class Assessment(BaseSDK):
     ) -> operations.PatchAssessmentOrderResponse:
         r"""Update an order
 
-        Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body.
+        Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1566,7 +1566,7 @@ class Assessment(BaseSDK):
     ) -> operations.UpdateAssessmentOrderResponse:
         r"""Update an order
 
-        Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body.
+        Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1663,7 +1663,7 @@ class Assessment(BaseSDK):
     ) -> operations.UpdateAssessmentOrderResponse:
         r"""Update an order
 
-        Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body.
+        Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

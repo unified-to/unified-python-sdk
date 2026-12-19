@@ -24,7 +24,7 @@ class Link(BaseSDK):
     ) -> operations.CreateCalendarLinkResponse:
         r"""Create a link
 
-        Creates a CalendarLink. Provide the unified CalendarLink fields in the request body; they are mapped to the provider's API. Returns the created CalendarLink.
+        Creates a CalendarLink. Provide the unified CalendarLink fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarLink.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Link(BaseSDK):
     ) -> operations.CreateCalendarLinkResponse:
         r"""Create a link
 
-        Creates a CalendarLink. Provide the unified CalendarLink fields in the request body; they are mapped to the provider's API. Returns the created CalendarLink.
+        Creates a CalendarLink. Provide the unified CalendarLink fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarLink.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -218,7 +218,7 @@ class Link(BaseSDK):
     ) -> operations.CreatePaymentLinkResponse:
         r"""Create a link
 
-        Creates a PaymentLink. Provide the unified PaymentLink fields in the request body; they are mapped to the provider's API. Returns the created PaymentLink.
+        Creates a PaymentLink. Provide the unified PaymentLink fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PaymentLink.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -315,7 +315,7 @@ class Link(BaseSDK):
     ) -> operations.CreatePaymentLinkResponse:
         r"""Create a link
 
-        Creates a PaymentLink. Provide the unified PaymentLink fields in the request body; they are mapped to the provider's API. Returns the created PaymentLink.
+        Creates a PaymentLink. Provide the unified PaymentLink fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PaymentLink.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1162,7 +1162,7 @@ class Link(BaseSDK):
     ) -> operations.PatchCalendarLinkResponse:
         r"""Update a link
 
-        Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body.
+        Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1259,7 +1259,7 @@ class Link(BaseSDK):
     ) -> operations.PatchCalendarLinkResponse:
         r"""Update a link
 
-        Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body.
+        Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1356,7 +1356,7 @@ class Link(BaseSDK):
     ) -> operations.PatchPaymentLinkResponse:
         r"""Update a link
 
-        Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
+        Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1453,7 +1453,7 @@ class Link(BaseSDK):
     ) -> operations.PatchPaymentLinkResponse:
         r"""Update a link
 
-        Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
+        Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1946,7 +1946,7 @@ class Link(BaseSDK):
     ) -> operations.UpdateCalendarLinkResponse:
         r"""Update a link
 
-        Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body.
+        Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2043,7 +2043,7 @@ class Link(BaseSDK):
     ) -> operations.UpdateCalendarLinkResponse:
         r"""Update a link
 
-        Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body.
+        Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2140,7 +2140,7 @@ class Link(BaseSDK):
     ) -> operations.UpdatePaymentLinkResponse:
         r"""Update a link
 
-        Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
+        Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2237,7 +2237,7 @@ class Link(BaseSDK):
     ) -> operations.UpdatePaymentLinkResponse:
         r"""Update a link
 
-        Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body.
+        Updates the PaymentLink identified by `id`. Provide the unified PaymentLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

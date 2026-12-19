@@ -21,7 +21,7 @@
 
 ## create_printing_file
 
-Creates a PrintingFile. Provide the unified PrintingFile fields in the request body; they are mapped to the provider's API. Returns the created PrintingFile.
+Creates a PrintingFile. Provide the unified PrintingFile fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingFile.
 
 ### Example Usage
 
@@ -43,7 +43,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-10-22T04:25:39.825Z"),
             "dpi": 300.0,
             "height": 5400.0,
-            "id": "ed4d516f-5603-42f0-b9c2-b005bb7b2f20",
+            "id": "da34305d-fe32-427e-8c90-fca3bfe610ec",
             "metadata": [],
             "mime_type": "image/jpeg",
             "name": "blond-ecliptic.jpg",
@@ -83,7 +83,7 @@ with UnifiedTo(
 
 ## create_printing_order
 
-Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are mapped to the provider's API. Returns the created PrintingOrder.
+Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingOrder.
 
 ### Example Usage
 
@@ -105,7 +105,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-03-14T11:16:15.147Z"),
             "currency": "USD",
             "discount_amount": 0.0,
-            "id": "39498565-0415-4759-897f-a1b72189d85a",
+            "id": "79574080-a8b4-43df-809e-a3375cc12541",
             "lineitems": [
                 {
                     "files": [
@@ -155,7 +155,7 @@ with UnifiedTo(
             "subtotal_amount": 62.78,
             "tax_amount": 5.02,
             "total_amount": 72.49,
-            "updated_at": parse_datetime("2025-02-05T10:00:40.257Z"),
+            "updated_at": parse_datetime("2025-02-06T00:46:58.103Z"),
         },
         "connection_id": "<id>",
     })
@@ -186,7 +186,7 @@ with UnifiedTo(
 
 ## create_printing_quote
 
-Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are mapped to the provider's API. Returns the created PrintingQuote.
+Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingQuote.
 
 ### Example Usage
 
@@ -208,7 +208,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2019-01-02T03:42:06.944Z"),
             "currency": "USD",
             "discount_amount": 0.0,
-            "id": "43e7b873-1ab0-440f-93e9-01ef4a5e0c3a",
+            "id": "a304ac0b-3775-4c10-9025-0b0693fb324a",
             "lineitems": [
                 {
                     "files": [
@@ -679,7 +679,7 @@ with UnifiedTo(
 
 ## patch_printing_order
 
-Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body.
+Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -701,7 +701,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-03-14T11:16:15.147Z"),
             "currency": "USD",
             "discount_amount": 0.0,
-            "id": "156dc492-cb44-4bea-8dde-0b7dc050720b",
+            "id": "11f33510-031f-48d5-8cf9-1117f6fd2cb9",
             "lineitems": [
                 {
                     "files": [
@@ -751,7 +751,7 @@ with UnifiedTo(
             "subtotal_amount": 62.78,
             "tax_amount": 5.02,
             "total_amount": 72.49,
-            "updated_at": parse_datetime("2025-02-05T10:00:40.268Z"),
+            "updated_at": parse_datetime("2025-02-06T00:46:58.111Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -830,7 +830,7 @@ with UnifiedTo(
 
 ## update_printing_order
 
-Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body.
+Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -852,7 +852,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-03-14T11:16:15.147Z"),
             "currency": "USD",
             "discount_amount": 0.0,
-            "id": "156dc492-cb44-4bea-8dde-0b7dc050720b",
+            "id": "11f33510-031f-48d5-8cf9-1117f6fd2cb9",
             "lineitems": [
                 {
                     "files": [
@@ -902,7 +902,7 @@ with UnifiedTo(
             "subtotal_amount": 62.78,
             "tax_amount": 5.02,
             "total_amount": 72.49,
-            "updated_at": parse_datetime("2025-02-05T10:00:40.268Z"),
+            "updated_at": parse_datetime("2025-02-06T00:46:58.111Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

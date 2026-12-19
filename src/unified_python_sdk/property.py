@@ -24,7 +24,7 @@ class Property(BaseSDK):
     ) -> operations.CreateAnalyticsPropertyResponse:
         r"""Create a property
 
-        Creates a AnalyticsProperty. Provide the unified AnalyticsProperty fields in the request body; they are mapped to the provider's API. Returns the created AnalyticsProperty.
+        Creates a AnalyticsProperty. Provide the unified AnalyticsProperty fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AnalyticsProperty.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -127,7 +127,7 @@ class Property(BaseSDK):
     ) -> operations.CreateAnalyticsPropertyResponse:
         r"""Create a property
 
-        Creates a AnalyticsProperty. Provide the unified AnalyticsProperty fields in the request body; they are mapped to the provider's API. Returns the created AnalyticsProperty.
+        Creates a AnalyticsProperty. Provide the unified AnalyticsProperty fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AnalyticsProperty.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -230,7 +230,7 @@ class Property(BaseSDK):
     ) -> operations.CreatePropertyBuildingResponse:
         r"""Create a building
 
-        Creates a PropertyBuilding. Provide the unified PropertyBuilding fields in the request body; they are mapped to the provider's API. Returns the created PropertyBuilding.
+        Creates a PropertyBuilding. Provide the unified PropertyBuilding fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyBuilding.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -327,7 +327,7 @@ class Property(BaseSDK):
     ) -> operations.CreatePropertyBuildingResponse:
         r"""Create a building
 
-        Creates a PropertyBuilding. Provide the unified PropertyBuilding fields in the request body; they are mapped to the provider's API. Returns the created PropertyBuilding.
+        Creates a PropertyBuilding. Provide the unified PropertyBuilding fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyBuilding.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -424,7 +424,7 @@ class Property(BaseSDK):
     ) -> operations.CreatePropertyChargeResponse:
         r"""Create a charge
 
-        Creates a PropertyCharge. Provide the unified PropertyCharge fields in the request body; they are mapped to the provider's API. Returns the created PropertyCharge.
+        Creates a PropertyCharge. Provide the unified PropertyCharge fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyCharge.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -521,7 +521,7 @@ class Property(BaseSDK):
     ) -> operations.CreatePropertyChargeResponse:
         r"""Create a charge
 
-        Creates a PropertyCharge. Provide the unified PropertyCharge fields in the request body; they are mapped to the provider's API. Returns the created PropertyCharge.
+        Creates a PropertyCharge. Provide the unified PropertyCharge fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyCharge.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -618,7 +618,7 @@ class Property(BaseSDK):
     ) -> operations.CreatePropertyConversationResponse:
         r"""Create a conversation
 
-        Creates a PropertyConversation. Provide the unified PropertyConversation fields in the request body; they are mapped to the provider's API. Returns the created PropertyConversation.
+        Creates a PropertyConversation. Provide the unified PropertyConversation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyConversation.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -721,7 +721,7 @@ class Property(BaseSDK):
     ) -> operations.CreatePropertyConversationResponse:
         r"""Create a conversation
 
-        Creates a PropertyConversation. Provide the unified PropertyConversation fields in the request body; they are mapped to the provider's API. Returns the created PropertyConversation.
+        Creates a PropertyConversation. Provide the unified PropertyConversation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyConversation.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -824,7 +824,7 @@ class Property(BaseSDK):
     ) -> operations.CreatePropertyGuestResponse:
         r"""Create a guest
 
-        Creates a PropertyGuest. Provide the unified PropertyGuest fields in the request body; they are mapped to the provider's API. Returns the created PropertyGuest.
+        Creates a PropertyGuest. Provide the unified PropertyGuest fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyGuest.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -921,7 +921,7 @@ class Property(BaseSDK):
     ) -> operations.CreatePropertyGuestResponse:
         r"""Create a guest
 
-        Creates a PropertyGuest. Provide the unified PropertyGuest fields in the request body; they are mapped to the provider's API. Returns the created PropertyGuest.
+        Creates a PropertyGuest. Provide the unified PropertyGuest fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyGuest.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1018,7 +1018,7 @@ class Property(BaseSDK):
     ) -> operations.CreatePropertyLeaseResponse:
         r"""Create a lease
 
-        Creates a PropertyLease. Provide the unified PropertyLease fields in the request body; they are mapped to the provider's API. Returns the created PropertyLease.
+        Creates a PropertyLease. Provide the unified PropertyLease fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyLease.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1115,7 +1115,7 @@ class Property(BaseSDK):
     ) -> operations.CreatePropertyLeaseResponse:
         r"""Create a lease
 
-        Creates a PropertyLease. Provide the unified PropertyLease fields in the request body; they are mapped to the provider's API. Returns the created PropertyLease.
+        Creates a PropertyLease. Provide the unified PropertyLease fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyLease.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1212,7 +1212,7 @@ class Property(BaseSDK):
     ) -> operations.CreatePropertyListingResponse:
         r"""Create a listing
 
-        Creates a PropertyListing. Provide the unified PropertyListing fields in the request body; they are mapped to the provider's API. Returns the created PropertyListing.
+        Creates a PropertyListing. Provide the unified PropertyListing fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyListing.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1309,7 +1309,7 @@ class Property(BaseSDK):
     ) -> operations.CreatePropertyListingResponse:
         r"""Create a listing
 
-        Creates a PropertyListing. Provide the unified PropertyListing fields in the request body; they are mapped to the provider's API. Returns the created PropertyListing.
+        Creates a PropertyListing. Provide the unified PropertyListing fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyListing.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1406,7 +1406,7 @@ class Property(BaseSDK):
     ) -> operations.CreatePropertyPaymentResponse:
         r"""Create a payment
 
-        Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are mapped to the provider's API. Returns the created PropertyPayment.
+        Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyPayment.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1503,7 +1503,7 @@ class Property(BaseSDK):
     ) -> operations.CreatePropertyPaymentResponse:
         r"""Create a payment
 
-        Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are mapped to the provider's API. Returns the created PropertyPayment.
+        Creates a PropertyPayment. Provide the unified PropertyPayment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyPayment.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1600,7 +1600,7 @@ class Property(BaseSDK):
     ) -> operations.CreatePropertyProspectResponse:
         r"""Create a prospect
 
-        Creates a PropertyProspect. Provide the unified PropertyProspect fields in the request body; they are mapped to the provider's API. Returns the created PropertyProspect.
+        Creates a PropertyProspect. Provide the unified PropertyProspect fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyProspect.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1697,7 +1697,7 @@ class Property(BaseSDK):
     ) -> operations.CreatePropertyProspectResponse:
         r"""Create a prospect
 
-        Creates a PropertyProspect. Provide the unified PropertyProspect fields in the request body; they are mapped to the provider's API. Returns the created PropertyProspect.
+        Creates a PropertyProspect. Provide the unified PropertyProspect fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyProspect.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1794,7 +1794,7 @@ class Property(BaseSDK):
     ) -> operations.CreatePropertyQuoteResponse:
         r"""Create a quote
 
-        Creates a PropertyQuote. Provide the unified PropertyQuote fields in the request body; they are mapped to the provider's API. Returns the created PropertyQuote.
+        Creates a PropertyQuote. Provide the unified PropertyQuote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyQuote.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1891,7 +1891,7 @@ class Property(BaseSDK):
     ) -> operations.CreatePropertyQuoteResponse:
         r"""Create a quote
 
-        Creates a PropertyQuote. Provide the unified PropertyQuote fields in the request body; they are mapped to the provider's API. Returns the created PropertyQuote.
+        Creates a PropertyQuote. Provide the unified PropertyQuote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyQuote.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1988,7 +1988,7 @@ class Property(BaseSDK):
     ) -> operations.CreatePropertyReservationResponse:
         r"""Create a reservation
 
-        Creates a PropertyReservation. Provide the unified PropertyReservation fields in the request body; they are mapped to the provider's API. Returns the created PropertyReservation.
+        Creates a PropertyReservation. Provide the unified PropertyReservation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyReservation.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2091,7 +2091,7 @@ class Property(BaseSDK):
     ) -> operations.CreatePropertyReservationResponse:
         r"""Create a reservation
 
-        Creates a PropertyReservation. Provide the unified PropertyReservation fields in the request body; they are mapped to the provider's API. Returns the created PropertyReservation.
+        Creates a PropertyReservation. Provide the unified PropertyReservation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyReservation.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2194,7 +2194,7 @@ class Property(BaseSDK):
     ) -> operations.CreatePropertyResidentResponse:
         r"""Create a resident
 
-        Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they are mapped to the provider's API. Returns the created PropertyResident.
+        Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyResident.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2291,7 +2291,7 @@ class Property(BaseSDK):
     ) -> operations.CreatePropertyResidentResponse:
         r"""Create a resident
 
-        Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they are mapped to the provider's API. Returns the created PropertyResident.
+        Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyResident.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2388,7 +2388,7 @@ class Property(BaseSDK):
     ) -> operations.CreatePropertyUnitResponse:
         r"""Create an unit
 
-        Creates a PropertyUnit. Provide the unified PropertyUnit fields in the request body; they are mapped to the provider's API. Returns the created PropertyUnit.
+        Creates a PropertyUnit. Provide the unified PropertyUnit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyUnit.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2485,7 +2485,7 @@ class Property(BaseSDK):
     ) -> operations.CreatePropertyUnitResponse:
         r"""Create an unit
 
-        Creates a PropertyUnit. Provide the unified PropertyUnit fields in the request body; they are mapped to the provider's API. Returns the created PropertyUnit.
+        Creates a PropertyUnit. Provide the unified PropertyUnit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyUnit.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2582,7 +2582,7 @@ class Property(BaseSDK):
     ) -> operations.CreatePropertyWorkorderResponse:
         r"""Create a workorder
 
-        Creates a PropertyWorkorder. Provide the unified PropertyWorkorder fields in the request body; they are mapped to the provider's API. Returns the created PropertyWorkorder.
+        Creates a PropertyWorkorder. Provide the unified PropertyWorkorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyWorkorder.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2685,7 +2685,7 @@ class Property(BaseSDK):
     ) -> operations.CreatePropertyWorkorderResponse:
         r"""Create a workorder
 
-        Creates a PropertyWorkorder. Provide the unified PropertyWorkorder fields in the request body; they are mapped to the provider's API. Returns the created PropertyWorkorder.
+        Creates a PropertyWorkorder. Provide the unified PropertyWorkorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyWorkorder.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -9012,7 +9012,7 @@ class Property(BaseSDK):
     ) -> operations.PatchAnalyticsPropertyResponse:
         r"""Update a property
 
-        Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body.
+        Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -9113,7 +9113,7 @@ class Property(BaseSDK):
     ) -> operations.PatchAnalyticsPropertyResponse:
         r"""Update a property
 
-        Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body.
+        Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -9214,7 +9214,7 @@ class Property(BaseSDK):
     ) -> operations.PatchPropertyBuildingResponse:
         r"""Update a building
 
-        Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body.
+        Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -9311,7 +9311,7 @@ class Property(BaseSDK):
     ) -> operations.PatchPropertyBuildingResponse:
         r"""Update a building
 
-        Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body.
+        Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -9408,7 +9408,7 @@ class Property(BaseSDK):
     ) -> operations.PatchPropertyChargeResponse:
         r"""Update a charge
 
-        Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body.
+        Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -9505,7 +9505,7 @@ class Property(BaseSDK):
     ) -> operations.PatchPropertyChargeResponse:
         r"""Update a charge
 
-        Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body.
+        Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -9602,7 +9602,7 @@ class Property(BaseSDK):
     ) -> operations.PatchPropertyGuestResponse:
         r"""Update a guest
 
-        Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body.
+        Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -9699,7 +9699,7 @@ class Property(BaseSDK):
     ) -> operations.PatchPropertyGuestResponse:
         r"""Update a guest
 
-        Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body.
+        Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -9796,7 +9796,7 @@ class Property(BaseSDK):
     ) -> operations.PatchPropertyLeaseResponse:
         r"""Update a lease
 
-        Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body.
+        Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -9893,7 +9893,7 @@ class Property(BaseSDK):
     ) -> operations.PatchPropertyLeaseResponse:
         r"""Update a lease
 
-        Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body.
+        Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -9990,7 +9990,7 @@ class Property(BaseSDK):
     ) -> operations.PatchPropertyListingResponse:
         r"""Update a listing
 
-        Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body.
+        Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10087,7 +10087,7 @@ class Property(BaseSDK):
     ) -> operations.PatchPropertyListingResponse:
         r"""Update a listing
 
-        Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body.
+        Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10184,7 +10184,7 @@ class Property(BaseSDK):
     ) -> operations.PatchPropertyPaymentResponse:
         r"""Update a payment
 
-        Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+        Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10281,7 +10281,7 @@ class Property(BaseSDK):
     ) -> operations.PatchPropertyPaymentResponse:
         r"""Update a payment
 
-        Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+        Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10378,7 +10378,7 @@ class Property(BaseSDK):
     ) -> operations.PatchPropertyProspectResponse:
         r"""Update a prospect
 
-        Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body.
+        Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10475,7 +10475,7 @@ class Property(BaseSDK):
     ) -> operations.PatchPropertyProspectResponse:
         r"""Update a prospect
 
-        Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body.
+        Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10572,7 +10572,7 @@ class Property(BaseSDK):
     ) -> operations.PatchPropertyReservationResponse:
         r"""Update a reservation
 
-        Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body.
+        Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10675,7 +10675,7 @@ class Property(BaseSDK):
     ) -> operations.PatchPropertyReservationResponse:
         r"""Update a reservation
 
-        Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body.
+        Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10778,7 +10778,7 @@ class Property(BaseSDK):
     ) -> operations.PatchPropertyResidentResponse:
         r"""Update a resident
 
-        Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body.
+        Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10875,7 +10875,7 @@ class Property(BaseSDK):
     ) -> operations.PatchPropertyResidentResponse:
         r"""Update a resident
 
-        Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body.
+        Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10972,7 +10972,7 @@ class Property(BaseSDK):
     ) -> operations.PatchPropertyReviewResponse:
         r"""Update a review
 
-        Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body.
+        Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -11069,7 +11069,7 @@ class Property(BaseSDK):
     ) -> operations.PatchPropertyReviewResponse:
         r"""Update a review
 
-        Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body.
+        Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -11166,7 +11166,7 @@ class Property(BaseSDK):
     ) -> operations.PatchPropertyUnitResponse:
         r"""Update an unit
 
-        Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body.
+        Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -11263,7 +11263,7 @@ class Property(BaseSDK):
     ) -> operations.PatchPropertyUnitResponse:
         r"""Update an unit
 
-        Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body.
+        Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -11360,7 +11360,7 @@ class Property(BaseSDK):
     ) -> operations.PatchPropertyWorkorderResponse:
         r"""Update a workorder
 
-        Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body.
+        Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -11461,7 +11461,7 @@ class Property(BaseSDK):
     ) -> operations.PatchPropertyWorkorderResponse:
         r"""Update a workorder
 
-        Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body.
+        Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -13950,7 +13950,7 @@ class Property(BaseSDK):
     ) -> operations.UpdateAnalyticsPropertyResponse:
         r"""Update a property
 
-        Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body.
+        Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -14053,7 +14053,7 @@ class Property(BaseSDK):
     ) -> operations.UpdateAnalyticsPropertyResponse:
         r"""Update a property
 
-        Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body.
+        Updates the AnalyticsProperty identified by `id`. Provide the unified AnalyticsProperty fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -14156,7 +14156,7 @@ class Property(BaseSDK):
     ) -> operations.UpdatePropertyBuildingResponse:
         r"""Update a building
 
-        Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body.
+        Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -14253,7 +14253,7 @@ class Property(BaseSDK):
     ) -> operations.UpdatePropertyBuildingResponse:
         r"""Update a building
 
-        Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body.
+        Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -14350,7 +14350,7 @@ class Property(BaseSDK):
     ) -> operations.UpdatePropertyChargeResponse:
         r"""Update a charge
 
-        Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body.
+        Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -14447,7 +14447,7 @@ class Property(BaseSDK):
     ) -> operations.UpdatePropertyChargeResponse:
         r"""Update a charge
 
-        Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body.
+        Updates the PropertyCharge identified by `id`. Provide the unified PropertyCharge fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -14544,7 +14544,7 @@ class Property(BaseSDK):
     ) -> operations.UpdatePropertyGuestResponse:
         r"""Update a guest
 
-        Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body.
+        Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -14641,7 +14641,7 @@ class Property(BaseSDK):
     ) -> operations.UpdatePropertyGuestResponse:
         r"""Update a guest
 
-        Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body.
+        Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -14738,7 +14738,7 @@ class Property(BaseSDK):
     ) -> operations.UpdatePropertyLeaseResponse:
         r"""Update a lease
 
-        Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body.
+        Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -14835,7 +14835,7 @@ class Property(BaseSDK):
     ) -> operations.UpdatePropertyLeaseResponse:
         r"""Update a lease
 
-        Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body.
+        Updates the PropertyLease identified by `id`. Provide the unified PropertyLease fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -14932,7 +14932,7 @@ class Property(BaseSDK):
     ) -> operations.UpdatePropertyListingResponse:
         r"""Update a listing
 
-        Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body.
+        Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -15029,7 +15029,7 @@ class Property(BaseSDK):
     ) -> operations.UpdatePropertyListingResponse:
         r"""Update a listing
 
-        Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body.
+        Updates the PropertyListing identified by `id`. Provide the unified PropertyListing fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -15126,7 +15126,7 @@ class Property(BaseSDK):
     ) -> operations.UpdatePropertyPaymentResponse:
         r"""Update a payment
 
-        Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+        Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -15223,7 +15223,7 @@ class Property(BaseSDK):
     ) -> operations.UpdatePropertyPaymentResponse:
         r"""Update a payment
 
-        Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body.
+        Updates the PropertyPayment identified by `id`. Provide the unified PropertyPayment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -15320,7 +15320,7 @@ class Property(BaseSDK):
     ) -> operations.UpdatePropertyProspectResponse:
         r"""Update a prospect
 
-        Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body.
+        Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -15417,7 +15417,7 @@ class Property(BaseSDK):
     ) -> operations.UpdatePropertyProspectResponse:
         r"""Update a prospect
 
-        Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body.
+        Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -15514,7 +15514,7 @@ class Property(BaseSDK):
     ) -> operations.UpdatePropertyReservationResponse:
         r"""Update a reservation
 
-        Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body.
+        Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -15617,7 +15617,7 @@ class Property(BaseSDK):
     ) -> operations.UpdatePropertyReservationResponse:
         r"""Update a reservation
 
-        Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body.
+        Updates the PropertyReservation identified by `id`. Provide the unified PropertyReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -15720,7 +15720,7 @@ class Property(BaseSDK):
     ) -> operations.UpdatePropertyResidentResponse:
         r"""Update a resident
 
-        Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body.
+        Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -15817,7 +15817,7 @@ class Property(BaseSDK):
     ) -> operations.UpdatePropertyResidentResponse:
         r"""Update a resident
 
-        Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body.
+        Updates the PropertyResident identified by `id`. Provide the unified PropertyResident fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -15914,7 +15914,7 @@ class Property(BaseSDK):
     ) -> operations.UpdatePropertyReviewResponse:
         r"""Update a review
 
-        Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body.
+        Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -16011,7 +16011,7 @@ class Property(BaseSDK):
     ) -> operations.UpdatePropertyReviewResponse:
         r"""Update a review
 
-        Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body.
+        Updates the PropertyReview identified by `id`. Provide the unified PropertyReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -16108,7 +16108,7 @@ class Property(BaseSDK):
     ) -> operations.UpdatePropertyUnitResponse:
         r"""Update an unit
 
-        Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body.
+        Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -16205,7 +16205,7 @@ class Property(BaseSDK):
     ) -> operations.UpdatePropertyUnitResponse:
         r"""Update an unit
 
-        Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body.
+        Updates the PropertyUnit identified by `id`. Provide the unified PropertyUnit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -16302,7 +16302,7 @@ class Property(BaseSDK):
     ) -> operations.UpdatePropertyWorkorderResponse:
         r"""Update a workorder
 
-        Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body.
+        Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -16405,7 +16405,7 @@ class Property(BaseSDK):
     ) -> operations.UpdatePropertyWorkorderResponse:
         r"""Update a workorder
 
-        Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body.
+        Updates the PropertyWorkorder identified by `id`. Provide the unified PropertyWorkorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

@@ -13,7 +13,7 @@
 
 ## create_property_guest
 
-Creates a PropertyGuest. Provide the unified PropertyGuest fields in the request body; they are mapped to the provider's API. Returns the created PropertyGuest.
+Creates a PropertyGuest. Provide the unified PropertyGuest fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyGuest.
 
 ### Example Usage
 
@@ -49,7 +49,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Ed",
-            "id": "8a88679a-322a-456d-baed-5b9f4524841d",
+            "id": "b1119402-82ab-45a6-8684-2896f4a74dbd",
             "image_url": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg",
             "language": "es",
             "last_name": "Pacocha",
@@ -63,7 +63,7 @@ with UnifiedTo(
                     "type": shared.PropertyTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2025-08-08T15:16:50.010Z"),
+            "updated_at": parse_datetime("2025-08-09T09:09:56.041Z"),
         },
         "connection_id": "<id>",
     })
@@ -187,7 +187,7 @@ with UnifiedTo(
 
 ## patch_property_guest
 
-Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body.
+Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -223,7 +223,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Ed",
-            "id": "f4b8bc25-8d9e-4410-8f18-196d32128b07",
+            "id": "37aab846-a60c-4996-8f87-f7f6e3682d47",
             "image_url": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg",
             "language": "es",
             "last_name": "Pacocha",
@@ -237,7 +237,7 @@ with UnifiedTo(
                     "type": shared.PropertyTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2025-08-08T15:16:50.019Z"),
+            "updated_at": parse_datetime("2025-08-09T09:09:56.048Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -316,7 +316,7 @@ with UnifiedTo(
 
 ## update_property_guest
 
-Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body.
+Updates the PropertyGuest identified by `id`. Provide the unified PropertyGuest fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -352,7 +352,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Ed",
-            "id": "f4b8bc25-8d9e-4410-8f18-196d32128b07",
+            "id": "37aab846-a60c-4996-8f87-f7f6e3682d47",
             "image_url": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/48.jpg",
             "language": "es",
             "last_name": "Pacocha",
@@ -366,7 +366,7 @@ with UnifiedTo(
                     "type": shared.PropertyTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2025-08-08T15:16:50.019Z"),
+            "updated_at": parse_datetime("2025-08-09T09:09:56.048Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

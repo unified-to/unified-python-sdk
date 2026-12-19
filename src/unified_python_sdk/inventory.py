@@ -24,7 +24,7 @@ class Inventory(BaseSDK):
     ) -> operations.CreateCommerceInventoryResponse:
         r"""Create an inventory
 
-        Creates a CommerceInventory. Provide the unified CommerceInventory fields in the request body; they are mapped to the provider's API. Returns the created CommerceInventory.
+        Creates a CommerceInventory. Provide the unified CommerceInventory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceInventory.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -127,7 +127,7 @@ class Inventory(BaseSDK):
     ) -> operations.CreateCommerceInventoryResponse:
         r"""Create an inventory
 
-        Creates a CommerceInventory. Provide the unified CommerceInventory fields in the request body; they are mapped to the provider's API. Returns the created CommerceInventory.
+        Creates a CommerceInventory. Provide the unified CommerceInventory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceInventory.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -986,7 +986,7 @@ class Inventory(BaseSDK):
     ) -> operations.PatchCommerceInventoryResponse:
         r"""Update an inventory
 
-        Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body.
+        Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1087,7 +1087,7 @@ class Inventory(BaseSDK):
     ) -> operations.PatchCommerceInventoryResponse:
         r"""Update an inventory
 
-        Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body.
+        Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1390,7 +1390,7 @@ class Inventory(BaseSDK):
     ) -> operations.UpdateCommerceInventoryResponse:
         r"""Update an inventory
 
-        Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body.
+        Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1493,7 +1493,7 @@ class Inventory(BaseSDK):
     ) -> operations.UpdateCommerceInventoryResponse:
         r"""Update an inventory
 
-        Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body.
+        Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

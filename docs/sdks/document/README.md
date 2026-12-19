@@ -33,7 +33,7 @@
 
 ## create_ats_document
 
-Creates a AtsDocument. Provide the unified AtsDocument fields in the request body; they are mapped to the provider's API. Returns the created AtsDocument.
+Creates a AtsDocument. Provide the unified AtsDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsDocument.
 
 ### Example Usage
 
@@ -55,10 +55,10 @@ with UnifiedTo(
             "created_at": parse_datetime("2021-08-20T08:00:27.437Z"),
             "document_url": "https://thin-video.org/",
             "filename": "reggie_langosh_resume.pdf",
-            "id": "7748ed94-9e12-4b95-8363-c30119c9e442",
+            "id": "96827015-0d11-4bb1-adfa-cc40fbd272d6",
             "metadata": [],
             "type": shared.AtsDocumentType.COVER_LETTER,
-            "updated_at": parse_datetime("2022-12-21T18:13:23.869Z"),
+            "updated_at": parse_datetime("2022-12-22T00:18:53.067Z"),
         },
         "connection_id": "<id>",
     })
@@ -89,7 +89,7 @@ with UnifiedTo(
 
 ## create_healthcare_document
 
-Creates a HealthcareDocument. Provide the unified HealthcareDocument fields in the request body; they are mapped to the provider's API. Returns the created HealthcareDocument.
+Creates a HealthcareDocument. Provide the unified HealthcareDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareDocument.
 
 ### Example Usage
 
@@ -119,7 +119,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2023-07-16T04:00:25.853Z"),
             "document_url": "https://noxious-abacus.biz/",
             "filename": "quip.eot",
-            "id": "601d986e-7014-4995-a3db-eaf8a4160547",
+            "id": "110c25e0-0919-4619-a1d7-71f4029bb7d0",
             "is_ai_generated": False,
             "is_draft": False,
             "metadata": [],
@@ -127,7 +127,7 @@ with UnifiedTo(
             "name": "History and physical",
             "status": shared.HealthcareDocumentStatus.SUPERSEDED,
             "type": shared.HealthcareDocumentType.CONSULTATION_NOTE,
-            "updated_at": parse_datetime("2025-01-21T12:09:44.963Z"),
+            "updated_at": parse_datetime("2025-01-21T22:56:09.056Z"),
         },
         "connection_id": "<id>",
     })
@@ -158,7 +158,7 @@ with UnifiedTo(
 
 ## create_hris_document
 
-Creates a HrisDocument. Provide the unified HrisDocument fields in the request body; they are mapped to the provider's API. Returns the created HrisDocument.
+Creates a HrisDocument. Provide the unified HrisDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDocument.
 
 ### Example Usage
 
@@ -180,10 +180,10 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-10-27T11:47:26.086Z"),
             "document_url": "https://important-puppet.biz/",
             "filename": "soupy_traditionalism.map",
-            "id": "c75fda68-6a5d-48ca-aec5-cf8a6aa8e391",
+            "id": "2e33258f-2f69-4bf9-a61e-3cebf81871ae",
             "metadata": [],
             "type": shared.HrisDocumentType.POLICY,
-            "updated_at": parse_datetime("2025-11-23T15:08:00.181Z"),
+            "updated_at": parse_datetime("2025-11-24T09:09:08.224Z"),
         },
         "connection_id": "<id>",
     })
@@ -214,7 +214,7 @@ with UnifiedTo(
 
 ## create_plm_document
 
-Creates a PlmDocument. Provide the unified PlmDocument fields in the request body; they are mapped to the provider's API. Returns the created PlmDocument.
+Creates a PlmDocument. Provide the unified PlmDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmDocument.
 
 ### Example Usage
 
@@ -235,9 +235,9 @@ with UnifiedTo(
         "plm_document": {
             "created_at": parse_datetime("2020-10-16T01:44:30.293Z"),
             "file_ids": [],
-            "id": "237a8dc3-851a-4c7c-bed8-c51a5e99ed17",
+            "id": "1dfb08f6-4743-47d3-8733-39de1f92db9a",
             "lifecycle_state": "Under Review",
-            "master_identifier": "325b9b31-5c52-4572-b509-12ee515f0d72",
+            "master_identifier": "1bac6a4d-22a2-4875-9339-2a07aba92849",
             "metadata": [],
             "name": "Procedure going",
             "number": "DOC-086886",
@@ -245,7 +245,7 @@ with UnifiedTo(
             "revision": "C",
             "status": shared.PlmDocumentStatus.IN_REVIEW,
             "type": shared.PlmDocumentType.PROCEDURE,
-            "updated_at": parse_datetime("2026-10-11T02:00:09.947Z"),
+            "updated_at": parse_datetime("2026-10-12T01:32:12.350Z"),
             "url": "https://young-corporation.name",
         },
         "connection_id": "<id>",
@@ -277,7 +277,7 @@ with UnifiedTo(
 
 ## create_signing_document
 
-Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider's API. Returns the created SigningDocument.
+Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SigningDocument.
 
 ### Example Usage
 
@@ -299,12 +299,12 @@ with UnifiedTo(
             "created_at": parse_datetime("2021-05-02T09:35:23.679Z"),
             "description": "Unus ventosus caries vito spiritus patria ver.",
             "expires_at": parse_datetime("2021-06-04T01:21:34.949Z"),
-            "id": "330ddf64-0f41-4978-ac13-45d7d93a790d",
+            "id": "fb156697-50f6-4a0b-83e3-f235ba10000a",
             "metadata": [],
             "name": "Friesen, Casper and Blanda NDA",
-            "sent_at": parse_datetime("2022-07-11T18:44:55.868Z"),
+            "sent_at": parse_datetime("2022-07-11T23:53:17.906Z"),
             "status": shared.SigningDocumentStatus.DRAFT,
-            "updated_at": parse_datetime("2025-10-18T21:56:55.998Z"),
+            "updated_at": parse_datetime("2025-10-19T17:11:46.589Z"),
         },
         "connection_id": "<id>",
     })
@@ -800,7 +800,7 @@ with UnifiedTo(
 
 ## patch_ats_document
 
-Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body.
+Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -822,10 +822,10 @@ with UnifiedTo(
             "created_at": parse_datetime("2021-08-20T08:00:27.437Z"),
             "document_url": "https://thin-video.org/",
             "filename": "reggie_langosh_resume.pdf",
-            "id": "203067a2-fd2a-45c9-a493-c2bed6f1e3ac",
+            "id": "516fa5a5-35e4-4e52-9822-f71cf417511e",
             "metadata": [],
             "type": shared.AtsDocumentType.COVER_LETTER,
-            "updated_at": parse_datetime("2022-12-21T18:13:23.871Z"),
+            "updated_at": parse_datetime("2022-12-22T00:18:53.069Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -857,7 +857,7 @@ with UnifiedTo(
 
 ## patch_hris_document
 
-Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body.
+Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -879,10 +879,10 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-10-27T11:47:26.086Z"),
             "document_url": "https://important-puppet.biz/",
             "filename": "soupy_traditionalism.map",
-            "id": "7d1671e2-9858-47b7-b639-60eff64176d2",
+            "id": "cd6cc84d-a6e4-4674-bfd7-cf6fa7eb9751",
             "metadata": [],
             "type": shared.HrisDocumentType.POLICY,
-            "updated_at": parse_datetime("2025-11-23T15:08:00.185Z"),
+            "updated_at": parse_datetime("2025-11-24T09:09:08.230Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -914,7 +914,7 @@ with UnifiedTo(
 
 ## patch_plm_document
 
-Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body.
+Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -935,9 +935,9 @@ with UnifiedTo(
         "plm_document": {
             "created_at": parse_datetime("2020-10-16T01:44:30.293Z"),
             "file_ids": [],
-            "id": "bfe88a21-7dc2-46b6-9105-78a279b9c3c1",
+            "id": "e508e294-9bda-4ce6-8064-2552937efdc3",
             "lifecycle_state": "Under Review",
-            "master_identifier": "2a572317-87a8-487f-8a1b-a1fc7ec7cac2",
+            "master_identifier": "87069310-ced3-4175-a735-221c6b2d9cb8",
             "metadata": [],
             "name": "Procedure going",
             "number": "DOC-086886",
@@ -945,7 +945,7 @@ with UnifiedTo(
             "revision": "C",
             "status": shared.PlmDocumentStatus.IN_REVIEW,
             "type": shared.PlmDocumentType.PROCEDURE,
-            "updated_at": parse_datetime("2026-10-11T02:00:09.954Z"),
+            "updated_at": parse_datetime("2026-10-12T01:32:12.356Z"),
             "url": "https://young-corporation.name",
         },
         "connection_id": "<id>",
@@ -978,7 +978,7 @@ with UnifiedTo(
 
 ## patch_signing_document
 
-Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body.
+Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1000,12 +1000,12 @@ with UnifiedTo(
             "created_at": parse_datetime("2021-05-02T09:35:23.679Z"),
             "description": "Unus ventosus caries vito spiritus patria ver.",
             "expires_at": parse_datetime("2021-06-04T01:21:34.949Z"),
-            "id": "3183eff0-8b0b-446b-999f-f78cf303dc33",
+            "id": "bee7dc8f-a33e-48c4-901a-a97163b6765f",
             "metadata": [],
             "name": "Friesen, Casper and Blanda NDA",
-            "sent_at": parse_datetime("2022-07-11T18:44:55.870Z"),
+            "sent_at": parse_datetime("2022-07-11T23:53:17.908Z"),
             "status": shared.SigningDocumentStatus.DRAFT,
-            "updated_at": parse_datetime("2025-10-18T21:56:56.005Z"),
+            "updated_at": parse_datetime("2025-10-19T17:11:46.594Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1178,7 +1178,7 @@ with UnifiedTo(
 
 ## update_ats_document
 
-Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body.
+Updates the AtsDocument identified by `id`. Provide the unified AtsDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1200,10 +1200,10 @@ with UnifiedTo(
             "created_at": parse_datetime("2021-08-20T08:00:27.437Z"),
             "document_url": "https://thin-video.org/",
             "filename": "reggie_langosh_resume.pdf",
-            "id": "203067a2-fd2a-45c9-a493-c2bed6f1e3ac",
+            "id": "516fa5a5-35e4-4e52-9822-f71cf417511e",
             "metadata": [],
             "type": shared.AtsDocumentType.COVER_LETTER,
-            "updated_at": parse_datetime("2022-12-21T18:13:23.871Z"),
+            "updated_at": parse_datetime("2022-12-22T00:18:53.069Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1235,7 +1235,7 @@ with UnifiedTo(
 
 ## update_hris_document
 
-Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body.
+Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1257,10 +1257,10 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-10-27T11:47:26.086Z"),
             "document_url": "https://important-puppet.biz/",
             "filename": "soupy_traditionalism.map",
-            "id": "7d1671e2-9858-47b7-b639-60eff64176d2",
+            "id": "cd6cc84d-a6e4-4674-bfd7-cf6fa7eb9751",
             "metadata": [],
             "type": shared.HrisDocumentType.POLICY,
-            "updated_at": parse_datetime("2025-11-23T15:08:00.185Z"),
+            "updated_at": parse_datetime("2025-11-24T09:09:08.230Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1292,7 +1292,7 @@ with UnifiedTo(
 
 ## update_plm_document
 
-Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body.
+Updates the PlmDocument identified by `id`. Provide the unified PlmDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1313,9 +1313,9 @@ with UnifiedTo(
         "plm_document": {
             "created_at": parse_datetime("2020-10-16T01:44:30.293Z"),
             "file_ids": [],
-            "id": "bfe88a21-7dc2-46b6-9105-78a279b9c3c1",
+            "id": "e508e294-9bda-4ce6-8064-2552937efdc3",
             "lifecycle_state": "Under Review",
-            "master_identifier": "2a572317-87a8-487f-8a1b-a1fc7ec7cac2",
+            "master_identifier": "87069310-ced3-4175-a735-221c6b2d9cb8",
             "metadata": [],
             "name": "Procedure going",
             "number": "DOC-086886",
@@ -1323,7 +1323,7 @@ with UnifiedTo(
             "revision": "C",
             "status": shared.PlmDocumentStatus.IN_REVIEW,
             "type": shared.PlmDocumentType.PROCEDURE,
-            "updated_at": parse_datetime("2026-10-11T02:00:09.954Z"),
+            "updated_at": parse_datetime("2026-10-12T01:32:12.356Z"),
             "url": "https://young-corporation.name",
         },
         "connection_id": "<id>",
@@ -1356,7 +1356,7 @@ with UnifiedTo(
 
 ## update_signing_document
 
-Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body.
+Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1378,12 +1378,12 @@ with UnifiedTo(
             "created_at": parse_datetime("2021-05-02T09:35:23.679Z"),
             "description": "Unus ventosus caries vito spiritus patria ver.",
             "expires_at": parse_datetime("2021-06-04T01:21:34.949Z"),
-            "id": "3183eff0-8b0b-446b-999f-f78cf303dc33",
+            "id": "bee7dc8f-a33e-48c4-901a-a97163b6765f",
             "metadata": [],
             "name": "Friesen, Casper and Blanda NDA",
-            "sent_at": parse_datetime("2022-07-11T18:44:55.870Z"),
+            "sent_at": parse_datetime("2022-07-11T23:53:17.908Z"),
             "status": shared.SigningDocumentStatus.DRAFT,
-            "updated_at": parse_datetime("2025-10-18T21:56:56.005Z"),
+            "updated_at": parse_datetime("2025-10-19T17:11:46.594Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

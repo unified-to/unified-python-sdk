@@ -24,7 +24,7 @@ class Note(BaseSDK):
     ) -> operations.CreateTicketingNoteResponse:
         r"""Create a note
 
-        Creates a TicketingNote. Provide the unified TicketingNote fields in the request body; they are mapped to the provider's API. Returns the created TicketingNote.
+        Creates a TicketingNote. Provide the unified TicketingNote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingNote.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Note(BaseSDK):
     ) -> operations.CreateTicketingNoteResponse:
         r"""Create a note
 
-        Creates a TicketingNote. Provide the unified TicketingNote fields in the request body; they are mapped to the provider's API. Returns the created TicketingNote.
+        Creates a TicketingNote. Provide the unified TicketingNote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingNote.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -594,7 +594,7 @@ class Note(BaseSDK):
     ) -> operations.PatchTicketingNoteResponse:
         r"""Update a note
 
-        Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body.
+        Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -691,7 +691,7 @@ class Note(BaseSDK):
     ) -> operations.PatchTicketingNoteResponse:
         r"""Update a note
 
-        Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body.
+        Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -986,7 +986,7 @@ class Note(BaseSDK):
     ) -> operations.UpdateTicketingNoteResponse:
         r"""Update a note
 
-        Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body.
+        Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1083,7 +1083,7 @@ class Note(BaseSDK):
     ) -> operations.UpdateTicketingNoteResponse:
         r"""Update a note
 
-        Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body.
+        Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

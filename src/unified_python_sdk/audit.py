@@ -23,7 +23,7 @@ class Audit(BaseSDK):
     ) -> operations.CreateQmsAuditResponse:
         r"""Create an audit
 
-        Creates a QmsAudit. Provide the unified QmsAudit fields in the request body; they are mapped to the provider's API. Returns the created QmsAudit.
+        Creates a QmsAudit. Provide the unified QmsAudit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsAudit.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -117,7 +117,7 @@ class Audit(BaseSDK):
     ) -> operations.CreateQmsAuditResponse:
         r"""Create an audit
 
-        Creates a QmsAudit. Provide the unified QmsAudit fields in the request body; they are mapped to the provider's API. Returns the created QmsAudit.
+        Creates a QmsAudit. Provide the unified QmsAudit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsAudit.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -579,7 +579,7 @@ class Audit(BaseSDK):
     ) -> operations.PatchQmsAuditResponse:
         r"""Update an audit
 
-        Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body.
+        Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -673,7 +673,7 @@ class Audit(BaseSDK):
     ) -> operations.PatchQmsAuditResponse:
         r"""Update an audit
 
-        Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body.
+        Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -767,7 +767,7 @@ class Audit(BaseSDK):
     ) -> operations.UpdateQmsAuditResponse:
         r"""Update an audit
 
-        Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body.
+        Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -861,7 +861,7 @@ class Audit(BaseSDK):
     ) -> operations.UpdateQmsAuditResponse:
         r"""Update an audit
 
-        Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body.
+        Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

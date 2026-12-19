@@ -15,7 +15,7 @@
 
 ## create_uc_recording
 
-Creates a UcRecording. Provide the unified UcRecording fields in the request body; they are mapped to the provider's API. Returns the created UcRecording.
+Creates a UcRecording. Provide the unified UcRecording fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcRecording.
 
 ### Example Usage
 
@@ -35,36 +35,36 @@ with UnifiedTo(
     res = unified_to.recording.create_uc_recording(request={
         "uc_recording": {
             "contacts": [],
-            "conversation_identifier": "ae8b6091-6a76-4131-b9ae-63460132499e",
+            "conversation_identifier": "c94d7af6-ceea-4db8-9aff-92bafa70d49a",
             "created_at": parse_datetime("2022-09-17T19:41:46.956Z"),
-            "end_at": parse_datetime("2024-05-28T02:03:29.736Z"),
-            "expires_at": parse_datetime("2026-06-16T20:36:12.064Z"),
-            "id": "ae8b6091-6a76-4131-b9ae-63460132499e",
+            "end_at": parse_datetime("2024-05-28T11:43:25.667Z"),
+            "expires_at": parse_datetime("2026-06-17T17:59:25.170Z"),
+            "id": "c94d7af6-ceea-4db8-9aff-92bafa70d49a",
             "media": [
                 {
-                    "end_at": parse_datetime("2024-04-23T14:50:03.971Z"),
+                    "end_at": parse_datetime("2024-04-23T23:57:40.064Z"),
                     "language": "en",
                     "recording_download_url": "https://parched-wasabi.com/",
-                    "start_at": parse_datetime("2026-07-06T06:03:00.793Z"),
+                    "start_at": parse_datetime("2026-07-07T03:44:25.372Z"),
                     "transcript_download_url": "https://colossal-cuckoo.name",
                     "transcripts": [
                         {
-                            "end_at": parse_datetime("2026-04-14T05:23:34.910Z"),
-                            "start_at": parse_datetime("2024-06-26T10:30:28.894Z"),
+                            "end_at": parse_datetime("2026-04-15T01:47:06.712Z"),
+                            "start_at": parse_datetime("2024-06-26T20:37:56.759Z"),
                             "text": "Turpis maiores ducimus tero speculum.",
                         },
                         {
-                            "end_at": parse_datetime("2024-11-10T20:49:05.950Z"),
-                            "start_at": parse_datetime("2026-09-26T18:35:28.976Z"),
+                            "end_at": parse_datetime("2024-11-11T09:05:28.347Z"),
+                            "start_at": parse_datetime("2026-09-27T17:34:17.920Z"),
                             "text": "Magnam consuasor uxor tergiversatio subseco.",
                         },
                     ],
                 },
             ],
             "metadata": [],
-            "start_at": parse_datetime("2023-05-06T08:41:52.468Z"),
+            "start_at": parse_datetime("2023-05-06T12:18:07.347Z"),
             "type": shared.UcRecordingType.OUTBOUND,
-            "updated_at": parse_datetime("2025-04-20T18:58:38.681Z"),
+            "updated_at": parse_datetime("2025-04-21T09:45:57.833Z"),
             "user_phone": "(327) 242-9509",
             "web_url": "https://ignorant-tuba.biz",
         },
@@ -283,7 +283,7 @@ with UnifiedTo(
 
 ## patch_uc_recording
 
-Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body.
+Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -303,36 +303,36 @@ with UnifiedTo(
     res = unified_to.recording.patch_uc_recording(request={
         "uc_recording": {
             "contacts": [],
-            "conversation_identifier": "08337e5c-e750-4852-8d18-ef115a078af9",
+            "conversation_identifier": "2de59c9b-f30e-4a8e-ba9b-a09717876af3",
             "created_at": parse_datetime("2022-09-17T19:41:46.956Z"),
-            "end_at": parse_datetime("2024-05-28T02:03:29.741Z"),
-            "expires_at": parse_datetime("2026-06-16T20:36:12.076Z"),
-            "id": "08337e5c-e750-4852-8d18-ef115a078af9",
+            "end_at": parse_datetime("2024-05-28T11:43:25.673Z"),
+            "expires_at": parse_datetime("2026-06-17T17:59:25.183Z"),
+            "id": "2de59c9b-f30e-4a8e-ba9b-a09717876af3",
             "media": [
                 {
-                    "end_at": parse_datetime("2024-04-23T14:50:03.976Z"),
+                    "end_at": parse_datetime("2024-04-23T23:57:40.070Z"),
                     "language": "en",
                     "recording_download_url": "https://parched-wasabi.com/",
-                    "start_at": parse_datetime("2026-07-06T06:03:00.806Z"),
+                    "start_at": parse_datetime("2026-07-07T03:44:25.385Z"),
                     "transcript_download_url": "https://colossal-cuckoo.name",
                     "transcripts": [
                         {
-                            "end_at": parse_datetime("2026-04-14T05:23:34.922Z"),
-                            "start_at": parse_datetime("2024-06-26T10:30:28.900Z"),
+                            "end_at": parse_datetime("2026-04-15T01:47:06.724Z"),
+                            "start_at": parse_datetime("2024-06-26T20:37:56.766Z"),
                             "text": "Turpis maiores ducimus tero speculum.",
                         },
                         {
-                            "end_at": parse_datetime("2024-11-10T20:49:05.958Z"),
-                            "start_at": parse_datetime("2026-09-26T18:35:28.990Z"),
+                            "end_at": parse_datetime("2024-11-11T09:05:28.354Z"),
+                            "start_at": parse_datetime("2026-09-27T17:34:17.934Z"),
                             "text": "Magnam consuasor uxor tergiversatio subseco.",
                         },
                     ],
                 },
             ],
             "metadata": [],
-            "start_at": parse_datetime("2023-05-06T08:41:52.471Z"),
+            "start_at": parse_datetime("2023-05-06T12:18:07.349Z"),
             "type": shared.UcRecordingType.OUTBOUND,
-            "updated_at": parse_datetime("2025-04-20T18:58:38.689Z"),
+            "updated_at": parse_datetime("2025-04-21T09:45:57.842Z"),
             "user_phone": "(327) 242-9509",
             "web_url": "https://ignorant-tuba.biz",
         },
@@ -413,7 +413,7 @@ with UnifiedTo(
 
 ## update_uc_recording
 
-Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body.
+Updates the UcRecording identified by `id`. Provide the unified UcRecording fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -433,36 +433,36 @@ with UnifiedTo(
     res = unified_to.recording.update_uc_recording(request={
         "uc_recording": {
             "contacts": [],
-            "conversation_identifier": "08337e5c-e750-4852-8d18-ef115a078af9",
+            "conversation_identifier": "2de59c9b-f30e-4a8e-ba9b-a09717876af3",
             "created_at": parse_datetime("2022-09-17T19:41:46.956Z"),
-            "end_at": parse_datetime("2024-05-28T02:03:29.741Z"),
-            "expires_at": parse_datetime("2026-06-16T20:36:12.076Z"),
-            "id": "08337e5c-e750-4852-8d18-ef115a078af9",
+            "end_at": parse_datetime("2024-05-28T11:43:25.673Z"),
+            "expires_at": parse_datetime("2026-06-17T17:59:25.183Z"),
+            "id": "2de59c9b-f30e-4a8e-ba9b-a09717876af3",
             "media": [
                 {
-                    "end_at": parse_datetime("2024-04-23T14:50:03.976Z"),
+                    "end_at": parse_datetime("2024-04-23T23:57:40.070Z"),
                     "language": "en",
                     "recording_download_url": "https://parched-wasabi.com/",
-                    "start_at": parse_datetime("2026-07-06T06:03:00.806Z"),
+                    "start_at": parse_datetime("2026-07-07T03:44:25.385Z"),
                     "transcript_download_url": "https://colossal-cuckoo.name",
                     "transcripts": [
                         {
-                            "end_at": parse_datetime("2026-04-14T05:23:34.922Z"),
-                            "start_at": parse_datetime("2024-06-26T10:30:28.900Z"),
+                            "end_at": parse_datetime("2026-04-15T01:47:06.724Z"),
+                            "start_at": parse_datetime("2024-06-26T20:37:56.766Z"),
                             "text": "Turpis maiores ducimus tero speculum.",
                         },
                         {
-                            "end_at": parse_datetime("2024-11-10T20:49:05.958Z"),
-                            "start_at": parse_datetime("2026-09-26T18:35:28.990Z"),
+                            "end_at": parse_datetime("2024-11-11T09:05:28.354Z"),
+                            "start_at": parse_datetime("2026-09-27T17:34:17.934Z"),
                             "text": "Magnam consuasor uxor tergiversatio subseco.",
                         },
                     ],
                 },
             ],
             "metadata": [],
-            "start_at": parse_datetime("2023-05-06T08:41:52.471Z"),
+            "start_at": parse_datetime("2023-05-06T12:18:07.349Z"),
             "type": shared.UcRecordingType.OUTBOUND,
-            "updated_at": parse_datetime("2025-04-20T18:58:38.689Z"),
+            "updated_at": parse_datetime("2025-04-21T09:45:57.842Z"),
             "user_phone": "(327) 242-9509",
             "web_url": "https://ignorant-tuba.biz",
         },

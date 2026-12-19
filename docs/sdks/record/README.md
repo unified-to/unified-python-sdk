@@ -13,7 +13,7 @@
 
 ## create_datastore_record
 
-Creates a DatastoreRecord. Provide the unified DatastoreRecord fields in the request body; they are mapped to the provider's API. Returns the created DatastoreRecord.
+Creates a DatastoreRecord. Provide the unified DatastoreRecord fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DatastoreRecord.
 
 ### Example Usage
 
@@ -36,10 +36,10 @@ with UnifiedTo(
             "fields": {
 
             },
-            "id": "7a786473-6b1f-4f23-a8b2-cc4e96d8155b",
+            "id": "e6b30658-5726-435a-9a40-de634817da54",
             "metadata": [],
             "row_number": 33.0,
-            "updated_at": parse_datetime("2025-04-10T01:07:11.732Z"),
+            "updated_at": parse_datetime("2025-04-10T16:09:16.318Z"),
         },
         "connection_id": "<id>",
     })
@@ -163,7 +163,7 @@ with UnifiedTo(
 
 ## patch_datastore_record
 
-Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change in the request body.
+Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -186,10 +186,10 @@ with UnifiedTo(
             "fields": {
 
             },
-            "id": "d930e3d4-e238-44c4-b7c5-f93336b28a73",
+            "id": "808b9903-a57d-414f-8887-c78cec8aa775",
             "metadata": [],
             "row_number": 33.0,
-            "updated_at": parse_datetime("2025-04-10T01:07:11.737Z"),
+            "updated_at": parse_datetime("2025-04-10T16:09:16.323Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -268,7 +268,7 @@ with UnifiedTo(
 
 ## update_datastore_record
 
-Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change in the request body.
+Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -291,10 +291,10 @@ with UnifiedTo(
             "fields": {
 
             },
-            "id": "d930e3d4-e238-44c4-b7c5-f93336b28a73",
+            "id": "808b9903-a57d-414f-8887-c78cec8aa775",
             "metadata": [],
             "row_number": 33.0,
-            "updated_at": parse_datetime("2025-04-10T01:07:11.737Z"),
+            "updated_at": parse_datetime("2025-04-10T16:09:16.323Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

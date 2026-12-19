@@ -23,7 +23,7 @@ class Part(BaseSDK):
     ) -> operations.CreateDmsPartResponse:
         r"""Create a part
 
-        Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the provider's API. Returns the created DmsPart.
+        Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsPart.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -117,7 +117,7 @@ class Part(BaseSDK):
     ) -> operations.CreateDmsPartResponse:
         r"""Create a part
 
-        Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the provider's API. Returns the created DmsPart.
+        Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsPart.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -211,7 +211,7 @@ class Part(BaseSDK):
     ) -> operations.CreatePlmPartResponse:
         r"""Create a part
 
-        Creates a PlmPart. Provide the unified PlmPart fields in the request body; they are mapped to the provider's API. Returns the created PlmPart.
+        Creates a PlmPart. Provide the unified PlmPart fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmPart.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -305,7 +305,7 @@ class Part(BaseSDK):
     ) -> operations.CreatePlmPartResponse:
         r"""Create a part
 
-        Creates a PlmPart. Provide the unified PlmPart fields in the request body; they are mapped to the provider's API. Returns the created PlmPart.
+        Creates a PlmPart. Provide the unified PlmPart fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmPart.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1135,7 +1135,7 @@ class Part(BaseSDK):
     ) -> operations.PatchDmsPartResponse:
         r"""Update a part
 
-        Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body.
+        Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1229,7 +1229,7 @@ class Part(BaseSDK):
     ) -> operations.PatchDmsPartResponse:
         r"""Update a part
 
-        Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body.
+        Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1323,7 +1323,7 @@ class Part(BaseSDK):
     ) -> operations.PatchPlmPartResponse:
         r"""Update a part
 
-        Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body.
+        Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1417,7 +1417,7 @@ class Part(BaseSDK):
     ) -> operations.PatchPlmPartResponse:
         r"""Update a part
 
-        Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body.
+        Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1707,7 +1707,7 @@ class Part(BaseSDK):
     ) -> operations.UpdateDmsPartResponse:
         r"""Update a part
 
-        Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body.
+        Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1801,7 +1801,7 @@ class Part(BaseSDK):
     ) -> operations.UpdateDmsPartResponse:
         r"""Update a part
 
-        Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body.
+        Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1895,7 +1895,7 @@ class Part(BaseSDK):
     ) -> operations.UpdatePlmPartResponse:
         r"""Update a part
 
-        Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body.
+        Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1989,7 +1989,7 @@ class Part(BaseSDK):
     ) -> operations.UpdatePlmPartResponse:
         r"""Update a part
 
-        Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body.
+        Updates the PlmPart identified by `id`. Provide the unified PlmPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

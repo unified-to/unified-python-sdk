@@ -13,7 +13,7 @@
 
 ## create_compute_envvar
 
-Creates a ComputeEnvvar. Provide the unified ComputeEnvvar fields in the request body; they are mapped to the provider's API. Returns the created ComputeEnvvar.
+Creates a ComputeEnvvar. Provide the unified ComputeEnvvar fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeEnvvar.
 
 ### Example Usage
 
@@ -36,11 +36,11 @@ with UnifiedTo(
             "environments": [
                 shared.PropertyComputeEnvvarEnvironments.PREVIEW,
             ],
-            "id": "a48214b3-7884-4045-bc38-b2db59495be5",
+            "id": "2831d16e-8d76-4e41-862c-d4d9cb200e27",
             "is_secret": True,
             "metadata": [],
             "name": "CLAMO_TOLLO",
-            "updated_at": parse_datetime("2025-08-16T00:37:19.619Z"),
+            "updated_at": parse_datetime("2025-08-16T18:48:06.195Z"),
         },
         "connection_id": "<id>",
     })
@@ -164,7 +164,7 @@ with UnifiedTo(
 
 ## patch_compute_envvar
 
-Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body.
+Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -187,11 +187,11 @@ with UnifiedTo(
             "environments": [
                 shared.PropertyComputeEnvvarEnvironments.PREVIEW,
             ],
-            "id": "eeb217be-e0b2-4243-98ce-fba500a15b82",
+            "id": "171f9edd-cbb6-4b1f-b263-9ac8ff602c17",
             "is_secret": True,
             "metadata": [],
             "name": "CLAMO_TOLLO",
-            "updated_at": parse_datetime("2025-08-16T00:37:19.623Z"),
+            "updated_at": parse_datetime("2025-08-16T18:48:06.198Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -270,7 +270,7 @@ with UnifiedTo(
 
 ## update_compute_envvar
 
-Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body.
+Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -293,11 +293,11 @@ with UnifiedTo(
             "environments": [
                 shared.PropertyComputeEnvvarEnvironments.PREVIEW,
             ],
-            "id": "eeb217be-e0b2-4243-98ce-fba500a15b82",
+            "id": "171f9edd-cbb6-4b1f-b263-9ac8ff602c17",
             "is_secret": True,
             "metadata": [],
             "name": "CLAMO_TOLLO",
-            "updated_at": parse_datetime("2025-08-16T00:37:19.623Z"),
+            "updated_at": parse_datetime("2025-08-16T18:48:06.198Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

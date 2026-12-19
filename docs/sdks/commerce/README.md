@@ -60,7 +60,7 @@
 
 ## create_commerce_collection
 
-Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body; they are mapped to the provider's API. Returns the created CommerceCollection.
+Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceCollection.
 
 ### Example Usage
 
@@ -81,7 +81,7 @@ with UnifiedTo(
         "commerce_collection": {
             "created_at": parse_datetime("2023-07-14T00:42:54.742Z"),
             "description": "Ward - Hudson's most advanced Computer technology increases graceful capabilities",
-            "id": "fb42e89f-7b6f-47ff-978c-2132bd8aede3",
+            "id": "c3c3f3a2-3565-4838-93f8-a8e6467a2823",
             "is_active": True,
             "is_featured": False,
             "is_visible": False,
@@ -90,10 +90,10 @@ with UnifiedTo(
                 {
                     "alt": "Armarium amiculum amet defendo.",
                     "height": 759.0,
-                    "id": "3f834380-cae5-428e-be91-8d75def6b253",
+                    "id": "ce68625c-0cad-4cbd-92d8-3f14818325cf",
                     "metadata": [
                         {
-                            "id": "7a91202c-c32b-49e7-bcb4-9d8344a73449",
+                            "id": "aa4765b1-0a62-403d-a106-3bd282b63bad",
                             "slug": "cernuus",
                             "value": "torrens",
                         },
@@ -106,7 +106,7 @@ with UnifiedTo(
             ],
             "metadata": [
                 {
-                    "id": "cba8e929-d235-4e57-9298-28de1c92874d",
+                    "id": "2028535d-b60e-44af-a309-2266bfcc4531",
                     "slug": "velit",
                     "value": "aureus",
                 },
@@ -120,7 +120,7 @@ with UnifiedTo(
                 "comparo",
             ],
             "type": shared.CommerceCollectionType.COLLECTION,
-            "updated_at": parse_datetime("2025-04-13T15:28:11.903Z"),
+            "updated_at": parse_datetime("2025-04-14T03:51:25.731Z"),
         },
         "connection_id": "<id>",
     })
@@ -151,7 +151,7 @@ with UnifiedTo(
 
 ## create_commerce_inventory
 
-Creates a CommerceInventory. Provide the unified CommerceInventory fields in the request body; they are mapped to the provider's API. Returns the created CommerceInventory.
+Creates a CommerceInventory. Provide the unified CommerceInventory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceInventory.
 
 ### Example Usage
 
@@ -171,9 +171,9 @@ with UnifiedTo(
     res = unified_to.commerce.create_commerce_inventory(request={
         "commerce_inventory": {
             "available": 337.0,
-            "id": "cd60d93e-d6c8-464d-832e-f99b9114301a",
+            "id": "ec2cfb0c-b8df-40d2-814c-56e172fedfcb",
             "metadata": [],
-            "updated_at": parse_datetime("2026-01-06T02:41:16.844Z"),
+            "updated_at": parse_datetime("2026-01-06T22:14:20.866Z"),
         },
         "connection_id": "<id>",
     })
@@ -204,7 +204,7 @@ with UnifiedTo(
 
 ## create_commerce_item
 
-Creates a CommerceItem. Provide the unified CommerceItem fields in the request body; they are mapped to the provider's API. Returns the created CommerceItem.
+Creates a CommerceItem. Provide the unified CommerceItem fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceItem.
 
 ### Example Usage
 
@@ -228,7 +228,7 @@ with UnifiedTo(
             "description": "Abeo surculus custodia ventus solio.",
             "duration": 104.0,
             "global_code": "978-0-85270-680-0",
-            "id": "51606d59-7283-4e11-84c4-d12dcb991357",
+            "id": "b9e02c83-3123-4e15-b315-974f3106d621",
             "is_active": False,
             "is_featured": False,
             "is_taxable": True,
@@ -237,10 +237,10 @@ with UnifiedTo(
                 {
                     "alt": "Eveniet acies.",
                     "height": 876.0,
-                    "id": "bdf1e7c6-4f38-4219-8a59-7a7bdca247e1",
+                    "id": "ef023fb2-28bc-4d2b-8a4f-42a31d9e42a1",
                     "metadata": [
                         {
-                            "id": "6aaf2c46-bd77-4727-aebe-30050c1cc164",
+                            "id": "01c961c8-ba08-4193-a31c-d7f6be887db2",
                             "slug": "candidus",
                             "value": "doloremque",
                         },
@@ -253,10 +253,10 @@ with UnifiedTo(
                 {
                     "alt": "Comedo.",
                     "height": 651.0,
-                    "id": "71c55c0d-38ed-42d1-aacf-c957595970e0",
+                    "id": "87713d84-ec7a-45af-b92f-d56f711bf732",
                     "metadata": [
                         {
-                            "id": "e86955c5-46a1-492a-b7b1-4813f5e1c3c8",
+                            "id": "f0b3b016-d96e-4673-bf6a-46403288f808",
                             "slug": "bis",
                             "value": "somniculosus",
                         },
@@ -273,7 +273,7 @@ with UnifiedTo(
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CommerceMetadataFormat.TEXT,
-                    "id": "d9bda2d1-8f90-4379-9e52-7cfae530b73c",
+                    "id": "ff22763c-c22c-4659-bcc4-a5743b47022e",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "abstergo",
@@ -296,7 +296,7 @@ with UnifiedTo(
             ],
             "total_stock": 682.0,
             "type": "SERVICE",
-            "updated_at": parse_datetime("2022-05-11T20:25:19.404Z"),
+            "updated_at": parse_datetime("2022-05-12T05:46:41.710Z"),
             "vendor_name": "Rohan - Pouros",
             "weight": 37.0,
             "weight_unit": shared.WeightUnit.OZ,
@@ -330,7 +330,7 @@ with UnifiedTo(
 
 ## create_commerce_itemvariant
 
-Creates a CommerceItemvariant. Provide the unified CommerceItemvariant fields in the request body; they are mapped to the provider's API. Returns the created CommerceItemvariant.
+Creates a CommerceItemvariant. Provide the unified CommerceItemvariant fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceItemvariant.
 
 ### Example Usage
 
@@ -353,7 +353,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-01-20T13:49:12.968Z"),
             "description": "Our dog-friendly Bacon ensures pessimistic comfort for your pets",
             "height": 54.0,
-            "id": "4337fc1c-f6c2-4a55-9660-ac9abd36593b",
+            "id": "ca1ef382-1b27-4217-9110-940dc86d9c8b",
             "is_active": True,
             "is_featured": False,
             "is_visible": False,
@@ -362,10 +362,10 @@ with UnifiedTo(
                 {
                     "alt": "Calcar delibero cursim summisse.",
                     "height": 961.0,
-                    "id": "832075de-04f5-4ef3-ab25-5ac7461afdce",
+                    "id": "c3147dfe-aed9-4400-959d-cce76cd7c3d7",
                     "metadata": [
                         {
-                            "id": "7f47d74b-4650-41e9-8631-b68f46ec0bd4",
+                            "id": "a29ba2d1-66fa-4233-a575-7aeb598ab411",
                             "slug": "illo",
                             "value": "quia",
                         },
@@ -382,7 +382,7 @@ with UnifiedTo(
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CommerceMetadataFormat.TEXT,
-                    "id": "b8000251-858f-4529-a3cc-513619f3f7e0",
+                    "id": "a4297cff-460e-43f0-909c-b6a80a0da83a",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "colligo",
@@ -391,7 +391,7 @@ with UnifiedTo(
             "name": "Table",
             "options": [
                 {
-                    "id": "c803e35a-1283-44d3-ad18-841b62c00f35",
+                    "id": "2ccd8b15-f78a-4c9d-8073-be5695f78970",
                     "name": "Color",
                     "position": 1.0,
                     "values": [
@@ -399,7 +399,7 @@ with UnifiedTo(
                     ],
                 },
                 {
-                    "id": "bbbabe16-01b6-45b7-896f-a7c5b9ba3c6e",
+                    "id": "c1598e4f-2fd7-45de-aec9-f391c946d191",
                     "name": "Size",
                     "position": 2.0,
                     "values": [
@@ -422,7 +422,7 @@ with UnifiedTo(
                 "labore",
             ],
             "total_stock": 436.0,
-            "updated_at": parse_datetime("2026-04-29T02:45:05.148Z"),
+            "updated_at": parse_datetime("2026-04-29T23:51:50.986Z"),
             "weight": 46.0,
             "weight_unit": shared.CommerceItemvariantWeightUnit.OZ,
             "width": 40.0,
@@ -456,7 +456,7 @@ with UnifiedTo(
 
 ## create_commerce_location
 
-Creates a CommerceLocation. Provide the unified CommerceLocation fields in the request body; they are mapped to the provider's API. Returns the created CommerceLocation.
+Creates a CommerceLocation. Provide the unified CommerceLocation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceLocation.
 
 ### Example Usage
 
@@ -487,7 +487,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-12-29T04:15:21.195Z"),
             "currency": "WST",
             "description": "Vulgaris cruciamentum hic numquam tutamen.",
-            "id": "3a177dff-36fa-4216-a821-47c0dde50aba",
+            "id": "fb6e8a15-28e1-4e5d-9fee-2523a5bbc197",
             "image_url": "https://picsum.photos/seed/3ZlSMHUYq/1895/67",
             "is_active": False,
             "language_locale": "cibus",
@@ -498,10 +498,10 @@ with UnifiedTo(
                 {
                     "alt": "Amoveo cinis demulceo tutamen.",
                     "height": 283.0,
-                    "id": "cb67d9cb-4154-465c-a118-851b6ade2393",
+                    "id": "631f301a-d8aa-4406-9404-8c4d7ed41f64",
                     "metadata": [
                         {
-                            "id": "2a10ca21-13e3-446a-a51f-65e582f10667",
+                            "id": "eb890206-d7f2-40f1-ae4b-fc3d9f4f0256",
                             "slug": "taedium",
                             "value": "censura",
                         },
@@ -527,7 +527,7 @@ with UnifiedTo(
                     "type": shared.CommerceTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2024-05-10T16:16:46.785Z"),
+            "updated_at": parse_datetime("2024-05-11T00:37:23.035Z"),
             "web_url": "https://formal-declaration.info/",
         },
         "connection_id": "<id>",
@@ -559,7 +559,7 @@ with UnifiedTo(
 
 ## create_commerce_reservation
 
-Creates a CommerceReservation. Provide the unified CommerceReservation fields in the request body; they are mapped to the provider's API. Returns the created CommerceReservation.
+Creates a CommerceReservation. Provide the unified CommerceReservation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceReservation.
 
 ### Example Usage
 
@@ -583,13 +583,13 @@ with UnifiedTo(
             "guest_email": "alford.schiller@icloud.com",
             "guest_name": "Alford Schiller",
             "guest_phone": "(849) 626-2062",
-            "id": "b01fce8f-ca66-4f72-a93c-c075592b8cc0",
+            "id": "ae50c740-cca2-464a-91bc-dc039bc858af",
             "metadata": [],
             "notes": "Despecto stultus calculus.",
             "size": 10.0,
             "start_at": parse_datetime("2021-12-18T00:40:25.125Z"),
             "status": shared.CommerceReservationStatus.PENDING,
-            "updated_at": parse_datetime("2023-01-16T11:50:14.822Z"),
+            "updated_at": parse_datetime("2023-01-16T17:06:46.158Z"),
             "url": "https://wee-tuba.biz/",
         },
         "connection_id": "<id>",
@@ -621,7 +621,7 @@ with UnifiedTo(
 
 ## create_commerce_review
 
-Creates a CommerceReview. Provide the unified CommerceReview fields in the request body; they are mapped to the provider's API. Returns the created CommerceReview.
+Creates a CommerceReview. Provide the unified CommerceReview fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceReview.
 
 ### Example Usage
 
@@ -648,7 +648,7 @@ with UnifiedTo(
             "content": "Vix taedium thymum adipiscor amicitia.",
             "created_at": parse_datetime("2019-12-12T18:10:22.988Z"),
             "helpful_votes": 66.0,
-            "id": "a72a2faa-b125-41ed-b94c-9a56a5bbe753",
+            "id": "5138c49a-8981-46a9-b96b-2ae7efdeb5e2",
             "is_featured": False,
             "is_public": True,
             "is_verified": False,
@@ -656,10 +656,10 @@ with UnifiedTo(
                 {
                     "alt": "Teneo.",
                     "height": 749.0,
-                    "id": "1021e7b6-de5f-4fa9-b60a-0dce403e16d6",
+                    "id": "0922fba6-9ace-4137-8388-55d188143d14",
                     "metadata": [
                         {
-                            "id": "4c1387cf-8c35-4e91-8ace-06217c99947e",
+                            "id": "eca99328-9bef-48b8-baf7-5374a54057ca",
                             "slug": "numquam",
                             "value": "bos",
                         },
@@ -672,10 +672,10 @@ with UnifiedTo(
                 {
                     "alt": "Ratione vulticulus arbitro ultio pauci.",
                     "height": 957.0,
-                    "id": "11ec40d6-3e64-4d3a-9aa3-9d5843cf475e",
+                    "id": "8c41e455-9272-4d63-b9cd-469ef36058da",
                     "metadata": [
                         {
-                            "id": "5e2aed44-c17b-4ebb-90ba-8d908592cc91",
+                            "id": "941134bc-08df-4e77-a4e3-58f5f397cf17",
                             "slug": "timidus",
                             "value": "sol",
                         },
@@ -691,7 +691,7 @@ with UnifiedTo(
             "status": shared.CommerceReviewStatus.APPROVED,
             "title": "Auxilium.",
             "unhelpful_votes": 88.0,
-            "updated_at": parse_datetime("2025-10-08T11:23:22.613Z"),
+            "updated_at": parse_datetime("2025-10-09T07:31:49.198Z"),
             "url": "https://whispered-hawk.name",
             "verified_purchase": True,
         },
@@ -724,7 +724,7 @@ with UnifiedTo(
 
 ## create_commerce_saleschannel
 
-Creates a CommerceSaleschannel. Provide the unified CommerceSaleschannel fields in the request body; they are mapped to the provider's API. Returns the created CommerceSaleschannel.
+Creates a CommerceSaleschannel. Provide the unified CommerceSaleschannel fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceSaleschannel.
 
 ### Example Usage
 
@@ -746,11 +746,11 @@ with UnifiedTo(
             "collections": [],
             "created_at": parse_datetime("2021-12-12T06:19:55.421Z"),
             "description": "Solus speciosus caveo aegrus.",
-            "id": "c484ba09-8799-4f26-87d6-1eebeadd244b",
+            "id": "1369bc0c-3127-40d4-8333-65ed744bbfe3",
             "is_active": False,
             "metadata": [],
             "slug": "dapifer-utroque-denuncio",
-            "updated_at": parse_datetime("2025-03-06T08:16:17.494Z"),
+            "updated_at": parse_datetime("2025-03-06T23:54:15.689Z"),
         },
         "connection_id": "<id>",
     })
@@ -1757,7 +1757,7 @@ with UnifiedTo(
 
 ## patch_commerce_collection
 
-Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body.
+Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1778,7 +1778,7 @@ with UnifiedTo(
         "commerce_collection": {
             "created_at": parse_datetime("2023-07-14T00:42:54.742Z"),
             "description": "Ward - Hudson's most advanced Computer technology increases graceful capabilities",
-            "id": "6d1aca02-640e-40dc-81fc-3fdc242af81f",
+            "id": "e514cf4a-f2e5-43c0-b5ec-25956e0b2889",
             "is_active": True,
             "is_featured": False,
             "is_visible": False,
@@ -1787,10 +1787,10 @@ with UnifiedTo(
                 {
                     "alt": "Armarium amiculum amet defendo.",
                     "height": 759.0,
-                    "id": "b46038db-bb6e-43d2-95ce-cf28627633c2",
+                    "id": "29a25bd0-0a39-4b01-bca4-c8e416353358",
                     "metadata": [
                         {
-                            "id": "e7610bd9-7323-4351-83ca-fe1cde7414da",
+                            "id": "84ecb9fd-d7c7-4031-8690-07baf220241c",
                             "slug": "cernuus",
                             "value": "torrens",
                         },
@@ -1803,7 +1803,7 @@ with UnifiedTo(
             ],
             "metadata": [
                 {
-                    "id": "b05f2ca2-377e-4794-8003-d18c34424fd7",
+                    "id": "2df7a9cb-1ad2-4c32-987b-dbda05b5d09d",
                     "slug": "velit",
                     "value": "aureus",
                 },
@@ -1817,7 +1817,7 @@ with UnifiedTo(
                 "comparo",
             ],
             "type": shared.CommerceCollectionType.COLLECTION,
-            "updated_at": parse_datetime("2025-04-13T15:28:11.911Z"),
+            "updated_at": parse_datetime("2025-04-14T03:51:25.738Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1849,7 +1849,7 @@ with UnifiedTo(
 
 ## patch_commerce_inventory
 
-Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body.
+Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1869,9 +1869,9 @@ with UnifiedTo(
     res = unified_to.commerce.patch_commerce_inventory(request={
         "commerce_inventory": {
             "available": 337.0,
-            "id": "7434d6d0-81f1-416d-9254-710d9c889087",
+            "id": "5281cd26-46c8-4149-810b-50c4150ba08b",
             "metadata": [],
-            "updated_at": parse_datetime("2026-01-06T02:41:16.849Z"),
+            "updated_at": parse_datetime("2026-01-06T22:14:20.870Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1903,7 +1903,7 @@ with UnifiedTo(
 
 ## patch_commerce_item
 
-Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body.
+Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1927,7 +1927,7 @@ with UnifiedTo(
             "description": "Abeo surculus custodia ventus solio.",
             "duration": 104.0,
             "global_code": "978-0-85270-680-0",
-            "id": "9f653327-502b-45cd-aeb8-2acbf57237d2",
+            "id": "d2da04a8-93e7-42a4-9825-64cbcd9e4099",
             "is_active": False,
             "is_featured": False,
             "is_taxable": True,
@@ -1936,10 +1936,10 @@ with UnifiedTo(
                 {
                     "alt": "Eveniet acies.",
                     "height": 876.0,
-                    "id": "b5dc4c51-ee01-4842-8b2c-6edbc79bdfe6",
+                    "id": "169e1bfe-ef2c-4b9e-bd9b-d7046a39f702",
                     "metadata": [
                         {
-                            "id": "febb809f-d4cf-48a0-b950-0a90631ad5bb",
+                            "id": "4e9f7f2d-8945-40c1-b773-c6c87cd78dbf",
                             "slug": "candidus",
                             "value": "doloremque",
                         },
@@ -1952,10 +1952,10 @@ with UnifiedTo(
                 {
                     "alt": "Comedo.",
                     "height": 651.0,
-                    "id": "193514d7-e61a-43b4-8a67-9cc770408b08",
+                    "id": "c2256c97-a226-4bed-a769-34a736213107",
                     "metadata": [
                         {
-                            "id": "0cb8ca17-5868-474d-b982-c7d810df3cda",
+                            "id": "86b1bcc4-67b5-4a31-b118-45e5e7ab2a7e",
                             "slug": "bis",
                             "value": "somniculosus",
                         },
@@ -1972,7 +1972,7 @@ with UnifiedTo(
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CommerceMetadataFormat.TEXT,
-                    "id": "6cfee55e-7a9e-476d-a606-a2d43d194465",
+                    "id": "2bf177b1-83ec-4c64-affa-479fcca8beff",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "abstergo",
@@ -1995,7 +1995,7 @@ with UnifiedTo(
             ],
             "total_stock": 682.0,
             "type": "SERVICE",
-            "updated_at": parse_datetime("2022-05-11T20:25:19.410Z"),
+            "updated_at": parse_datetime("2022-05-12T05:46:41.715Z"),
             "vendor_name": "Rohan - Pouros",
             "weight": 37.0,
             "weight_unit": shared.WeightUnit.OZ,
@@ -2030,7 +2030,7 @@ with UnifiedTo(
 
 ## patch_commerce_itemvariant
 
-Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields to change in the request body.
+Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2053,7 +2053,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-01-20T13:49:12.968Z"),
             "description": "Our dog-friendly Bacon ensures pessimistic comfort for your pets",
             "height": 54.0,
-            "id": "3cb70851-59b8-4bd6-9456-be1eb000966c",
+            "id": "55f1d99e-ceb0-4ac7-b974-70d24234a918",
             "is_active": True,
             "is_featured": False,
             "is_visible": False,
@@ -2062,10 +2062,10 @@ with UnifiedTo(
                 {
                     "alt": "Calcar delibero cursim summisse.",
                     "height": 961.0,
-                    "id": "ceb634bf-5612-4384-be0c-925cab251893",
+                    "id": "5307797d-1f08-4ae3-a048-f15acee7238d",
                     "metadata": [
                         {
-                            "id": "79a55cea-adc9-42cb-85da-c62ea6f2c6d8",
+                            "id": "3a701aac-d2b9-4e64-a3cf-e3ec95be9297",
                             "slug": "illo",
                             "value": "quia",
                         },
@@ -2082,7 +2082,7 @@ with UnifiedTo(
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CommerceMetadataFormat.TEXT,
-                    "id": "dd7bd0af-9117-4635-8ecd-4662323012b4",
+                    "id": "0978f611-20e7-49bd-aad9-7c60dbea11c4",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "colligo",
@@ -2091,7 +2091,7 @@ with UnifiedTo(
             "name": "Table",
             "options": [
                 {
-                    "id": "ecf10f10-035f-4dca-9a80-737738944353",
+                    "id": "3cabd1df-ce6b-4417-84f4-65fa304a2073",
                     "name": "Color",
                     "position": 1.0,
                     "values": [
@@ -2099,7 +2099,7 @@ with UnifiedTo(
                     ],
                 },
                 {
-                    "id": "9c75a0c1-b239-4cc5-90bb-2064a6ed7916",
+                    "id": "91892e5f-e247-49c3-bec5-b34bf58774a3",
                     "name": "Size",
                     "position": 2.0,
                     "values": [
@@ -2122,7 +2122,7 @@ with UnifiedTo(
                 "labore",
             ],
             "total_stock": 436.0,
-            "updated_at": parse_datetime("2026-04-29T02:45:05.162Z"),
+            "updated_at": parse_datetime("2026-04-29T23:51:50.999Z"),
             "weight": 46.0,
             "weight_unit": shared.CommerceItemvariantWeightUnit.OZ,
             "width": 40.0,
@@ -2157,7 +2157,7 @@ with UnifiedTo(
 
 ## patch_commerce_location
 
-Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body.
+Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2188,7 +2188,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-12-29T04:15:21.195Z"),
             "currency": "WST",
             "description": "Vulgaris cruciamentum hic numquam tutamen.",
-            "id": "5fafb233-1043-4e28-ae63-a02ab9a79b6c",
+            "id": "e040e1f0-82bc-4fd6-b663-1719c2ad6793",
             "image_url": "https://picsum.photos/seed/3ZlSMHUYq/1895/67",
             "is_active": False,
             "language_locale": "cibus",
@@ -2199,10 +2199,10 @@ with UnifiedTo(
                 {
                     "alt": "Amoveo cinis demulceo tutamen.",
                     "height": 283.0,
-                    "id": "d6eddc1b-56a4-475d-9fa0-d9a83a759c69",
+                    "id": "8c688a31-5e91-4a6e-88df-a1bd440a22fe",
                     "metadata": [
                         {
-                            "id": "8dcff103-41fb-4d8e-8db1-ef1c38f4b2dd",
+                            "id": "c939aa0a-86cd-43e5-8022-b7efa768cbcb",
                             "slug": "taedium",
                             "value": "censura",
                         },
@@ -2228,7 +2228,7 @@ with UnifiedTo(
                     "type": shared.CommerceTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2024-05-10T16:16:46.791Z"),
+            "updated_at": parse_datetime("2024-05-11T00:37:23.040Z"),
             "web_url": "https://formal-declaration.info/",
         },
         "connection_id": "<id>",
@@ -2261,7 +2261,7 @@ with UnifiedTo(
 
 ## patch_commerce_reservation
 
-Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body.
+Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2285,13 +2285,13 @@ with UnifiedTo(
             "guest_email": "alford.schiller@icloud.com",
             "guest_name": "Alford Schiller",
             "guest_phone": "(849) 626-2062",
-            "id": "767f3b42-67c5-4dbc-bf29-478203be7c7d",
+            "id": "c82e33bb-c92c-48f1-a2d5-cce965c8b5f6",
             "metadata": [],
             "notes": "Despecto stultus calculus.",
             "size": 10.0,
             "start_at": parse_datetime("2021-12-18T00:40:25.125Z"),
             "status": shared.CommerceReservationStatus.PENDING,
-            "updated_at": parse_datetime("2023-01-16T11:50:14.824Z"),
+            "updated_at": parse_datetime("2023-01-16T17:06:46.159Z"),
             "url": "https://wee-tuba.biz/",
         },
         "connection_id": "<id>",
@@ -2324,7 +2324,7 @@ with UnifiedTo(
 
 ## patch_commerce_review
 
-Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body.
+Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2351,7 +2351,7 @@ with UnifiedTo(
             "content": "Vix taedium thymum adipiscor amicitia.",
             "created_at": parse_datetime("2019-12-12T18:10:22.988Z"),
             "helpful_votes": 66.0,
-            "id": "c5a1f438-ebef-432c-9088-a58785144009",
+            "id": "30df3d4a-ef59-49dd-b0b4-2069355e0401",
             "is_featured": False,
             "is_public": True,
             "is_verified": False,
@@ -2359,10 +2359,10 @@ with UnifiedTo(
                 {
                     "alt": "Teneo.",
                     "height": 749.0,
-                    "id": "92910cf1-e993-4291-ae6f-55e167f06d14",
+                    "id": "57833813-3d76-4664-a00a-176a886d6aaf",
                     "metadata": [
                         {
-                            "id": "c0977a33-e93f-46e1-84be-98b29c0503b4",
+                            "id": "ec56c8f9-2891-4f83-8294-7c58e989c742",
                             "slug": "numquam",
                             "value": "bos",
                         },
@@ -2375,10 +2375,10 @@ with UnifiedTo(
                 {
                     "alt": "Ratione vulticulus arbitro ultio pauci.",
                     "height": 957.0,
-                    "id": "9c31a427-647b-47df-a304-e74b652776bb",
+                    "id": "812c39d9-4e1e-45c4-bab3-46dfcde0dcfb",
                     "metadata": [
                         {
-                            "id": "3f0d5c6b-71b1-4086-b4b0-23aaed5690dc",
+                            "id": "4c590c66-5a6e-47ef-bd1f-2a25a726f1e1",
                             "slug": "timidus",
                             "value": "sol",
                         },
@@ -2394,7 +2394,7 @@ with UnifiedTo(
             "status": shared.CommerceReviewStatus.APPROVED,
             "title": "Auxilium.",
             "unhelpful_votes": 88.0,
-            "updated_at": parse_datetime("2025-10-08T11:23:22.631Z"),
+            "updated_at": parse_datetime("2025-10-09T07:31:49.214Z"),
             "url": "https://whispered-hawk.name",
             "verified_purchase": True,
         },
@@ -2428,7 +2428,7 @@ with UnifiedTo(
 
 ## patch_commerce_saleschannel
 
-Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body.
+Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2450,11 +2450,11 @@ with UnifiedTo(
             "collections": [],
             "created_at": parse_datetime("2021-12-12T06:19:55.421Z"),
             "description": "Solus speciosus caveo aegrus.",
-            "id": "a8d4ceca-ddc3-4fae-95be-928508722faf",
+            "id": "814f6007-1d60-4c7b-a176-0359a30fbd1e",
             "is_active": False,
             "metadata": [],
             "slug": "dapifer-utroque-denuncio",
-            "updated_at": parse_datetime("2025-03-06T08:16:17.498Z"),
+            "updated_at": parse_datetime("2025-03-06T23:54:15.692Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2862,7 +2862,7 @@ with UnifiedTo(
 
 ## update_commerce_collection
 
-Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body.
+Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2883,7 +2883,7 @@ with UnifiedTo(
         "commerce_collection": {
             "created_at": parse_datetime("2023-07-14T00:42:54.742Z"),
             "description": "Ward - Hudson's most advanced Computer technology increases graceful capabilities",
-            "id": "6d1aca02-640e-40dc-81fc-3fdc242af81f",
+            "id": "e514cf4a-f2e5-43c0-b5ec-25956e0b2889",
             "is_active": True,
             "is_featured": False,
             "is_visible": False,
@@ -2892,10 +2892,10 @@ with UnifiedTo(
                 {
                     "alt": "Armarium amiculum amet defendo.",
                     "height": 759.0,
-                    "id": "b46038db-bb6e-43d2-95ce-cf28627633c2",
+                    "id": "29a25bd0-0a39-4b01-bca4-c8e416353358",
                     "metadata": [
                         {
-                            "id": "e7610bd9-7323-4351-83ca-fe1cde7414da",
+                            "id": "84ecb9fd-d7c7-4031-8690-07baf220241c",
                             "slug": "cernuus",
                             "value": "torrens",
                         },
@@ -2908,7 +2908,7 @@ with UnifiedTo(
             ],
             "metadata": [
                 {
-                    "id": "b05f2ca2-377e-4794-8003-d18c34424fd7",
+                    "id": "2df7a9cb-1ad2-4c32-987b-dbda05b5d09d",
                     "slug": "velit",
                     "value": "aureus",
                 },
@@ -2922,7 +2922,7 @@ with UnifiedTo(
                 "comparo",
             ],
             "type": shared.CommerceCollectionType.COLLECTION,
-            "updated_at": parse_datetime("2025-04-13T15:28:11.911Z"),
+            "updated_at": parse_datetime("2025-04-14T03:51:25.738Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2954,7 +2954,7 @@ with UnifiedTo(
 
 ## update_commerce_inventory
 
-Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body.
+Updates the CommerceInventory identified by `id`. Provide the unified CommerceInventory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2974,9 +2974,9 @@ with UnifiedTo(
     res = unified_to.commerce.update_commerce_inventory(request={
         "commerce_inventory": {
             "available": 337.0,
-            "id": "7434d6d0-81f1-416d-9254-710d9c889087",
+            "id": "5281cd26-46c8-4149-810b-50c4150ba08b",
             "metadata": [],
-            "updated_at": parse_datetime("2026-01-06T02:41:16.849Z"),
+            "updated_at": parse_datetime("2026-01-06T22:14:20.870Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -3008,7 +3008,7 @@ with UnifiedTo(
 
 ## update_commerce_item
 
-Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body.
+Updates the CommerceItem identified by `id`. Provide the unified CommerceItem fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3032,7 +3032,7 @@ with UnifiedTo(
             "description": "Abeo surculus custodia ventus solio.",
             "duration": 104.0,
             "global_code": "978-0-85270-680-0",
-            "id": "9f653327-502b-45cd-aeb8-2acbf57237d2",
+            "id": "d2da04a8-93e7-42a4-9825-64cbcd9e4099",
             "is_active": False,
             "is_featured": False,
             "is_taxable": True,
@@ -3041,10 +3041,10 @@ with UnifiedTo(
                 {
                     "alt": "Eveniet acies.",
                     "height": 876.0,
-                    "id": "b5dc4c51-ee01-4842-8b2c-6edbc79bdfe6",
+                    "id": "169e1bfe-ef2c-4b9e-bd9b-d7046a39f702",
                     "metadata": [
                         {
-                            "id": "febb809f-d4cf-48a0-b950-0a90631ad5bb",
+                            "id": "4e9f7f2d-8945-40c1-b773-c6c87cd78dbf",
                             "slug": "candidus",
                             "value": "doloremque",
                         },
@@ -3057,10 +3057,10 @@ with UnifiedTo(
                 {
                     "alt": "Comedo.",
                     "height": 651.0,
-                    "id": "193514d7-e61a-43b4-8a67-9cc770408b08",
+                    "id": "c2256c97-a226-4bed-a769-34a736213107",
                     "metadata": [
                         {
-                            "id": "0cb8ca17-5868-474d-b982-c7d810df3cda",
+                            "id": "86b1bcc4-67b5-4a31-b118-45e5e7ab2a7e",
                             "slug": "bis",
                             "value": "somniculosus",
                         },
@@ -3077,7 +3077,7 @@ with UnifiedTo(
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CommerceMetadataFormat.TEXT,
-                    "id": "6cfee55e-7a9e-476d-a606-a2d43d194465",
+                    "id": "2bf177b1-83ec-4c64-affa-479fcca8beff",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "abstergo",
@@ -3100,7 +3100,7 @@ with UnifiedTo(
             ],
             "total_stock": 682.0,
             "type": "SERVICE",
-            "updated_at": parse_datetime("2022-05-11T20:25:19.410Z"),
+            "updated_at": parse_datetime("2022-05-12T05:46:41.715Z"),
             "vendor_name": "Rohan - Pouros",
             "weight": 37.0,
             "weight_unit": shared.WeightUnit.OZ,
@@ -3135,7 +3135,7 @@ with UnifiedTo(
 
 ## update_commerce_itemvariant
 
-Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields to change in the request body.
+Updates the CommerceItemvariant identified by `id`. Provide the unified CommerceItemvariant fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3158,7 +3158,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-01-20T13:49:12.968Z"),
             "description": "Our dog-friendly Bacon ensures pessimistic comfort for your pets",
             "height": 54.0,
-            "id": "3cb70851-59b8-4bd6-9456-be1eb000966c",
+            "id": "55f1d99e-ceb0-4ac7-b974-70d24234a918",
             "is_active": True,
             "is_featured": False,
             "is_visible": False,
@@ -3167,10 +3167,10 @@ with UnifiedTo(
                 {
                     "alt": "Calcar delibero cursim summisse.",
                     "height": 961.0,
-                    "id": "ceb634bf-5612-4384-be0c-925cab251893",
+                    "id": "5307797d-1f08-4ae3-a048-f15acee7238d",
                     "metadata": [
                         {
-                            "id": "79a55cea-adc9-42cb-85da-c62ea6f2c6d8",
+                            "id": "3a701aac-d2b9-4e64-a3cf-e3ec95be9297",
                             "slug": "illo",
                             "value": "quia",
                         },
@@ -3187,7 +3187,7 @@ with UnifiedTo(
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CommerceMetadataFormat.TEXT,
-                    "id": "dd7bd0af-9117-4635-8ecd-4662323012b4",
+                    "id": "0978f611-20e7-49bd-aad9-7c60dbea11c4",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "colligo",
@@ -3196,7 +3196,7 @@ with UnifiedTo(
             "name": "Table",
             "options": [
                 {
-                    "id": "ecf10f10-035f-4dca-9a80-737738944353",
+                    "id": "3cabd1df-ce6b-4417-84f4-65fa304a2073",
                     "name": "Color",
                     "position": 1.0,
                     "values": [
@@ -3204,7 +3204,7 @@ with UnifiedTo(
                     ],
                 },
                 {
-                    "id": "9c75a0c1-b239-4cc5-90bb-2064a6ed7916",
+                    "id": "91892e5f-e247-49c3-bec5-b34bf58774a3",
                     "name": "Size",
                     "position": 2.0,
                     "values": [
@@ -3227,7 +3227,7 @@ with UnifiedTo(
                 "labore",
             ],
             "total_stock": 436.0,
-            "updated_at": parse_datetime("2026-04-29T02:45:05.162Z"),
+            "updated_at": parse_datetime("2026-04-29T23:51:50.999Z"),
             "weight": 46.0,
             "weight_unit": shared.CommerceItemvariantWeightUnit.OZ,
             "width": 40.0,
@@ -3262,7 +3262,7 @@ with UnifiedTo(
 
 ## update_commerce_location
 
-Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body.
+Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3293,7 +3293,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-12-29T04:15:21.195Z"),
             "currency": "WST",
             "description": "Vulgaris cruciamentum hic numquam tutamen.",
-            "id": "5fafb233-1043-4e28-ae63-a02ab9a79b6c",
+            "id": "e040e1f0-82bc-4fd6-b663-1719c2ad6793",
             "image_url": "https://picsum.photos/seed/3ZlSMHUYq/1895/67",
             "is_active": False,
             "language_locale": "cibus",
@@ -3304,10 +3304,10 @@ with UnifiedTo(
                 {
                     "alt": "Amoveo cinis demulceo tutamen.",
                     "height": 283.0,
-                    "id": "d6eddc1b-56a4-475d-9fa0-d9a83a759c69",
+                    "id": "8c688a31-5e91-4a6e-88df-a1bd440a22fe",
                     "metadata": [
                         {
-                            "id": "8dcff103-41fb-4d8e-8db1-ef1c38f4b2dd",
+                            "id": "c939aa0a-86cd-43e5-8022-b7efa768cbcb",
                             "slug": "taedium",
                             "value": "censura",
                         },
@@ -3333,7 +3333,7 @@ with UnifiedTo(
                     "type": shared.CommerceTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2024-05-10T16:16:46.791Z"),
+            "updated_at": parse_datetime("2024-05-11T00:37:23.040Z"),
             "web_url": "https://formal-declaration.info/",
         },
         "connection_id": "<id>",
@@ -3366,7 +3366,7 @@ with UnifiedTo(
 
 ## update_commerce_reservation
 
-Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body.
+Updates the CommerceReservation identified by `id`. Provide the unified CommerceReservation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3390,13 +3390,13 @@ with UnifiedTo(
             "guest_email": "alford.schiller@icloud.com",
             "guest_name": "Alford Schiller",
             "guest_phone": "(849) 626-2062",
-            "id": "767f3b42-67c5-4dbc-bf29-478203be7c7d",
+            "id": "c82e33bb-c92c-48f1-a2d5-cce965c8b5f6",
             "metadata": [],
             "notes": "Despecto stultus calculus.",
             "size": 10.0,
             "start_at": parse_datetime("2021-12-18T00:40:25.125Z"),
             "status": shared.CommerceReservationStatus.PENDING,
-            "updated_at": parse_datetime("2023-01-16T11:50:14.824Z"),
+            "updated_at": parse_datetime("2023-01-16T17:06:46.159Z"),
             "url": "https://wee-tuba.biz/",
         },
         "connection_id": "<id>",
@@ -3429,7 +3429,7 @@ with UnifiedTo(
 
 ## update_commerce_review
 
-Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body.
+Updates the CommerceReview identified by `id`. Provide the unified CommerceReview fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3456,7 +3456,7 @@ with UnifiedTo(
             "content": "Vix taedium thymum adipiscor amicitia.",
             "created_at": parse_datetime("2019-12-12T18:10:22.988Z"),
             "helpful_votes": 66.0,
-            "id": "c5a1f438-ebef-432c-9088-a58785144009",
+            "id": "30df3d4a-ef59-49dd-b0b4-2069355e0401",
             "is_featured": False,
             "is_public": True,
             "is_verified": False,
@@ -3464,10 +3464,10 @@ with UnifiedTo(
                 {
                     "alt": "Teneo.",
                     "height": 749.0,
-                    "id": "92910cf1-e993-4291-ae6f-55e167f06d14",
+                    "id": "57833813-3d76-4664-a00a-176a886d6aaf",
                     "metadata": [
                         {
-                            "id": "c0977a33-e93f-46e1-84be-98b29c0503b4",
+                            "id": "ec56c8f9-2891-4f83-8294-7c58e989c742",
                             "slug": "numquam",
                             "value": "bos",
                         },
@@ -3480,10 +3480,10 @@ with UnifiedTo(
                 {
                     "alt": "Ratione vulticulus arbitro ultio pauci.",
                     "height": 957.0,
-                    "id": "9c31a427-647b-47df-a304-e74b652776bb",
+                    "id": "812c39d9-4e1e-45c4-bab3-46dfcde0dcfb",
                     "metadata": [
                         {
-                            "id": "3f0d5c6b-71b1-4086-b4b0-23aaed5690dc",
+                            "id": "4c590c66-5a6e-47ef-bd1f-2a25a726f1e1",
                             "slug": "timidus",
                             "value": "sol",
                         },
@@ -3499,7 +3499,7 @@ with UnifiedTo(
             "status": shared.CommerceReviewStatus.APPROVED,
             "title": "Auxilium.",
             "unhelpful_votes": 88.0,
-            "updated_at": parse_datetime("2025-10-08T11:23:22.631Z"),
+            "updated_at": parse_datetime("2025-10-09T07:31:49.214Z"),
             "url": "https://whispered-hawk.name",
             "verified_purchase": True,
         },
@@ -3533,7 +3533,7 @@ with UnifiedTo(
 
 ## update_commerce_saleschannel
 
-Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body.
+Updates the CommerceSaleschannel identified by `id`. Provide the unified CommerceSaleschannel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -3555,11 +3555,11 @@ with UnifiedTo(
             "collections": [],
             "created_at": parse_datetime("2021-12-12T06:19:55.421Z"),
             "description": "Solus speciosus caveo aegrus.",
-            "id": "a8d4ceca-ddc3-4fae-95be-928508722faf",
+            "id": "814f6007-1d60-4c7b-a176-0359a30fbd1e",
             "is_active": False,
             "metadata": [],
             "slug": "dapifer-utroque-denuncio",
-            "updated_at": parse_datetime("2025-03-06T08:16:17.498Z"),
+            "updated_at": parse_datetime("2025-03-06T23:54:15.692Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

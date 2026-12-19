@@ -24,7 +24,7 @@ class Vendorcredit(BaseSDK):
     ) -> operations.CreateAccountingVendorcreditResponse:
         r"""Create a vendorcredit
 
-        Creates a AccountingVendorcredit. Provide the unified AccountingVendorcredit fields in the request body; they are mapped to the provider's API. Returns the created AccountingVendorcredit.
+        Creates a AccountingVendorcredit. Provide the unified AccountingVendorcredit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingVendorcredit.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -127,7 +127,7 @@ class Vendorcredit(BaseSDK):
     ) -> operations.CreateAccountingVendorcreditResponse:
         r"""Create a vendorcredit
 
-        Creates a AccountingVendorcredit. Provide the unified AccountingVendorcredit fields in the request body; they are mapped to the provider's API. Returns the created AccountingVendorcredit.
+        Creates a AccountingVendorcredit. Provide the unified AccountingVendorcredit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingVendorcredit.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -614,7 +614,7 @@ class Vendorcredit(BaseSDK):
     ) -> operations.PatchAccountingVendorcreditResponse:
         r"""Update a vendorcredit
 
-        Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body.
+        Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -717,7 +717,7 @@ class Vendorcredit(BaseSDK):
     ) -> operations.PatchAccountingVendorcreditResponse:
         r"""Update a vendorcredit
 
-        Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body.
+        Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1022,7 +1022,7 @@ class Vendorcredit(BaseSDK):
     ) -> operations.UpdateAccountingVendorcreditResponse:
         r"""Update a vendorcredit
 
-        Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body.
+        Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1125,7 +1125,7 @@ class Vendorcredit(BaseSDK):
     ) -> operations.UpdateAccountingVendorcreditResponse:
         r"""Update a vendorcredit
 
-        Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body.
+        Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

@@ -24,7 +24,7 @@ class Organization(BaseSDK):
     ) -> operations.CreateAdsOrganizationResponse:
         r"""Create an organization
 
-        Creates a AdsOrganization. Provide the unified AdsOrganization fields in the request body; they are mapped to the provider's API. Returns the created AdsOrganization.
+        Creates a AdsOrganization. Provide the unified AdsOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsOrganization.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Organization(BaseSDK):
     ) -> operations.CreateAdsOrganizationResponse:
         r"""Create an organization
 
-        Creates a AdsOrganization. Provide the unified AdsOrganization fields in the request body; they are mapped to the provider's API. Returns the created AdsOrganization.
+        Creates a AdsOrganization. Provide the unified AdsOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsOrganization.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -218,7 +218,7 @@ class Organization(BaseSDK):
     ) -> operations.CreateGenaiOrganizationResponse:
         r"""Create an organization
 
-        Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they are mapped to the provider's API. Returns the created GenaiOrganization.
+        Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiOrganization.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -321,7 +321,7 @@ class Organization(BaseSDK):
     ) -> operations.CreateGenaiOrganizationResponse:
         r"""Create an organization
 
-        Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they are mapped to the provider's API. Returns the created GenaiOrganization.
+        Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiOrganization.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -424,7 +424,7 @@ class Organization(BaseSDK):
     ) -> operations.CreateRepoOrganizationResponse:
         r"""Create an organization
 
-        Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they are mapped to the provider's API. Returns the created RepoOrganization.
+        Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoOrganization.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -521,7 +521,7 @@ class Organization(BaseSDK):
     ) -> operations.CreateRepoOrganizationResponse:
         r"""Create an organization
 
-        Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they are mapped to the provider's API. Returns the created RepoOrganization.
+        Creates a RepoOrganization. Provide the unified RepoOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoOrganization.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2130,7 +2130,7 @@ class Organization(BaseSDK):
     ) -> operations.PatchAdsOrganizationResponse:
         r"""Update an organization
 
-        Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body.
+        Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2227,7 +2227,7 @@ class Organization(BaseSDK):
     ) -> operations.PatchAdsOrganizationResponse:
         r"""Update an organization
 
-        Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body.
+        Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2324,7 +2324,7 @@ class Organization(BaseSDK):
     ) -> operations.PatchGenaiOrganizationResponse:
         r"""Update an organization
 
-        Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body.
+        Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2425,7 +2425,7 @@ class Organization(BaseSDK):
     ) -> operations.PatchGenaiOrganizationResponse:
         r"""Update an organization
 
-        Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body.
+        Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2526,7 +2526,7 @@ class Organization(BaseSDK):
     ) -> operations.PatchRepoOrganizationResponse:
         r"""Update an organization
 
-        Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body.
+        Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2623,7 +2623,7 @@ class Organization(BaseSDK):
     ) -> operations.PatchRepoOrganizationResponse:
         r"""Update an organization
 
-        Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body.
+        Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3318,7 +3318,7 @@ class Organization(BaseSDK):
     ) -> operations.UpdateAdsOrganizationResponse:
         r"""Update an organization
 
-        Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body.
+        Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3415,7 +3415,7 @@ class Organization(BaseSDK):
     ) -> operations.UpdateAdsOrganizationResponse:
         r"""Update an organization
 
-        Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body.
+        Updates the AdsOrganization identified by `id`. Provide the unified AdsOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3512,7 +3512,7 @@ class Organization(BaseSDK):
     ) -> operations.UpdateGenaiOrganizationResponse:
         r"""Update an organization
 
-        Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body.
+        Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3615,7 +3615,7 @@ class Organization(BaseSDK):
     ) -> operations.UpdateGenaiOrganizationResponse:
         r"""Update an organization
 
-        Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body.
+        Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3718,7 +3718,7 @@ class Organization(BaseSDK):
     ) -> operations.UpdateRepoOrganizationResponse:
         r"""Update an organization
 
-        Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body.
+        Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3815,7 +3815,7 @@ class Organization(BaseSDK):
     ) -> operations.UpdateRepoOrganizationResponse:
         r"""Update an organization
 
-        Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body.
+        Updates the RepoOrganization identified by `id`. Provide the unified RepoOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

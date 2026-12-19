@@ -13,7 +13,7 @@
 
 ## create_genai_memory
 
-Creates a GenaiMemory. Provide the unified GenaiMemory fields in the request body; they are mapped to the provider's API. Returns the created GenaiMemory.
+Creates a GenaiMemory. Provide the unified GenaiMemory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiMemory.
 
 ### Example Usage
 
@@ -34,7 +34,7 @@ with UnifiedTo(
         "genai_memory": {
             "content": "Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.",
             "created_at": parse_datetime("2021-10-22T04:14:41.668Z"),
-            "id": "6d285740-559c-40e8-a243-4497c88de2c4",
+            "id": "339579bf-ce9e-44b3-b362-ab8bf47aa49e",
             "metadata": [
                 {
                     "extra_data": {
@@ -49,7 +49,7 @@ with UnifiedTo(
             ],
             "name": "tabella.md",
             "type": shared.GenaiMemoryType.MEMORY,
-            "updated_at": parse_datetime("2023-05-13T09:18:51.751Z"),
+            "updated_at": parse_datetime("2023-05-13T16:38:14.525Z"),
             "user_identifier": "70613433-847d-4db6-a8ea-96a2d7513dad",
         },
         "connection_id": "<id>",
@@ -174,7 +174,7 @@ with UnifiedTo(
 
 ## patch_genai_memory
 
-Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body.
+Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -195,7 +195,7 @@ with UnifiedTo(
         "genai_memory": {
             "content": "Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.",
             "created_at": parse_datetime("2021-10-22T04:14:41.668Z"),
-            "id": "a1689c0b-149f-4b07-a44c-e8106d17124a",
+            "id": "b9dc0647-e0da-4c75-80cb-b0c679f384e3",
             "metadata": [
                 {
                     "extra_data": {
@@ -210,7 +210,7 @@ with UnifiedTo(
             ],
             "name": "tabella.md",
             "type": shared.GenaiMemoryType.MEMORY,
-            "updated_at": parse_datetime("2023-05-13T09:18:51.754Z"),
+            "updated_at": parse_datetime("2023-05-13T16:38:14.527Z"),
             "user_identifier": "70613433-847d-4db6-a8ea-96a2d7513dad",
         },
         "connection_id": "<id>",
@@ -290,7 +290,7 @@ with UnifiedTo(
 
 ## update_genai_memory
 
-Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body.
+Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -311,7 +311,7 @@ with UnifiedTo(
         "genai_memory": {
             "content": "Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.",
             "created_at": parse_datetime("2021-10-22T04:14:41.668Z"),
-            "id": "a1689c0b-149f-4b07-a44c-e8106d17124a",
+            "id": "b9dc0647-e0da-4c75-80cb-b0c679f384e3",
             "metadata": [
                 {
                     "extra_data": {
@@ -326,7 +326,7 @@ with UnifiedTo(
             ],
             "name": "tabella.md",
             "type": shared.GenaiMemoryType.MEMORY,
-            "updated_at": parse_datetime("2023-05-13T09:18:51.754Z"),
+            "updated_at": parse_datetime("2023-05-13T16:38:14.527Z"),
             "user_identifier": "70613433-847d-4db6-a8ea-96a2d7513dad",
         },
         "connection_id": "<id>",

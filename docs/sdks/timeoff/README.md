@@ -13,7 +13,7 @@
 
 ## create_hris_timeoff
 
-Creates a HrisTimeoff. Provide the unified HrisTimeoff fields in the request body; they are mapped to the provider's API. Returns the created HrisTimeoff.
+Creates a HrisTimeoff. Provide the unified HrisTimeoff fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTimeoff.
 
 ### Example Usage
 
@@ -32,7 +32,7 @@ with UnifiedTo(
 
     res = unified_to.timeoff.create_hris_timeoff(request={
         "hris_timeoff": {
-            "approved_at": parse_datetime("2022-02-27T18:41:49.961Z"),
+            "approved_at": parse_datetime("2022-02-27T20:32:18.053Z"),
             "attachments": [
                 {
                     "content_type": "application/pdf",
@@ -46,16 +46,16 @@ with UnifiedTo(
             "created_at": parse_datetime("2021-10-06T18:00:20.615Z"),
             "duration": 4.0,
             "duration_type": shared.DurationType.DAY,
-            "end_at": parse_datetime("2025-02-03T20:32:29.103Z"),
-            "id": "8b7c315e-db1d-4ef3-933b-f0a83a171662",
+            "end_at": parse_datetime("2025-02-04T12:05:13.323Z"),
+            "id": "00588d04-62fc-49a2-b25f-da7f0d303f2b",
             "is_paid": True,
             "metadata": [],
             "original_type": "blandior ventus",
             "reason": "tam",
-            "start_at": parse_datetime("2023-09-26T19:05:58.313Z"),
+            "start_at": parse_datetime("2023-09-27T04:18:14.241Z"),
             "status": shared.HrisTimeoffStatus.DENIED,
             "type": shared.HrisTimeoffType.IN_LIEU,
-            "updated_at": parse_datetime("2022-07-21T14:39:43.332Z"),
+            "updated_at": parse_datetime("2022-07-21T18:20:30.453Z"),
             "user_id": "<id>",
         },
         "connection_id": "<id>",
@@ -180,7 +180,7 @@ with UnifiedTo(
 
 ## patch_hris_timeoff
 
-Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body.
+Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -199,7 +199,7 @@ with UnifiedTo(
 
     res = unified_to.timeoff.patch_hris_timeoff(request={
         "hris_timeoff": {
-            "approved_at": parse_datetime("2022-02-27T18:41:49.962Z"),
+            "approved_at": parse_datetime("2022-02-27T20:32:18.054Z"),
             "attachments": [
                 {
                     "content_type": "application/pdf",
@@ -213,16 +213,16 @@ with UnifiedTo(
             "created_at": parse_datetime("2021-10-06T18:00:20.615Z"),
             "duration": 4.0,
             "duration_type": shared.DurationType.DAY,
-            "end_at": parse_datetime("2025-02-03T20:32:29.108Z"),
-            "id": "b3652438-4bfd-42db-b964-ddedfbfad79e",
+            "end_at": parse_datetime("2025-02-04T12:05:13.327Z"),
+            "id": "f53e6e79-5d61-4e02-b631-aa58f143c43e",
             "is_paid": True,
             "metadata": [],
             "original_type": "blandior ventus",
             "reason": "tam",
-            "start_at": parse_datetime("2023-09-26T19:05:58.316Z"),
+            "start_at": parse_datetime("2023-09-27T04:18:14.243Z"),
             "status": shared.HrisTimeoffStatus.DENIED,
             "type": shared.HrisTimeoffType.IN_LIEU,
-            "updated_at": parse_datetime("2022-07-21T14:39:43.333Z"),
+            "updated_at": parse_datetime("2022-07-21T18:20:30.454Z"),
             "user_id": "<id>",
         },
         "connection_id": "<id>",
@@ -302,7 +302,7 @@ with UnifiedTo(
 
 ## update_hris_timeoff
 
-Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body.
+Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -321,7 +321,7 @@ with UnifiedTo(
 
     res = unified_to.timeoff.update_hris_timeoff(request={
         "hris_timeoff": {
-            "approved_at": parse_datetime("2022-02-27T18:41:49.962Z"),
+            "approved_at": parse_datetime("2022-02-27T20:32:18.054Z"),
             "attachments": [
                 {
                     "content_type": "application/pdf",
@@ -335,16 +335,16 @@ with UnifiedTo(
             "created_at": parse_datetime("2021-10-06T18:00:20.615Z"),
             "duration": 4.0,
             "duration_type": shared.DurationType.DAY,
-            "end_at": parse_datetime("2025-02-03T20:32:29.108Z"),
-            "id": "b3652438-4bfd-42db-b964-ddedfbfad79e",
+            "end_at": parse_datetime("2025-02-04T12:05:13.327Z"),
+            "id": "f53e6e79-5d61-4e02-b631-aa58f143c43e",
             "is_paid": True,
             "metadata": [],
             "original_type": "blandior ventus",
             "reason": "tam",
-            "start_at": parse_datetime("2023-09-26T19:05:58.316Z"),
+            "start_at": parse_datetime("2023-09-27T04:18:14.243Z"),
             "status": shared.HrisTimeoffStatus.DENIED,
             "type": shared.HrisTimeoffType.IN_LIEU,
-            "updated_at": parse_datetime("2022-07-21T14:39:43.333Z"),
+            "updated_at": parse_datetime("2022-07-21T18:20:30.454Z"),
             "user_id": "<id>",
         },
         "connection_id": "<id>",

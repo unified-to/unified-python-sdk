@@ -24,7 +24,7 @@ class Timeentry(BaseSDK):
     ) -> operations.CreateLegalTimeentryResponse:
         r"""Create a timeentry
 
-        Creates a LegalTimeentry. Provide the unified LegalTimeentry fields in the request body; they are mapped to the provider's API. Returns the created LegalTimeentry.
+        Creates a LegalTimeentry. Provide the unified LegalTimeentry fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalTimeentry.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Timeentry(BaseSDK):
     ) -> operations.CreateLegalTimeentryResponse:
         r"""Create a timeentry
 
-        Creates a LegalTimeentry. Provide the unified LegalTimeentry fields in the request body; they are mapped to the provider's API. Returns the created LegalTimeentry.
+        Creates a LegalTimeentry. Provide the unified LegalTimeentry fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalTimeentry.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -594,7 +594,7 @@ class Timeentry(BaseSDK):
     ) -> operations.PatchLegalTimeentryResponse:
         r"""Update a timeentry
 
-        Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body.
+        Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -691,7 +691,7 @@ class Timeentry(BaseSDK):
     ) -> operations.PatchLegalTimeentryResponse:
         r"""Update a timeentry
 
-        Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body.
+        Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -986,7 +986,7 @@ class Timeentry(BaseSDK):
     ) -> operations.UpdateLegalTimeentryResponse:
         r"""Update a timeentry
 
-        Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body.
+        Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1083,7 +1083,7 @@ class Timeentry(BaseSDK):
     ) -> operations.UpdateLegalTimeentryResponse:
         r"""Update a timeentry
 
-        Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body.
+        Updates the LegalTimeentry identified by `id`. Provide the unified LegalTimeentry fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

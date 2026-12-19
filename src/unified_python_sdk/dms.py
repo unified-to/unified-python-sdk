@@ -24,7 +24,7 @@ class Dms(BaseSDK):
     ) -> operations.CreateDmsAppointmentResponse:
         r"""Create an appointment
 
-        Creates a DmsAppointment. Provide the unified DmsAppointment fields in the request body; they are mapped to the provider's API. Returns the created DmsAppointment.
+        Creates a DmsAppointment. Provide the unified DmsAppointment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsAppointment.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Dms(BaseSDK):
     ) -> operations.CreateDmsAppointmentResponse:
         r"""Create an appointment
 
-        Creates a DmsAppointment. Provide the unified DmsAppointment fields in the request body; they are mapped to the provider's API. Returns the created DmsAppointment.
+        Creates a DmsAppointment. Provide the unified DmsAppointment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsAppointment.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -218,7 +218,7 @@ class Dms(BaseSDK):
     ) -> operations.CreateDmsOpcodeResponse:
         r"""Create an opcode
 
-        Creates a DmsOpcode. Provide the unified DmsOpcode fields in the request body; they are mapped to the provider's API. Returns the created DmsOpcode.
+        Creates a DmsOpcode. Provide the unified DmsOpcode fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsOpcode.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -315,7 +315,7 @@ class Dms(BaseSDK):
     ) -> operations.CreateDmsOpcodeResponse:
         r"""Create an opcode
 
-        Creates a DmsOpcode. Provide the unified DmsOpcode fields in the request body; they are mapped to the provider's API. Returns the created DmsOpcode.
+        Creates a DmsOpcode. Provide the unified DmsOpcode fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsOpcode.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -411,7 +411,7 @@ class Dms(BaseSDK):
     ) -> operations.CreateDmsPartResponse:
         r"""Create a part
 
-        Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the provider's API. Returns the created DmsPart.
+        Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsPart.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -505,7 +505,7 @@ class Dms(BaseSDK):
     ) -> operations.CreateDmsPartResponse:
         r"""Create a part
 
-        Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the provider's API. Returns the created DmsPart.
+        Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsPart.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -600,7 +600,7 @@ class Dms(BaseSDK):
     ) -> operations.CreateDmsPartsaleResponse:
         r"""Create a partsale
 
-        Creates a DmsPartsale. Provide the unified DmsPartsale fields in the request body; they are mapped to the provider's API. Returns the created DmsPartsale.
+        Creates a DmsPartsale. Provide the unified DmsPartsale fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsPartsale.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -697,7 +697,7 @@ class Dms(BaseSDK):
     ) -> operations.CreateDmsPartsaleResponse:
         r"""Create a partsale
 
-        Creates a DmsPartsale. Provide the unified DmsPartsale fields in the request body; they are mapped to the provider's API. Returns the created DmsPartsale.
+        Creates a DmsPartsale. Provide the unified DmsPartsale fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsPartsale.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -794,7 +794,7 @@ class Dms(BaseSDK):
     ) -> operations.CreateDmsRepairorderResponse:
         r"""Create a repairorder
 
-        Creates a DmsRepairorder. Provide the unified DmsRepairorder fields in the request body; they are mapped to the provider's API. Returns the created DmsRepairorder.
+        Creates a DmsRepairorder. Provide the unified DmsRepairorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsRepairorder.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -891,7 +891,7 @@ class Dms(BaseSDK):
     ) -> operations.CreateDmsRepairorderResponse:
         r"""Create a repairorder
 
-        Creates a DmsRepairorder. Provide the unified DmsRepairorder fields in the request body; they are mapped to the provider's API. Returns the created DmsRepairorder.
+        Creates a DmsRepairorder. Provide the unified DmsRepairorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsRepairorder.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -988,7 +988,7 @@ class Dms(BaseSDK):
     ) -> operations.CreateDmsVehicleResponse:
         r"""Create a vehicle
 
-        Creates a DmsVehicle. Provide the unified DmsVehicle fields in the request body; they are mapped to the provider's API. Returns the created DmsVehicle.
+        Creates a DmsVehicle. Provide the unified DmsVehicle fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsVehicle.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1085,7 +1085,7 @@ class Dms(BaseSDK):
     ) -> operations.CreateDmsVehicleResponse:
         r"""Create a vehicle
 
-        Creates a DmsVehicle. Provide the unified DmsVehicle fields in the request body; they are mapped to the provider's API. Returns the created DmsVehicle.
+        Creates a DmsVehicle. Provide the unified DmsVehicle fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsVehicle.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1182,7 +1182,7 @@ class Dms(BaseSDK):
     ) -> operations.CreateDmsVehiclesaleResponse:
         r"""Create a vehiclesale
 
-        Creates a DmsVehiclesale. Provide the unified DmsVehiclesale fields in the request body; they are mapped to the provider's API. Returns the created DmsVehiclesale.
+        Creates a DmsVehiclesale. Provide the unified DmsVehiclesale fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsVehiclesale.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1279,7 +1279,7 @@ class Dms(BaseSDK):
     ) -> operations.CreateDmsVehiclesaleResponse:
         r"""Create a vehiclesale
 
-        Creates a DmsVehiclesale. Provide the unified DmsVehiclesale fields in the request body; they are mapped to the provider's API. Returns the created DmsVehiclesale.
+        Creates a DmsVehiclesale. Provide the unified DmsVehiclesale fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsVehiclesale.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3992,7 +3992,7 @@ class Dms(BaseSDK):
     ) -> operations.PatchDmsAppointmentResponse:
         r"""Update an appointment
 
-        Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body.
+        Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4089,7 +4089,7 @@ class Dms(BaseSDK):
     ) -> operations.PatchDmsAppointmentResponse:
         r"""Update an appointment
 
-        Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body.
+        Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4185,7 +4185,7 @@ class Dms(BaseSDK):
     ) -> operations.PatchDmsOpcodeResponse:
         r"""Update an opcode
 
-        Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body.
+        Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4281,7 +4281,7 @@ class Dms(BaseSDK):
     ) -> operations.PatchDmsOpcodeResponse:
         r"""Update an opcode
 
-        Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body.
+        Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4377,7 +4377,7 @@ class Dms(BaseSDK):
     ) -> operations.PatchDmsPartResponse:
         r"""Update a part
 
-        Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body.
+        Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4471,7 +4471,7 @@ class Dms(BaseSDK):
     ) -> operations.PatchDmsPartResponse:
         r"""Update a part
 
-        Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body.
+        Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4566,7 +4566,7 @@ class Dms(BaseSDK):
     ) -> operations.PatchDmsPartsaleResponse:
         r"""Update a partsale
 
-        Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body.
+        Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4663,7 +4663,7 @@ class Dms(BaseSDK):
     ) -> operations.PatchDmsPartsaleResponse:
         r"""Update a partsale
 
-        Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body.
+        Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4760,7 +4760,7 @@ class Dms(BaseSDK):
     ) -> operations.PatchDmsRepairorderResponse:
         r"""Update a repairorder
 
-        Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change in the request body.
+        Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4857,7 +4857,7 @@ class Dms(BaseSDK):
     ) -> operations.PatchDmsRepairorderResponse:
         r"""Update a repairorder
 
-        Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change in the request body.
+        Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4954,7 +4954,7 @@ class Dms(BaseSDK):
     ) -> operations.PatchDmsVehicleResponse:
         r"""Update a vehicle
 
-        Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body.
+        Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5051,7 +5051,7 @@ class Dms(BaseSDK):
     ) -> operations.PatchDmsVehicleResponse:
         r"""Update a vehicle
 
-        Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body.
+        Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5148,7 +5148,7 @@ class Dms(BaseSDK):
     ) -> operations.PatchDmsVehiclesaleResponse:
         r"""Update a vehiclesale
 
-        Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change in the request body.
+        Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5245,7 +5245,7 @@ class Dms(BaseSDK):
     ) -> operations.PatchDmsVehiclesaleResponse:
         r"""Update a vehiclesale
 
-        Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change in the request body.
+        Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5540,7 +5540,7 @@ class Dms(BaseSDK):
     ) -> operations.UpdateDmsAppointmentResponse:
         r"""Update an appointment
 
-        Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body.
+        Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5637,7 +5637,7 @@ class Dms(BaseSDK):
     ) -> operations.UpdateDmsAppointmentResponse:
         r"""Update an appointment
 
-        Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body.
+        Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5734,7 +5734,7 @@ class Dms(BaseSDK):
     ) -> operations.UpdateDmsOpcodeResponse:
         r"""Update an opcode
 
-        Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body.
+        Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5831,7 +5831,7 @@ class Dms(BaseSDK):
     ) -> operations.UpdateDmsOpcodeResponse:
         r"""Update an opcode
 
-        Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body.
+        Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5927,7 +5927,7 @@ class Dms(BaseSDK):
     ) -> operations.UpdateDmsPartResponse:
         r"""Update a part
 
-        Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body.
+        Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6021,7 +6021,7 @@ class Dms(BaseSDK):
     ) -> operations.UpdateDmsPartResponse:
         r"""Update a part
 
-        Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body.
+        Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6116,7 +6116,7 @@ class Dms(BaseSDK):
     ) -> operations.UpdateDmsPartsaleResponse:
         r"""Update a partsale
 
-        Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body.
+        Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6213,7 +6213,7 @@ class Dms(BaseSDK):
     ) -> operations.UpdateDmsPartsaleResponse:
         r"""Update a partsale
 
-        Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body.
+        Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6310,7 +6310,7 @@ class Dms(BaseSDK):
     ) -> operations.UpdateDmsRepairorderResponse:
         r"""Update a repairorder
 
-        Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change in the request body.
+        Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6407,7 +6407,7 @@ class Dms(BaseSDK):
     ) -> operations.UpdateDmsRepairorderResponse:
         r"""Update a repairorder
 
-        Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change in the request body.
+        Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6504,7 +6504,7 @@ class Dms(BaseSDK):
     ) -> operations.UpdateDmsVehicleResponse:
         r"""Update a vehicle
 
-        Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body.
+        Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6601,7 +6601,7 @@ class Dms(BaseSDK):
     ) -> operations.UpdateDmsVehicleResponse:
         r"""Update a vehicle
 
-        Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body.
+        Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6698,7 +6698,7 @@ class Dms(BaseSDK):
     ) -> operations.UpdateDmsVehiclesaleResponse:
         r"""Update a vehiclesale
 
-        Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change in the request body.
+        Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6795,7 +6795,7 @@ class Dms(BaseSDK):
     ) -> operations.UpdateDmsVehiclesaleResponse:
         r"""Update a vehiclesale
 
-        Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change in the request body.
+        Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

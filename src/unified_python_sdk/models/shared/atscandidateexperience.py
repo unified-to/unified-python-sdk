@@ -16,8 +16,12 @@ from unified_python_sdk.types.basemodel import current_filtered_dump
 
 class AtsCandidateExperienceTypedDict(TypedDict):
     company_name: NotRequired[str]
+    description: NotRequired[str]
+    r"""The duties or summary of the candidate's work in this position"""
     end_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+    is_current: NotRequired[bool]
+    r"""Whether this is the candidate's current position, from the vendor's explicit flag"""
     start_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     title: NotRequired[str]
@@ -26,8 +30,14 @@ class AtsCandidateExperienceTypedDict(TypedDict):
 class AtsCandidateExperience(BaseModel):
     company_name: Optional[str] = None
 
+    description: Optional[str] = None
+    r"""The duties or summary of the candidate's work in this position"""
+
     end_at: Optional[datetime] = None
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+
+    is_current: Optional[bool] = None
+    r"""Whether this is the candidate's current position, from the vendor's explicit flag"""
 
     start_at: Optional[datetime] = None
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
@@ -39,7 +49,9 @@ class AtsCandidateExperience(BaseModel):
         return serialize_with_info(self.serialize_model, handler, info)
 
     def serialize_model(self, handler):
-        optional_fields = set(["company_name", "end_at", "start_at", "title"])
+        optional_fields = set(
+            ["company_name", "description", "end_at", "is_current", "start_at", "title"]
+        )
         exclude_none = current_exclude_none()
         skip_filtered = exclude_none is False or current_filtered_dump()
         serialized = handler(self)

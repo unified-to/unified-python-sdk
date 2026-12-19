@@ -13,7 +13,7 @@
 
 ## create_property_building
 
-Creates a PropertyBuilding. Provide the unified PropertyBuilding fields in the request body; they are mapped to the provider's API. Returns the created PropertyBuilding.
+Creates a PropertyBuilding. Provide the unified PropertyBuilding fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyBuilding.
 
 ### Example Usage
 
@@ -49,7 +49,7 @@ with UnifiedTo(
                     "type": shared.PropertyEmailType.WORK,
                 },
             ],
-            "id": "d721418d-c778-4655-a8f6-b495505fbb63",
+            "id": "39c88194-6598-47d2-9f56-14f8c9ac031a",
             "image_urls": [
                 "https://picsum.photos/seed/iKwTH/3933/54",
             ],
@@ -67,7 +67,7 @@ with UnifiedTo(
             "timezone": "America/Los_Angeles",
             "type": shared.PropertyBuildingType.STUDENT,
             "unit_count": 132.0,
-            "updated_at": parse_datetime("2026-10-02T22:16:21.305Z"),
+            "updated_at": parse_datetime("2026-10-03T21:08:23.807Z"),
             "year_built": 1963.0,
         },
         "connection_id": "<id>",
@@ -192,7 +192,7 @@ with UnifiedTo(
 
 ## patch_property_building
 
-Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body.
+Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -228,7 +228,7 @@ with UnifiedTo(
                     "type": shared.PropertyEmailType.WORK,
                 },
             ],
-            "id": "2d9ac759-4b35-4eb3-a83b-5a48b2926a28",
+            "id": "1aef16b7-ce69-41bf-a964-e21649045f00",
             "image_urls": [
                 "https://picsum.photos/seed/iKwTH/3933/54",
             ],
@@ -246,7 +246,7 @@ with UnifiedTo(
             "timezone": "America/Los_Angeles",
             "type": shared.PropertyBuildingType.STUDENT,
             "unit_count": 132.0,
-            "updated_at": parse_datetime("2026-10-02T22:16:21.317Z"),
+            "updated_at": parse_datetime("2026-10-03T21:08:23.816Z"),
             "year_built": 1963.0,
         },
         "connection_id": "<id>",
@@ -326,7 +326,7 @@ with UnifiedTo(
 
 ## update_property_building
 
-Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body.
+Updates the PropertyBuilding identified by `id`. Provide the unified PropertyBuilding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -362,7 +362,7 @@ with UnifiedTo(
                     "type": shared.PropertyEmailType.WORK,
                 },
             ],
-            "id": "2d9ac759-4b35-4eb3-a83b-5a48b2926a28",
+            "id": "1aef16b7-ce69-41bf-a964-e21649045f00",
             "image_urls": [
                 "https://picsum.photos/seed/iKwTH/3933/54",
             ],
@@ -380,7 +380,7 @@ with UnifiedTo(
             "timezone": "America/Los_Angeles",
             "type": shared.PropertyBuildingType.STUDENT,
             "unit_count": 132.0,
-            "updated_at": parse_datetime("2026-10-02T22:16:21.317Z"),
+            "updated_at": parse_datetime("2026-10-03T21:08:23.816Z"),
             "year_built": 1963.0,
         },
         "connection_id": "<id>",

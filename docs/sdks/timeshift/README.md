@@ -13,7 +13,7 @@
 
 ## create_hris_timeshift
 
-Creates a HrisTimeshift. Provide the unified HrisTimeshift fields in the request body; they are mapped to the provider's API. Returns the created HrisTimeshift.
+Creates a HrisTimeshift. Provide the unified HrisTimeshift fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTimeshift.
 
 ### Example Usage
 
@@ -32,7 +32,7 @@ with UnifiedTo(
 
     res = unified_to.timeshift.create_hris_timeshift(request={
         "hris_timeshift": {
-            "approved_at": parse_datetime("2022-08-11T05:42:07.387Z"),
+            "approved_at": parse_datetime("2022-08-11T15:48:58.420Z"),
             "compensation": [
                 {
                     "amount": 76761.0,
@@ -44,13 +44,13 @@ with UnifiedTo(
             ],
             "created_at": parse_datetime("2019-07-01T23:53:15.738Z"),
             "employee_user_id": "<id>",
-            "end_at": parse_datetime("2026-11-23T12:05:15.955Z"),
+            "end_at": parse_datetime("2026-11-24T12:08:06.144Z"),
             "hours": 6.0,
-            "id": "050531ba-a45a-484c-86fe-24c0654b1ae5",
+            "id": "e8a010e3-7bce-4a24-896f-b7d1e28d9099",
             "is_approved": False,
             "metadata": [],
-            "start_at": parse_datetime("2023-08-14T00:02:19.248Z"),
-            "updated_at": parse_datetime("2021-07-17T18:59:26.140Z"),
+            "start_at": parse_datetime("2023-08-14T13:25:35.327Z"),
+            "updated_at": parse_datetime("2021-07-18T01:38:17.314Z"),
         },
         "connection_id": "<id>",
     })
@@ -174,7 +174,7 @@ with UnifiedTo(
 
 ## patch_hris_timeshift
 
-Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body.
+Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -193,7 +193,7 @@ with UnifiedTo(
 
     res = unified_to.timeshift.patch_hris_timeshift(request={
         "hris_timeshift": {
-            "approved_at": parse_datetime("2022-08-11T05:42:07.391Z"),
+            "approved_at": parse_datetime("2022-08-11T15:48:58.424Z"),
             "compensation": [
                 {
                     "amount": 76761.0,
@@ -205,13 +205,13 @@ with UnifiedTo(
             ],
             "created_at": parse_datetime("2019-07-01T23:53:15.738Z"),
             "employee_user_id": "<id>",
-            "end_at": parse_datetime("2026-11-23T12:05:15.962Z"),
+            "end_at": parse_datetime("2026-11-24T12:08:06.153Z"),
             "hours": 6.0,
-            "id": "c5ef60b2-383d-4750-8203-fadecaac0378",
+            "id": "f46bd5e4-1aeb-46f8-bf81-487821e2d303",
             "is_approved": False,
             "metadata": [],
-            "start_at": parse_datetime("2023-08-14T00:02:19.253Z"),
-            "updated_at": parse_datetime("2021-07-17T18:59:26.142Z"),
+            "start_at": parse_datetime("2023-08-14T13:25:35.332Z"),
+            "updated_at": parse_datetime("2021-07-18T01:38:17.316Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -290,7 +290,7 @@ with UnifiedTo(
 
 ## update_hris_timeshift
 
-Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body.
+Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -309,7 +309,7 @@ with UnifiedTo(
 
     res = unified_to.timeshift.update_hris_timeshift(request={
         "hris_timeshift": {
-            "approved_at": parse_datetime("2022-08-11T05:42:07.391Z"),
+            "approved_at": parse_datetime("2022-08-11T15:48:58.424Z"),
             "compensation": [
                 {
                     "amount": 76761.0,
@@ -321,13 +321,13 @@ with UnifiedTo(
             ],
             "created_at": parse_datetime("2019-07-01T23:53:15.738Z"),
             "employee_user_id": "<id>",
-            "end_at": parse_datetime("2026-11-23T12:05:15.962Z"),
+            "end_at": parse_datetime("2026-11-24T12:08:06.153Z"),
             "hours": 6.0,
-            "id": "c5ef60b2-383d-4750-8203-fadecaac0378",
+            "id": "f46bd5e4-1aeb-46f8-bf81-487821e2d303",
             "is_approved": False,
             "metadata": [],
-            "start_at": parse_datetime("2023-08-14T00:02:19.253Z"),
-            "updated_at": parse_datetime("2021-07-17T18:59:26.142Z"),
+            "start_at": parse_datetime("2023-08-14T13:25:35.332Z"),
+            "updated_at": parse_datetime("2021-07-18T01:38:17.316Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

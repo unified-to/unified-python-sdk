@@ -39,7 +39,7 @@
 
 ## create_genai_agent
 
-Creates a GenaiAgent. Provide the unified GenaiAgent fields in the request body; they are mapped to the provider's API. Returns the created GenaiAgent.
+Creates a GenaiAgent. Provide the unified GenaiAgent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiAgent.
 
 ### Example Usage
 
@@ -60,11 +60,11 @@ with UnifiedTo(
         "genai_agent": {
             "created_at": parse_datetime("2020-12-18T02:23:33.723Z"),
             "description": "Sperno despecto.",
-            "id": "0adb5e44-fec4-43e8-82a1-8961fa0e72ce",
+            "id": "2d3165d2-9a50-4bba-9afb-79a4e2522d0f",
             "instructions": "Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.",
             "is_active": False,
             "name": "testimonial suddenly",
-            "updated_at": parse_datetime("2025-12-02T08:14:27.168Z"),
+            "updated_at": parse_datetime("2025-12-03T04:17:24.965Z"),
         },
         "connection_id": "<id>",
     })
@@ -95,7 +95,7 @@ with UnifiedTo(
 
 ## create_genai_decision
 
-Creates a GenaiDecision. Provide the unified GenaiDecision fields in the request body; they are mapped to the provider's API. Returns the created GenaiDecision.
+Creates a GenaiDecision. Provide the unified GenaiDecision fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiDecision.
 
 ### Example Usage
 
@@ -208,7 +208,7 @@ with UnifiedTo(
 
 ## create_genai_embedding
 
-Creates a GenaiEmbedding. Provide the unified GenaiEmbedding fields in the request body; they are mapped to the provider's API. Returns the created GenaiEmbedding.
+Creates a GenaiEmbedding. Provide the unified GenaiEmbedding fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiEmbedding.
 
 ### Example Usage
 
@@ -234,7 +234,7 @@ with UnifiedTo(
             "dimension": 423.0,
             "embeddings": "Venia tutis cernuus viscus officiis utilis porro utique.",
             "encoding_format": shared.EncodingFormat.FLOAT,
-            "id": "86cef2b5-2e3a-4378-8ecb-98826f13ae96",
+            "id": "c547d38e-42c9-4f32-a8ef-00ee24d9e9df",
             "max_tokens": 223.0,
             "tokens_used": 836.0,
             "type": "classification",
@@ -268,7 +268,7 @@ with UnifiedTo(
 
 ## create_genai_memory
 
-Creates a GenaiMemory. Provide the unified GenaiMemory fields in the request body; they are mapped to the provider's API. Returns the created GenaiMemory.
+Creates a GenaiMemory. Provide the unified GenaiMemory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiMemory.
 
 ### Example Usage
 
@@ -289,7 +289,7 @@ with UnifiedTo(
         "genai_memory": {
             "content": "Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.",
             "created_at": parse_datetime("2021-10-22T04:14:41.668Z"),
-            "id": "6d285740-559c-40e8-a243-4497c88de2c4",
+            "id": "339579bf-ce9e-44b3-b362-ab8bf47aa49e",
             "metadata": [
                 {
                     "extra_data": {
@@ -304,7 +304,7 @@ with UnifiedTo(
             ],
             "name": "tabella.md",
             "type": shared.GenaiMemoryType.MEMORY,
-            "updated_at": parse_datetime("2023-05-13T09:18:51.751Z"),
+            "updated_at": parse_datetime("2023-05-13T16:38:14.525Z"),
             "user_identifier": "70613433-847d-4db6-a8ea-96a2d7513dad",
         },
         "connection_id": "<id>",
@@ -336,7 +336,7 @@ with UnifiedTo(
 
 ## create_genai_organization
 
-Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they are mapped to the provider's API. Returns the created GenaiOrganization.
+Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiOrganization.
 
 ### Example Usage
 
@@ -357,10 +357,10 @@ with UnifiedTo(
         "genai_organization": {
             "created_at": parse_datetime("2020-10-27T16:03:47.122Z"),
             "description": "Subito teneo arbor.",
-            "id": "3564de78-9262-4832-9f70-7d2799917f0e",
+            "id": "4c11d067-9a79-4baa-9363-8ed5f6c5a323",
             "is_active": False,
             "name": "yum yuck",
-            "updated_at": parse_datetime("2023-02-17T05:21:56.621Z"),
+            "updated_at": parse_datetime("2023-02-17T14:29:00.295Z"),
         },
         "connection_id": "<id>",
     })
@@ -391,7 +391,7 @@ with UnifiedTo(
 
 ## create_genai_prompt
 
-Creates a GenaiPrompt. Provide the unified GenaiPrompt fields in the request body; they are mapped to the provider's API. Returns the created GenaiPrompt.
+Creates a GenaiPrompt. Provide the unified GenaiPrompt fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiPrompt.
 
 ### Example Usage
 
@@ -462,7 +462,7 @@ with UnifiedTo(
 
 ## create_genai_task
 
-Creates a GenaiTask. Provide the unified GenaiTask fields in the request body; they are mapped to the provider's API. Returns the created GenaiTask.
+Creates a GenaiTask. Provide the unified GenaiTask fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiTask.
 
 ### Example Usage
 
@@ -481,10 +481,10 @@ with UnifiedTo(
 
     res = unified_to.genai.create_genai_task(request={
         "genai_task": {
-            "completed_at": parse_datetime("2025-11-18T00:59:07.880Z"),
+            "completed_at": parse_datetime("2025-11-18T20:58:49.067Z"),
             "created_at": parse_datetime("2020-10-25T20:19:33.247Z"),
             "files_changed": 19.0,
-            "id": "85e63283-899b-44ef-baa5-592bf622f79a",
+            "id": "38efeb32-5869-424c-8b34-e1a083350b90",
             "instructions": "Angustus cubo cupio abundans admoveo sumptus.",
             "lines_added": 244.0,
             "lines_deleted": 118.0,
@@ -499,12 +499,12 @@ with UnifiedTo(
             "pullrequest_url": "https://github.com/felicity.rowe61/eek-save/pull/383",
             "repo_url": "https://github.com/felicity.rowe61/eek-save",
             "source_branch_identifier": "main",
-            "started_at": parse_datetime("2024-06-25T00:01:06.210Z"),
+            "started_at": parse_datetime("2024-06-25T14:29:14.792Z"),
             "status": shared.GenaiTaskStatus.BLOCKED,
             "summary": "Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.",
             "target_branch_identifier": "agent/eek-save",
             "tokens_used": 2165.0,
-            "updated_at": parse_datetime("2023-03-20T22:20:10.768Z"),
+            "updated_at": parse_datetime("2023-03-21T07:48:32.947Z"),
             "web_url": "https://monstrous-honesty.net",
         },
         "connection_id": "<id>",
@@ -1094,7 +1094,7 @@ with UnifiedTo(
 
 ## patch_genai_agent
 
-Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body.
+Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1115,11 +1115,11 @@ with UnifiedTo(
         "genai_agent": {
             "created_at": parse_datetime("2020-12-18T02:23:33.723Z"),
             "description": "Sperno despecto.",
-            "id": "566bd4b4-da82-4f99-be89-ed64e4d36e60",
+            "id": "ac9002b7-7100-4e1c-8321-c8e1d45a20f9",
             "instructions": "Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.",
             "is_active": False,
             "name": "testimonial suddenly",
-            "updated_at": parse_datetime("2025-12-02T08:14:27.170Z"),
+            "updated_at": parse_datetime("2025-12-03T04:17:24.967Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1151,7 +1151,7 @@ with UnifiedTo(
 
 ## patch_genai_memory
 
-Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body.
+Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1172,7 +1172,7 @@ with UnifiedTo(
         "genai_memory": {
             "content": "Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.",
             "created_at": parse_datetime("2021-10-22T04:14:41.668Z"),
-            "id": "a1689c0b-149f-4b07-a44c-e8106d17124a",
+            "id": "b9dc0647-e0da-4c75-80cb-b0c679f384e3",
             "metadata": [
                 {
                     "extra_data": {
@@ -1187,7 +1187,7 @@ with UnifiedTo(
             ],
             "name": "tabella.md",
             "type": shared.GenaiMemoryType.MEMORY,
-            "updated_at": parse_datetime("2023-05-13T09:18:51.754Z"),
+            "updated_at": parse_datetime("2023-05-13T16:38:14.527Z"),
             "user_identifier": "70613433-847d-4db6-a8ea-96a2d7513dad",
         },
         "connection_id": "<id>",
@@ -1220,7 +1220,7 @@ with UnifiedTo(
 
 ## patch_genai_organization
 
-Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body.
+Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1241,10 +1241,10 @@ with UnifiedTo(
         "genai_organization": {
             "created_at": parse_datetime("2020-10-27T16:03:47.122Z"),
             "description": "Subito teneo arbor.",
-            "id": "0da13eed-d92f-41e5-99ac-cfca644ea201",
+            "id": "d7d708c5-5841-4436-b51a-4fff96fe43ba",
             "is_active": False,
             "name": "yum yuck",
-            "updated_at": parse_datetime("2023-02-17T05:21:56.622Z"),
+            "updated_at": parse_datetime("2023-02-17T14:29:00.295Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1276,7 +1276,7 @@ with UnifiedTo(
 
 ## patch_genai_task
 
-Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body.
+Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1295,10 +1295,10 @@ with UnifiedTo(
 
     res = unified_to.genai.patch_genai_task(request={
         "genai_task": {
-            "completed_at": parse_datetime("2025-11-18T00:59:07.887Z"),
+            "completed_at": parse_datetime("2025-11-18T20:58:49.072Z"),
             "created_at": parse_datetime("2020-10-25T20:19:33.247Z"),
             "files_changed": 19.0,
-            "id": "9f713339-88bf-46a0-b3dc-a1548bbaa72e",
+            "id": "b3123ea0-95cf-423b-953c-89149129124e",
             "instructions": "Angustus cubo cupio abundans admoveo sumptus.",
             "lines_added": 244.0,
             "lines_deleted": 118.0,
@@ -1313,12 +1313,12 @@ with UnifiedTo(
             "pullrequest_url": "https://github.com/felicity.rowe61/eek-save/pull/383",
             "repo_url": "https://github.com/felicity.rowe61/eek-save",
             "source_branch_identifier": "main",
-            "started_at": parse_datetime("2024-06-25T00:01:06.215Z"),
+            "started_at": parse_datetime("2024-06-25T14:29:14.796Z"),
             "status": shared.GenaiTaskStatus.BLOCKED,
             "summary": "Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.",
             "target_branch_identifier": "agent/eek-save",
             "tokens_used": 2165.0,
-            "updated_at": parse_datetime("2023-03-20T22:20:10.771Z"),
+            "updated_at": parse_datetime("2023-03-21T07:48:32.949Z"),
             "web_url": "https://monstrous-honesty.net",
         },
         "connection_id": "<id>",
@@ -1586,7 +1586,7 @@ with UnifiedTo(
 
 ## update_genai_agent
 
-Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body.
+Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1607,11 +1607,11 @@ with UnifiedTo(
         "genai_agent": {
             "created_at": parse_datetime("2020-12-18T02:23:33.723Z"),
             "description": "Sperno despecto.",
-            "id": "566bd4b4-da82-4f99-be89-ed64e4d36e60",
+            "id": "ac9002b7-7100-4e1c-8321-c8e1d45a20f9",
             "instructions": "Addo vita ver auctus corrumpo substantia conscendo auctus. Astrum sulum aufero bis stella sumptus non.",
             "is_active": False,
             "name": "testimonial suddenly",
-            "updated_at": parse_datetime("2025-12-02T08:14:27.170Z"),
+            "updated_at": parse_datetime("2025-12-03T04:17:24.967Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1643,7 +1643,7 @@ with UnifiedTo(
 
 ## update_genai_memory
 
-Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body.
+Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1664,7 +1664,7 @@ with UnifiedTo(
         "genai_memory": {
             "content": "Spiculum deserunt comitatus despecto. Aveho utroque accedo vinitor repellendus tam curis corona eos vobis.",
             "created_at": parse_datetime("2021-10-22T04:14:41.668Z"),
-            "id": "a1689c0b-149f-4b07-a44c-e8106d17124a",
+            "id": "b9dc0647-e0da-4c75-80cb-b0c679f384e3",
             "metadata": [
                 {
                     "extra_data": {
@@ -1679,7 +1679,7 @@ with UnifiedTo(
             ],
             "name": "tabella.md",
             "type": shared.GenaiMemoryType.MEMORY,
-            "updated_at": parse_datetime("2023-05-13T09:18:51.754Z"),
+            "updated_at": parse_datetime("2023-05-13T16:38:14.527Z"),
             "user_identifier": "70613433-847d-4db6-a8ea-96a2d7513dad",
         },
         "connection_id": "<id>",
@@ -1712,7 +1712,7 @@ with UnifiedTo(
 
 ## update_genai_organization
 
-Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body.
+Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1733,10 +1733,10 @@ with UnifiedTo(
         "genai_organization": {
             "created_at": parse_datetime("2020-10-27T16:03:47.122Z"),
             "description": "Subito teneo arbor.",
-            "id": "0da13eed-d92f-41e5-99ac-cfca644ea201",
+            "id": "d7d708c5-5841-4436-b51a-4fff96fe43ba",
             "is_active": False,
             "name": "yum yuck",
-            "updated_at": parse_datetime("2023-02-17T05:21:56.622Z"),
+            "updated_at": parse_datetime("2023-02-17T14:29:00.295Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1768,7 +1768,7 @@ with UnifiedTo(
 
 ## update_genai_task
 
-Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body.
+Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1787,10 +1787,10 @@ with UnifiedTo(
 
     res = unified_to.genai.update_genai_task(request={
         "genai_task": {
-            "completed_at": parse_datetime("2025-11-18T00:59:07.887Z"),
+            "completed_at": parse_datetime("2025-11-18T20:58:49.072Z"),
             "created_at": parse_datetime("2020-10-25T20:19:33.247Z"),
             "files_changed": 19.0,
-            "id": "9f713339-88bf-46a0-b3dc-a1548bbaa72e",
+            "id": "b3123ea0-95cf-423b-953c-89149129124e",
             "instructions": "Angustus cubo cupio abundans admoveo sumptus.",
             "lines_added": 244.0,
             "lines_deleted": 118.0,
@@ -1805,12 +1805,12 @@ with UnifiedTo(
             "pullrequest_url": "https://github.com/felicity.rowe61/eek-save/pull/383",
             "repo_url": "https://github.com/felicity.rowe61/eek-save",
             "source_branch_identifier": "main",
-            "started_at": parse_datetime("2024-06-25T00:01:06.215Z"),
+            "started_at": parse_datetime("2024-06-25T14:29:14.796Z"),
             "status": shared.GenaiTaskStatus.BLOCKED,
             "summary": "Tenus via tamisium denego teres adsidue cura crur. Coma defungo magnam delicate confero amaritudo varius.",
             "target_branch_identifier": "agent/eek-save",
             "tokens_used": 2165.0,
-            "updated_at": parse_datetime("2023-03-20T22:20:10.771Z"),
+            "updated_at": parse_datetime("2023-03-21T07:48:32.949Z"),
             "web_url": "https://monstrous-honesty.net",
         },
         "connection_id": "<id>",

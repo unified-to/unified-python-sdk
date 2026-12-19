@@ -8,7 +8,7 @@
 
 ## create_genai_embedding
 
-Creates a GenaiEmbedding. Provide the unified GenaiEmbedding fields in the request body; they are mapped to the provider's API. Returns the created GenaiEmbedding.
+Creates a GenaiEmbedding. Provide the unified GenaiEmbedding fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiEmbedding.
 
 ### Example Usage
 
@@ -34,7 +34,7 @@ with UnifiedTo(
             "dimension": 423.0,
             "embeddings": "Venia tutis cernuus viscus officiis utilis porro utique.",
             "encoding_format": shared.EncodingFormat.FLOAT,
-            "id": "86cef2b5-2e3a-4378-8ecb-98826f13ae96",
+            "id": "c547d38e-42c9-4f32-a8ef-00ee24d9e9df",
             "max_tokens": 223.0,
             "tokens_used": 836.0,
             "type": "classification",

@@ -43,7 +43,7 @@
 
 ## create_cdp_activation
 
-Creates a CdpActivation. Provide the unified CdpActivation fields in the request body; they are mapped to the provider's API. Returns the created CdpActivation.
+Creates a CdpActivation. Provide the unified CdpActivation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpActivation.
 
 ### Example Usage
 
@@ -90,7 +90,7 @@ with UnifiedTo(
 
 ## create_cdp_destination
 
-Creates a CdpDestination. Provide the unified CdpDestination fields in the request body; they are mapped to the provider's API. Returns the created CdpDestination.
+Creates a CdpDestination. Provide the unified CdpDestination fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpDestination.
 
 ### Example Usage
 
@@ -137,7 +137,7 @@ with UnifiedTo(
 
 ## create_cdp_event
 
-Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the provider's API. Returns the created CdpEvent.
+Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpEvent.
 
 ### Example Usage
 
@@ -184,7 +184,7 @@ with UnifiedTo(
 
 ## create_cdp_profile
 
-Creates a CdpProfile. Provide the unified CdpProfile fields in the request body; they are mapped to the provider's API. Returns the created CdpProfile.
+Creates a CdpProfile. Provide the unified CdpProfile fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpProfile.
 
 ### Example Usage
 
@@ -231,7 +231,7 @@ with UnifiedTo(
 
 ## create_cdp_segment
 
-Creates a CdpSegment. Provide the unified CdpSegment fields in the request body; they are mapped to the provider's API. Returns the created CdpSegment.
+Creates a CdpSegment. Provide the unified CdpSegment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpSegment.
 
 ### Example Usage
 
@@ -278,7 +278,7 @@ with UnifiedTo(
 
 ## create_cdp_source
 
-Creates a CdpSource. Provide the unified CdpSource fields in the request body; they are mapped to the provider's API. Returns the created CdpSource.
+Creates a CdpSource. Provide the unified CdpSource fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpSource.
 
 ### Example Usage
 
@@ -883,7 +883,7 @@ with UnifiedTo(
 
 ## patch_cdp_activation
 
-Updates the CdpActivation identified by `id`. Provide the unified CdpActivation fields to change in the request body.
+Updates the CdpActivation identified by `id`. Provide the unified CdpActivation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -931,7 +931,7 @@ with UnifiedTo(
 
 ## patch_cdp_destination
 
-Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change in the request body.
+Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -979,7 +979,7 @@ with UnifiedTo(
 
 ## patch_cdp_event
 
-Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body.
+Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1027,7 +1027,7 @@ with UnifiedTo(
 
 ## patch_cdp_profile
 
-Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the request body.
+Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1075,7 +1075,7 @@ with UnifiedTo(
 
 ## patch_cdp_segment
 
-Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body.
+Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1123,7 +1123,7 @@ with UnifiedTo(
 
 ## patch_cdp_source
 
-Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the request body.
+Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1453,7 +1453,7 @@ with UnifiedTo(
 
 ## update_cdp_activation
 
-Updates the CdpActivation identified by `id`. Provide the unified CdpActivation fields to change in the request body.
+Updates the CdpActivation identified by `id`. Provide the unified CdpActivation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1501,7 +1501,7 @@ with UnifiedTo(
 
 ## update_cdp_destination
 
-Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change in the request body.
+Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1549,7 +1549,7 @@ with UnifiedTo(
 
 ## update_cdp_event
 
-Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body.
+Updates the CdpEvent identified by `id`. Provide the unified CdpEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1597,7 +1597,7 @@ with UnifiedTo(
 
 ## update_cdp_profile
 
-Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the request body.
+Updates the CdpProfile identified by `id`. Provide the unified CdpProfile fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1645,7 +1645,7 @@ with UnifiedTo(
 
 ## update_cdp_segment
 
-Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body.
+Updates the CdpSegment identified by `id`. Provide the unified CdpSegment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1693,7 +1693,7 @@ with UnifiedTo(
 
 ## update_cdp_source
 
-Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the request body.
+Updates the CdpSource identified by `id`. Provide the unified CdpSource fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 

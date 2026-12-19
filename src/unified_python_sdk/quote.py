@@ -24,7 +24,7 @@ class Quote(BaseSDK):
     ) -> operations.CreateAccountingQuoteResponse:
         r"""Create a quote
 
-        Creates a AccountingQuote. Provide the unified AccountingQuote fields in the request body; they are mapped to the provider's API. Returns the created AccountingQuote.
+        Creates a AccountingQuote. Provide the unified AccountingQuote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingQuote.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Quote(BaseSDK):
     ) -> operations.CreateAccountingQuoteResponse:
         r"""Create a quote
 
-        Creates a AccountingQuote. Provide the unified AccountingQuote fields in the request body; they are mapped to the provider's API. Returns the created AccountingQuote.
+        Creates a AccountingQuote. Provide the unified AccountingQuote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingQuote.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -218,7 +218,7 @@ class Quote(BaseSDK):
     ) -> operations.CreatePrintingQuoteResponse:
         r"""Create a quote
 
-        Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are mapped to the provider's API. Returns the created PrintingQuote.
+        Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingQuote.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -315,7 +315,7 @@ class Quote(BaseSDK):
     ) -> operations.CreatePrintingQuoteResponse:
         r"""Create a quote
 
-        Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are mapped to the provider's API. Returns the created PrintingQuote.
+        Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingQuote.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -412,7 +412,7 @@ class Quote(BaseSDK):
     ) -> operations.CreatePropertyQuoteResponse:
         r"""Create a quote
 
-        Creates a PropertyQuote. Provide the unified PropertyQuote fields in the request body; they are mapped to the provider's API. Returns the created PropertyQuote.
+        Creates a PropertyQuote. Provide the unified PropertyQuote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyQuote.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -509,7 +509,7 @@ class Quote(BaseSDK):
     ) -> operations.CreatePropertyQuoteResponse:
         r"""Create a quote
 
-        Creates a PropertyQuote. Provide the unified PropertyQuote fields in the request body; they are mapped to the provider's API. Returns the created PropertyQuote.
+        Creates a PropertyQuote. Provide the unified PropertyQuote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyQuote.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -982,7 +982,7 @@ class Quote(BaseSDK):
     ) -> operations.PatchAccountingQuoteResponse:
         r"""Update a quote
 
-        Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body.
+        Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1079,7 +1079,7 @@ class Quote(BaseSDK):
     ) -> operations.PatchAccountingQuoteResponse:
         r"""Update a quote
 
-        Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body.
+        Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1374,7 +1374,7 @@ class Quote(BaseSDK):
     ) -> operations.UpdateAccountingQuoteResponse:
         r"""Update a quote
 
-        Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body.
+        Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1471,7 +1471,7 @@ class Quote(BaseSDK):
     ) -> operations.UpdateAccountingQuoteResponse:
         r"""Update a quote
 
-        Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body.
+        Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

@@ -24,7 +24,7 @@ class Member(BaseSDK):
     ) -> operations.CreateMartechMemberResponse:
         r"""Create a member
 
-        Creates a MarketingMember. Provide the unified MarketingMember fields in the request body; they are mapped to the provider's API. Returns the created MarketingMember.
+        Creates a MarketingMember. Provide the unified MarketingMember fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MarketingMember.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Member(BaseSDK):
     ) -> operations.CreateMartechMemberResponse:
         r"""Create a member
 
-        Creates a MarketingMember. Provide the unified MarketingMember fields in the request body; they are mapped to the provider's API. Returns the created MarketingMember.
+        Creates a MarketingMember. Provide the unified MarketingMember fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MarketingMember.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -968,7 +968,7 @@ class Member(BaseSDK):
     ) -> operations.PatchMartechMemberResponse:
         r"""Update a member
 
-        Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body.
+        Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1065,7 +1065,7 @@ class Member(BaseSDK):
     ) -> operations.PatchMartechMemberResponse:
         r"""Update a member
 
-        Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body.
+        Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1360,7 +1360,7 @@ class Member(BaseSDK):
     ) -> operations.UpdateMartechMemberResponse:
         r"""Update a member
 
-        Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body.
+        Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1457,7 +1457,7 @@ class Member(BaseSDK):
     ) -> operations.UpdateMartechMemberResponse:
         r"""Update a member
 
-        Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body.
+        Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

@@ -13,7 +13,7 @@
 
 ## create_hris_attendance
 
-Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are mapped to the provider's API. Returns the created HrisAttendance.
+Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisAttendance.
 
 ### Example Usage
 
@@ -40,32 +40,32 @@ with UnifiedTo(
                 "region": "Vermont",
                 "region_code": "MI",
             },
-            "approved_at": parse_datetime("2021-09-20T19:16:02.778Z"),
+            "approved_at": parse_datetime("2021-09-20T19:46:33.780Z"),
             "breaks": [
                 {
                     "duration_minutes": 51.0,
-                    "end_at": parse_datetime("2024-03-13T14:12:10.833Z"),
-                    "id": "dedf0c9e-e287-47ea-832a-a0afee739028",
+                    "end_at": parse_datetime("2024-03-14T01:56:27.090Z"),
+                    "id": "3d8c2d8c-da4f-4d66-8551-55e2acb3bc14",
                     "is_paid": False,
                     "name": "Lunch",
-                    "start_at": parse_datetime("2023-11-23T17:05:34.960Z"),
+                    "start_at": parse_datetime("2023-11-24T03:27:17.206Z"),
                 },
             ],
             "created_at": parse_datetime("2021-08-10T19:43:18.452Z"),
             "currency": "EUR",
             "declared_tips_amount": 54.0,
             "employee_user_id": "<id>",
-            "end_at": parse_datetime("2024-05-23T11:10:03.194Z"),
+            "end_at": parse_datetime("2024-05-23T23:47:06.024Z"),
             "hourly_rate": 16.0,
             "hours": 10.0,
-            "id": "60f0f110-f30a-4498-80f8-9beb70a7e233",
+            "id": "9a93865c-ee7d-4be4-9d3d-ab0c557db47d",
             "job_name": "Human Accountability Administrator",
             "metadata": [],
             "non_cash_tips_amount": 167.0,
-            "start_at": parse_datetime("2021-11-13T20:33:11.078Z"),
+            "start_at": parse_datetime("2021-11-13T21:43:57.151Z"),
             "status": shared.HrisAttendanceStatus.OPEN,
             "timezone": "Africa/Ouagadougou",
-            "updated_at": parse_datetime("2022-01-24T19:54:21.490Z"),
+            "updated_at": parse_datetime("2022-01-24T21:58:43.260Z"),
         },
         "connection_id": "<id>",
     })
@@ -189,7 +189,7 @@ with UnifiedTo(
 
 ## patch_hris_attendance
 
-Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body.
+Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -216,32 +216,32 @@ with UnifiedTo(
                 "region": "Vermont",
                 "region_code": "MI",
             },
-            "approved_at": parse_datetime("2021-09-20T19:16:02.778Z"),
+            "approved_at": parse_datetime("2021-09-20T19:46:33.780Z"),
             "breaks": [
                 {
                     "duration_minutes": 51.0,
-                    "end_at": parse_datetime("2024-03-13T14:12:10.841Z"),
-                    "id": "7fc0cf68-e06a-48e7-bb8a-7931f08f0e95",
+                    "end_at": parse_datetime("2024-03-14T01:56:27.095Z"),
+                    "id": "90753278-6630-4382-8843-170009a1bf33",
                     "is_paid": False,
                     "name": "Lunch",
-                    "start_at": parse_datetime("2023-11-23T17:05:34.967Z"),
+                    "start_at": parse_datetime("2023-11-24T03:27:17.210Z"),
                 },
             ],
             "created_at": parse_datetime("2021-08-10T19:43:18.452Z"),
             "currency": "EUR",
             "declared_tips_amount": 54.0,
             "employee_user_id": "<id>",
-            "end_at": parse_datetime("2024-05-23T11:10:03.202Z"),
+            "end_at": parse_datetime("2024-05-23T23:47:06.029Z"),
             "hourly_rate": 16.0,
             "hours": 10.0,
-            "id": "e134c1fb-8d0d-482b-a1ce-50e6e3ee556b",
+            "id": "a1f8de9d-f5f4-4718-8fe1-bf2524bebbe0",
             "job_name": "Human Accountability Administrator",
             "metadata": [],
             "non_cash_tips_amount": 167.0,
-            "start_at": parse_datetime("2021-11-13T20:33:11.079Z"),
+            "start_at": parse_datetime("2021-11-13T21:43:57.151Z"),
             "status": shared.HrisAttendanceStatus.OPEN,
             "timezone": "Africa/Ouagadougou",
-            "updated_at": parse_datetime("2022-01-24T19:54:21.491Z"),
+            "updated_at": parse_datetime("2022-01-24T21:58:43.261Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -320,7 +320,7 @@ with UnifiedTo(
 
 ## update_hris_attendance
 
-Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body.
+Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -347,32 +347,32 @@ with UnifiedTo(
                 "region": "Vermont",
                 "region_code": "MI",
             },
-            "approved_at": parse_datetime("2021-09-20T19:16:02.778Z"),
+            "approved_at": parse_datetime("2021-09-20T19:46:33.780Z"),
             "breaks": [
                 {
                     "duration_minutes": 51.0,
-                    "end_at": parse_datetime("2024-03-13T14:12:10.841Z"),
-                    "id": "7fc0cf68-e06a-48e7-bb8a-7931f08f0e95",
+                    "end_at": parse_datetime("2024-03-14T01:56:27.095Z"),
+                    "id": "90753278-6630-4382-8843-170009a1bf33",
                     "is_paid": False,
                     "name": "Lunch",
-                    "start_at": parse_datetime("2023-11-23T17:05:34.967Z"),
+                    "start_at": parse_datetime("2023-11-24T03:27:17.210Z"),
                 },
             ],
             "created_at": parse_datetime("2021-08-10T19:43:18.452Z"),
             "currency": "EUR",
             "declared_tips_amount": 54.0,
             "employee_user_id": "<id>",
-            "end_at": parse_datetime("2024-05-23T11:10:03.202Z"),
+            "end_at": parse_datetime("2024-05-23T23:47:06.029Z"),
             "hourly_rate": 16.0,
             "hours": 10.0,
-            "id": "e134c1fb-8d0d-482b-a1ce-50e6e3ee556b",
+            "id": "a1f8de9d-f5f4-4718-8fe1-bf2524bebbe0",
             "job_name": "Human Accountability Administrator",
             "metadata": [],
             "non_cash_tips_amount": 167.0,
-            "start_at": parse_datetime("2021-11-13T20:33:11.079Z"),
+            "start_at": parse_datetime("2021-11-13T21:43:57.151Z"),
             "status": shared.HrisAttendanceStatus.OPEN,
             "timezone": "Africa/Ouagadougou",
-            "updated_at": parse_datetime("2022-01-24T19:54:21.491Z"),
+            "updated_at": parse_datetime("2022-01-24T21:58:43.261Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

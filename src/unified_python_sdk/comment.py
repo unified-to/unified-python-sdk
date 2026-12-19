@@ -24,7 +24,7 @@ class Comment(BaseSDK):
     ) -> operations.CreateKmsCommentResponse:
         r"""Create a comment
 
-        Creates a KmsComment. Provide the unified KmsComment fields in the request body; they are mapped to the provider's API. Returns the created KmsComment.
+        Creates a KmsComment. Provide the unified KmsComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created KmsComment.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Comment(BaseSDK):
     ) -> operations.CreateKmsCommentResponse:
         r"""Create a comment
 
-        Creates a KmsComment. Provide the unified KmsComment fields in the request body; they are mapped to the provider's API. Returns the created KmsComment.
+        Creates a KmsComment. Provide the unified KmsComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created KmsComment.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -218,7 +218,7 @@ class Comment(BaseSDK):
     ) -> operations.CreateSocialCommentResponse:
         r"""Create a comment
 
-        Creates a SocialComment. Provide the unified SocialComment fields in the request body; they are mapped to the provider's API. Returns the created SocialComment.
+        Creates a SocialComment. Provide the unified SocialComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SocialComment.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -315,7 +315,7 @@ class Comment(BaseSDK):
     ) -> operations.CreateSocialCommentResponse:
         r"""Create a comment
 
-        Creates a SocialComment. Provide the unified SocialComment fields in the request body; they are mapped to the provider's API. Returns the created SocialComment.
+        Creates a SocialComment. Provide the unified SocialComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SocialComment.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -412,7 +412,7 @@ class Comment(BaseSDK):
     ) -> operations.CreateTaskCommentResponse:
         r"""Create a comment
 
-        Creates a TaskComment. Provide the unified TaskComment fields in the request body; they are mapped to the provider's API. Returns the created TaskComment.
+        Creates a TaskComment. Provide the unified TaskComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TaskComment.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -509,7 +509,7 @@ class Comment(BaseSDK):
     ) -> operations.CreateTaskCommentResponse:
         r"""Create a comment
 
-        Creates a TaskComment. Provide the unified TaskComment fields in the request body; they are mapped to the provider's API. Returns the created TaskComment.
+        Creates a TaskComment. Provide the unified TaskComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TaskComment.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -606,7 +606,7 @@ class Comment(BaseSDK):
     ) -> operations.CreateUcCommentResponse:
         r"""Create a comment
 
-        Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to the provider's API. Returns the created UcComment.
+        Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcComment.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -703,7 +703,7 @@ class Comment(BaseSDK):
     ) -> operations.CreateUcCommentResponse:
         r"""Create a comment
 
-        Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to the provider's API. Returns the created UcComment.
+        Creates a UcComment. Provide the unified UcComment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcComment.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2296,7 +2296,7 @@ class Comment(BaseSDK):
     ) -> operations.PatchKmsCommentResponse:
         r"""Update a comment
 
-        Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body.
+        Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2393,7 +2393,7 @@ class Comment(BaseSDK):
     ) -> operations.PatchKmsCommentResponse:
         r"""Update a comment
 
-        Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body.
+        Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2490,7 +2490,7 @@ class Comment(BaseSDK):
     ) -> operations.PatchSocialCommentResponse:
         r"""Update a comment
 
-        Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body.
+        Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2587,7 +2587,7 @@ class Comment(BaseSDK):
     ) -> operations.PatchSocialCommentResponse:
         r"""Update a comment
 
-        Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body.
+        Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2684,7 +2684,7 @@ class Comment(BaseSDK):
     ) -> operations.PatchTaskCommentResponse:
         r"""Update a comment
 
-        Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body.
+        Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2781,7 +2781,7 @@ class Comment(BaseSDK):
     ) -> operations.PatchTaskCommentResponse:
         r"""Update a comment
 
-        Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body.
+        Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2877,7 +2877,7 @@ class Comment(BaseSDK):
     ) -> operations.PatchUcCommentResponse:
         r"""Update a comment
 
-        Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body.
+        Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2973,7 +2973,7 @@ class Comment(BaseSDK):
     ) -> operations.PatchUcCommentResponse:
         r"""Update a comment
 
-        Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body.
+        Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3862,7 +3862,7 @@ class Comment(BaseSDK):
     ) -> operations.UpdateKmsCommentResponse:
         r"""Update a comment
 
-        Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body.
+        Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3959,7 +3959,7 @@ class Comment(BaseSDK):
     ) -> operations.UpdateKmsCommentResponse:
         r"""Update a comment
 
-        Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body.
+        Updates the KmsComment identified by `id`. Provide the unified KmsComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4056,7 +4056,7 @@ class Comment(BaseSDK):
     ) -> operations.UpdateSocialCommentResponse:
         r"""Update a comment
 
-        Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body.
+        Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4153,7 +4153,7 @@ class Comment(BaseSDK):
     ) -> operations.UpdateSocialCommentResponse:
         r"""Update a comment
 
-        Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body.
+        Updates the SocialComment identified by `id`. Provide the unified SocialComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4250,7 +4250,7 @@ class Comment(BaseSDK):
     ) -> operations.UpdateTaskCommentResponse:
         r"""Update a comment
 
-        Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body.
+        Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4347,7 +4347,7 @@ class Comment(BaseSDK):
     ) -> operations.UpdateTaskCommentResponse:
         r"""Update a comment
 
-        Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body.
+        Updates the TaskComment identified by `id`. Provide the unified TaskComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4444,7 +4444,7 @@ class Comment(BaseSDK):
     ) -> operations.UpdateUcCommentResponse:
         r"""Update a comment
 
-        Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body.
+        Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4541,7 +4541,7 @@ class Comment(BaseSDK):
     ) -> operations.UpdateUcCommentResponse:
         r"""Update a comment
 
-        Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body.
+        Updates the UcComment identified by `id`. Provide the unified UcComment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

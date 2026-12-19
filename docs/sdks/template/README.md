@@ -17,7 +17,7 @@
 
 ## create_compute_template
 
-Creates a ComputeTemplate. Provide the unified ComputeTemplate fields in the request body; they are mapped to the provider's API. Returns the created ComputeTemplate.
+Creates a ComputeTemplate. Provide the unified ComputeTemplate fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeTemplate.
 
 ### Example Usage
 
@@ -42,10 +42,10 @@ with UnifiedTo(
             "dockerfile": "FROM ubuntu:24.04\nRUN apt-get update",
             "gpu_count": 2.0,
             "gpu_model": shared.ComputeTemplateGpuModel.NVIDIA_GH200,
-            "id": "5c34c3e6-5de5-4deb-8fad-e239f18dd364",
+            "id": "09a8a2f5-4b71-49ad-b326-6aff52244b67",
             "image": "jaunty-tarragon/demum:5.2",
             "is_public": False,
-            "last_used_at": parse_datetime("2026-05-11T15:41:59.359Z"),
+            "last_used_at": parse_datetime("2026-05-12T12:07:45.791Z"),
             "memory_mb": 8192.0,
             "metadata": [],
             "name": "online-matrix",
@@ -53,7 +53,7 @@ with UnifiedTo(
                 8080.0,
             ],
             "status": shared.ComputeTemplateStatus.OTHER,
-            "updated_at": parse_datetime("2025-03-16T01:05:52.168Z"),
+            "updated_at": parse_datetime("2025-03-16T14:11:15.459Z"),
         },
         "connection_id": "<id>",
     })
@@ -363,7 +363,7 @@ with UnifiedTo(
 
 ## patch_compute_template
 
-Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body.
+Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -388,10 +388,10 @@ with UnifiedTo(
             "dockerfile": "FROM ubuntu:24.04\nRUN apt-get update",
             "gpu_count": 2.0,
             "gpu_model": shared.ComputeTemplateGpuModel.NVIDIA_GH200,
-            "id": "7b8710c0-7843-4a40-8f14-f8b93654566d",
+            "id": "9fce7058-17a6-49af-baa9-c864657c5828",
             "image": "jaunty-tarragon/demum:5.2",
             "is_public": False,
-            "last_used_at": parse_datetime("2026-05-11T15:41:59.369Z"),
+            "last_used_at": parse_datetime("2026-05-12T12:07:45.798Z"),
             "memory_mb": 8192.0,
             "metadata": [],
             "name": "online-matrix",
@@ -399,7 +399,7 @@ with UnifiedTo(
                 8080.0,
             ],
             "status": shared.ComputeTemplateStatus.OTHER,
-            "updated_at": parse_datetime("2025-03-16T01:05:52.175Z"),
+            "updated_at": parse_datetime("2025-03-16T14:11:15.463Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -478,7 +478,7 @@ with UnifiedTo(
 
 ## update_compute_template
 
-Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body.
+Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -503,10 +503,10 @@ with UnifiedTo(
             "dockerfile": "FROM ubuntu:24.04\nRUN apt-get update",
             "gpu_count": 2.0,
             "gpu_model": shared.ComputeTemplateGpuModel.NVIDIA_GH200,
-            "id": "7b8710c0-7843-4a40-8f14-f8b93654566d",
+            "id": "9fce7058-17a6-49af-baa9-c864657c5828",
             "image": "jaunty-tarragon/demum:5.2",
             "is_public": False,
-            "last_used_at": parse_datetime("2026-05-11T15:41:59.369Z"),
+            "last_used_at": parse_datetime("2026-05-12T12:07:45.798Z"),
             "memory_mb": 8192.0,
             "metadata": [],
             "name": "online-matrix",
@@ -514,7 +514,7 @@ with UnifiedTo(
                 8080.0,
             ],
             "status": shared.ComputeTemplateStatus.OTHER,
-            "updated_at": parse_datetime("2025-03-16T01:05:52.175Z"),
+            "updated_at": parse_datetime("2025-03-16T14:11:15.463Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

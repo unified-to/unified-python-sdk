@@ -24,7 +24,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisAttendanceResponse:
         r"""Create an attendance
 
-        Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are mapped to the provider's API. Returns the created HrisAttendance.
+        Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisAttendance.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisAttendanceResponse:
         r"""Create an attendance
 
-        Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are mapped to the provider's API. Returns the created HrisAttendance.
+        Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisAttendance.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -218,7 +218,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisBankaccountResponse:
         r"""Create a bankaccount
 
-        Creates a HrisBankaccount. Provide the unified HrisBankaccount fields in the request body; they are mapped to the provider's API. Returns the created HrisBankaccount.
+        Creates a HrisBankaccount. Provide the unified HrisBankaccount fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisBankaccount.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -315,7 +315,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisBankaccountResponse:
         r"""Create a bankaccount
 
-        Creates a HrisBankaccount. Provide the unified HrisBankaccount fields in the request body; they are mapped to the provider's API. Returns the created HrisBankaccount.
+        Creates a HrisBankaccount. Provide the unified HrisBankaccount fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisBankaccount.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -412,7 +412,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisBenefitResponse:
         r"""Create a benefit
 
-        Creates a HrisBenefit. Provide the unified HrisBenefit fields in the request body; they are mapped to the provider's API. Returns the created HrisBenefit.
+        Creates a HrisBenefit. Provide the unified HrisBenefit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisBenefit.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -509,7 +509,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisBenefitResponse:
         r"""Create a benefit
 
-        Creates a HrisBenefit. Provide the unified HrisBenefit fields in the request body; they are mapped to the provider's API. Returns the created HrisBenefit.
+        Creates a HrisBenefit. Provide the unified HrisBenefit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisBenefit.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -606,7 +606,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisCompanyResponse:
         r"""Create a company
 
-        Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped to the provider's API. Returns the created HrisCompany.
+        Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisCompany.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -703,7 +703,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisCompanyResponse:
         r"""Create a company
 
-        Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped to the provider's API. Returns the created HrisCompany.
+        Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisCompany.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -800,7 +800,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisDeductionResponse:
         r"""Create a deduction
 
-        Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are mapped to the provider's API. Returns the created HrisDeduction.
+        Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDeduction.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -897,7 +897,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisDeductionResponse:
         r"""Create a deduction
 
-        Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are mapped to the provider's API. Returns the created HrisDeduction.
+        Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDeduction.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -994,7 +994,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisDeviceResponse:
         r"""Create a device
 
-        Creates a HrisDevice. Provide the unified HrisDevice fields in the request body; they are mapped to the provider's API. Returns the created HrisDevice.
+        Creates a HrisDevice. Provide the unified HrisDevice fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDevice.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1091,7 +1091,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisDeviceResponse:
         r"""Create a device
 
-        Creates a HrisDevice. Provide the unified HrisDevice fields in the request body; they are mapped to the provider's API. Returns the created HrisDevice.
+        Creates a HrisDevice. Provide the unified HrisDevice fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDevice.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1188,7 +1188,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisDocumentResponse:
         r"""Create a document
 
-        Creates a HrisDocument. Provide the unified HrisDocument fields in the request body; they are mapped to the provider's API. Returns the created HrisDocument.
+        Creates a HrisDocument. Provide the unified HrisDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDocument.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1285,7 +1285,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisDocumentResponse:
         r"""Create a document
 
-        Creates a HrisDocument. Provide the unified HrisDocument fields in the request body; they are mapped to the provider's API. Returns the created HrisDocument.
+        Creates a HrisDocument. Provide the unified HrisDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDocument.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1382,7 +1382,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisEarningResponse:
         r"""Create an earning
 
-        Creates a HrisEarning. Provide the unified HrisEarning fields in the request body; they are mapped to the provider's API. Returns the created HrisEarning.
+        Creates a HrisEarning. Provide the unified HrisEarning fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisEarning.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1479,7 +1479,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisEarningResponse:
         r"""Create an earning
 
-        Creates a HrisEarning. Provide the unified HrisEarning fields in the request body; they are mapped to the provider's API. Returns the created HrisEarning.
+        Creates a HrisEarning. Provide the unified HrisEarning fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisEarning.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1576,7 +1576,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisEmployeeResponse:
         r"""Create an employee
 
-        Creates a HrisEmployee. Provide the unified HrisEmployee fields in the request body; they are mapped to the provider's API. Returns the created HrisEmployee.
+        Creates a HrisEmployee. Provide the unified HrisEmployee fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisEmployee.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1673,7 +1673,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisEmployeeResponse:
         r"""Create an employee
 
-        Creates a HrisEmployee. Provide the unified HrisEmployee fields in the request body; they are mapped to the provider's API. Returns the created HrisEmployee.
+        Creates a HrisEmployee. Provide the unified HrisEmployee fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisEmployee.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1770,7 +1770,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisGroupResponse:
         r"""Create a group
 
-        Creates a HrisGroup. Provide the unified HrisGroup fields in the request body; they are mapped to the provider's API. Returns the created HrisGroup.
+        Creates a HrisGroup. Provide the unified HrisGroup fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisGroup.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1867,7 +1867,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisGroupResponse:
         r"""Create a group
 
-        Creates a HrisGroup. Provide the unified HrisGroup fields in the request body; they are mapped to the provider's API. Returns the created HrisGroup.
+        Creates a HrisGroup. Provide the unified HrisGroup fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisGroup.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1963,7 +1963,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisJobResponse:
         r"""Create a job
 
-        Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the provider's API. Returns the created HrisJob.
+        Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisJob.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2057,7 +2057,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisJobResponse:
         r"""Create a job
 
-        Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the provider's API. Returns the created HrisJob.
+        Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisJob.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2152,7 +2152,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisLocationResponse:
         r"""Create a location
 
-        Creates a HrisLocation. Provide the unified HrisLocation fields in the request body; they are mapped to the provider's API. Returns the created HrisLocation.
+        Creates a HrisLocation. Provide the unified HrisLocation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisLocation.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2249,7 +2249,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisLocationResponse:
         r"""Create a location
 
-        Creates a HrisLocation. Provide the unified HrisLocation fields in the request body; they are mapped to the provider's API. Returns the created HrisLocation.
+        Creates a HrisLocation. Provide the unified HrisLocation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisLocation.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2346,7 +2346,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisTaxonomyResponse:
         r"""Create a taxonomy
 
-        Creates a HrisTaxonomy. Provide the unified HrisTaxonomy fields in the request body; they are mapped to the provider's API. Returns the created HrisTaxonomy.
+        Creates a HrisTaxonomy. Provide the unified HrisTaxonomy fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTaxonomy.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2443,7 +2443,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisTaxonomyResponse:
         r"""Create a taxonomy
 
-        Creates a HrisTaxonomy. Provide the unified HrisTaxonomy fields in the request body; they are mapped to the provider's API. Returns the created HrisTaxonomy.
+        Creates a HrisTaxonomy. Provide the unified HrisTaxonomy fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTaxonomy.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2540,7 +2540,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisTaxwithholdingResponse:
         r"""Create a taxwithholding
 
-        Creates a HrisTaxwithholding. Provide the unified HrisTaxwithholding fields in the request body; they are mapped to the provider's API. Returns the created HrisTaxwithholding.
+        Creates a HrisTaxwithholding. Provide the unified HrisTaxwithholding fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTaxwithholding.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2643,7 +2643,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisTaxwithholdingResponse:
         r"""Create a taxwithholding
 
-        Creates a HrisTaxwithholding. Provide the unified HrisTaxwithholding fields in the request body; they are mapped to the provider's API. Returns the created HrisTaxwithholding.
+        Creates a HrisTaxwithholding. Provide the unified HrisTaxwithholding fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTaxwithholding.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2746,7 +2746,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisTimeoffResponse:
         r"""Create a timeoff
 
-        Creates a HrisTimeoff. Provide the unified HrisTimeoff fields in the request body; they are mapped to the provider's API. Returns the created HrisTimeoff.
+        Creates a HrisTimeoff. Provide the unified HrisTimeoff fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTimeoff.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2843,7 +2843,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisTimeoffResponse:
         r"""Create a timeoff
 
-        Creates a HrisTimeoff. Provide the unified HrisTimeoff fields in the request body; they are mapped to the provider's API. Returns the created HrisTimeoff.
+        Creates a HrisTimeoff. Provide the unified HrisTimeoff fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTimeoff.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2940,7 +2940,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisTimeshiftResponse:
         r"""Create a timeshift
 
-        Creates a HrisTimeshift. Provide the unified HrisTimeshift fields in the request body; they are mapped to the provider's API. Returns the created HrisTimeshift.
+        Creates a HrisTimeshift. Provide the unified HrisTimeshift fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTimeshift.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3037,7 +3037,7 @@ class Hris(BaseSDK):
     ) -> operations.CreateHrisTimeshiftResponse:
         r"""Create a timeshift
 
-        Creates a HrisTimeshift. Provide the unified HrisTimeshift fields in the request body; they are mapped to the provider's API. Returns the created HrisTimeshift.
+        Creates a HrisTimeshift. Provide the unified HrisTimeshift fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTimeshift.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10254,7 +10254,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisAttendanceResponse:
         r"""Update an attendance
 
-        Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body.
+        Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10351,7 +10351,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisAttendanceResponse:
         r"""Update an attendance
 
-        Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body.
+        Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10448,7 +10448,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisBankaccountResponse:
         r"""Update a bankaccount
 
-        Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body.
+        Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10545,7 +10545,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisBankaccountResponse:
         r"""Update a bankaccount
 
-        Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body.
+        Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10642,7 +10642,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisBenefitResponse:
         r"""Update a benefit
 
-        Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body.
+        Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10739,7 +10739,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisBenefitResponse:
         r"""Update a benefit
 
-        Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body.
+        Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10836,7 +10836,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisCompanyResponse:
         r"""Update a company
 
-        Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body.
+        Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10933,7 +10933,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisCompanyResponse:
         r"""Update a company
 
-        Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body.
+        Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -11030,7 +11030,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisDeductionResponse:
         r"""Update a deduction
 
-        Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body.
+        Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -11127,7 +11127,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisDeductionResponse:
         r"""Update a deduction
 
-        Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body.
+        Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -11224,7 +11224,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisDeviceResponse:
         r"""Update a device
 
-        Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body.
+        Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -11321,7 +11321,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisDeviceResponse:
         r"""Update a device
 
-        Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body.
+        Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -11418,7 +11418,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisDocumentResponse:
         r"""Update a document
 
-        Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body.
+        Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -11515,7 +11515,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisDocumentResponse:
         r"""Update a document
 
-        Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body.
+        Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -11612,7 +11612,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisEarningResponse:
         r"""Update an earning
 
-        Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body.
+        Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -11709,7 +11709,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisEarningResponse:
         r"""Update an earning
 
-        Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body.
+        Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -11806,7 +11806,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisEmployeeResponse:
         r"""Update an employee
 
-        Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body.
+        Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -11903,7 +11903,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisEmployeeResponse:
         r"""Update an employee
 
-        Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body.
+        Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -11999,7 +11999,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisGroupResponse:
         r"""Update a group
 
-        Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body.
+        Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -12095,7 +12095,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisGroupResponse:
         r"""Update a group
 
-        Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body.
+        Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -12191,7 +12191,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisJobResponse:
         r"""Update a job
 
-        Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body.
+        Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -12285,7 +12285,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisJobResponse:
         r"""Update a job
 
-        Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body.
+        Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -12380,7 +12380,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisLocationResponse:
         r"""Update a location
 
-        Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body.
+        Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -12477,7 +12477,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisLocationResponse:
         r"""Update a location
 
-        Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body.
+        Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -12574,7 +12574,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisTaxonomyResponse:
         r"""Update a taxonomy
 
-        Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body.
+        Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -12671,7 +12671,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisTaxonomyResponse:
         r"""Update a taxonomy
 
-        Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body.
+        Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -12768,7 +12768,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisTaxwithholdingResponse:
         r"""Update a taxwithholding
 
-        Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body.
+        Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -12871,7 +12871,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisTaxwithholdingResponse:
         r"""Update a taxwithholding
 
-        Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body.
+        Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -12974,7 +12974,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisTimeoffResponse:
         r"""Update a timeoff
 
-        Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body.
+        Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -13071,7 +13071,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisTimeoffResponse:
         r"""Update a timeoff
 
-        Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body.
+        Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -13168,7 +13168,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisTimeshiftResponse:
         r"""Update a timeshift
 
-        Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body.
+        Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -13265,7 +13265,7 @@ class Hris(BaseSDK):
     ) -> operations.PatchHrisTimeshiftResponse:
         r"""Update a timeshift
 
-        Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body.
+        Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -16532,7 +16532,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisAttendanceResponse:
         r"""Update an attendance
 
-        Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body.
+        Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -16629,7 +16629,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisAttendanceResponse:
         r"""Update an attendance
 
-        Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body.
+        Updates the HrisAttendance identified by `id`. Provide the unified HrisAttendance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -16726,7 +16726,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisBankaccountResponse:
         r"""Update a bankaccount
 
-        Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body.
+        Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -16823,7 +16823,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisBankaccountResponse:
         r"""Update a bankaccount
 
-        Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body.
+        Updates the HrisBankaccount identified by `id`. Provide the unified HrisBankaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -16920,7 +16920,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisBenefitResponse:
         r"""Update a benefit
 
-        Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body.
+        Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -17017,7 +17017,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisBenefitResponse:
         r"""Update a benefit
 
-        Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body.
+        Updates the HrisBenefit identified by `id`. Provide the unified HrisBenefit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -17114,7 +17114,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisCompanyResponse:
         r"""Update a company
 
-        Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body.
+        Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -17211,7 +17211,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisCompanyResponse:
         r"""Update a company
 
-        Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body.
+        Updates the HrisCompany identified by `id`. Provide the unified HrisCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -17308,7 +17308,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisDeductionResponse:
         r"""Update a deduction
 
-        Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body.
+        Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -17405,7 +17405,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisDeductionResponse:
         r"""Update a deduction
 
-        Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body.
+        Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -17502,7 +17502,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisDeviceResponse:
         r"""Update a device
 
-        Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body.
+        Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -17599,7 +17599,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisDeviceResponse:
         r"""Update a device
 
-        Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body.
+        Updates the HrisDevice identified by `id`. Provide the unified HrisDevice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -17696,7 +17696,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisDocumentResponse:
         r"""Update a document
 
-        Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body.
+        Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -17793,7 +17793,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisDocumentResponse:
         r"""Update a document
 
-        Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body.
+        Updates the HrisDocument identified by `id`. Provide the unified HrisDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -17890,7 +17890,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisEarningResponse:
         r"""Update an earning
 
-        Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body.
+        Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -17987,7 +17987,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisEarningResponse:
         r"""Update an earning
 
-        Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body.
+        Updates the HrisEarning identified by `id`. Provide the unified HrisEarning fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -18084,7 +18084,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisEmployeeResponse:
         r"""Update an employee
 
-        Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body.
+        Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -18181,7 +18181,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisEmployeeResponse:
         r"""Update an employee
 
-        Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body.
+        Updates the HrisEmployee identified by `id`. Provide the unified HrisEmployee fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -18278,7 +18278,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisGroupResponse:
         r"""Update a group
 
-        Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body.
+        Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -18375,7 +18375,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisGroupResponse:
         r"""Update a group
 
-        Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body.
+        Updates the HrisGroup identified by `id`. Provide the unified HrisGroup fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -18471,7 +18471,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisJobResponse:
         r"""Update a job
 
-        Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body.
+        Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -18565,7 +18565,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisJobResponse:
         r"""Update a job
 
-        Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body.
+        Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -18660,7 +18660,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisLocationResponse:
         r"""Update a location
 
-        Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body.
+        Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -18757,7 +18757,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisLocationResponse:
         r"""Update a location
 
-        Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body.
+        Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -18854,7 +18854,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisTaxonomyResponse:
         r"""Update a taxonomy
 
-        Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body.
+        Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -18951,7 +18951,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisTaxonomyResponse:
         r"""Update a taxonomy
 
-        Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body.
+        Updates the HrisTaxonomy identified by `id`. Provide the unified HrisTaxonomy fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -19048,7 +19048,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisTaxwithholdingResponse:
         r"""Update a taxwithholding
 
-        Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body.
+        Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -19151,7 +19151,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisTaxwithholdingResponse:
         r"""Update a taxwithholding
 
-        Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body.
+        Updates the HrisTaxwithholding identified by `id`. Provide the unified HrisTaxwithholding fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -19254,7 +19254,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisTimeoffResponse:
         r"""Update a timeoff
 
-        Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body.
+        Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -19351,7 +19351,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisTimeoffResponse:
         r"""Update a timeoff
 
-        Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body.
+        Updates the HrisTimeoff identified by `id`. Provide the unified HrisTimeoff fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -19448,7 +19448,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisTimeshiftResponse:
         r"""Update a timeshift
 
-        Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body.
+        Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -19545,7 +19545,7 @@ class Hris(BaseSDK):
     ) -> operations.UpdateHrisTimeshiftResponse:
         r"""Update a timeshift
 
-        Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body.
+        Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

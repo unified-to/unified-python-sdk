@@ -8,7 +8,7 @@
 
 ## create_ads_conversionevent
 
-Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body; they are mapped to the provider's API. Returns the created AdsConversionevent.
+Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsConversionevent.
 
 ### Example Usage
 
@@ -37,7 +37,7 @@ with UnifiedTo(
                 "Giuseppe71@gmail.com",
             ],
             "event_identifier": "43af85e4-db0e-4351-968f-8df92f480f7e",
-            "id": "7cc21ac3-02f7-4b38-8e7e-1a40dd7df936",
+            "id": "48bf6b0f-9ee1-4d95-8f53-7f702044719e",
             "items": [
                 {
                     "identifier": "uVc1e9Ay",
@@ -51,7 +51,7 @@ with UnifiedTo(
             "source": shared.Source.WEBSITE,
             "source_url": "https://circular-mixture.name/",
             "type": shared.AdsConversioneventType.CONVERSION,
-            "updated_at": parse_datetime("2024-10-16T02:53:04.894Z"),
+            "updated_at": parse_datetime("2024-10-16T14:26:33.867Z"),
             "user_agent": "Mozilla/5.0 (compatible; MSIE 8.0; Windows NT 5.1; Trident/4.0)",
             "value_amount": 23.588218060322106,
         },

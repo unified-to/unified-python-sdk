@@ -23,6 +23,8 @@ from unified_python_sdk.utils import (
 class ListEnrichCompaniesRequestTypedDict(TypedDict):
     connection_id: str
     r"""ID of the connection"""
+    country: NotRequired[str]
+    r"""The company's country (an ISO 3166-1 alpha-2 code or a name), to narrow the lookup; required by some integrations"""
     domain: NotRequired[str]
     r"""The domain of the company to search"""
     name: NotRequired[str]
@@ -34,6 +36,12 @@ class ListEnrichCompaniesRequest(BaseModel):
         str, FieldMetadata(path=PathParamMetadata(style="simple", explode=False))
     ]
     r"""ID of the connection"""
+
+    country: Annotated[
+        Optional[str],
+        FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
+    ] = None
+    r"""The company's country (an ISO 3166-1 alpha-2 code or a name), to narrow the lookup; required by some integrations"""
 
     domain: Annotated[
         Optional[str],
@@ -52,7 +60,7 @@ class ListEnrichCompaniesRequest(BaseModel):
         return serialize_with_info(self.serialize_model, handler, info)
 
     def serialize_model(self, handler):
-        optional_fields = set(["domain", "name"])
+        optional_fields = set(["country", "domain", "name"])
         exclude_none = current_exclude_none()
         skip_filtered = exclude_none is False or current_filtered_dump()
         serialized = handler(self)

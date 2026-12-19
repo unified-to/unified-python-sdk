@@ -24,7 +24,7 @@ class Record(BaseSDK):
     ) -> operations.CreateDatastoreRecordResponse:
         r"""Create a record
 
-        Creates a DatastoreRecord. Provide the unified DatastoreRecord fields in the request body; they are mapped to the provider's API. Returns the created DatastoreRecord.
+        Creates a DatastoreRecord. Provide the unified DatastoreRecord fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DatastoreRecord.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Record(BaseSDK):
     ) -> operations.CreateDatastoreRecordResponse:
         r"""Create a record
 
-        Creates a DatastoreRecord. Provide the unified DatastoreRecord fields in the request body; they are mapped to the provider's API. Returns the created DatastoreRecord.
+        Creates a DatastoreRecord. Provide the unified DatastoreRecord fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DatastoreRecord.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -594,7 +594,7 @@ class Record(BaseSDK):
     ) -> operations.PatchDatastoreRecordResponse:
         r"""Update a record
 
-        Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change in the request body.
+        Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -691,7 +691,7 @@ class Record(BaseSDK):
     ) -> operations.PatchDatastoreRecordResponse:
         r"""Update a record
 
-        Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change in the request body.
+        Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -986,7 +986,7 @@ class Record(BaseSDK):
     ) -> operations.UpdateDatastoreRecordResponse:
         r"""Update a record
 
-        Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change in the request body.
+        Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1083,7 +1083,7 @@ class Record(BaseSDK):
     ) -> operations.UpdateDatastoreRecordResponse:
         r"""Update a record
 
-        Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change in the request body.
+        Updates the DatastoreRecord identified by `id`. Provide the unified DatastoreRecord fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

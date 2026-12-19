@@ -24,7 +24,7 @@ class Compute(BaseSDK):
     ) -> operations.CreateComputeDeploymentResponse:
         r"""Create a deployment
 
-        Creates a ComputeDeployment. Provide the unified ComputeDeployment fields in the request body; they are mapped to the provider's API. Returns the created ComputeDeployment.
+        Creates a ComputeDeployment. Provide the unified ComputeDeployment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeDeployment.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -127,7 +127,7 @@ class Compute(BaseSDK):
     ) -> operations.CreateComputeDeploymentResponse:
         r"""Create a deployment
 
-        Creates a ComputeDeployment. Provide the unified ComputeDeployment fields in the request body; they are mapped to the provider's API. Returns the created ComputeDeployment.
+        Creates a ComputeDeployment. Provide the unified ComputeDeployment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeDeployment.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -230,7 +230,7 @@ class Compute(BaseSDK):
     ) -> operations.CreateComputeDomainResponse:
         r"""Create a domain
 
-        Creates a ComputeDomain. Provide the unified ComputeDomain fields in the request body; they are mapped to the provider's API. Returns the created ComputeDomain.
+        Creates a ComputeDomain. Provide the unified ComputeDomain fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeDomain.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -327,7 +327,7 @@ class Compute(BaseSDK):
     ) -> operations.CreateComputeDomainResponse:
         r"""Create a domain
 
-        Creates a ComputeDomain. Provide the unified ComputeDomain fields in the request body; they are mapped to the provider's API. Returns the created ComputeDomain.
+        Creates a ComputeDomain. Provide the unified ComputeDomain fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeDomain.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -424,7 +424,7 @@ class Compute(BaseSDK):
     ) -> operations.CreateComputeEnvvarResponse:
         r"""Create an envvar
 
-        Creates a ComputeEnvvar. Provide the unified ComputeEnvvar fields in the request body; they are mapped to the provider's API. Returns the created ComputeEnvvar.
+        Creates a ComputeEnvvar. Provide the unified ComputeEnvvar fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeEnvvar.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -521,7 +521,7 @@ class Compute(BaseSDK):
     ) -> operations.CreateComputeEnvvarResponse:
         r"""Create an envvar
 
-        Creates a ComputeEnvvar. Provide the unified ComputeEnvvar fields in the request body; they are mapped to the provider's API. Returns the created ComputeEnvvar.
+        Creates a ComputeEnvvar. Provide the unified ComputeEnvvar fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeEnvvar.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -618,7 +618,7 @@ class Compute(BaseSDK):
     ) -> operations.CreateComputeInstanceResponse:
         r"""Create an instance
 
-        Creates a ComputeInstance. Provide the unified ComputeInstance fields in the request body; they are mapped to the provider's API. Returns the created ComputeInstance.
+        Creates a ComputeInstance. Provide the unified ComputeInstance fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeInstance.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -715,7 +715,7 @@ class Compute(BaseSDK):
     ) -> operations.CreateComputeInstanceResponse:
         r"""Create an instance
 
-        Creates a ComputeInstance. Provide the unified ComputeInstance fields in the request body; they are mapped to the provider's API. Returns the created ComputeInstance.
+        Creates a ComputeInstance. Provide the unified ComputeInstance fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeInstance.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -812,7 +812,7 @@ class Compute(BaseSDK):
     ) -> operations.CreateComputeKeyResponse:
         r"""Create a key
 
-        Creates a ComputeKey. Provide the unified ComputeKey fields in the request body; they are mapped to the provider's API. Returns the created ComputeKey.
+        Creates a ComputeKey. Provide the unified ComputeKey fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeKey.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -909,7 +909,7 @@ class Compute(BaseSDK):
     ) -> operations.CreateComputeKeyResponse:
         r"""Create a key
 
-        Creates a ComputeKey. Provide the unified ComputeKey fields in the request body; they are mapped to the provider's API. Returns the created ComputeKey.
+        Creates a ComputeKey. Provide the unified ComputeKey fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeKey.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1006,7 +1006,7 @@ class Compute(BaseSDK):
     ) -> operations.CreateComputeServiceResponse:
         r"""Create a service
 
-        Creates a ComputeService. Provide the unified ComputeService fields in the request body; they are mapped to the provider's API. Returns the created ComputeService.
+        Creates a ComputeService. Provide the unified ComputeService fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeService.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1103,7 +1103,7 @@ class Compute(BaseSDK):
     ) -> operations.CreateComputeServiceResponse:
         r"""Create a service
 
-        Creates a ComputeService. Provide the unified ComputeService fields in the request body; they are mapped to the provider's API. Returns the created ComputeService.
+        Creates a ComputeService. Provide the unified ComputeService fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeService.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1200,7 +1200,7 @@ class Compute(BaseSDK):
     ) -> operations.CreateComputeSnapshotResponse:
         r"""Create a snapshot
 
-        Creates a ComputeSnapshot. Provide the unified ComputeSnapshot fields in the request body; they are mapped to the provider's API. Returns the created ComputeSnapshot.
+        Creates a ComputeSnapshot. Provide the unified ComputeSnapshot fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeSnapshot.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1297,7 +1297,7 @@ class Compute(BaseSDK):
     ) -> operations.CreateComputeSnapshotResponse:
         r"""Create a snapshot
 
-        Creates a ComputeSnapshot. Provide the unified ComputeSnapshot fields in the request body; they are mapped to the provider's API. Returns the created ComputeSnapshot.
+        Creates a ComputeSnapshot. Provide the unified ComputeSnapshot fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeSnapshot.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1394,7 +1394,7 @@ class Compute(BaseSDK):
     ) -> operations.CreateComputeTemplateResponse:
         r"""Create a template
 
-        Creates a ComputeTemplate. Provide the unified ComputeTemplate fields in the request body; they are mapped to the provider's API. Returns the created ComputeTemplate.
+        Creates a ComputeTemplate. Provide the unified ComputeTemplate fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeTemplate.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1491,7 +1491,7 @@ class Compute(BaseSDK):
     ) -> operations.CreateComputeTemplateResponse:
         r"""Create a template
 
-        Creates a ComputeTemplate. Provide the unified ComputeTemplate fields in the request body; they are mapped to the provider's API. Returns the created ComputeTemplate.
+        Creates a ComputeTemplate. Provide the unified ComputeTemplate fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeTemplate.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1588,7 +1588,7 @@ class Compute(BaseSDK):
     ) -> operations.CreateComputeVolumeResponse:
         r"""Create a volume
 
-        Creates a ComputeVolume. Provide the unified ComputeVolume fields in the request body; they are mapped to the provider's API. Returns the created ComputeVolume.
+        Creates a ComputeVolume. Provide the unified ComputeVolume fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeVolume.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1685,7 +1685,7 @@ class Compute(BaseSDK):
     ) -> operations.CreateComputeVolumeResponse:
         r"""Create a volume
 
-        Creates a ComputeVolume. Provide the unified ComputeVolume fields in the request body; they are mapped to the provider's API. Returns the created ComputeVolume.
+        Creates a ComputeVolume. Provide the unified ComputeVolume fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeVolume.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6104,7 +6104,7 @@ class Compute(BaseSDK):
     ) -> operations.PatchComputeDeploymentResponse:
         r"""Update a deployment
 
-        Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body.
+        Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6205,7 +6205,7 @@ class Compute(BaseSDK):
     ) -> operations.PatchComputeDeploymentResponse:
         r"""Update a deployment
 
-        Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body.
+        Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6306,7 +6306,7 @@ class Compute(BaseSDK):
     ) -> operations.PatchComputeDomainResponse:
         r"""Update a domain
 
-        Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body.
+        Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6403,7 +6403,7 @@ class Compute(BaseSDK):
     ) -> operations.PatchComputeDomainResponse:
         r"""Update a domain
 
-        Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body.
+        Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6500,7 +6500,7 @@ class Compute(BaseSDK):
     ) -> operations.PatchComputeEnvvarResponse:
         r"""Update an envvar
 
-        Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body.
+        Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6597,7 +6597,7 @@ class Compute(BaseSDK):
     ) -> operations.PatchComputeEnvvarResponse:
         r"""Update an envvar
 
-        Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body.
+        Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6694,7 +6694,7 @@ class Compute(BaseSDK):
     ) -> operations.PatchComputeInstanceResponse:
         r"""Update an instance
 
-        Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body.
+        Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6791,7 +6791,7 @@ class Compute(BaseSDK):
     ) -> operations.PatchComputeInstanceResponse:
         r"""Update an instance
 
-        Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body.
+        Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6888,7 +6888,7 @@ class Compute(BaseSDK):
     ) -> operations.PatchComputeKeyResponse:
         r"""Update a key
 
-        Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body.
+        Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6985,7 +6985,7 @@ class Compute(BaseSDK):
     ) -> operations.PatchComputeKeyResponse:
         r"""Update a key
 
-        Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body.
+        Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -7082,7 +7082,7 @@ class Compute(BaseSDK):
     ) -> operations.PatchComputeServiceResponse:
         r"""Update a service
 
-        Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body.
+        Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -7179,7 +7179,7 @@ class Compute(BaseSDK):
     ) -> operations.PatchComputeServiceResponse:
         r"""Update a service
 
-        Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body.
+        Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -7276,7 +7276,7 @@ class Compute(BaseSDK):
     ) -> operations.PatchComputeSnapshotResponse:
         r"""Update a snapshot
 
-        Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body.
+        Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -7373,7 +7373,7 @@ class Compute(BaseSDK):
     ) -> operations.PatchComputeSnapshotResponse:
         r"""Update a snapshot
 
-        Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body.
+        Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -7470,7 +7470,7 @@ class Compute(BaseSDK):
     ) -> operations.PatchComputeTemplateResponse:
         r"""Update a template
 
-        Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body.
+        Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -7567,7 +7567,7 @@ class Compute(BaseSDK):
     ) -> operations.PatchComputeTemplateResponse:
         r"""Update a template
 
-        Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body.
+        Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -7664,7 +7664,7 @@ class Compute(BaseSDK):
     ) -> operations.PatchComputeVolumeResponse:
         r"""Update a volume
 
-        Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body.
+        Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -7761,7 +7761,7 @@ class Compute(BaseSDK):
     ) -> operations.PatchComputeVolumeResponse:
         r"""Update a volume
 
-        Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body.
+        Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -9644,7 +9644,7 @@ class Compute(BaseSDK):
     ) -> operations.UpdateComputeDeploymentResponse:
         r"""Update a deployment
 
-        Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body.
+        Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -9747,7 +9747,7 @@ class Compute(BaseSDK):
     ) -> operations.UpdateComputeDeploymentResponse:
         r"""Update a deployment
 
-        Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body.
+        Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -9850,7 +9850,7 @@ class Compute(BaseSDK):
     ) -> operations.UpdateComputeDomainResponse:
         r"""Update a domain
 
-        Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body.
+        Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -9947,7 +9947,7 @@ class Compute(BaseSDK):
     ) -> operations.UpdateComputeDomainResponse:
         r"""Update a domain
 
-        Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body.
+        Updates the ComputeDomain identified by `id`. Provide the unified ComputeDomain fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10044,7 +10044,7 @@ class Compute(BaseSDK):
     ) -> operations.UpdateComputeEnvvarResponse:
         r"""Update an envvar
 
-        Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body.
+        Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10141,7 +10141,7 @@ class Compute(BaseSDK):
     ) -> operations.UpdateComputeEnvvarResponse:
         r"""Update an envvar
 
-        Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body.
+        Updates the ComputeEnvvar identified by `id`. Provide the unified ComputeEnvvar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10238,7 +10238,7 @@ class Compute(BaseSDK):
     ) -> operations.UpdateComputeInstanceResponse:
         r"""Update an instance
 
-        Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body.
+        Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10335,7 +10335,7 @@ class Compute(BaseSDK):
     ) -> operations.UpdateComputeInstanceResponse:
         r"""Update an instance
 
-        Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body.
+        Updates the ComputeInstance identified by `id`. Provide the unified ComputeInstance fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10432,7 +10432,7 @@ class Compute(BaseSDK):
     ) -> operations.UpdateComputeKeyResponse:
         r"""Update a key
 
-        Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body.
+        Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10529,7 +10529,7 @@ class Compute(BaseSDK):
     ) -> operations.UpdateComputeKeyResponse:
         r"""Update a key
 
-        Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body.
+        Updates the ComputeKey identified by `id`. Provide the unified ComputeKey fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10626,7 +10626,7 @@ class Compute(BaseSDK):
     ) -> operations.UpdateComputeServiceResponse:
         r"""Update a service
 
-        Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body.
+        Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10723,7 +10723,7 @@ class Compute(BaseSDK):
     ) -> operations.UpdateComputeServiceResponse:
         r"""Update a service
 
-        Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body.
+        Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10820,7 +10820,7 @@ class Compute(BaseSDK):
     ) -> operations.UpdateComputeSnapshotResponse:
         r"""Update a snapshot
 
-        Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body.
+        Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -10917,7 +10917,7 @@ class Compute(BaseSDK):
     ) -> operations.UpdateComputeSnapshotResponse:
         r"""Update a snapshot
 
-        Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body.
+        Updates the ComputeSnapshot identified by `id`. Provide the unified ComputeSnapshot fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -11014,7 +11014,7 @@ class Compute(BaseSDK):
     ) -> operations.UpdateComputeTemplateResponse:
         r"""Update a template
 
-        Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body.
+        Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -11111,7 +11111,7 @@ class Compute(BaseSDK):
     ) -> operations.UpdateComputeTemplateResponse:
         r"""Update a template
 
-        Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body.
+        Updates the ComputeTemplate identified by `id`. Provide the unified ComputeTemplate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -11208,7 +11208,7 @@ class Compute(BaseSDK):
     ) -> operations.UpdateComputeVolumeResponse:
         r"""Update a volume
 
-        Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body.
+        Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -11305,7 +11305,7 @@ class Compute(BaseSDK):
     ) -> operations.UpdateComputeVolumeResponse:
         r"""Update a volume
 
-        Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body.
+        Updates the ComputeVolume identified by `id`. Provide the unified ComputeVolume fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

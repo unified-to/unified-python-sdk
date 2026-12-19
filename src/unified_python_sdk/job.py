@@ -23,7 +23,7 @@ class Job(BaseSDK):
     ) -> operations.CreateAtsJobResponse:
         r"""Create a job
 
-        Creates a AtsJob. Provide the unified AtsJob fields in the request body; they are mapped to the provider's API. Returns the created AtsJob.
+        Creates a AtsJob. Provide the unified AtsJob fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsJob.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -117,7 +117,7 @@ class Job(BaseSDK):
     ) -> operations.CreateAtsJobResponse:
         r"""Create a job
 
-        Creates a AtsJob. Provide the unified AtsJob fields in the request body; they are mapped to the provider's API. Returns the created AtsJob.
+        Creates a AtsJob. Provide the unified AtsJob fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsJob.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -211,7 +211,7 @@ class Job(BaseSDK):
     ) -> operations.CreateHrisJobResponse:
         r"""Create a job
 
-        Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the provider's API. Returns the created HrisJob.
+        Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisJob.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -305,7 +305,7 @@ class Job(BaseSDK):
     ) -> operations.CreateHrisJobResponse:
         r"""Create a job
 
-        Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the provider's API. Returns the created HrisJob.
+        Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisJob.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1135,7 +1135,7 @@ class Job(BaseSDK):
     ) -> operations.PatchAtsJobResponse:
         r"""Update a job
 
-        Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body.
+        Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1229,7 +1229,7 @@ class Job(BaseSDK):
     ) -> operations.PatchAtsJobResponse:
         r"""Update a job
 
-        Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body.
+        Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1323,7 +1323,7 @@ class Job(BaseSDK):
     ) -> operations.PatchHrisJobResponse:
         r"""Update a job
 
-        Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body.
+        Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1417,7 +1417,7 @@ class Job(BaseSDK):
     ) -> operations.PatchHrisJobResponse:
         r"""Update a job
 
-        Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body.
+        Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1903,7 +1903,7 @@ class Job(BaseSDK):
     ) -> operations.UpdateAtsJobResponse:
         r"""Update a job
 
-        Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body.
+        Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1997,7 +1997,7 @@ class Job(BaseSDK):
     ) -> operations.UpdateAtsJobResponse:
         r"""Update a job
 
-        Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body.
+        Updates the AtsJob identified by `id`. Provide the unified AtsJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2091,7 +2091,7 @@ class Job(BaseSDK):
     ) -> operations.UpdateHrisJobResponse:
         r"""Update a job
 
-        Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body.
+        Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2185,7 +2185,7 @@ class Job(BaseSDK):
     ) -> operations.UpdateHrisJobResponse:
         r"""Update a job
 
-        Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body.
+        Updates the HrisJob identified by `id`. Provide the unified HrisJob fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

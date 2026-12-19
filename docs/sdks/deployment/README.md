@@ -13,7 +13,7 @@
 
 ## create_compute_deployment
 
-Creates a ComputeDeployment. Provide the unified ComputeDeployment fields in the request body; they are mapped to the provider's API. Returns the created ComputeDeployment.
+Creates a ComputeDeployment. Provide the unified ComputeDeployment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeDeployment.
 
 ### Example Usage
 
@@ -37,13 +37,13 @@ with UnifiedTo(
             "commit_message": "transmit auxiliary microchip",
             "created_at": parse_datetime("2022-06-07T03:52:04.613Z"),
             "environment": shared.Environment.PREVIEW,
-            "finished_at": parse_datetime("2025-10-11T10:37:18.354Z"),
-            "id": "60c29acf-eb98-48fb-8718-2c2a744954d6",
+            "finished_at": parse_datetime("2025-10-12T04:32:40.026Z"),
+            "id": "235e4af1-df03-4f20-921a-50a310b232db",
             "metadata": [],
-            "started_at": parse_datetime("2025-05-17T23:54:58.003Z"),
+            "started_at": parse_datetime("2025-05-18T15:41:29.094Z"),
             "status": shared.ComputeDeploymentStatus.LIVE,
             "trigger": shared.Trigger.API,
-            "updated_at": parse_datetime("2026-04-19T05:06:37.149Z"),
+            "updated_at": parse_datetime("2026-04-20T01:48:56.400Z"),
             "url": "https://dismal-creature.info",
         },
         "connection_id": "<id>",
@@ -168,7 +168,7 @@ with UnifiedTo(
 
 ## patch_compute_deployment
 
-Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body.
+Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -192,13 +192,13 @@ with UnifiedTo(
             "commit_message": "transmit auxiliary microchip",
             "created_at": parse_datetime("2022-06-07T03:52:04.613Z"),
             "environment": shared.Environment.PREVIEW,
-            "finished_at": parse_datetime("2025-10-11T10:37:18.360Z"),
-            "id": "ce2432d1-334d-44b2-a6a8-524b1a998c6f",
+            "finished_at": parse_datetime("2025-10-12T04:32:40.031Z"),
+            "id": "02b00e8d-a024-43d3-96d8-79ceda283212",
             "metadata": [],
-            "started_at": parse_datetime("2025-05-17T23:54:58.008Z"),
+            "started_at": parse_datetime("2025-05-18T15:41:29.098Z"),
             "status": shared.ComputeDeploymentStatus.LIVE,
             "trigger": shared.Trigger.API,
-            "updated_at": parse_datetime("2026-04-19T05:06:37.156Z"),
+            "updated_at": parse_datetime("2026-04-20T01:48:56.406Z"),
             "url": "https://dismal-creature.info",
         },
         "connection_id": "<id>",
@@ -278,7 +278,7 @@ with UnifiedTo(
 
 ## update_compute_deployment
 
-Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body.
+Updates the ComputeDeployment identified by `id`. Provide the unified ComputeDeployment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -302,13 +302,13 @@ with UnifiedTo(
             "commit_message": "transmit auxiliary microchip",
             "created_at": parse_datetime("2022-06-07T03:52:04.613Z"),
             "environment": shared.Environment.PREVIEW,
-            "finished_at": parse_datetime("2025-10-11T10:37:18.360Z"),
-            "id": "ce2432d1-334d-44b2-a6a8-524b1a998c6f",
+            "finished_at": parse_datetime("2025-10-12T04:32:40.031Z"),
+            "id": "02b00e8d-a024-43d3-96d8-79ceda283212",
             "metadata": [],
-            "started_at": parse_datetime("2025-05-17T23:54:58.008Z"),
+            "started_at": parse_datetime("2025-05-18T15:41:29.098Z"),
             "status": shared.ComputeDeploymentStatus.LIVE,
             "trigger": shared.Trigger.API,
-            "updated_at": parse_datetime("2026-04-19T05:06:37.156Z"),
+            "updated_at": parse_datetime("2026-04-20T01:48:56.406Z"),
             "url": "https://dismal-creature.info",
         },
         "connection_id": "<id>",

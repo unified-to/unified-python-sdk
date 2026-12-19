@@ -13,7 +13,7 @@
 
 ## create_accounting_bankfeedaccount
 
-Creates a AccountingBankfeedaccount. Provide the unified AccountingBankfeedaccount fields in the request body; they are mapped to the provider's API. Returns the created AccountingBankfeedaccount.
+Creates a AccountingBankfeedaccount. Provide the unified AccountingBankfeedaccount fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBankfeedaccount.
 
 ### Example Usage
 
@@ -40,12 +40,12 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-10-31T16:42:19.277Z"),
             "currency": "AUD",
             "feed_start_at": parse_datetime("2022-10-31T16:42:19.277Z"),
-            "id": "0d78bab7-f72b-4928-98c5-6069c08acc67",
+            "id": "3752c9ec-9bd9-4b84-9de9-849b6574e83a",
             "metadata": [],
             "name": "Kirlin - Rowe Checking",
             "routing_number": "104153154",
             "status": shared.AccountingBankfeedaccountStatus.ACTIVE,
-            "updated_at": parse_datetime("2024-05-15T10:02:09.427Z"),
+            "updated_at": parse_datetime("2024-05-15T19:04:22.645Z"),
         },
         "connection_id": "<id>",
     })
@@ -169,7 +169,7 @@ with UnifiedTo(
 
 ## patch_accounting_bankfeedaccount
 
-Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body.
+Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -196,12 +196,12 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-10-31T16:42:19.277Z"),
             "currency": "AUD",
             "feed_start_at": parse_datetime("2022-10-31T16:42:19.277Z"),
-            "id": "c62d90ab-570b-4089-a8b4-a99caad1e19b",
+            "id": "619dccb9-7d0b-49bd-a75c-7686c377c335",
             "metadata": [],
             "name": "Kirlin - Rowe Checking",
             "routing_number": "104153154",
             "status": shared.AccountingBankfeedaccountStatus.ACTIVE,
-            "updated_at": parse_datetime("2024-05-15T10:02:09.430Z"),
+            "updated_at": parse_datetime("2024-05-15T19:04:22.647Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -280,7 +280,7 @@ with UnifiedTo(
 
 ## update_accounting_bankfeedaccount
 
-Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body.
+Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -307,12 +307,12 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-10-31T16:42:19.277Z"),
             "currency": "AUD",
             "feed_start_at": parse_datetime("2022-10-31T16:42:19.277Z"),
-            "id": "c62d90ab-570b-4089-a8b4-a99caad1e19b",
+            "id": "619dccb9-7d0b-49bd-a75c-7686c377c335",
             "metadata": [],
             "name": "Kirlin - Rowe Checking",
             "routing_number": "104153154",
             "status": shared.AccountingBankfeedaccountStatus.ACTIVE,
-            "updated_at": parse_datetime("2024-05-15T10:02:09.430Z"),
+            "updated_at": parse_datetime("2024-05-15T19:04:22.647Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

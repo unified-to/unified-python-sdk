@@ -13,7 +13,7 @@
 
 ## create_repo_commit
 
-Creates a RepoCommit. Provide the unified RepoCommit fields in the request body; they are mapped to the provider's API. Returns the created RepoCommit.
+Creates a RepoCommit. Provide the unified RepoCommit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created RepoCommit.
 
 ### Example Usage
 
@@ -33,14 +33,14 @@ with UnifiedTo(
     res = unified_to.commit.create_repo_commit(request={
         "repo_commit": {
             "created_at": parse_datetime("2020-07-12T16:20:42.520Z"),
-            "id": "135c90f0-7fce-4907-9fde-36f0f1f6bb6c",
+            "id": "305441c4-9273-4bcd-b371-27fb54043e90",
             "lines_added": 313.0,
             "lines_changed": 659.0,
             "lines_deleted": 482.0,
             "message": "input bluetooth circuit",
             "metadata": [],
             "repo_id": "<id>",
-            "updated_at": parse_datetime("2023-06-26T21:55:25.287Z"),
+            "updated_at": parse_datetime("2023-06-27T09:04:14.470Z"),
         },
         "connection_id": "<id>",
     })
@@ -164,7 +164,7 @@ with UnifiedTo(
 
 ## patch_repo_commit
 
-Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body.
+Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -184,14 +184,14 @@ with UnifiedTo(
     res = unified_to.commit.patch_repo_commit(request={
         "repo_commit": {
             "created_at": parse_datetime("2020-07-12T16:20:42.520Z"),
-            "id": "87d3d20d-7f2b-4085-9bae-1c8d2505ddf3",
+            "id": "af51b83b-0ab8-4320-ac79-5d5129213cb5",
             "lines_added": 313.0,
             "lines_changed": 659.0,
             "lines_deleted": 482.0,
             "message": "input bluetooth circuit",
             "metadata": [],
             "repo_id": "<id>",
-            "updated_at": parse_datetime("2023-06-26T21:55:25.290Z"),
+            "updated_at": parse_datetime("2023-06-27T09:04:14.472Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -270,7 +270,7 @@ with UnifiedTo(
 
 ## update_repo_commit
 
-Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body.
+Updates the RepoCommit identified by `id`. Provide the unified RepoCommit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -290,14 +290,14 @@ with UnifiedTo(
     res = unified_to.commit.update_repo_commit(request={
         "repo_commit": {
             "created_at": parse_datetime("2020-07-12T16:20:42.520Z"),
-            "id": "87d3d20d-7f2b-4085-9bae-1c8d2505ddf3",
+            "id": "af51b83b-0ab8-4320-ac79-5d5129213cb5",
             "lines_added": 313.0,
             "lines_changed": 659.0,
             "lines_deleted": 482.0,
             "message": "input bluetooth circuit",
             "metadata": [],
             "repo_id": "<id>",
-            "updated_at": parse_datetime("2023-06-26T21:55:25.290Z"),
+            "updated_at": parse_datetime("2023-06-27T09:04:14.472Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

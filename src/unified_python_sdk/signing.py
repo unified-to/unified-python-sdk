@@ -24,7 +24,7 @@ class Signing(BaseSDK):
     ) -> operations.CreateSigningDocumentResponse:
         r"""Create a document
 
-        Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider's API. Returns the created SigningDocument.
+        Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SigningDocument.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Signing(BaseSDK):
     ) -> operations.CreateSigningDocumentResponse:
         r"""Create a document
 
-        Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider's API. Returns the created SigningDocument.
+        Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SigningDocument.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -218,7 +218,7 @@ class Signing(BaseSDK):
     ) -> operations.CreateSigningSignatoryResponse:
         r"""Create a signatory
 
-        Creates a SigningSignatory. Provide the unified SigningSignatory fields in the request body; they are mapped to the provider's API. Returns the created SigningSignatory.
+        Creates a SigningSignatory. Provide the unified SigningSignatory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SigningSignatory.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -315,7 +315,7 @@ class Signing(BaseSDK):
     ) -> operations.CreateSigningSignatoryResponse:
         r"""Create a signatory
 
-        Creates a SigningSignatory. Provide the unified SigningSignatory fields in the request body; they are mapped to the provider's API. Returns the created SigningSignatory.
+        Creates a SigningSignatory. Provide the unified SigningSignatory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SigningSignatory.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1540,7 +1540,7 @@ class Signing(BaseSDK):
     ) -> operations.PatchSigningDocumentResponse:
         r"""Update a document
 
-        Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body.
+        Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1637,7 +1637,7 @@ class Signing(BaseSDK):
     ) -> operations.PatchSigningDocumentResponse:
         r"""Update a document
 
-        Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body.
+        Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1734,7 +1734,7 @@ class Signing(BaseSDK):
     ) -> operations.PatchSigningSignatoryResponse:
         r"""Update a signatory
 
-        Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body.
+        Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1831,7 +1831,7 @@ class Signing(BaseSDK):
     ) -> operations.PatchSigningSignatoryResponse:
         r"""Update a signatory
 
-        Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body.
+        Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2324,7 +2324,7 @@ class Signing(BaseSDK):
     ) -> operations.UpdateSigningDocumentResponse:
         r"""Update a document
 
-        Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body.
+        Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2421,7 +2421,7 @@ class Signing(BaseSDK):
     ) -> operations.UpdateSigningDocumentResponse:
         r"""Update a document
 
-        Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body.
+        Updates the SigningDocument identified by `id`. Provide the unified SigningDocument fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2518,7 +2518,7 @@ class Signing(BaseSDK):
     ) -> operations.UpdateSigningSignatoryResponse:
         r"""Update a signatory
 
-        Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body.
+        Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2615,7 +2615,7 @@ class Signing(BaseSDK):
     ) -> operations.UpdateSigningSignatoryResponse:
         r"""Update a signatory
 
-        Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body.
+        Updates the SigningSignatory identified by `id`. Provide the unified SigningSignatory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

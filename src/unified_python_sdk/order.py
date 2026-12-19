@@ -28,7 +28,7 @@ class Order(BaseSDK):
     ) -> operations.CreateAccountingOrderResponse:
         r"""Create an order
 
-        Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are mapped to the provider's API. Returns the created AccountingOrder.
+        Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingOrder.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -128,7 +128,7 @@ class Order(BaseSDK):
     ) -> operations.CreateAccountingOrderResponse:
         r"""Create an order
 
-        Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are mapped to the provider's API. Returns the created AccountingOrder.
+        Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingOrder.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -225,7 +225,7 @@ class Order(BaseSDK):
     ) -> operations.CreateAssessmentOrderResponse:
         r"""Create an order
 
-        Creates a AssessmentOrder. Provide the unified AssessmentOrder fields in the request body; they are mapped to the provider's API. Returns the created AssessmentOrder.
+        Creates a AssessmentOrder. Provide the unified AssessmentOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AssessmentOrder.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -322,7 +322,7 @@ class Order(BaseSDK):
     ) -> operations.CreateAssessmentOrderResponse:
         r"""Create an order
 
-        Creates a AssessmentOrder. Provide the unified AssessmentOrder fields in the request body; they are mapped to the provider's API. Returns the created AssessmentOrder.
+        Creates a AssessmentOrder. Provide the unified AssessmentOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AssessmentOrder.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -419,7 +419,7 @@ class Order(BaseSDK):
     ) -> operations.CreatePrintingOrderResponse:
         r"""Create an order
 
-        Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are mapped to the provider's API. Returns the created PrintingOrder.
+        Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingOrder.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -516,7 +516,7 @@ class Order(BaseSDK):
     ) -> operations.CreatePrintingOrderResponse:
         r"""Create an order
 
-        Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are mapped to the provider's API. Returns the created PrintingOrder.
+        Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingOrder.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1568,7 +1568,7 @@ class Order(BaseSDK):
     ) -> operations.PatchAccountingOrderResponse:
         r"""Update an order
 
-        Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body.
+        Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1668,7 +1668,7 @@ class Order(BaseSDK):
     ) -> operations.PatchAccountingOrderResponse:
         r"""Update an order
 
-        Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body.
+        Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1765,7 +1765,7 @@ class Order(BaseSDK):
     ) -> operations.PatchAssessmentOrderResponse:
         r"""Update an order
 
-        Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body.
+        Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1862,7 +1862,7 @@ class Order(BaseSDK):
     ) -> operations.PatchAssessmentOrderResponse:
         r"""Update an order
 
-        Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body.
+        Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1959,7 +1959,7 @@ class Order(BaseSDK):
     ) -> operations.PatchPrintingOrderResponse:
         r"""Update an order
 
-        Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body.
+        Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2056,7 +2056,7 @@ class Order(BaseSDK):
     ) -> operations.PatchPrintingOrderResponse:
         r"""Update an order
 
-        Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body.
+        Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2558,7 +2558,7 @@ class Order(BaseSDK):
     ) -> operations.UpdateAccountingOrderResponse:
         r"""Update an order
 
-        Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body.
+        Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2658,7 +2658,7 @@ class Order(BaseSDK):
     ) -> operations.UpdateAccountingOrderResponse:
         r"""Update an order
 
-        Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body.
+        Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2755,7 +2755,7 @@ class Order(BaseSDK):
     ) -> operations.UpdateAssessmentOrderResponse:
         r"""Update an order
 
-        Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body.
+        Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2852,7 +2852,7 @@ class Order(BaseSDK):
     ) -> operations.UpdateAssessmentOrderResponse:
         r"""Update an order
 
-        Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body.
+        Updates the AssessmentOrder identified by `id`. Provide the unified AssessmentOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2949,7 +2949,7 @@ class Order(BaseSDK):
     ) -> operations.UpdatePrintingOrderResponse:
         r"""Update an order
 
-        Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body.
+        Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3046,7 +3046,7 @@ class Order(BaseSDK):
     ) -> operations.UpdatePrintingOrderResponse:
         r"""Update an order
 
-        Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body.
+        Updates the PrintingOrder identified by `id`. Provide the unified PrintingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

@@ -24,7 +24,7 @@ class Post(BaseSDK):
     ) -> operations.CreateSocialPostResponse:
         r"""Create a post
 
-        Creates a SocialPost. Provide the unified SocialPost fields in the request body; they are mapped to the provider's API. Returns the created SocialPost.
+        Creates a SocialPost. Provide the unified SocialPost fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SocialPost.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Post(BaseSDK):
     ) -> operations.CreateSocialPostResponse:
         r"""Create a post
 
-        Creates a SocialPost. Provide the unified SocialPost fields in the request body; they are mapped to the provider's API. Returns the created SocialPost.
+        Creates a SocialPost. Provide the unified SocialPost fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SocialPost.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -592,7 +592,7 @@ class Post(BaseSDK):
     ) -> operations.PatchSocialPostResponse:
         r"""Update a post
 
-        Updates the SocialPost identified by `id`. Provide the unified SocialPost fields to change in the request body.
+        Updates the SocialPost identified by `id`. Provide the unified SocialPost fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -689,7 +689,7 @@ class Post(BaseSDK):
     ) -> operations.PatchSocialPostResponse:
         r"""Update a post
 
-        Updates the SocialPost identified by `id`. Provide the unified SocialPost fields to change in the request body.
+        Updates the SocialPost identified by `id`. Provide the unified SocialPost fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -984,7 +984,7 @@ class Post(BaseSDK):
     ) -> operations.UpdateSocialPostResponse:
         r"""Update a post
 
-        Updates the SocialPost identified by `id`. Provide the unified SocialPost fields to change in the request body.
+        Updates the SocialPost identified by `id`. Provide the unified SocialPost fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1081,7 +1081,7 @@ class Post(BaseSDK):
     ) -> operations.UpdateSocialPostResponse:
         r"""Update a post
 
-        Updates the SocialPost identified by `id`. Provide the unified SocialPost fields to change in the request body.
+        Updates the SocialPost identified by `id`. Provide the unified SocialPost fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

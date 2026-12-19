@@ -13,7 +13,7 @@
 
 ## create_legal_practicearea
 
-Creates a LegalPracticearea. Provide the unified LegalPracticearea fields in the request body; they are mapped to the provider's API. Returns the created LegalPracticearea.
+Creates a LegalPracticearea. Provide the unified LegalPracticearea fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalPracticearea.
 
 ### Example Usage
 
@@ -34,11 +34,11 @@ with UnifiedTo(
         "legal_practicearea": {
             "code": "TLV",
             "created_at": parse_datetime("2023-01-28T21:00:26.264Z"),
-            "id": "31dddbca-48b3-41d9-8822-012fa0230ca1",
+            "id": "b6902728-cf02-4af1-8e44-24510788751a",
             "metadata": [],
             "name": "advanced Law",
             "type": shared.LegalPracticeareaType.EDUCATION,
-            "updated_at": parse_datetime("2025-10-06T19:44:48.134Z"),
+            "updated_at": parse_datetime("2025-10-07T12:32:13.113Z"),
         },
         "connection_id": "<id>",
     })
@@ -162,7 +162,7 @@ with UnifiedTo(
 
 ## patch_legal_practicearea
 
-Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body.
+Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -183,11 +183,11 @@ with UnifiedTo(
         "legal_practicearea": {
             "code": "TLV",
             "created_at": parse_datetime("2023-01-28T21:00:26.264Z"),
-            "id": "627d1103-6f93-4aff-a017-d2d98fd78cca",
+            "id": "35044be0-f380-46cc-a545-071299572899",
             "metadata": [],
             "name": "advanced Law",
             "type": shared.LegalPracticeareaType.EDUCATION,
-            "updated_at": parse_datetime("2025-10-06T19:44:48.140Z"),
+            "updated_at": parse_datetime("2025-10-07T12:32:13.118Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -266,7 +266,7 @@ with UnifiedTo(
 
 ## update_legal_practicearea
 
-Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body.
+Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -287,11 +287,11 @@ with UnifiedTo(
         "legal_practicearea": {
             "code": "TLV",
             "created_at": parse_datetime("2023-01-28T21:00:26.264Z"),
-            "id": "627d1103-6f93-4aff-a017-d2d98fd78cca",
+            "id": "35044be0-f380-46cc-a545-071299572899",
             "metadata": [],
             "name": "advanced Law",
             "type": shared.LegalPracticeareaType.EDUCATION,
-            "updated_at": parse_datetime("2025-10-06T19:44:48.140Z"),
+            "updated_at": parse_datetime("2025-10-07T12:32:13.118Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

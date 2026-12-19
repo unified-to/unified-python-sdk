@@ -13,7 +13,7 @@
 
 ## create_accounting_purchaseorder
 
-Creates a AccountingPurchaseorder. Provide the unified AccountingPurchaseorder fields in the request body; they are mapped to the provider's API. Returns the created AccountingPurchaseorder.
+Creates a AccountingPurchaseorder. Provide the unified AccountingPurchaseorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingPurchaseorder.
 
 ### Example Usage
 
@@ -45,7 +45,7 @@ with UnifiedTo(
             "category_ids": [],
             "created_at": parse_datetime("2020-12-12T07:17:47.021Z"),
             "currency": "EUR",
-            "id": "0895329c-b86c-40af-9247-c1059f2f2c9b",
+            "id": "854d1be2-86ec-4dc9-bf77-22409a4ae730",
             "lineitems": [],
             "metadata": [],
             "posted_at": parse_datetime("2020-12-12T07:17:47.021Z"),
@@ -59,7 +59,7 @@ with UnifiedTo(
             },
             "status": shared.AccountingPurchaseorderStatus.SUBMITTED,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2021-08-17T19:22:54.306Z"),
+            "updated_at": parse_datetime("2021-08-17T22:07:36.487Z"),
         },
         "connection_id": "<id>",
     })
@@ -183,7 +183,7 @@ with UnifiedTo(
 
 ## patch_accounting_purchaseorder
 
-Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body.
+Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -215,7 +215,7 @@ with UnifiedTo(
             "category_ids": [],
             "created_at": parse_datetime("2020-12-12T07:17:47.021Z"),
             "currency": "EUR",
-            "id": "6f523e34-e376-441e-a6d6-ff58eee91c02",
+            "id": "036b4671-b73e-4817-9f68-daa5203a82d9",
             "lineitems": [],
             "metadata": [],
             "posted_at": parse_datetime("2020-12-12T07:17:47.021Z"),
@@ -229,7 +229,7 @@ with UnifiedTo(
             },
             "status": shared.AccountingPurchaseorderStatus.SUBMITTED,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2021-08-17T19:22:54.308Z"),
+            "updated_at": parse_datetime("2021-08-17T22:07:36.489Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -308,7 +308,7 @@ with UnifiedTo(
 
 ## update_accounting_purchaseorder
 
-Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body.
+Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -340,7 +340,7 @@ with UnifiedTo(
             "category_ids": [],
             "created_at": parse_datetime("2020-12-12T07:17:47.021Z"),
             "currency": "EUR",
-            "id": "6f523e34-e376-441e-a6d6-ff58eee91c02",
+            "id": "036b4671-b73e-4817-9f68-daa5203a82d9",
             "lineitems": [],
             "metadata": [],
             "posted_at": parse_datetime("2020-12-12T07:17:47.021Z"),
@@ -354,7 +354,7 @@ with UnifiedTo(
             },
             "status": shared.AccountingPurchaseorderStatus.SUBMITTED,
             "total_amount": 0.0,
-            "updated_at": parse_datetime("2021-08-17T19:22:54.308Z"),
+            "updated_at": parse_datetime("2021-08-17T22:07:36.489Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

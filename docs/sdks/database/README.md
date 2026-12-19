@@ -13,7 +13,7 @@
 
 ## create_datastore_database
 
-Creates a DatastoreDatabase. Provide the unified DatastoreDatabase fields in the request body; they are mapped to the provider's API. Returns the created DatastoreDatabase.
+Creates a DatastoreDatabase. Provide the unified DatastoreDatabase fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DatastoreDatabase.
 
 ### Example Usage
 
@@ -34,13 +34,13 @@ with UnifiedTo(
         "datastore_database": {
             "created_at": parse_datetime("2019-03-05T14:31:00.223Z"),
             "description": "Coerceo amet vito vorago subseco natus tonsor eius.",
-            "id": "d3c89394-27fb-440d-8698-1b3dbb06be31",
+            "id": "c24fba2a-3303-4236-8768-6215d6b5057f",
             "is_active": True,
             "metadata": [],
             "name": "Aufderhar - Wiza",
             "password": "hYwOHm0NLDvI_ch",
             "region": "Greece",
-            "updated_at": parse_datetime("2023-08-02T15:44:51.342Z"),
+            "updated_at": parse_datetime("2023-08-03T05:29:28.535Z"),
             "web_url": "https://dependable-government.org/",
         },
         "connection_id": "<id>",
@@ -165,7 +165,7 @@ with UnifiedTo(
 
 ## patch_datastore_database
 
-Updates the DatastoreDatabase identified by `id`. Provide the unified DatastoreDatabase fields to change in the request body.
+Updates the DatastoreDatabase identified by `id`. Provide the unified DatastoreDatabase fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -186,13 +186,13 @@ with UnifiedTo(
         "datastore_database": {
             "created_at": parse_datetime("2019-03-05T14:31:00.223Z"),
             "description": "Coerceo amet vito vorago subseco natus tonsor eius.",
-            "id": "063f7c4b-10b7-418a-b776-1a8c634c0e11",
+            "id": "ca648afd-5405-4953-9184-18d1732026d4",
             "is_active": True,
             "metadata": [],
             "name": "Aufderhar - Wiza",
             "password": "hYwOHm0NLDvI_ch",
             "region": "Greece",
-            "updated_at": parse_datetime("2023-08-02T15:44:51.345Z"),
+            "updated_at": parse_datetime("2023-08-03T05:29:28.538Z"),
             "web_url": "https://dependable-government.org/",
         },
         "connection_id": "<id>",
@@ -272,7 +272,7 @@ with UnifiedTo(
 
 ## update_datastore_database
 
-Updates the DatastoreDatabase identified by `id`. Provide the unified DatastoreDatabase fields to change in the request body.
+Updates the DatastoreDatabase identified by `id`. Provide the unified DatastoreDatabase fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -293,13 +293,13 @@ with UnifiedTo(
         "datastore_database": {
             "created_at": parse_datetime("2019-03-05T14:31:00.223Z"),
             "description": "Coerceo amet vito vorago subseco natus tonsor eius.",
-            "id": "063f7c4b-10b7-418a-b776-1a8c634c0e11",
+            "id": "ca648afd-5405-4953-9184-18d1732026d4",
             "is_active": True,
             "metadata": [],
             "name": "Aufderhar - Wiza",
             "password": "hYwOHm0NLDvI_ch",
             "region": "Greece",
-            "updated_at": parse_datetime("2023-08-02T15:44:51.345Z"),
+            "updated_at": parse_datetime("2023-08-03T05:29:28.538Z"),
             "web_url": "https://dependable-government.org/",
         },
         "connection_id": "<id>",

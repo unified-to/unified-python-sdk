@@ -24,7 +24,7 @@ class Timeshift(BaseSDK):
     ) -> operations.CreateHrisTimeshiftResponse:
         r"""Create a timeshift
 
-        Creates a HrisTimeshift. Provide the unified HrisTimeshift fields in the request body; they are mapped to the provider's API. Returns the created HrisTimeshift.
+        Creates a HrisTimeshift. Provide the unified HrisTimeshift fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTimeshift.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Timeshift(BaseSDK):
     ) -> operations.CreateHrisTimeshiftResponse:
         r"""Create a timeshift
 
-        Creates a HrisTimeshift. Provide the unified HrisTimeshift fields in the request body; they are mapped to the provider's API. Returns the created HrisTimeshift.
+        Creates a HrisTimeshift. Provide the unified HrisTimeshift fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisTimeshift.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -594,7 +594,7 @@ class Timeshift(BaseSDK):
     ) -> operations.PatchHrisTimeshiftResponse:
         r"""Update a timeshift
 
-        Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body.
+        Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -691,7 +691,7 @@ class Timeshift(BaseSDK):
     ) -> operations.PatchHrisTimeshiftResponse:
         r"""Update a timeshift
 
-        Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body.
+        Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -986,7 +986,7 @@ class Timeshift(BaseSDK):
     ) -> operations.UpdateHrisTimeshiftResponse:
         r"""Update a timeshift
 
-        Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body.
+        Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1083,7 +1083,7 @@ class Timeshift(BaseSDK):
     ) -> operations.UpdateHrisTimeshiftResponse:
         r"""Update a timeshift
 
-        Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body.
+        Updates the HrisTimeshift identified by `id`. Provide the unified HrisTimeshift fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

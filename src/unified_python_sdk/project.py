@@ -24,7 +24,7 @@ class Project(BaseSDK):
     ) -> operations.CreateAccountingProjectResponse:
         r"""Create a project
 
-        Creates a AccountingProject. Provide the unified AccountingProject fields in the request body; they are mapped to the provider's API. Returns the created AccountingProject.
+        Creates a AccountingProject. Provide the unified AccountingProject fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingProject.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -127,7 +127,7 @@ class Project(BaseSDK):
     ) -> operations.CreateAccountingProjectResponse:
         r"""Create a project
 
-        Creates a AccountingProject. Provide the unified AccountingProject fields in the request body; they are mapped to the provider's API. Returns the created AccountingProject.
+        Creates a AccountingProject. Provide the unified AccountingProject fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingProject.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -230,7 +230,7 @@ class Project(BaseSDK):
     ) -> operations.CreateTaskProjectResponse:
         r"""Create a project
 
-        Creates a TaskProject. Provide the unified TaskProject fields in the request body; they are mapped to the provider's API. Returns the created TaskProject.
+        Creates a TaskProject. Provide the unified TaskProject fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TaskProject.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -327,7 +327,7 @@ class Project(BaseSDK):
     ) -> operations.CreateTaskProjectResponse:
         r"""Create a project
 
-        Creates a TaskProject. Provide the unified TaskProject fields in the request body; they are mapped to the provider's API. Returns the created TaskProject.
+        Creates a TaskProject. Provide the unified TaskProject fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TaskProject.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1174,7 +1174,7 @@ class Project(BaseSDK):
     ) -> operations.PatchAccountingProjectResponse:
         r"""Update a project
 
-        Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body.
+        Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1275,7 +1275,7 @@ class Project(BaseSDK):
     ) -> operations.PatchAccountingProjectResponse:
         r"""Update a project
 
-        Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body.
+        Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1376,7 +1376,7 @@ class Project(BaseSDK):
     ) -> operations.PatchTaskProjectResponse:
         r"""Update a project
 
-        Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body.
+        Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1473,7 +1473,7 @@ class Project(BaseSDK):
     ) -> operations.PatchTaskProjectResponse:
         r"""Update a project
 
-        Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body.
+        Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1970,7 +1970,7 @@ class Project(BaseSDK):
     ) -> operations.UpdateAccountingProjectResponse:
         r"""Update a project
 
-        Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body.
+        Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2073,7 +2073,7 @@ class Project(BaseSDK):
     ) -> operations.UpdateAccountingProjectResponse:
         r"""Update a project
 
-        Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body.
+        Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2176,7 +2176,7 @@ class Project(BaseSDK):
     ) -> operations.UpdateTaskProjectResponse:
         r"""Update a project
 
-        Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body.
+        Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2273,7 +2273,7 @@ class Project(BaseSDK):
     ) -> operations.UpdateTaskProjectResponse:
         r"""Update a project
 
-        Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body.
+        Updates the TaskProject identified by `id`. Provide the unified TaskProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

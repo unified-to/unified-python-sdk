@@ -13,7 +13,7 @@
 
 ## create_compute_service
 
-Creates a ComputeService. Provide the unified ComputeService fields in the request body; they are mapped to the provider's API. Returns the created ComputeService.
+Creates a ComputeService. Provide the unified ComputeService fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeService.
 
 ### Example Usage
 
@@ -35,7 +35,7 @@ with UnifiedTo(
             "branch": "main",
             "build_command": "npm run build",
             "created_at": parse_datetime("2023-10-04T02:06:29.391Z"),
-            "id": "338c54b7-dc2c-4e19-9a77-83dfa67a4f7a",
+            "id": "3a686003-1923-4e00-bdfa-18c631f7bbad",
             "instance_count": 6.0,
             "max_instance_count": 6.0,
             "metadata": [],
@@ -46,7 +46,7 @@ with UnifiedTo(
             "runtime": "python",
             "status": shared.ComputeServiceStatus.SUSPENDED,
             "type": shared.ComputeServiceType.OTHER,
-            "updated_at": parse_datetime("2025-05-03T06:15:13.850Z"),
+            "updated_at": parse_datetime("2025-05-03T18:12:54.157Z"),
             "url": "https://infatuated-operating.warlike-publication.name",
         },
         "connection_id": "<id>",
@@ -171,7 +171,7 @@ with UnifiedTo(
 
 ## patch_compute_service
 
-Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body.
+Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -193,7 +193,7 @@ with UnifiedTo(
             "branch": "main",
             "build_command": "npm run build",
             "created_at": parse_datetime("2023-10-04T02:06:29.391Z"),
-            "id": "2f84ee55-353a-497c-b5ec-db90727a9e2c",
+            "id": "7227b4a0-80df-448c-85c2-a764df16a4cd",
             "instance_count": 6.0,
             "max_instance_count": 6.0,
             "metadata": [],
@@ -204,7 +204,7 @@ with UnifiedTo(
             "runtime": "python",
             "status": shared.ComputeServiceStatus.SUSPENDED,
             "type": shared.ComputeServiceType.OTHER,
-            "updated_at": parse_datetime("2025-05-03T06:15:13.856Z"),
+            "updated_at": parse_datetime("2025-05-03T18:12:54.162Z"),
             "url": "https://infatuated-operating.warlike-publication.name",
         },
         "connection_id": "<id>",
@@ -284,7 +284,7 @@ with UnifiedTo(
 
 ## update_compute_service
 
-Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body.
+Updates the ComputeService identified by `id`. Provide the unified ComputeService fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -306,7 +306,7 @@ with UnifiedTo(
             "branch": "main",
             "build_command": "npm run build",
             "created_at": parse_datetime("2023-10-04T02:06:29.391Z"),
-            "id": "2f84ee55-353a-497c-b5ec-db90727a9e2c",
+            "id": "7227b4a0-80df-448c-85c2-a764df16a4cd",
             "instance_count": 6.0,
             "max_instance_count": 6.0,
             "metadata": [],
@@ -317,7 +317,7 @@ with UnifiedTo(
             "runtime": "python",
             "status": shared.ComputeServiceStatus.SUSPENDED,
             "type": shared.ComputeServiceType.OTHER,
-            "updated_at": parse_datetime("2025-05-03T06:15:13.856Z"),
+            "updated_at": parse_datetime("2025-05-03T18:12:54.162Z"),
             "url": "https://infatuated-operating.warlike-publication.name",
         },
         "connection_id": "<id>",

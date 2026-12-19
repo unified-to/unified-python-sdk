@@ -13,7 +13,7 @@
 
 ## create_accounting_transaction
 
-Creates a AccountingTransaction. Provide the unified AccountingTransaction fields in the request body; they are mapped to the provider's API. Returns the created AccountingTransaction.
+Creates a AccountingTransaction. Provide the unified AccountingTransaction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingTransaction.
 
 ### Example Usage
 
@@ -33,12 +33,12 @@ with UnifiedTo(
     res = unified_to.transaction.create_accounting_transaction(request={
         "accounting_transaction": {
             "created_at": parse_datetime("2019-09-25T11:40:42.574Z"),
-            "id": "f13c4853-2c7b-4288-9216-03d4eed161ce",
+            "id": "937bce07-a6fb-47ab-8e5f-f4a4600b401b",
             "lineitems": [
                 {
                     "category_ids": [],
                     "description": "The Wilma Car is the latest in a series of beneficial products from Fritsch Group",
-                    "id": "effb8ee0-cec8-43a8-b205-8d7116d9e656",
+                    "id": "e173091d-2921-485b-aa27-6c5a96467d2e",
                     "name": "Table",
                     "total_amount": 10184.0,
                     "unit_amount": 536.0,
@@ -51,7 +51,7 @@ with UnifiedTo(
             "tax_amount": 0.0,
             "total_amount": 10184.0,
             "transaction_at": parse_datetime("2019-09-25T11:40:42.574Z"),
-            "updated_at": parse_datetime("2019-10-14T16:15:07.078Z"),
+            "updated_at": parse_datetime("2019-10-14T16:25:41.953Z"),
         },
         "connection_id": "<id>",
     })
@@ -175,7 +175,7 @@ with UnifiedTo(
 
 ## patch_accounting_transaction
 
-Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body.
+Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -195,12 +195,12 @@ with UnifiedTo(
     res = unified_to.transaction.patch_accounting_transaction(request={
         "accounting_transaction": {
             "created_at": parse_datetime("2019-09-25T11:40:42.574Z"),
-            "id": "faedcb6b-75b8-4cf4-80f0-b0778abebc8f",
+            "id": "a92046cd-ddd2-4ba0-895f-a354fd643024",
             "lineitems": [
                 {
                     "category_ids": [],
                     "description": "The Wilma Car is the latest in a series of beneficial products from Fritsch Group",
-                    "id": "b4b883b1-a1da-4ce8-9e23-f5b18766436f",
+                    "id": "212ff512-32e3-4d6d-abf5-512d92459d6b",
                     "name": "Table",
                     "total_amount": 10184.0,
                     "unit_amount": 536.0,
@@ -213,7 +213,7 @@ with UnifiedTo(
             "tax_amount": 0.0,
             "total_amount": 10184.0,
             "transaction_at": parse_datetime("2019-09-25T11:40:42.574Z"),
-            "updated_at": parse_datetime("2019-10-14T16:15:07.079Z"),
+            "updated_at": parse_datetime("2019-10-14T16:25:41.953Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -292,7 +292,7 @@ with UnifiedTo(
 
 ## update_accounting_transaction
 
-Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body.
+Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -312,12 +312,12 @@ with UnifiedTo(
     res = unified_to.transaction.update_accounting_transaction(request={
         "accounting_transaction": {
             "created_at": parse_datetime("2019-09-25T11:40:42.574Z"),
-            "id": "faedcb6b-75b8-4cf4-80f0-b0778abebc8f",
+            "id": "a92046cd-ddd2-4ba0-895f-a354fd643024",
             "lineitems": [
                 {
                     "category_ids": [],
                     "description": "The Wilma Car is the latest in a series of beneficial products from Fritsch Group",
-                    "id": "b4b883b1-a1da-4ce8-9e23-f5b18766436f",
+                    "id": "212ff512-32e3-4d6d-abf5-512d92459d6b",
                     "name": "Table",
                     "total_amount": 10184.0,
                     "unit_amount": 536.0,
@@ -330,7 +330,7 @@ with UnifiedTo(
             "tax_amount": 0.0,
             "total_amount": 10184.0,
             "transaction_at": parse_datetime("2019-09-25T11:40:42.574Z"),
-            "updated_at": parse_datetime("2019-10-14T16:15:07.079Z"),
+            "updated_at": parse_datetime("2019-10-14T16:25:41.953Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

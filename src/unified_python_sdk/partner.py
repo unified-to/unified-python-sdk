@@ -24,7 +24,7 @@ class Partner(BaseSDK):
     ) -> operations.CreateAffiliatePartnerResponse:
         r"""Create a partner
 
-        Creates a AffiliatePartner. Provide the unified AffiliatePartner fields in the request body; they are mapped to the provider's API. Returns the created AffiliatePartner.
+        Creates a AffiliatePartner. Provide the unified AffiliatePartner fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AffiliatePartner.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Partner(BaseSDK):
     ) -> operations.CreateAffiliatePartnerResponse:
         r"""Create a partner
 
-        Creates a AffiliatePartner. Provide the unified AffiliatePartner fields in the request body; they are mapped to the provider's API. Returns the created AffiliatePartner.
+        Creates a AffiliatePartner. Provide the unified AffiliatePartner fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AffiliatePartner.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -594,7 +594,7 @@ class Partner(BaseSDK):
     ) -> operations.PatchAffiliatePartnerResponse:
         r"""Update a partner
 
-        Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body.
+        Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -691,7 +691,7 @@ class Partner(BaseSDK):
     ) -> operations.PatchAffiliatePartnerResponse:
         r"""Update a partner
 
-        Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body.
+        Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -986,7 +986,7 @@ class Partner(BaseSDK):
     ) -> operations.UpdateAffiliatePartnerResponse:
         r"""Update a partner
 
-        Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body.
+        Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1083,7 +1083,7 @@ class Partner(BaseSDK):
     ) -> operations.UpdateAffiliatePartnerResponse:
         r"""Update a partner
 
-        Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body.
+        Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

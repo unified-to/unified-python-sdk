@@ -24,7 +24,7 @@ class Appointment(BaseSDK):
     ) -> operations.CreateDmsAppointmentResponse:
         r"""Create an appointment
 
-        Creates a DmsAppointment. Provide the unified DmsAppointment fields in the request body; they are mapped to the provider's API. Returns the created DmsAppointment.
+        Creates a DmsAppointment. Provide the unified DmsAppointment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsAppointment.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Appointment(BaseSDK):
     ) -> operations.CreateDmsAppointmentResponse:
         r"""Create an appointment
 
-        Creates a DmsAppointment. Provide the unified DmsAppointment fields in the request body; they are mapped to the provider's API. Returns the created DmsAppointment.
+        Creates a DmsAppointment. Provide the unified DmsAppointment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsAppointment.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -218,7 +218,7 @@ class Appointment(BaseSDK):
     ) -> operations.CreateHealthcareAppointmentResponse:
         r"""Create an appointment
 
-        Creates a HealthcareAppointment. Provide the unified HealthcareAppointment fields in the request body; they are mapped to the provider's API. Returns the created HealthcareAppointment.
+        Creates a HealthcareAppointment. Provide the unified HealthcareAppointment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareAppointment.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -321,7 +321,7 @@ class Appointment(BaseSDK):
     ) -> operations.CreateHealthcareAppointmentResponse:
         r"""Create an appointment
 
-        Creates a HealthcareAppointment. Provide the unified HealthcareAppointment fields in the request body; they are mapped to the provider's API. Returns the created HealthcareAppointment.
+        Creates a HealthcareAppointment. Provide the unified HealthcareAppointment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareAppointment.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1560,7 +1560,7 @@ class Appointment(BaseSDK):
     ) -> operations.PatchDmsAppointmentResponse:
         r"""Update an appointment
 
-        Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body.
+        Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1657,7 +1657,7 @@ class Appointment(BaseSDK):
     ) -> operations.PatchDmsAppointmentResponse:
         r"""Update an appointment
 
-        Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body.
+        Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1754,7 +1754,7 @@ class Appointment(BaseSDK):
     ) -> operations.PatchHealthcareAppointmentResponse:
         r"""Update an appointment
 
-        Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body.
+        Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1857,7 +1857,7 @@ class Appointment(BaseSDK):
     ) -> operations.PatchHealthcareAppointmentResponse:
         r"""Update an appointment
 
-        Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body.
+        Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2360,7 +2360,7 @@ class Appointment(BaseSDK):
     ) -> operations.UpdateDmsAppointmentResponse:
         r"""Update an appointment
 
-        Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body.
+        Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2457,7 +2457,7 @@ class Appointment(BaseSDK):
     ) -> operations.UpdateDmsAppointmentResponse:
         r"""Update an appointment
 
-        Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body.
+        Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2554,7 +2554,7 @@ class Appointment(BaseSDK):
     ) -> operations.UpdateHealthcareAppointmentResponse:
         r"""Update an appointment
 
-        Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body.
+        Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2657,7 +2657,7 @@ class Appointment(BaseSDK):
     ) -> operations.UpdateHealthcareAppointmentResponse:
         r"""Update an appointment
 
-        Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body.
+        Updates the HealthcareAppointment identified by `id`. Provide the unified HealthcareAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

@@ -13,7 +13,7 @@
 
 ## create_ticketing_note
 
-Creates a TicketingNote. Provide the unified TicketingNote fields in the request body; they are mapped to the provider's API. Returns the created TicketingNote.
+Creates a TicketingNote. Provide the unified TicketingNote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingNote.
 
 ### Example Usage
 
@@ -34,10 +34,10 @@ with UnifiedTo(
         "ticketing_note": {
             "created_at": parse_datetime("2019-07-23T15:05:03.241Z"),
             "description": "Vitiosus recusandae tristis.",
-            "id": "6fd462ee-72da-40b4-ae00-e364be02906d",
+            "id": "a86ab87e-cdc8-4602-a2ba-08c2cd38b3f1",
             "is_private": True,
             "metadata": [],
-            "updated_at": parse_datetime("2024-11-09T18:41:17.110Z"),
+            "updated_at": parse_datetime("2024-11-10T12:03:37.762Z"),
         },
         "connection_id": "<id>",
     })
@@ -161,7 +161,7 @@ with UnifiedTo(
 
 ## patch_ticketing_note
 
-Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body.
+Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -182,10 +182,10 @@ with UnifiedTo(
         "ticketing_note": {
             "created_at": parse_datetime("2019-07-23T15:05:03.241Z"),
             "description": "Vitiosus recusandae tristis.",
-            "id": "3fd024bb-eb9e-4478-a049-3de81048745d",
+            "id": "0904d41c-c0b7-431e-b5ab-6d6bb10d13b8",
             "is_private": True,
             "metadata": [],
-            "updated_at": parse_datetime("2024-11-09T18:41:17.114Z"),
+            "updated_at": parse_datetime("2024-11-10T12:03:37.765Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -264,7 +264,7 @@ with UnifiedTo(
 
 ## update_ticketing_note
 
-Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body.
+Updates the TicketingNote identified by `id`. Provide the unified TicketingNote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -285,10 +285,10 @@ with UnifiedTo(
         "ticketing_note": {
             "created_at": parse_datetime("2019-07-23T15:05:03.241Z"),
             "description": "Vitiosus recusandae tristis.",
-            "id": "3fd024bb-eb9e-4478-a049-3de81048745d",
+            "id": "0904d41c-c0b7-431e-b5ab-6d6bb10d13b8",
             "is_private": True,
             "metadata": [],
-            "updated_at": parse_datetime("2024-11-09T18:41:17.114Z"),
+            "updated_at": parse_datetime("2024-11-10T12:03:37.765Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

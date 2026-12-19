@@ -13,7 +13,7 @@
 
 ## create_ticketing_customer
 
-Creates a TicketingCustomer. Provide the unified TicketingCustomer fields in the request body; they are mapped to the provider's API. Returns the created TicketingCustomer.
+Creates a TicketingCustomer. Provide the unified TicketingCustomer fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingCustomer.
 
 ### Example Usage
 
@@ -39,7 +39,7 @@ with UnifiedTo(
                     "type": shared.TicketingEmailType.HOME,
                 },
             ],
-            "id": "ea74961b-d21c-42a7-a831-39fc2153afa9",
+            "id": "e62939c5-e177-42e5-94b4-d498c430a3fd",
             "metadata": [],
             "name": "Veronica Waters",
             "tags": [
@@ -60,7 +60,7 @@ with UnifiedTo(
                     "type": shared.TicketingTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2026-07-28T02:35:07.303Z"),
+            "updated_at": parse_datetime("2026-07-29T01:12:08.952Z"),
         },
         "connection_id": "<id>",
     })
@@ -184,7 +184,7 @@ with UnifiedTo(
 
 ## patch_ticketing_customer
 
-Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body.
+Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -210,7 +210,7 @@ with UnifiedTo(
                     "type": shared.TicketingEmailType.HOME,
                 },
             ],
-            "id": "c4a50871-49ba-4f6a-849d-da5d89532bf9",
+            "id": "36ca2195-e5f4-4997-a787-85817fa27a34",
             "metadata": [],
             "name": "Veronica Waters",
             "tags": [
@@ -231,7 +231,7 @@ with UnifiedTo(
                     "type": shared.TicketingTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2026-07-28T02:35:07.314Z"),
+            "updated_at": parse_datetime("2026-07-29T01:12:08.962Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -310,7 +310,7 @@ with UnifiedTo(
 
 ## update_ticketing_customer
 
-Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body.
+Updates the TicketingCustomer identified by `id`. Provide the unified TicketingCustomer fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -336,7 +336,7 @@ with UnifiedTo(
                     "type": shared.TicketingEmailType.HOME,
                 },
             ],
-            "id": "c4a50871-49ba-4f6a-849d-da5d89532bf9",
+            "id": "36ca2195-e5f4-4997-a787-85817fa27a34",
             "metadata": [],
             "name": "Veronica Waters",
             "tags": [
@@ -357,7 +357,7 @@ with UnifiedTo(
                     "type": shared.TicketingTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2026-07-28T02:35:07.314Z"),
+            "updated_at": parse_datetime("2026-07-29T01:12:08.962Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

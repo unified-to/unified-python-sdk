@@ -13,7 +13,7 @@
 
 ## create_hris_deduction
 
-Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are mapped to the provider's API. Returns the created HrisDeduction.
+Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDeduction.
 
 ### Example Usage
 
@@ -39,15 +39,15 @@ with UnifiedTo(
             "employer_type": shared.EmployerType.PERCENTAGE,
             "frequency": shared.HrisDeductionFrequency.ONE_TIME,
             "garnishment_type": shared.GarnishmentType.CHILD_SUPPORT,
-            "id": "1125001c-df42-4c0f-8d44-e43703df019a",
+            "id": "1bdf3773-9d31-44fa-aacb-f9c2baa18b1c",
             "is_active": True,
             "loan_identifier": "9M6VMN15",
             "max_amount": 21794.0,
             "metadata": [],
             "notes": "Tepidus colligo.",
-            "start_at": parse_datetime("2025-04-28T10:48:33.426Z"),
+            "start_at": parse_datetime("2025-04-29T05:17:00.235Z"),
             "type": shared.HrisDeductionType.FIXED,
-            "updated_at": parse_datetime("2024-04-26T22:49:30.346Z"),
+            "updated_at": parse_datetime("2024-04-27T13:45:11.363Z"),
         },
         "connection_id": "<id>",
     })
@@ -171,7 +171,7 @@ with UnifiedTo(
 
 ## patch_hris_deduction
 
-Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body.
+Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -197,15 +197,15 @@ with UnifiedTo(
             "employer_type": shared.EmployerType.PERCENTAGE,
             "frequency": shared.HrisDeductionFrequency.ONE_TIME,
             "garnishment_type": shared.GarnishmentType.CHILD_SUPPORT,
-            "id": "e7d1a4b4-9ed0-4097-8384-1f286f3bcdcc",
+            "id": "21ecb9e5-968b-48f1-8a7d-b120dae09511",
             "is_active": True,
             "loan_identifier": "9M6VMN15",
             "max_amount": 21794.0,
             "metadata": [],
             "notes": "Tepidus colligo.",
-            "start_at": parse_datetime("2025-04-28T10:48:33.432Z"),
+            "start_at": parse_datetime("2025-04-29T05:17:00.241Z"),
             "type": shared.HrisDeductionType.FIXED,
-            "updated_at": parse_datetime("2024-04-26T22:49:30.351Z"),
+            "updated_at": parse_datetime("2024-04-27T13:45:11.368Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -284,7 +284,7 @@ with UnifiedTo(
 
 ## update_hris_deduction
 
-Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body.
+Updates the HrisDeduction identified by `id`. Provide the unified HrisDeduction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -310,15 +310,15 @@ with UnifiedTo(
             "employer_type": shared.EmployerType.PERCENTAGE,
             "frequency": shared.HrisDeductionFrequency.ONE_TIME,
             "garnishment_type": shared.GarnishmentType.CHILD_SUPPORT,
-            "id": "e7d1a4b4-9ed0-4097-8384-1f286f3bcdcc",
+            "id": "21ecb9e5-968b-48f1-8a7d-b120dae09511",
             "is_active": True,
             "loan_identifier": "9M6VMN15",
             "max_amount": 21794.0,
             "metadata": [],
             "notes": "Tepidus colligo.",
-            "start_at": parse_datetime("2025-04-28T10:48:33.432Z"),
+            "start_at": parse_datetime("2025-04-29T05:17:00.241Z"),
             "type": shared.HrisDeductionType.FIXED,
-            "updated_at": parse_datetime("2024-04-26T22:49:30.351Z"),
+            "updated_at": parse_datetime("2024-04-27T13:45:11.368Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

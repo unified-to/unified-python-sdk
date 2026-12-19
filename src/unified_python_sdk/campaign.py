@@ -24,7 +24,7 @@ class Campaign(BaseSDK):
     ) -> operations.CreateAdsCampaignResponse:
         r"""Create a campaign
 
-        Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped to the provider's API. Returns the created AdsCampaign.
+        Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsCampaign.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Campaign(BaseSDK):
     ) -> operations.CreateAdsCampaignResponse:
         r"""Create a campaign
 
-        Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped to the provider's API. Returns the created AdsCampaign.
+        Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsCampaign.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -218,7 +218,7 @@ class Campaign(BaseSDK):
     ) -> operations.CreateMartechCampaignResponse:
         r"""Create a campaign
 
-        Creates a MarketingCampaign. Provide the unified MarketingCampaign fields in the request body; they are mapped to the provider's API. Returns the created MarketingCampaign.
+        Creates a MarketingCampaign. Provide the unified MarketingCampaign fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MarketingCampaign.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -319,7 +319,7 @@ class Campaign(BaseSDK):
     ) -> operations.CreateMartechCampaignResponse:
         r"""Create a campaign
 
-        Creates a MarketingCampaign. Provide the unified MarketingCampaign fields in the request body; they are mapped to the provider's API. Returns the created MarketingCampaign.
+        Creates a MarketingCampaign. Provide the unified MarketingCampaign fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MarketingCampaign.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1170,7 +1170,7 @@ class Campaign(BaseSDK):
     ) -> operations.PatchAdsCampaignResponse:
         r"""Update a campaign
 
-        Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body.
+        Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1267,7 +1267,7 @@ class Campaign(BaseSDK):
     ) -> operations.PatchAdsCampaignResponse:
         r"""Update a campaign
 
-        Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body.
+        Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1364,7 +1364,7 @@ class Campaign(BaseSDK):
     ) -> operations.PatchMartechCampaignResponse:
         r"""Update a campaign
 
-        Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body.
+        Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1465,7 +1465,7 @@ class Campaign(BaseSDK):
     ) -> operations.PatchMartechCampaignResponse:
         r"""Update a campaign
 
-        Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body.
+        Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1962,7 +1962,7 @@ class Campaign(BaseSDK):
     ) -> operations.UpdateAdsCampaignResponse:
         r"""Update a campaign
 
-        Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body.
+        Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2059,7 +2059,7 @@ class Campaign(BaseSDK):
     ) -> operations.UpdateAdsCampaignResponse:
         r"""Update a campaign
 
-        Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body.
+        Updates the AdsCampaign identified by `id`. Provide the unified AdsCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2156,7 +2156,7 @@ class Campaign(BaseSDK):
     ) -> operations.UpdateMartechCampaignResponse:
         r"""Update a campaign
 
-        Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body.
+        Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2257,7 +2257,7 @@ class Campaign(BaseSDK):
     ) -> operations.UpdateMartechCampaignResponse:
         r"""Update a campaign
 
-        Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body.
+        Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

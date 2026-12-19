@@ -23,7 +23,7 @@ class Page(BaseSDK):
     ) -> operations.CreateKmsPageResponse:
         r"""Create a page
 
-        Creates a KmsPage. Provide the unified KmsPage fields in the request body; they are mapped to the provider's API. Returns the created KmsPage.
+        Creates a KmsPage. Provide the unified KmsPage fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created KmsPage.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -117,7 +117,7 @@ class Page(BaseSDK):
     ) -> operations.CreateKmsPageResponse:
         r"""Create a page
 
-        Creates a KmsPage. Provide the unified KmsPage fields in the request body; they are mapped to the provider's API. Returns the created KmsPage.
+        Creates a KmsPage. Provide the unified KmsPage fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created KmsPage.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -579,7 +579,7 @@ class Page(BaseSDK):
     ) -> operations.PatchKmsPageResponse:
         r"""Update a page
 
-        Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body.
+        Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -673,7 +673,7 @@ class Page(BaseSDK):
     ) -> operations.PatchKmsPageResponse:
         r"""Update a page
 
-        Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body.
+        Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -963,7 +963,7 @@ class Page(BaseSDK):
     ) -> operations.UpdateKmsPageResponse:
         r"""Update a page
 
-        Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body.
+        Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1057,7 +1057,7 @@ class Page(BaseSDK):
     ) -> operations.UpdateKmsPageResponse:
         r"""Update a page
 
-        Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body.
+        Updates the KmsPage identified by `id`. Provide the unified KmsPage fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

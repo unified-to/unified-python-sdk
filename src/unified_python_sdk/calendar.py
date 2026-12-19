@@ -24,7 +24,7 @@ class Calendar(BaseSDK):
     ) -> operations.CreateCalendarBotResponse:
         r"""Create a bot
 
-        Creates a CalendarBot. Provide the unified CalendarBot fields in the request body; they are mapped to the provider's API. Returns the created CalendarBot.
+        Creates a CalendarBot. Provide the unified CalendarBot fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarBot.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Calendar(BaseSDK):
     ) -> operations.CreateCalendarBotResponse:
         r"""Create a bot
 
-        Creates a CalendarBot. Provide the unified CalendarBot fields in the request body; they are mapped to the provider's API. Returns the created CalendarBot.
+        Creates a CalendarBot. Provide the unified CalendarBot fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarBot.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -218,7 +218,7 @@ class Calendar(BaseSDK):
     ) -> operations.CreateCalendarCalendarResponse:
         r"""Create a calendar
 
-        Creates a CalendarCalendar. Provide the unified CalendarCalendar fields in the request body; they are mapped to the provider's API. Returns the created CalendarCalendar.
+        Creates a CalendarCalendar. Provide the unified CalendarCalendar fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarCalendar.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -315,7 +315,7 @@ class Calendar(BaseSDK):
     ) -> operations.CreateCalendarCalendarResponse:
         r"""Create a calendar
 
-        Creates a CalendarCalendar. Provide the unified CalendarCalendar fields in the request body; they are mapped to the provider's API. Returns the created CalendarCalendar.
+        Creates a CalendarCalendar. Provide the unified CalendarCalendar fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarCalendar.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -412,7 +412,7 @@ class Calendar(BaseSDK):
     ) -> operations.CreateCalendarEventResponse:
         r"""Create an event
 
-        Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are mapped to the provider's API. Returns the created CalendarEvent.
+        Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarEvent.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -509,7 +509,7 @@ class Calendar(BaseSDK):
     ) -> operations.CreateCalendarEventResponse:
         r"""Create an event
 
-        Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are mapped to the provider's API. Returns the created CalendarEvent.
+        Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarEvent.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -606,7 +606,7 @@ class Calendar(BaseSDK):
     ) -> operations.CreateCalendarLinkResponse:
         r"""Create a link
 
-        Creates a CalendarLink. Provide the unified CalendarLink fields in the request body; they are mapped to the provider's API. Returns the created CalendarLink.
+        Creates a CalendarLink. Provide the unified CalendarLink fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarLink.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -703,7 +703,7 @@ class Calendar(BaseSDK):
     ) -> operations.CreateCalendarLinkResponse:
         r"""Create a link
 
-        Creates a CalendarLink. Provide the unified CalendarLink fields in the request body; they are mapped to the provider's API. Returns the created CalendarLink.
+        Creates a CalendarLink. Provide the unified CalendarLink fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarLink.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -800,7 +800,7 @@ class Calendar(BaseSDK):
     ) -> operations.CreateCalendarWebinarResponse:
         r"""Create a webinar
 
-        Creates a CalendarWebinar. Provide the unified CalendarWebinar fields in the request body; they are mapped to the provider's API. Returns the created CalendarWebinar.
+        Creates a CalendarWebinar. Provide the unified CalendarWebinar fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarWebinar.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -897,7 +897,7 @@ class Calendar(BaseSDK):
     ) -> operations.CreateCalendarWebinarResponse:
         r"""Create a webinar
 
-        Creates a CalendarWebinar. Provide the unified CalendarWebinar fields in the request body; they are mapped to the provider's API. Returns the created CalendarWebinar.
+        Creates a CalendarWebinar. Provide the unified CalendarWebinar fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarWebinar.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4188,7 +4188,7 @@ class Calendar(BaseSDK):
     ) -> operations.PatchCalendarBotResponse:
         r"""Update a bot
 
-        Updates the CalendarBot identified by `id`. Provide the unified CalendarBot fields to change in the request body.
+        Updates the CalendarBot identified by `id`. Provide the unified CalendarBot fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4285,7 +4285,7 @@ class Calendar(BaseSDK):
     ) -> operations.PatchCalendarBotResponse:
         r"""Update a bot
 
-        Updates the CalendarBot identified by `id`. Provide the unified CalendarBot fields to change in the request body.
+        Updates the CalendarBot identified by `id`. Provide the unified CalendarBot fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4382,7 +4382,7 @@ class Calendar(BaseSDK):
     ) -> operations.PatchCalendarCalendarResponse:
         r"""Update a calendar
 
-        Updates the CalendarCalendar identified by `id`. Provide the unified CalendarCalendar fields to change in the request body.
+        Updates the CalendarCalendar identified by `id`. Provide the unified CalendarCalendar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4479,7 +4479,7 @@ class Calendar(BaseSDK):
     ) -> operations.PatchCalendarCalendarResponse:
         r"""Update a calendar
 
-        Updates the CalendarCalendar identified by `id`. Provide the unified CalendarCalendar fields to change in the request body.
+        Updates the CalendarCalendar identified by `id`. Provide the unified CalendarCalendar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4576,7 +4576,7 @@ class Calendar(BaseSDK):
     ) -> operations.PatchCalendarEventResponse:
         r"""Update an event
 
-        Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body.
+        Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4673,7 +4673,7 @@ class Calendar(BaseSDK):
     ) -> operations.PatchCalendarEventResponse:
         r"""Update an event
 
-        Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body.
+        Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4770,7 +4770,7 @@ class Calendar(BaseSDK):
     ) -> operations.PatchCalendarLinkResponse:
         r"""Update a link
 
-        Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body.
+        Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4867,7 +4867,7 @@ class Calendar(BaseSDK):
     ) -> operations.PatchCalendarLinkResponse:
         r"""Update a link
 
-        Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body.
+        Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4964,7 +4964,7 @@ class Calendar(BaseSDK):
     ) -> operations.PatchCalendarWebinarResponse:
         r"""Update a webinar
 
-        Updates the CalendarWebinar identified by `id`. Provide the unified CalendarWebinar fields to change in the request body.
+        Updates the CalendarWebinar identified by `id`. Provide the unified CalendarWebinar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5061,7 +5061,7 @@ class Calendar(BaseSDK):
     ) -> operations.PatchCalendarWebinarResponse:
         r"""Update a webinar
 
-        Updates the CalendarWebinar identified by `id`. Provide the unified CalendarWebinar fields to change in the request body.
+        Updates the CalendarWebinar identified by `id`. Provide the unified CalendarWebinar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6148,7 +6148,7 @@ class Calendar(BaseSDK):
     ) -> operations.UpdateCalendarBotResponse:
         r"""Update a bot
 
-        Updates the CalendarBot identified by `id`. Provide the unified CalendarBot fields to change in the request body.
+        Updates the CalendarBot identified by `id`. Provide the unified CalendarBot fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6245,7 +6245,7 @@ class Calendar(BaseSDK):
     ) -> operations.UpdateCalendarBotResponse:
         r"""Update a bot
 
-        Updates the CalendarBot identified by `id`. Provide the unified CalendarBot fields to change in the request body.
+        Updates the CalendarBot identified by `id`. Provide the unified CalendarBot fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6342,7 +6342,7 @@ class Calendar(BaseSDK):
     ) -> operations.UpdateCalendarCalendarResponse:
         r"""Update a calendar
 
-        Updates the CalendarCalendar identified by `id`. Provide the unified CalendarCalendar fields to change in the request body.
+        Updates the CalendarCalendar identified by `id`. Provide the unified CalendarCalendar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6439,7 +6439,7 @@ class Calendar(BaseSDK):
     ) -> operations.UpdateCalendarCalendarResponse:
         r"""Update a calendar
 
-        Updates the CalendarCalendar identified by `id`. Provide the unified CalendarCalendar fields to change in the request body.
+        Updates the CalendarCalendar identified by `id`. Provide the unified CalendarCalendar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6536,7 +6536,7 @@ class Calendar(BaseSDK):
     ) -> operations.UpdateCalendarEventResponse:
         r"""Update an event
 
-        Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body.
+        Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6633,7 +6633,7 @@ class Calendar(BaseSDK):
     ) -> operations.UpdateCalendarEventResponse:
         r"""Update an event
 
-        Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body.
+        Updates the CalendarEvent identified by `id`. Provide the unified CalendarEvent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6730,7 +6730,7 @@ class Calendar(BaseSDK):
     ) -> operations.UpdateCalendarLinkResponse:
         r"""Update a link
 
-        Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body.
+        Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6827,7 +6827,7 @@ class Calendar(BaseSDK):
     ) -> operations.UpdateCalendarLinkResponse:
         r"""Update a link
 
-        Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body.
+        Updates the CalendarLink identified by `id`. Provide the unified CalendarLink fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6924,7 +6924,7 @@ class Calendar(BaseSDK):
     ) -> operations.UpdateCalendarWebinarResponse:
         r"""Update a webinar
 
-        Updates the CalendarWebinar identified by `id`. Provide the unified CalendarWebinar fields to change in the request body.
+        Updates the CalendarWebinar identified by `id`. Provide the unified CalendarWebinar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -7021,7 +7021,7 @@ class Calendar(BaseSDK):
     ) -> operations.UpdateCalendarWebinarResponse:
         r"""Update a webinar
 
-        Updates the CalendarWebinar identified by `id`. Provide the unified CalendarWebinar fields to change in the request body.
+        Updates the CalendarWebinar identified by `id`. Provide the unified CalendarWebinar fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

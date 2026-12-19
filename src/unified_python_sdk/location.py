@@ -24,7 +24,7 @@ class Location(BaseSDK):
     ) -> operations.CreateCommerceLocationResponse:
         r"""Create a location
 
-        Creates a CommerceLocation. Provide the unified CommerceLocation fields in the request body; they are mapped to the provider's API. Returns the created CommerceLocation.
+        Creates a CommerceLocation. Provide the unified CommerceLocation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceLocation.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Location(BaseSDK):
     ) -> operations.CreateCommerceLocationResponse:
         r"""Create a location
 
-        Creates a CommerceLocation. Provide the unified CommerceLocation fields in the request body; they are mapped to the provider's API. Returns the created CommerceLocation.
+        Creates a CommerceLocation. Provide the unified CommerceLocation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceLocation.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -218,7 +218,7 @@ class Location(BaseSDK):
     ) -> operations.CreateHrisLocationResponse:
         r"""Create a location
 
-        Creates a HrisLocation. Provide the unified HrisLocation fields in the request body; they are mapped to the provider's API. Returns the created HrisLocation.
+        Creates a HrisLocation. Provide the unified HrisLocation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisLocation.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -315,7 +315,7 @@ class Location(BaseSDK):
     ) -> operations.CreateHrisLocationResponse:
         r"""Create a location
 
-        Creates a HrisLocation. Provide the unified HrisLocation fields in the request body; they are mapped to the provider's API. Returns the created HrisLocation.
+        Creates a HrisLocation. Provide the unified HrisLocation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisLocation.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2860,7 +2860,7 @@ class Location(BaseSDK):
     ) -> operations.PatchCommerceLocationResponse:
         r"""Update a location
 
-        Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body.
+        Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2957,7 +2957,7 @@ class Location(BaseSDK):
     ) -> operations.PatchCommerceLocationResponse:
         r"""Update a location
 
-        Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body.
+        Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3054,7 +3054,7 @@ class Location(BaseSDK):
     ) -> operations.PatchHrisLocationResponse:
         r"""Update a location
 
-        Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body.
+        Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3151,7 +3151,7 @@ class Location(BaseSDK):
     ) -> operations.PatchHrisLocationResponse:
         r"""Update a location
 
-        Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body.
+        Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3644,7 +3644,7 @@ class Location(BaseSDK):
     ) -> operations.UpdateCommerceLocationResponse:
         r"""Update a location
 
-        Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body.
+        Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3741,7 +3741,7 @@ class Location(BaseSDK):
     ) -> operations.UpdateCommerceLocationResponse:
         r"""Update a location
 
-        Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body.
+        Updates the CommerceLocation identified by `id`. Provide the unified CommerceLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3838,7 +3838,7 @@ class Location(BaseSDK):
     ) -> operations.UpdateHrisLocationResponse:
         r"""Update a location
 
-        Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body.
+        Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3935,7 +3935,7 @@ class Location(BaseSDK):
     ) -> operations.UpdateHrisLocationResponse:
         r"""Update a location
 
-        Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body.
+        Updates the HrisLocation identified by `id`. Provide the unified HrisLocation fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

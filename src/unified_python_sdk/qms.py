@@ -24,7 +24,7 @@ class Qms(BaseSDK):
     ) -> operations.CreateQmsActionResponse:
         r"""Create an action
 
-        Creates a QmsAction. Provide the unified QmsAction fields in the request body; they are mapped to the provider's API. Returns the created QmsAction.
+        Creates a QmsAction. Provide the unified QmsAction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsAction.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Qms(BaseSDK):
     ) -> operations.CreateQmsActionResponse:
         r"""Create an action
 
-        Creates a QmsAction. Provide the unified QmsAction fields in the request body; they are mapped to the provider's API. Returns the created QmsAction.
+        Creates a QmsAction. Provide the unified QmsAction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsAction.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -217,7 +217,7 @@ class Qms(BaseSDK):
     ) -> operations.CreateQmsAuditResponse:
         r"""Create an audit
 
-        Creates a QmsAudit. Provide the unified QmsAudit fields in the request body; they are mapped to the provider's API. Returns the created QmsAudit.
+        Creates a QmsAudit. Provide the unified QmsAudit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsAudit.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -311,7 +311,7 @@ class Qms(BaseSDK):
     ) -> operations.CreateQmsAuditResponse:
         r"""Create an audit
 
-        Creates a QmsAudit. Provide the unified QmsAudit fields in the request body; they are mapped to the provider's API. Returns the created QmsAudit.
+        Creates a QmsAudit. Provide the unified QmsAudit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsAudit.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -406,7 +406,7 @@ class Qms(BaseSDK):
     ) -> operations.CreateQmsInspectionResponse:
         r"""Create an inspection
 
-        Creates a QmsInspection. Provide the unified QmsInspection fields in the request body; they are mapped to the provider's API. Returns the created QmsInspection.
+        Creates a QmsInspection. Provide the unified QmsInspection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsInspection.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -503,7 +503,7 @@ class Qms(BaseSDK):
     ) -> operations.CreateQmsInspectionResponse:
         r"""Create an inspection
 
-        Creates a QmsInspection. Provide the unified QmsInspection fields in the request body; they are mapped to the provider's API. Returns the created QmsInspection.
+        Creates a QmsInspection. Provide the unified QmsInspection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsInspection.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -599,7 +599,7 @@ class Qms(BaseSDK):
     ) -> operations.CreateQmsIssueResponse:
         r"""Create an issue
 
-        Creates a QmsIssue. Provide the unified QmsIssue fields in the request body; they are mapped to the provider's API. Returns the created QmsIssue.
+        Creates a QmsIssue. Provide the unified QmsIssue fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsIssue.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -693,7 +693,7 @@ class Qms(BaseSDK):
     ) -> operations.CreateQmsIssueResponse:
         r"""Create an issue
 
-        Creates a QmsIssue. Provide the unified QmsIssue fields in the request body; they are mapped to the provider's API. Returns the created QmsIssue.
+        Creates a QmsIssue. Provide the unified QmsIssue fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsIssue.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2271,7 +2271,7 @@ class Qms(BaseSDK):
     ) -> operations.PatchQmsActionResponse:
         r"""Update an action
 
-        Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body.
+        Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2367,7 +2367,7 @@ class Qms(BaseSDK):
     ) -> operations.PatchQmsActionResponse:
         r"""Update an action
 
-        Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body.
+        Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2463,7 +2463,7 @@ class Qms(BaseSDK):
     ) -> operations.PatchQmsAuditResponse:
         r"""Update an audit
 
-        Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body.
+        Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2557,7 +2557,7 @@ class Qms(BaseSDK):
     ) -> operations.PatchQmsAuditResponse:
         r"""Update an audit
 
-        Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body.
+        Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2652,7 +2652,7 @@ class Qms(BaseSDK):
     ) -> operations.PatchQmsInspectionResponse:
         r"""Update an inspection
 
-        Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body.
+        Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2749,7 +2749,7 @@ class Qms(BaseSDK):
     ) -> operations.PatchQmsInspectionResponse:
         r"""Update an inspection
 
-        Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body.
+        Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2845,7 +2845,7 @@ class Qms(BaseSDK):
     ) -> operations.PatchQmsIssueResponse:
         r"""Update an issue
 
-        Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body.
+        Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2939,7 +2939,7 @@ class Qms(BaseSDK):
     ) -> operations.PatchQmsIssueResponse:
         r"""Update an issue
 
-        Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body.
+        Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3034,7 +3034,7 @@ class Qms(BaseSDK):
     ) -> operations.UpdateQmsActionResponse:
         r"""Update an action
 
-        Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body.
+        Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3131,7 +3131,7 @@ class Qms(BaseSDK):
     ) -> operations.UpdateQmsActionResponse:
         r"""Update an action
 
-        Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body.
+        Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3227,7 +3227,7 @@ class Qms(BaseSDK):
     ) -> operations.UpdateQmsAuditResponse:
         r"""Update an audit
 
-        Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body.
+        Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3321,7 +3321,7 @@ class Qms(BaseSDK):
     ) -> operations.UpdateQmsAuditResponse:
         r"""Update an audit
 
-        Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body.
+        Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3416,7 +3416,7 @@ class Qms(BaseSDK):
     ) -> operations.UpdateQmsInspectionResponse:
         r"""Update an inspection
 
-        Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body.
+        Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3513,7 +3513,7 @@ class Qms(BaseSDK):
     ) -> operations.UpdateQmsInspectionResponse:
         r"""Update an inspection
 
-        Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body.
+        Updates the QmsInspection identified by `id`. Provide the unified QmsInspection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3609,7 +3609,7 @@ class Qms(BaseSDK):
     ) -> operations.UpdateQmsIssueResponse:
         r"""Update an issue
 
-        Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body.
+        Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3703,7 +3703,7 @@ class Qms(BaseSDK):
     ) -> operations.UpdateQmsIssueResponse:
         r"""Update an issue
 
-        Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body.
+        Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

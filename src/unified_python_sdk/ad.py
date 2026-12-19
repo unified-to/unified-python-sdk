@@ -23,7 +23,7 @@ class Ad(BaseSDK):
     ) -> operations.CreateAdsAdResponse:
         r"""Create an ad
 
-        Creates a AdsAd. Provide the unified AdsAd fields in the request body; they are mapped to the provider's API. Returns the created AdsAd.
+        Creates a AdsAd. Provide the unified AdsAd fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAd.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -117,7 +117,7 @@ class Ad(BaseSDK):
     ) -> operations.CreateAdsAdResponse:
         r"""Create an ad
 
-        Creates a AdsAd. Provide the unified AdsAd fields in the request body; they are mapped to the provider's API. Returns the created AdsAd.
+        Creates a AdsAd. Provide the unified AdsAd fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsAd.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -571,7 +571,7 @@ class Ad(BaseSDK):
     ) -> operations.PatchAdsAdResponse:
         r"""Update an ad
 
-        Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body.
+        Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -665,7 +665,7 @@ class Ad(BaseSDK):
     ) -> operations.PatchAdsAdResponse:
         r"""Update an ad
 
-        Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body.
+        Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -955,7 +955,7 @@ class Ad(BaseSDK):
     ) -> operations.UpdateAdsAdResponse:
         r"""Update an ad
 
-        Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body.
+        Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1049,7 +1049,7 @@ class Ad(BaseSDK):
     ) -> operations.UpdateAdsAdResponse:
         r"""Update an ad
 
-        Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body.
+        Updates the AdsAd identified by `id`. Provide the unified AdsAd fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

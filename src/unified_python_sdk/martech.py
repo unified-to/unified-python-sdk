@@ -24,7 +24,7 @@ class Martech(BaseSDK):
     ) -> operations.CreateMartechCampaignResponse:
         r"""Create a campaign
 
-        Creates a MarketingCampaign. Provide the unified MarketingCampaign fields in the request body; they are mapped to the provider's API. Returns the created MarketingCampaign.
+        Creates a MarketingCampaign. Provide the unified MarketingCampaign fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MarketingCampaign.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -125,7 +125,7 @@ class Martech(BaseSDK):
     ) -> operations.CreateMartechCampaignResponse:
         r"""Create a campaign
 
-        Creates a MarketingCampaign. Provide the unified MarketingCampaign fields in the request body; they are mapped to the provider's API. Returns the created MarketingCampaign.
+        Creates a MarketingCampaign. Provide the unified MarketingCampaign fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MarketingCampaign.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -226,7 +226,7 @@ class Martech(BaseSDK):
     ) -> operations.CreateMartechListResponse:
         r"""Create a list
 
-        Creates a MarketingList. Provide the unified MarketingList fields in the request body; they are mapped to the provider's API. Returns the created MarketingList.
+        Creates a MarketingList. Provide the unified MarketingList fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MarketingList.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -323,7 +323,7 @@ class Martech(BaseSDK):
     ) -> operations.CreateMartechListResponse:
         r"""Create a list
 
-        Creates a MarketingList. Provide the unified MarketingList fields in the request body; they are mapped to the provider's API. Returns the created MarketingList.
+        Creates a MarketingList. Provide the unified MarketingList fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MarketingList.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -420,7 +420,7 @@ class Martech(BaseSDK):
     ) -> operations.CreateMartechMemberResponse:
         r"""Create a member
 
-        Creates a MarketingMember. Provide the unified MarketingMember fields in the request body; they are mapped to the provider's API. Returns the created MarketingMember.
+        Creates a MarketingMember. Provide the unified MarketingMember fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MarketingMember.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -517,7 +517,7 @@ class Martech(BaseSDK):
     ) -> operations.CreateMartechMemberResponse:
         r"""Create a member
 
-        Creates a MarketingMember. Provide the unified MarketingMember fields in the request body; they are mapped to the provider's API. Returns the created MarketingMember.
+        Creates a MarketingMember. Provide the unified MarketingMember fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MarketingMember.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1928,7 +1928,7 @@ class Martech(BaseSDK):
     ) -> operations.PatchMartechCampaignResponse:
         r"""Update a campaign
 
-        Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body.
+        Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2029,7 +2029,7 @@ class Martech(BaseSDK):
     ) -> operations.PatchMartechCampaignResponse:
         r"""Update a campaign
 
-        Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body.
+        Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2130,7 +2130,7 @@ class Martech(BaseSDK):
     ) -> operations.PatchMartechListResponse:
         r"""Update a list
 
-        Updates the MarketingList identified by `id`. Provide the unified MarketingList fields to change in the request body.
+        Updates the MarketingList identified by `id`. Provide the unified MarketingList fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2227,7 +2227,7 @@ class Martech(BaseSDK):
     ) -> operations.PatchMartechListResponse:
         r"""Update a list
 
-        Updates the MarketingList identified by `id`. Provide the unified MarketingList fields to change in the request body.
+        Updates the MarketingList identified by `id`. Provide the unified MarketingList fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2324,7 +2324,7 @@ class Martech(BaseSDK):
     ) -> operations.PatchMartechMemberResponse:
         r"""Update a member
 
-        Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body.
+        Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2421,7 +2421,7 @@ class Martech(BaseSDK):
     ) -> operations.PatchMartechMemberResponse:
         r"""Update a member
 
-        Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body.
+        Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3112,7 +3112,7 @@ class Martech(BaseSDK):
     ) -> operations.UpdateMartechCampaignResponse:
         r"""Update a campaign
 
-        Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body.
+        Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3213,7 +3213,7 @@ class Martech(BaseSDK):
     ) -> operations.UpdateMartechCampaignResponse:
         r"""Update a campaign
 
-        Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body.
+        Updates the MarketingCampaign identified by `id`. Provide the unified MarketingCampaign fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3314,7 +3314,7 @@ class Martech(BaseSDK):
     ) -> operations.UpdateMartechListResponse:
         r"""Update a list
 
-        Updates the MarketingList identified by `id`. Provide the unified MarketingList fields to change in the request body.
+        Updates the MarketingList identified by `id`. Provide the unified MarketingList fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3411,7 +3411,7 @@ class Martech(BaseSDK):
     ) -> operations.UpdateMartechListResponse:
         r"""Update a list
 
-        Updates the MarketingList identified by `id`. Provide the unified MarketingList fields to change in the request body.
+        Updates the MarketingList identified by `id`. Provide the unified MarketingList fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3508,7 +3508,7 @@ class Martech(BaseSDK):
     ) -> operations.UpdateMartechMemberResponse:
         r"""Update a member
 
-        Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body.
+        Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3605,7 +3605,7 @@ class Martech(BaseSDK):
     ) -> operations.UpdateMartechMemberResponse:
         r"""Update a member
 
-        Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body.
+        Updates the MarketingMember identified by `id`. Provide the unified MarketingMember fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

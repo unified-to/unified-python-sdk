@@ -24,7 +24,7 @@ class Genai(BaseSDK):
     ) -> operations.CreateGenaiAgentResponse:
         r"""Create an agent
 
-        Creates a GenaiAgent. Provide the unified GenaiAgent fields in the request body; they are mapped to the provider's API. Returns the created GenaiAgent.
+        Creates a GenaiAgent. Provide the unified GenaiAgent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiAgent.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -121,7 +121,7 @@ class Genai(BaseSDK):
     ) -> operations.CreateGenaiAgentResponse:
         r"""Create an agent
 
-        Creates a GenaiAgent. Provide the unified GenaiAgent fields in the request body; they are mapped to the provider's API. Returns the created GenaiAgent.
+        Creates a GenaiAgent. Provide the unified GenaiAgent fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiAgent.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -218,7 +218,7 @@ class Genai(BaseSDK):
     ) -> operations.CreateGenaiDecisionResponse:
         r"""Create a decision
 
-        Creates a GenaiDecision. Provide the unified GenaiDecision fields in the request body; they are mapped to the provider's API. Returns the created GenaiDecision.
+        Creates a GenaiDecision. Provide the unified GenaiDecision fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiDecision.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -315,7 +315,7 @@ class Genai(BaseSDK):
     ) -> operations.CreateGenaiDecisionResponse:
         r"""Create a decision
 
-        Creates a GenaiDecision. Provide the unified GenaiDecision fields in the request body; they are mapped to the provider's API. Returns the created GenaiDecision.
+        Creates a GenaiDecision. Provide the unified GenaiDecision fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiDecision.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -412,7 +412,7 @@ class Genai(BaseSDK):
     ) -> operations.CreateGenaiEmbeddingResponse:
         r"""Create an embedding
 
-        Creates a GenaiEmbedding. Provide the unified GenaiEmbedding fields in the request body; they are mapped to the provider's API. Returns the created GenaiEmbedding.
+        Creates a GenaiEmbedding. Provide the unified GenaiEmbedding fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiEmbedding.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -509,7 +509,7 @@ class Genai(BaseSDK):
     ) -> operations.CreateGenaiEmbeddingResponse:
         r"""Create an embedding
 
-        Creates a GenaiEmbedding. Provide the unified GenaiEmbedding fields in the request body; they are mapped to the provider's API. Returns the created GenaiEmbedding.
+        Creates a GenaiEmbedding. Provide the unified GenaiEmbedding fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiEmbedding.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -606,7 +606,7 @@ class Genai(BaseSDK):
     ) -> operations.CreateGenaiMemoryResponse:
         r"""Create a memory
 
-        Creates a GenaiMemory. Provide the unified GenaiMemory fields in the request body; they are mapped to the provider's API. Returns the created GenaiMemory.
+        Creates a GenaiMemory. Provide the unified GenaiMemory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiMemory.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -703,7 +703,7 @@ class Genai(BaseSDK):
     ) -> operations.CreateGenaiMemoryResponse:
         r"""Create a memory
 
-        Creates a GenaiMemory. Provide the unified GenaiMemory fields in the request body; they are mapped to the provider's API. Returns the created GenaiMemory.
+        Creates a GenaiMemory. Provide the unified GenaiMemory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiMemory.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -800,7 +800,7 @@ class Genai(BaseSDK):
     ) -> operations.CreateGenaiOrganizationResponse:
         r"""Create an organization
 
-        Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they are mapped to the provider's API. Returns the created GenaiOrganization.
+        Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiOrganization.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -903,7 +903,7 @@ class Genai(BaseSDK):
     ) -> operations.CreateGenaiOrganizationResponse:
         r"""Create an organization
 
-        Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they are mapped to the provider's API. Returns the created GenaiOrganization.
+        Creates a GenaiOrganization. Provide the unified GenaiOrganization fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiOrganization.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1006,7 +1006,7 @@ class Genai(BaseSDK):
     ) -> operations.CreateGenaiPromptResponse:
         r"""Create a prompt
 
-        Creates a GenaiPrompt. Provide the unified GenaiPrompt fields in the request body; they are mapped to the provider's API. Returns the created GenaiPrompt.
+        Creates a GenaiPrompt. Provide the unified GenaiPrompt fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiPrompt.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1103,7 +1103,7 @@ class Genai(BaseSDK):
     ) -> operations.CreateGenaiPromptResponse:
         r"""Create a prompt
 
-        Creates a GenaiPrompt. Provide the unified GenaiPrompt fields in the request body; they are mapped to the provider's API. Returns the created GenaiPrompt.
+        Creates a GenaiPrompt. Provide the unified GenaiPrompt fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiPrompt.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1200,7 +1200,7 @@ class Genai(BaseSDK):
     ) -> operations.CreateGenaiTaskResponse:
         r"""Create a task
 
-        Creates a GenaiTask. Provide the unified GenaiTask fields in the request body; they are mapped to the provider's API. Returns the created GenaiTask.
+        Creates a GenaiTask. Provide the unified GenaiTask fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiTask.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1297,7 +1297,7 @@ class Genai(BaseSDK):
     ) -> operations.CreateGenaiTaskResponse:
         r"""Create a task
 
-        Creates a GenaiTask. Provide the unified GenaiTask fields in the request body; they are mapped to the provider's API. Returns the created GenaiTask.
+        Creates a GenaiTask. Provide the unified GenaiTask fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created GenaiTask.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3638,7 +3638,7 @@ class Genai(BaseSDK):
     ) -> operations.PatchGenaiAgentResponse:
         r"""Update an agent
 
-        Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body.
+        Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3735,7 +3735,7 @@ class Genai(BaseSDK):
     ) -> operations.PatchGenaiAgentResponse:
         r"""Update an agent
 
-        Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body.
+        Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3832,7 +3832,7 @@ class Genai(BaseSDK):
     ) -> operations.PatchGenaiMemoryResponse:
         r"""Update a memory
 
-        Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body.
+        Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3929,7 +3929,7 @@ class Genai(BaseSDK):
     ) -> operations.PatchGenaiMemoryResponse:
         r"""Update a memory
 
-        Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body.
+        Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4026,7 +4026,7 @@ class Genai(BaseSDK):
     ) -> operations.PatchGenaiOrganizationResponse:
         r"""Update an organization
 
-        Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body.
+        Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4127,7 +4127,7 @@ class Genai(BaseSDK):
     ) -> operations.PatchGenaiOrganizationResponse:
         r"""Update an organization
 
-        Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body.
+        Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4227,7 +4227,7 @@ class Genai(BaseSDK):
     ) -> operations.PatchGenaiTaskResponse:
         r"""Update a task
 
-        Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body.
+        Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4323,7 +4323,7 @@ class Genai(BaseSDK):
     ) -> operations.PatchGenaiTaskResponse:
         r"""Update a task
 
-        Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body.
+        Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5414,7 +5414,7 @@ class Genai(BaseSDK):
     ) -> operations.UpdateGenaiAgentResponse:
         r"""Update an agent
 
-        Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body.
+        Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5511,7 +5511,7 @@ class Genai(BaseSDK):
     ) -> operations.UpdateGenaiAgentResponse:
         r"""Update an agent
 
-        Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body.
+        Updates the GenaiAgent identified by `id`. Provide the unified GenaiAgent fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5608,7 +5608,7 @@ class Genai(BaseSDK):
     ) -> operations.UpdateGenaiMemoryResponse:
         r"""Update a memory
 
-        Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body.
+        Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5705,7 +5705,7 @@ class Genai(BaseSDK):
     ) -> operations.UpdateGenaiMemoryResponse:
         r"""Update a memory
 
-        Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body.
+        Updates the GenaiMemory identified by `id`. Provide the unified GenaiMemory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5802,7 +5802,7 @@ class Genai(BaseSDK):
     ) -> operations.UpdateGenaiOrganizationResponse:
         r"""Update an organization
 
-        Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body.
+        Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -5905,7 +5905,7 @@ class Genai(BaseSDK):
     ) -> operations.UpdateGenaiOrganizationResponse:
         r"""Update an organization
 
-        Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body.
+        Updates the GenaiOrganization identified by `id`. Provide the unified GenaiOrganization fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6008,7 +6008,7 @@ class Genai(BaseSDK):
     ) -> operations.UpdateGenaiTaskResponse:
         r"""Update a task
 
-        Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body.
+        Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -6105,7 +6105,7 @@ class Genai(BaseSDK):
     ) -> operations.UpdateGenaiTaskResponse:
         r"""Update a task
 
-        Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body.
+        Updates the GenaiTask identified by `id`. Provide the unified GenaiTask fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

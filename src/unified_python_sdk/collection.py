@@ -24,7 +24,7 @@ class Collection(BaseSDK):
     ) -> operations.CreateCommerceCollectionResponse:
         r"""Create a collection
 
-        Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body; they are mapped to the provider's API. Returns the created CommerceCollection.
+        Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceCollection.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -127,7 +127,7 @@ class Collection(BaseSDK):
     ) -> operations.CreateCommerceCollectionResponse:
         r"""Create a collection
 
-        Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body; they are mapped to the provider's API. Returns the created CommerceCollection.
+        Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceCollection.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -230,7 +230,7 @@ class Collection(BaseSDK):
     ) -> operations.CreateLmsCollectionResponse:
         r"""Create a collection
 
-        Creates a LmsCollection. Provide the unified LmsCollection fields in the request body; they are mapped to the provider's API. Returns the created LmsCollection.
+        Creates a LmsCollection. Provide the unified LmsCollection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsCollection.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -327,7 +327,7 @@ class Collection(BaseSDK):
     ) -> operations.CreateLmsCollectionResponse:
         r"""Create a collection
 
-        Creates a LmsCollection. Provide the unified LmsCollection fields in the request body; they are mapped to the provider's API. Returns the created LmsCollection.
+        Creates a LmsCollection. Provide the unified LmsCollection fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LmsCollection.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1180,7 +1180,7 @@ class Collection(BaseSDK):
     ) -> operations.PatchCommerceCollectionResponse:
         r"""Update a collection
 
-        Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body.
+        Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1283,7 +1283,7 @@ class Collection(BaseSDK):
     ) -> operations.PatchCommerceCollectionResponse:
         r"""Update a collection
 
-        Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body.
+        Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1386,7 +1386,7 @@ class Collection(BaseSDK):
     ) -> operations.PatchLmsCollectionResponse:
         r"""Update a collection
 
-        Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body.
+        Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1483,7 +1483,7 @@ class Collection(BaseSDK):
     ) -> operations.PatchLmsCollectionResponse:
         r"""Update a collection
 
-        Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body.
+        Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1980,7 +1980,7 @@ class Collection(BaseSDK):
     ) -> operations.UpdateCommerceCollectionResponse:
         r"""Update a collection
 
-        Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body.
+        Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2083,7 +2083,7 @@ class Collection(BaseSDK):
     ) -> operations.UpdateCommerceCollectionResponse:
         r"""Update a collection
 
-        Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body.
+        Updates the CommerceCollection identified by `id`. Provide the unified CommerceCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2186,7 +2186,7 @@ class Collection(BaseSDK):
     ) -> operations.UpdateLmsCollectionResponse:
         r"""Update a collection
 
-        Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body.
+        Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2283,7 +2283,7 @@ class Collection(BaseSDK):
     ) -> operations.UpdateLmsCollectionResponse:
         r"""Update a collection
 
-        Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body.
+        Updates the LmsCollection identified by `id`. Provide the unified LmsCollection fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

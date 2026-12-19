@@ -13,7 +13,7 @@
 
 ## create_cdp_destination
 
-Creates a CdpDestination. Provide the unified CdpDestination fields in the request body; they are mapped to the provider's API. Returns the created CdpDestination.
+Creates a CdpDestination. Provide the unified CdpDestination fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpDestination.
 
 ### Example Usage
 
@@ -153,7 +153,7 @@ with UnifiedTo(
 
 ## patch_cdp_destination
 
-Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change in the request body.
+Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -248,7 +248,7 @@ with UnifiedTo(
 
 ## update_cdp_destination
 
-Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change in the request body.
+Updates the CdpDestination identified by `id`. Provide the unified CdpDestination fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 

@@ -43,7 +43,7 @@
 
 ## create_dms_appointment
 
-Creates a DmsAppointment. Provide the unified DmsAppointment fields in the request body; they are mapped to the provider's API. Returns the created DmsAppointment.
+Creates a DmsAppointment. Provide the unified DmsAppointment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsAppointment.
 
 ### Example Usage
 
@@ -63,37 +63,37 @@ with UnifiedTo(
     res = unified_to.dms.create_dms_appointment(request={
         "dms_appointment": {
             "created_at": parse_datetime("2023-10-16T02:56:45.127Z"),
-            "end_at": parse_datetime("2026-05-25T07:36:33.896Z"),
-            "id": "4075ad19-280f-4777-806b-2934b685883e",
+            "end_at": parse_datetime("2026-05-26T03:32:28.520Z"),
+            "id": "1d5fdc6a-9847-4c0b-b874-3b4e6fc7c434",
             "metadata": [],
             "notes": "Soluta conitor timidus confero.",
             "number": "A541909",
             "services": [
                 {
-                    "id": "0e0b6916-2992-439e-be8b-64c640ac9315",
+                    "id": "46d3c4bb-cd77-427b-b939-ffa7c0a53c1e",
                     "name": "Customer concern",
                     "pay_type": shared.PayType.WARRANTY,
                     "technician_user_ids": [],
                 },
                 {
                     "complaint": "Check engine light on",
-                    "id": "52b63186-790b-423b-babb-c094924c1359",
+                    "id": "20e65f71-be8f-40fe-b697-2e7bb7d33593",
                     "name": "Customer concern",
                     "pay_type": shared.PayType.CUSTOMER,
                     "technician_user_ids": [],
                 },
                 {
                     "complaint": "Due for service",
-                    "id": "f7b8ec94-e8c0-4d92-b283-b0ad272f6026",
+                    "id": "e685af4c-d300-4074-8232-d4ffc10016f4",
                     "name": "Customer concern",
                     "pay_type": shared.PayType.CUSTOMER,
                     "technician_user_ids": [],
                 },
             ],
-            "start_at": parse_datetime("2026-05-25T00:36:33.896Z"),
+            "start_at": parse_datetime("2026-05-25T20:32:28.520Z"),
             "status": shared.DmsAppointmentStatus.CANCELLED,
             "transport_type": shared.TransportType.LOANER,
-            "updated_at": parse_datetime("2025-04-16T14:26:29.361Z"),
+            "updated_at": parse_datetime("2025-04-17T01:55:33.824Z"),
         },
         "connection_id": "<id>",
     })
@@ -124,7 +124,7 @@ with UnifiedTo(
 
 ## create_dms_opcode
 
-Creates a DmsOpcode. Provide the unified DmsOpcode fields in the request body; they are mapped to the provider's API. Returns the created DmsOpcode.
+Creates a DmsOpcode. Provide the unified DmsOpcode fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsOpcode.
 
 ### Example Usage
 
@@ -150,7 +150,7 @@ with UnifiedTo(
             "description": "Oil and filter change",
             "estimated_hours": 3.2,
             "flat_rate_hours": 3.5,
-            "id": "ac09728b-9327-44e9-810c-395cbb9ff69e",
+            "id": "4270a98b-e460-4d00-be8c-8679479e5069",
             "is_active": True,
             "labor_rate_amount": 216.0,
             "metadata": [],
@@ -159,7 +159,7 @@ with UnifiedTo(
             "pay_type": shared.DmsOpcodePayType.CUSTOMER,
             "skill_code": "A",
             "type": shared.DmsOpcodeType.LABOR,
-            "updated_at": parse_datetime("2021-11-06T12:56:52.157Z"),
+            "updated_at": parse_datetime("2021-11-06T16:17:04.616Z"),
         },
         "connection_id": "<id>",
     })
@@ -190,7 +190,7 @@ with UnifiedTo(
 
 ## create_dms_part
 
-Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the provider's API. Returns the created DmsPart.
+Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsPart.
 
 ### Example Usage
 
@@ -217,8 +217,8 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-07-02T08:18:03.858Z"),
             "currency": "USD",
             "description": "Cabin filter",
-            "id": "995dd8f2-4f7c-4b11-bb53-50fafb640d9c",
-            "last_sold_at": parse_datetime("2020-11-24T11:28:27.061Z"),
+            "id": "94f988d0-b3bb-4ffe-a61d-993f9de5360d",
+            "last_sold_at": parse_datetime("2020-11-24T12:57:59.860Z"),
             "list_price_amount": 39.61,
             "manufacturer_code": "TOY",
             "max_stock_quantity": 21.0,
@@ -231,7 +231,7 @@ with UnifiedTo(
             "quantity_on_order": 14.0,
             "source_code": "30",
             "trade_price_amount": 29.05,
-            "updated_at": parse_datetime("2023-12-04T09:25:18.017Z"),
+            "updated_at": parse_datetime("2023-12-04T22:16:34.785Z"),
         },
         "connection_id": "<id>",
     })
@@ -262,7 +262,7 @@ with UnifiedTo(
 
 ## create_dms_partsale
 
-Creates a DmsPartsale. Provide the unified DmsPartsale fields in the request body; they are mapped to the provider's API. Returns the created DmsPartsale.
+Creates a DmsPartsale. Provide the unified DmsPartsale fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsPartsale.
 
 ### Example Usage
 
@@ -286,10 +286,10 @@ with UnifiedTo(
             "currency": "USD",
             "discount_amount": 0.0,
             "freight_amount": 0.0,
-            "id": "037f1b5a-bdd8-445f-94db-a4f188edaa19",
+            "id": "0b998ad0-da63-4572-8892-d4896d95505b",
             "lines": [
                 {
-                    "id": "7dc23e59-2ad8-4edc-be74-a57eecf2047a",
+                    "id": "4d0f5888-a2da-4017-8b5a-aec69559dfd2",
                     "pay_type": shared.DmsPartlinePayType.CUSTOMER,
                     "quantity": 5.0,
                     "quantity_ordered": 5.0,
@@ -297,7 +297,7 @@ with UnifiedTo(
                     "unit_price_amount": 98.29,
                 },
                 {
-                    "id": "5dd5424d-5229-4aa8-9004-03de0b0f3c2f",
+                    "id": "d66aaa1a-fb9f-4e45-80e4-a437bd1413fa",
                     "pay_type": shared.DmsPartlinePayType.CUSTOMER,
                     "quantity": 2.0,
                     "quantity_ordered": 2.0,
@@ -305,7 +305,7 @@ with UnifiedTo(
                     "unit_price_amount": 120.45,
                 },
                 {
-                    "id": "09ceec5a-c9ec-4772-ba4d-2fa4af0c2ce4",
+                    "id": "8bc71386-a6f8-4582-afb0-8367170fe479",
                     "pay_type": shared.DmsPartlinePayType.CUSTOMER,
                     "quantity": 3.0,
                     "quantity_ordered": 3.0,
@@ -321,7 +321,7 @@ with UnifiedTo(
             "tax_amount": 68.73,
             "total_amount": 1050.62,
             "type": shared.DmsPartsaleType.SALE,
-            "updated_at": parse_datetime("2026-05-05T20:57:11.242Z"),
+            "updated_at": parse_datetime("2026-05-06T17:01:00.230Z"),
         },
         "connection_id": "<id>",
     })
@@ -352,7 +352,7 @@ with UnifiedTo(
 
 ## create_dms_repairorder
 
-Creates a DmsRepairorder. Provide the unified DmsRepairorder fields in the request body; they are mapped to the provider's API. Returns the created DmsRepairorder.
+Creates a DmsRepairorder. Provide the unified DmsRepairorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsRepairorder.
 
 ### Example Usage
 
@@ -372,23 +372,23 @@ with UnifiedTo(
     res = unified_to.dms.create_dms_repairorder(request={
         "dms_repairorder": {
             "balance_amount": 3193.86,
-            "completed_at": parse_datetime("2026-12-04T15:01:25.498Z"),
+            "completed_at": parse_datetime("2026-12-05T15:04:29.539Z"),
             "created_at": parse_datetime("2022-10-25T15:50:48.007Z"),
             "currency": "USD",
             "discount_amount": 0.0,
             "estimate_amount": 3264.0,
-            "id": "e7e3a3a9-9481-480f-a565-f808bad33d72",
+            "id": "a3417c10-7985-4c56-98bd-796d2e72167f",
             "jobs": [
                 {
                     "actual_hours": 3.6,
                     "cause": "Scheduled maintenance",
                     "complaint": "Due for service",
                     "correction": "Aufero cumque vicinus aptus assumenda quis aptus.",
-                    "id": "46f64ed0-1508-4414-8cdc-1b68f4918a4e",
+                    "id": "a41194ba-0de9-47dd-847f-42ea61685f53",
                     "labor_amount": 681.6,
                     "labors": [
                         {
-                            "id": "779c620c-e81a-4d62-bc38-1596ef7269ef",
+                            "id": "b64e8ecd-62e9-41ec-aec5-a0c951027a75",
                             "pay_type": shared.DmsRepairorderLaborPayType.WARRANTY,
                             "rate_amount": 213.0,
                             "sold_hours": 3.2,
@@ -411,11 +411,11 @@ with UnifiedTo(
                     "cause": "Worn brake pads",
                     "complaint": "Vibration at highway speed",
                     "correction": "Somnus avaritia utroque vulnero ullam ancilla.",
-                    "id": "a6c8116a-26a4-428b-8c35-52b3922ffc73",
+                    "id": "53772465-8e3c-4af6-9653-deee5e9fae33",
                     "labor_amount": 446.4,
                     "labors": [
                         {
-                            "id": "0f807633-7190-476a-a9fc-d35220b7d4ec",
+                            "id": "bd324b42-81c1-432f-916b-6a83bfbba6b7",
                             "pay_type": shared.DmsRepairorderLaborPayType.WARRANTY,
                             "rate_amount": 144.0,
                             "sold_hours": 3.1,
@@ -427,7 +427,7 @@ with UnifiedTo(
                     "number": "B",
                     "parts": [
                         {
-                            "id": "162a4bc5-5948-46d8-849e-c467a7279949",
+                            "id": "53c7f993-4cf4-49c5-8c42-69a392f43d95",
                             "pay_type": shared.DmsPartlinePayType.WARRANTY,
                             "quantity": 4.0,
                             "quantity_ordered": 4.0,
@@ -435,7 +435,7 @@ with UnifiedTo(
                             "unit_price_amount": 222.61,
                         },
                         {
-                            "id": "881dad7c-bc56-4356-b0b5-90a9714ce516",
+                            "id": "7ceccef1-876f-45b9-a667-fd5bbdd44947",
                             "pay_type": shared.DmsPartlinePayType.WARRANTY,
                             "quantity": 2.0,
                             "quantity_ordered": 2.0,
@@ -455,11 +455,11 @@ with UnifiedTo(
                     "cause": "Scheduled maintenance",
                     "complaint": "Noise when braking",
                     "correction": "Degero theca natus.",
-                    "id": "634bfc53-d28e-44d6-b547-9d653a31c225",
+                    "id": "4a286e99-01ef-4970-982e-d992d3cf52aa",
                     "labor_amount": 232.4,
                     "labors": [
                         {
-                            "id": "1d4612ae-5278-4f9b-8cdf-128c054db3f1",
+                            "id": "0dbf61de-e9d9-4dbd-b458-d31f8be60f47",
                             "pay_type": shared.DmsRepairorderLaborPayType.CUSTOMER,
                             "rate_amount": 166.0,
                             "sold_hours": 1.4,
@@ -471,7 +471,7 @@ with UnifiedTo(
                     "number": "C",
                     "parts": [
                         {
-                            "id": "d19d25d6-f2fd-4e22-acbe-e60d4bfd4004",
+                            "id": "dc923220-24ae-4ef7-a38a-bc8afcf4e1d9",
                             "pay_type": shared.DmsPartlinePayType.CUSTOMER,
                             "quantity": 1.0,
                             "quantity_ordered": 1.0,
@@ -479,7 +479,7 @@ with UnifiedTo(
                             "unit_price_amount": 216.02,
                         },
                         {
-                            "id": "c9b07f3a-23d2-4897-9edc-06599a56223f",
+                            "id": "6824bdf5-fde8-42c3-860f-b606048d8b72",
                             "pay_type": shared.DmsPartlinePayType.CUSTOMER,
                             "quantity": 2.0,
                             "quantity_ordered": 2.0,
@@ -502,10 +502,10 @@ with UnifiedTo(
             "odometer_in": 7776.0,
             "odometer_out": 7776.0,
             "odometer_unit": shared.DmsRepairorderOdometerUnit.MILES,
-            "opened_at": parse_datetime("2025-02-20T03:16:41.458Z"),
+            "opened_at": parse_datetime("2025-02-20T16:52:26.286Z"),
             "parts_amount": 1680.8000000000002,
             "pay_type": shared.DmsRepairorderPayType.WARRANTY,
-            "promised_at": parse_datetime("2025-02-21T11:16:41.458Z"),
+            "promised_at": parse_datetime("2025-02-22T00:52:26.286Z"),
             "purchase_order_number": "182743",
             "status": shared.DmsRepairorderStatus.COMPLETED,
             "sublet_amount": 0.0,
@@ -532,7 +532,7 @@ with UnifiedTo(
                 },
             ],
             "transport_type": shared.DmsRepairorderTransportType.LOANER,
-            "updated_at": parse_datetime("2025-12-14T13:56:18.452Z"),
+            "updated_at": parse_datetime("2025-12-15T08:18:01.513Z"),
         },
         "connection_id": "<id>",
     })
@@ -563,7 +563,7 @@ with UnifiedTo(
 
 ## create_dms_vehicle
 
-Creates a DmsVehicle. Provide the unified DmsVehicle fields in the request body; they are mapped to the provider's API. Returns the created DmsVehicle.
+Creates a DmsVehicle. Provide the unified DmsVehicle fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsVehicle.
 
 ### Example Usage
 
@@ -590,7 +590,7 @@ with UnifiedTo(
             "description": "2023 Citroën Silverado",
             "exterior_color": "lavender",
             "fuel_type": shared.FuelType.ELECTRIC,
-            "id": "0faf0f6f-fd1d-4913-9d4a-66390c716183",
+            "id": "ec83168a-fdd3-4ec1-a30d-c5b581e7df02",
             "image_urls": [
                 "https://picsum.photos/seed/tOUr5K/1358/1877",
             ],
@@ -630,7 +630,7 @@ with UnifiedTo(
             "transmission": "Manual",
             "trim": "Base",
             "type": shared.DmsVehicleType.SUV,
-            "updated_at": parse_datetime("2023-11-13T11:26:26.088Z"),
+            "updated_at": parse_datetime("2023-11-13T22:54:31.778Z"),
             "vin": "C29ZDU474DDR70955",
             "warranty_expires_at": parse_datetime("2022-03-28T09:10:09.889Z"),
             "year": 2023.0,
@@ -664,7 +664,7 @@ with UnifiedTo(
 
 ## create_dms_vehiclesale
 
-Creates a DmsVehiclesale. Provide the unified DmsVehiclesale fields in the request body; they are mapped to the provider's API. Returns the created DmsVehiclesale.
+Creates a DmsVehiclesale. Provide the unified DmsVehiclesale fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsVehiclesale.
 
 ### Example Usage
 
@@ -702,7 +702,7 @@ with UnifiedTo(
             ],
             "finance": {
                 "financed_amount": 0.0,
-                "first_payment_at": parse_datetime("2022-08-23T22:28:52.667Z"),
+                "first_payment_at": parse_datetime("2022-08-24T07:06:53.858Z"),
                 "interest_rate": 6.68,
                 "lender_name": "Mueller, Yundt and Murray Financial",
                 "payment_amount": 339.0,
@@ -710,7 +710,7 @@ with UnifiedTo(
                 "term_months": 72.0,
             },
             "finance_type": shared.FinanceType.FINANCE,
-            "id": "c72a039d-a63a-4716-a700-c34d027a50a2",
+            "id": "949e21fd-e10a-4492-bdf1-91934485b681",
             "metadata": [],
             "number": "D84591",
             "products": [
@@ -735,7 +735,7 @@ with UnifiedTo(
                 },
             ],
             "rebate_amount": 500.0,
-            "sold_at": parse_datetime("2022-08-22T07:13:18.380Z"),
+            "sold_at": parse_datetime("2022-08-22T15:51:19.571Z"),
             "source": "Website",
             "status": shared.DmsVehiclesaleStatus.SOLD,
             "tax_amount": 0.0,
@@ -749,7 +749,7 @@ with UnifiedTo(
             "total_amount": 7891.0,
             "trade_ins": [],
             "type": shared.DmsVehiclesaleType.RETAIL,
-            "updated_at": parse_datetime("2025-05-02T18:41:07.956Z"),
+            "updated_at": parse_datetime("2025-05-03T13:04:01.165Z"),
             "vehicles": [],
         },
         "connection_id": "<id>",
@@ -1432,7 +1432,7 @@ with UnifiedTo(
 
 ## patch_dms_appointment
 
-Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body.
+Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1452,37 +1452,37 @@ with UnifiedTo(
     res = unified_to.dms.patch_dms_appointment(request={
         "dms_appointment": {
             "created_at": parse_datetime("2023-10-16T02:56:45.127Z"),
-            "end_at": parse_datetime("2026-05-25T07:36:33.906Z"),
-            "id": "d4797904-a4ac-4a44-aeb6-bc008d29d9fe",
+            "end_at": parse_datetime("2026-05-26T03:32:28.530Z"),
+            "id": "d93cc656-8d50-47e7-891f-348b1285be17",
             "metadata": [],
             "notes": "Soluta conitor timidus confero.",
             "number": "A541909",
             "services": [
                 {
-                    "id": "0856d5f8-419c-47a0-a2eb-bdb084324b86",
+                    "id": "17e241f1-17c6-4f09-8fe6-bd1de63879cd",
                     "name": "Customer concern",
                     "pay_type": shared.PayType.WARRANTY,
                     "technician_user_ids": [],
                 },
                 {
                     "complaint": "Check engine light on",
-                    "id": "995cbd9a-01f3-403c-9054-756dc76b2ab4",
+                    "id": "2645209b-69e2-42ce-b279-e238423b9611",
                     "name": "Customer concern",
                     "pay_type": shared.PayType.CUSTOMER,
                     "technician_user_ids": [],
                 },
                 {
                     "complaint": "Due for service",
-                    "id": "dd55c22f-c334-4ed3-b4c1-ed4e2ec6581b",
+                    "id": "ad6f7a9a-c24e-41b7-a70a-d18eddd85c51",
                     "name": "Customer concern",
                     "pay_type": shared.PayType.CUSTOMER,
                     "technician_user_ids": [],
                 },
             ],
-            "start_at": parse_datetime("2026-05-25T00:36:33.906Z"),
+            "start_at": parse_datetime("2026-05-25T20:32:28.530Z"),
             "status": shared.DmsAppointmentStatus.CANCELLED,
             "transport_type": shared.TransportType.LOANER,
-            "updated_at": parse_datetime("2025-04-16T14:26:29.367Z"),
+            "updated_at": parse_datetime("2025-04-17T01:55:33.829Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1514,7 +1514,7 @@ with UnifiedTo(
 
 ## patch_dms_opcode
 
-Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body.
+Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1540,7 +1540,7 @@ with UnifiedTo(
             "description": "Oil and filter change",
             "estimated_hours": 3.2,
             "flat_rate_hours": 3.5,
-            "id": "d6df43e2-10e3-4b27-bc97-e034522ffa67",
+            "id": "5e20f17a-1434-40be-9187-cd02f63dbbd5",
             "is_active": True,
             "labor_rate_amount": 216.0,
             "metadata": [],
@@ -1549,7 +1549,7 @@ with UnifiedTo(
             "pay_type": shared.DmsOpcodePayType.CUSTOMER,
             "skill_code": "A",
             "type": shared.DmsOpcodeType.LABOR,
-            "updated_at": parse_datetime("2021-11-06T12:56:52.158Z"),
+            "updated_at": parse_datetime("2021-11-06T16:17:04.617Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1581,7 +1581,7 @@ with UnifiedTo(
 
 ## patch_dms_part
 
-Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body.
+Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1608,8 +1608,8 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-07-02T08:18:03.858Z"),
             "currency": "USD",
             "description": "Cabin filter",
-            "id": "2d274fad-c028-419e-aeab-cccc42994dca",
-            "last_sold_at": parse_datetime("2020-11-24T11:28:27.062Z"),
+            "id": "8b3b7cf1-ab2f-4411-b903-e7b03ca8572e",
+            "last_sold_at": parse_datetime("2020-11-24T12:57:59.860Z"),
             "list_price_amount": 39.61,
             "manufacturer_code": "TOY",
             "max_stock_quantity": 21.0,
@@ -1622,7 +1622,7 @@ with UnifiedTo(
             "quantity_on_order": 14.0,
             "source_code": "30",
             "trade_price_amount": 29.05,
-            "updated_at": parse_datetime("2023-12-04T09:25:18.023Z"),
+            "updated_at": parse_datetime("2023-12-04T22:16:34.789Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1654,7 +1654,7 @@ with UnifiedTo(
 
 ## patch_dms_partsale
 
-Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body.
+Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1678,10 +1678,10 @@ with UnifiedTo(
             "currency": "USD",
             "discount_amount": 0.0,
             "freight_amount": 0.0,
-            "id": "2307b5bc-fd46-4c51-9544-15586312a5ec",
+            "id": "c1a239c9-87f0-49a1-9406-83a3c3d6a305",
             "lines": [
                 {
-                    "id": "a7f33549-c8d4-4ac9-89b2-481ea95dfd0f",
+                    "id": "8a09fe1f-d779-45c2-bf7e-e89f030f688c",
                     "pay_type": shared.DmsPartlinePayType.CUSTOMER,
                     "quantity": 5.0,
                     "quantity_ordered": 5.0,
@@ -1689,7 +1689,7 @@ with UnifiedTo(
                     "unit_price_amount": 98.29,
                 },
                 {
-                    "id": "428f53e8-b8a9-40f8-8103-c604f189f38d",
+                    "id": "92fc879a-f791-42ad-a911-557b1fd84fb0",
                     "pay_type": shared.DmsPartlinePayType.CUSTOMER,
                     "quantity": 2.0,
                     "quantity_ordered": 2.0,
@@ -1697,7 +1697,7 @@ with UnifiedTo(
                     "unit_price_amount": 120.45,
                 },
                 {
-                    "id": "6f1a34dc-da00-4c57-897b-0b1997facabc",
+                    "id": "10d181c8-26e7-435d-baed-877e44643d48",
                     "pay_type": shared.DmsPartlinePayType.CUSTOMER,
                     "quantity": 3.0,
                     "quantity_ordered": 3.0,
@@ -1713,7 +1713,7 @@ with UnifiedTo(
             "tax_amount": 68.73,
             "total_amount": 1050.62,
             "type": shared.DmsPartsaleType.SALE,
-            "updated_at": parse_datetime("2026-05-05T20:57:11.259Z"),
+            "updated_at": parse_datetime("2026-05-06T17:01:00.244Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1745,7 +1745,7 @@ with UnifiedTo(
 
 ## patch_dms_repairorder
 
-Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change in the request body.
+Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1765,23 +1765,23 @@ with UnifiedTo(
     res = unified_to.dms.patch_dms_repairorder(request={
         "dms_repairorder": {
             "balance_amount": 3193.86,
-            "completed_at": parse_datetime("2026-12-04T15:01:25.528Z"),
+            "completed_at": parse_datetime("2026-12-05T15:04:29.566Z"),
             "created_at": parse_datetime("2022-10-25T15:50:48.007Z"),
             "currency": "USD",
             "discount_amount": 0.0,
             "estimate_amount": 3264.0,
-            "id": "89d9aa33-675e-40dd-9d7c-e61098c24e6b",
+            "id": "e540bb50-1240-40eb-af0b-1d659f67be03",
             "jobs": [
                 {
                     "actual_hours": 3.6,
                     "cause": "Scheduled maintenance",
                     "complaint": "Due for service",
                     "correction": "Aufero cumque vicinus aptus assumenda quis aptus.",
-                    "id": "7482b3e8-8aef-4009-9309-fb599202ab02",
+                    "id": "7117135a-c3bf-4198-8656-6fe275fd18b8",
                     "labor_amount": 681.6,
                     "labors": [
                         {
-                            "id": "e60746bc-3bb0-4cd5-a016-f1317c69fef1",
+                            "id": "a0f7bf52-eb4d-4c72-b95a-aae0c21a63d8",
                             "pay_type": shared.DmsRepairorderLaborPayType.WARRANTY,
                             "rate_amount": 213.0,
                             "sold_hours": 3.2,
@@ -1804,11 +1804,11 @@ with UnifiedTo(
                     "cause": "Worn brake pads",
                     "complaint": "Vibration at highway speed",
                     "correction": "Somnus avaritia utroque vulnero ullam ancilla.",
-                    "id": "ad882580-b68d-4d45-a824-bd7c52dae852",
+                    "id": "eb35a3b0-001f-469f-9633-f03000c6c1f8",
                     "labor_amount": 446.4,
                     "labors": [
                         {
-                            "id": "84b3fcae-c666-43ae-b64d-265956a4548f",
+                            "id": "29eaeb97-d0fa-4148-bd07-9de69327138b",
                             "pay_type": shared.DmsRepairorderLaborPayType.WARRANTY,
                             "rate_amount": 144.0,
                             "sold_hours": 3.1,
@@ -1820,7 +1820,7 @@ with UnifiedTo(
                     "number": "B",
                     "parts": [
                         {
-                            "id": "8de85845-bef9-4cf0-8a34-755de325e382",
+                            "id": "4d63ee60-0939-401e-b6a0-d378b37ba042",
                             "pay_type": shared.DmsPartlinePayType.WARRANTY,
                             "quantity": 4.0,
                             "quantity_ordered": 4.0,
@@ -1828,7 +1828,7 @@ with UnifiedTo(
                             "unit_price_amount": 222.61,
                         },
                         {
-                            "id": "6a85643e-f864-44ab-b221-3cff48364507",
+                            "id": "7420752c-cbbb-43f7-8d08-3a4652e700d1",
                             "pay_type": shared.DmsPartlinePayType.WARRANTY,
                             "quantity": 2.0,
                             "quantity_ordered": 2.0,
@@ -1848,11 +1848,11 @@ with UnifiedTo(
                     "cause": "Scheduled maintenance",
                     "complaint": "Noise when braking",
                     "correction": "Degero theca natus.",
-                    "id": "eae7f162-67c6-49c6-98e9-f639624e2072",
+                    "id": "1cdce9cd-cd23-467b-9221-bc71d930d968",
                     "labor_amount": 232.4,
                     "labors": [
                         {
-                            "id": "ea050fd5-493f-40f4-a426-90e00cdb801e",
+                            "id": "d38ae7e0-2ba1-47f0-b3db-bdcf62c11511",
                             "pay_type": shared.DmsRepairorderLaborPayType.CUSTOMER,
                             "rate_amount": 166.0,
                             "sold_hours": 1.4,
@@ -1864,7 +1864,7 @@ with UnifiedTo(
                     "number": "C",
                     "parts": [
                         {
-                            "id": "7c46e6df-5d5f-45ec-a958-c50fbd36d000",
+                            "id": "f891113b-4368-4ad1-80a9-48201b8cf26d",
                             "pay_type": shared.DmsPartlinePayType.CUSTOMER,
                             "quantity": 1.0,
                             "quantity_ordered": 1.0,
@@ -1872,7 +1872,7 @@ with UnifiedTo(
                             "unit_price_amount": 216.02,
                         },
                         {
-                            "id": "92d103b5-eeb8-4a44-b414-ee8b5a5945a2",
+                            "id": "9b171552-e2a7-4300-8c37-ebbef0bcdfeb",
                             "pay_type": shared.DmsPartlinePayType.CUSTOMER,
                             "quantity": 2.0,
                             "quantity_ordered": 2.0,
@@ -1895,10 +1895,10 @@ with UnifiedTo(
             "odometer_in": 7776.0,
             "odometer_out": 7776.0,
             "odometer_unit": shared.DmsRepairorderOdometerUnit.MILES,
-            "opened_at": parse_datetime("2025-02-20T03:16:41.476Z"),
+            "opened_at": parse_datetime("2025-02-20T16:52:26.301Z"),
             "parts_amount": 1680.8000000000002,
             "pay_type": shared.DmsRepairorderPayType.WARRANTY,
-            "promised_at": parse_datetime("2025-02-21T11:16:41.476Z"),
+            "promised_at": parse_datetime("2025-02-22T00:52:26.301Z"),
             "purchase_order_number": "182743",
             "status": shared.DmsRepairorderStatus.COMPLETED,
             "sublet_amount": 0.0,
@@ -1925,7 +1925,7 @@ with UnifiedTo(
                 },
             ],
             "transport_type": shared.DmsRepairorderTransportType.LOANER,
-            "updated_at": parse_datetime("2025-12-14T13:56:18.475Z"),
+            "updated_at": parse_datetime("2025-12-15T08:18:01.533Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -1957,7 +1957,7 @@ with UnifiedTo(
 
 ## patch_dms_vehicle
 
-Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body.
+Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -1984,7 +1984,7 @@ with UnifiedTo(
             "description": "2023 Citroën Silverado",
             "exterior_color": "lavender",
             "fuel_type": shared.FuelType.ELECTRIC,
-            "id": "40b7983d-fada-42cb-a0e3-eee711611848",
+            "id": "e7e2ffbd-6587-4e02-91c3-b104f5510c33",
             "image_urls": [
                 "https://picsum.photos/seed/tOUr5K/1358/1877",
             ],
@@ -2024,7 +2024,7 @@ with UnifiedTo(
             "transmission": "Manual",
             "trim": "Base",
             "type": shared.DmsVehicleType.SUV,
-            "updated_at": parse_datetime("2023-11-13T11:26:26.097Z"),
+            "updated_at": parse_datetime("2023-11-13T22:54:31.786Z"),
             "vin": "C29ZDU474DDR70955",
             "warranty_expires_at": parse_datetime("2022-03-28T09:10:09.889Z"),
             "year": 2023.0,
@@ -2059,7 +2059,7 @@ with UnifiedTo(
 
 ## patch_dms_vehiclesale
 
-Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change in the request body.
+Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2097,7 +2097,7 @@ with UnifiedTo(
             ],
             "finance": {
                 "financed_amount": 0.0,
-                "first_payment_at": parse_datetime("2022-08-23T22:28:52.676Z"),
+                "first_payment_at": parse_datetime("2022-08-24T07:06:53.866Z"),
                 "interest_rate": 6.68,
                 "lender_name": "Mueller, Yundt and Murray Financial",
                 "payment_amount": 339.0,
@@ -2105,7 +2105,7 @@ with UnifiedTo(
                 "term_months": 72.0,
             },
             "finance_type": shared.FinanceType.FINANCE,
-            "id": "a84dea0e-25a4-4e2c-9db4-338790f3f5c3",
+            "id": "f0f05e06-eda4-480c-8069-ee99d7f0fdd7",
             "metadata": [],
             "number": "D84591",
             "products": [
@@ -2130,7 +2130,7 @@ with UnifiedTo(
                 },
             ],
             "rebate_amount": 500.0,
-            "sold_at": parse_datetime("2022-08-22T07:13:18.389Z"),
+            "sold_at": parse_datetime("2022-08-22T15:51:19.579Z"),
             "source": "Website",
             "status": shared.DmsVehiclesaleStatus.SOLD,
             "tax_amount": 0.0,
@@ -2144,7 +2144,7 @@ with UnifiedTo(
             "total_amount": 7891.0,
             "trade_ins": [],
             "type": shared.DmsVehiclesaleType.RETAIL,
-            "updated_at": parse_datetime("2025-05-02T18:41:07.976Z"),
+            "updated_at": parse_datetime("2025-05-03T13:04:01.183Z"),
             "vehicles": [],
         },
         "connection_id": "<id>",
@@ -2224,7 +2224,7 @@ with UnifiedTo(
 
 ## update_dms_appointment
 
-Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body.
+Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2244,37 +2244,37 @@ with UnifiedTo(
     res = unified_to.dms.update_dms_appointment(request={
         "dms_appointment": {
             "created_at": parse_datetime("2023-10-16T02:56:45.127Z"),
-            "end_at": parse_datetime("2026-05-25T07:36:33.906Z"),
-            "id": "d4797904-a4ac-4a44-aeb6-bc008d29d9fe",
+            "end_at": parse_datetime("2026-05-26T03:32:28.530Z"),
+            "id": "d93cc656-8d50-47e7-891f-348b1285be17",
             "metadata": [],
             "notes": "Soluta conitor timidus confero.",
             "number": "A541909",
             "services": [
                 {
-                    "id": "0856d5f8-419c-47a0-a2eb-bdb084324b86",
+                    "id": "17e241f1-17c6-4f09-8fe6-bd1de63879cd",
                     "name": "Customer concern",
                     "pay_type": shared.PayType.WARRANTY,
                     "technician_user_ids": [],
                 },
                 {
                     "complaint": "Check engine light on",
-                    "id": "995cbd9a-01f3-403c-9054-756dc76b2ab4",
+                    "id": "2645209b-69e2-42ce-b279-e238423b9611",
                     "name": "Customer concern",
                     "pay_type": shared.PayType.CUSTOMER,
                     "technician_user_ids": [],
                 },
                 {
                     "complaint": "Due for service",
-                    "id": "dd55c22f-c334-4ed3-b4c1-ed4e2ec6581b",
+                    "id": "ad6f7a9a-c24e-41b7-a70a-d18eddd85c51",
                     "name": "Customer concern",
                     "pay_type": shared.PayType.CUSTOMER,
                     "technician_user_ids": [],
                 },
             ],
-            "start_at": parse_datetime("2026-05-25T00:36:33.906Z"),
+            "start_at": parse_datetime("2026-05-25T20:32:28.530Z"),
             "status": shared.DmsAppointmentStatus.CANCELLED,
             "transport_type": shared.TransportType.LOANER,
-            "updated_at": parse_datetime("2025-04-16T14:26:29.367Z"),
+            "updated_at": parse_datetime("2025-04-17T01:55:33.829Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2306,7 +2306,7 @@ with UnifiedTo(
 
 ## update_dms_opcode
 
-Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body.
+Updates the DmsOpcode identified by `id`. Provide the unified DmsOpcode fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2332,7 +2332,7 @@ with UnifiedTo(
             "description": "Oil and filter change",
             "estimated_hours": 3.2,
             "flat_rate_hours": 3.5,
-            "id": "d6df43e2-10e3-4b27-bc97-e034522ffa67",
+            "id": "5e20f17a-1434-40be-9187-cd02f63dbbd5",
             "is_active": True,
             "labor_rate_amount": 216.0,
             "metadata": [],
@@ -2341,7 +2341,7 @@ with UnifiedTo(
             "pay_type": shared.DmsOpcodePayType.CUSTOMER,
             "skill_code": "A",
             "type": shared.DmsOpcodeType.LABOR,
-            "updated_at": parse_datetime("2021-11-06T12:56:52.158Z"),
+            "updated_at": parse_datetime("2021-11-06T16:17:04.617Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2373,7 +2373,7 @@ with UnifiedTo(
 
 ## update_dms_part
 
-Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body.
+Updates the DmsPart identified by `id`. Provide the unified DmsPart fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2400,8 +2400,8 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-07-02T08:18:03.858Z"),
             "currency": "USD",
             "description": "Cabin filter",
-            "id": "2d274fad-c028-419e-aeab-cccc42994dca",
-            "last_sold_at": parse_datetime("2020-11-24T11:28:27.062Z"),
+            "id": "8b3b7cf1-ab2f-4411-b903-e7b03ca8572e",
+            "last_sold_at": parse_datetime("2020-11-24T12:57:59.860Z"),
             "list_price_amount": 39.61,
             "manufacturer_code": "TOY",
             "max_stock_quantity": 21.0,
@@ -2414,7 +2414,7 @@ with UnifiedTo(
             "quantity_on_order": 14.0,
             "source_code": "30",
             "trade_price_amount": 29.05,
-            "updated_at": parse_datetime("2023-12-04T09:25:18.023Z"),
+            "updated_at": parse_datetime("2023-12-04T22:16:34.789Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2446,7 +2446,7 @@ with UnifiedTo(
 
 ## update_dms_partsale
 
-Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body.
+Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2470,10 +2470,10 @@ with UnifiedTo(
             "currency": "USD",
             "discount_amount": 0.0,
             "freight_amount": 0.0,
-            "id": "2307b5bc-fd46-4c51-9544-15586312a5ec",
+            "id": "c1a239c9-87f0-49a1-9406-83a3c3d6a305",
             "lines": [
                 {
-                    "id": "a7f33549-c8d4-4ac9-89b2-481ea95dfd0f",
+                    "id": "8a09fe1f-d779-45c2-bf7e-e89f030f688c",
                     "pay_type": shared.DmsPartlinePayType.CUSTOMER,
                     "quantity": 5.0,
                     "quantity_ordered": 5.0,
@@ -2481,7 +2481,7 @@ with UnifiedTo(
                     "unit_price_amount": 98.29,
                 },
                 {
-                    "id": "428f53e8-b8a9-40f8-8103-c604f189f38d",
+                    "id": "92fc879a-f791-42ad-a911-557b1fd84fb0",
                     "pay_type": shared.DmsPartlinePayType.CUSTOMER,
                     "quantity": 2.0,
                     "quantity_ordered": 2.0,
@@ -2489,7 +2489,7 @@ with UnifiedTo(
                     "unit_price_amount": 120.45,
                 },
                 {
-                    "id": "6f1a34dc-da00-4c57-897b-0b1997facabc",
+                    "id": "10d181c8-26e7-435d-baed-877e44643d48",
                     "pay_type": shared.DmsPartlinePayType.CUSTOMER,
                     "quantity": 3.0,
                     "quantity_ordered": 3.0,
@@ -2505,7 +2505,7 @@ with UnifiedTo(
             "tax_amount": 68.73,
             "total_amount": 1050.62,
             "type": shared.DmsPartsaleType.SALE,
-            "updated_at": parse_datetime("2026-05-05T20:57:11.259Z"),
+            "updated_at": parse_datetime("2026-05-06T17:01:00.244Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2537,7 +2537,7 @@ with UnifiedTo(
 
 ## update_dms_repairorder
 
-Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change in the request body.
+Updates the DmsRepairorder identified by `id`. Provide the unified DmsRepairorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2557,23 +2557,23 @@ with UnifiedTo(
     res = unified_to.dms.update_dms_repairorder(request={
         "dms_repairorder": {
             "balance_amount": 3193.86,
-            "completed_at": parse_datetime("2026-12-04T15:01:25.528Z"),
+            "completed_at": parse_datetime("2026-12-05T15:04:29.566Z"),
             "created_at": parse_datetime("2022-10-25T15:50:48.007Z"),
             "currency": "USD",
             "discount_amount": 0.0,
             "estimate_amount": 3264.0,
-            "id": "89d9aa33-675e-40dd-9d7c-e61098c24e6b",
+            "id": "e540bb50-1240-40eb-af0b-1d659f67be03",
             "jobs": [
                 {
                     "actual_hours": 3.6,
                     "cause": "Scheduled maintenance",
                     "complaint": "Due for service",
                     "correction": "Aufero cumque vicinus aptus assumenda quis aptus.",
-                    "id": "7482b3e8-8aef-4009-9309-fb599202ab02",
+                    "id": "7117135a-c3bf-4198-8656-6fe275fd18b8",
                     "labor_amount": 681.6,
                     "labors": [
                         {
-                            "id": "e60746bc-3bb0-4cd5-a016-f1317c69fef1",
+                            "id": "a0f7bf52-eb4d-4c72-b95a-aae0c21a63d8",
                             "pay_type": shared.DmsRepairorderLaborPayType.WARRANTY,
                             "rate_amount": 213.0,
                             "sold_hours": 3.2,
@@ -2596,11 +2596,11 @@ with UnifiedTo(
                     "cause": "Worn brake pads",
                     "complaint": "Vibration at highway speed",
                     "correction": "Somnus avaritia utroque vulnero ullam ancilla.",
-                    "id": "ad882580-b68d-4d45-a824-bd7c52dae852",
+                    "id": "eb35a3b0-001f-469f-9633-f03000c6c1f8",
                     "labor_amount": 446.4,
                     "labors": [
                         {
-                            "id": "84b3fcae-c666-43ae-b64d-265956a4548f",
+                            "id": "29eaeb97-d0fa-4148-bd07-9de69327138b",
                             "pay_type": shared.DmsRepairorderLaborPayType.WARRANTY,
                             "rate_amount": 144.0,
                             "sold_hours": 3.1,
@@ -2612,7 +2612,7 @@ with UnifiedTo(
                     "number": "B",
                     "parts": [
                         {
-                            "id": "8de85845-bef9-4cf0-8a34-755de325e382",
+                            "id": "4d63ee60-0939-401e-b6a0-d378b37ba042",
                             "pay_type": shared.DmsPartlinePayType.WARRANTY,
                             "quantity": 4.0,
                             "quantity_ordered": 4.0,
@@ -2620,7 +2620,7 @@ with UnifiedTo(
                             "unit_price_amount": 222.61,
                         },
                         {
-                            "id": "6a85643e-f864-44ab-b221-3cff48364507",
+                            "id": "7420752c-cbbb-43f7-8d08-3a4652e700d1",
                             "pay_type": shared.DmsPartlinePayType.WARRANTY,
                             "quantity": 2.0,
                             "quantity_ordered": 2.0,
@@ -2640,11 +2640,11 @@ with UnifiedTo(
                     "cause": "Scheduled maintenance",
                     "complaint": "Noise when braking",
                     "correction": "Degero theca natus.",
-                    "id": "eae7f162-67c6-49c6-98e9-f639624e2072",
+                    "id": "1cdce9cd-cd23-467b-9221-bc71d930d968",
                     "labor_amount": 232.4,
                     "labors": [
                         {
-                            "id": "ea050fd5-493f-40f4-a426-90e00cdb801e",
+                            "id": "d38ae7e0-2ba1-47f0-b3db-bdcf62c11511",
                             "pay_type": shared.DmsRepairorderLaborPayType.CUSTOMER,
                             "rate_amount": 166.0,
                             "sold_hours": 1.4,
@@ -2656,7 +2656,7 @@ with UnifiedTo(
                     "number": "C",
                     "parts": [
                         {
-                            "id": "7c46e6df-5d5f-45ec-a958-c50fbd36d000",
+                            "id": "f891113b-4368-4ad1-80a9-48201b8cf26d",
                             "pay_type": shared.DmsPartlinePayType.CUSTOMER,
                             "quantity": 1.0,
                             "quantity_ordered": 1.0,
@@ -2664,7 +2664,7 @@ with UnifiedTo(
                             "unit_price_amount": 216.02,
                         },
                         {
-                            "id": "92d103b5-eeb8-4a44-b414-ee8b5a5945a2",
+                            "id": "9b171552-e2a7-4300-8c37-ebbef0bcdfeb",
                             "pay_type": shared.DmsPartlinePayType.CUSTOMER,
                             "quantity": 2.0,
                             "quantity_ordered": 2.0,
@@ -2687,10 +2687,10 @@ with UnifiedTo(
             "odometer_in": 7776.0,
             "odometer_out": 7776.0,
             "odometer_unit": shared.DmsRepairorderOdometerUnit.MILES,
-            "opened_at": parse_datetime("2025-02-20T03:16:41.476Z"),
+            "opened_at": parse_datetime("2025-02-20T16:52:26.301Z"),
             "parts_amount": 1680.8000000000002,
             "pay_type": shared.DmsRepairorderPayType.WARRANTY,
-            "promised_at": parse_datetime("2025-02-21T11:16:41.476Z"),
+            "promised_at": parse_datetime("2025-02-22T00:52:26.301Z"),
             "purchase_order_number": "182743",
             "status": shared.DmsRepairorderStatus.COMPLETED,
             "sublet_amount": 0.0,
@@ -2717,7 +2717,7 @@ with UnifiedTo(
                 },
             ],
             "transport_type": shared.DmsRepairorderTransportType.LOANER,
-            "updated_at": parse_datetime("2025-12-14T13:56:18.475Z"),
+            "updated_at": parse_datetime("2025-12-15T08:18:01.533Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -2749,7 +2749,7 @@ with UnifiedTo(
 
 ## update_dms_vehicle
 
-Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body.
+Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2776,7 +2776,7 @@ with UnifiedTo(
             "description": "2023 Citroën Silverado",
             "exterior_color": "lavender",
             "fuel_type": shared.FuelType.ELECTRIC,
-            "id": "40b7983d-fada-42cb-a0e3-eee711611848",
+            "id": "e7e2ffbd-6587-4e02-91c3-b104f5510c33",
             "image_urls": [
                 "https://picsum.photos/seed/tOUr5K/1358/1877",
             ],
@@ -2816,7 +2816,7 @@ with UnifiedTo(
             "transmission": "Manual",
             "trim": "Base",
             "type": shared.DmsVehicleType.SUV,
-            "updated_at": parse_datetime("2023-11-13T11:26:26.097Z"),
+            "updated_at": parse_datetime("2023-11-13T22:54:31.786Z"),
             "vin": "C29ZDU474DDR70955",
             "warranty_expires_at": parse_datetime("2022-03-28T09:10:09.889Z"),
             "year": 2023.0,
@@ -2851,7 +2851,7 @@ with UnifiedTo(
 
 ## update_dms_vehiclesale
 
-Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change in the request body.
+Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -2889,7 +2889,7 @@ with UnifiedTo(
             ],
             "finance": {
                 "financed_amount": 0.0,
-                "first_payment_at": parse_datetime("2022-08-23T22:28:52.676Z"),
+                "first_payment_at": parse_datetime("2022-08-24T07:06:53.866Z"),
                 "interest_rate": 6.68,
                 "lender_name": "Mueller, Yundt and Murray Financial",
                 "payment_amount": 339.0,
@@ -2897,7 +2897,7 @@ with UnifiedTo(
                 "term_months": 72.0,
             },
             "finance_type": shared.FinanceType.FINANCE,
-            "id": "a84dea0e-25a4-4e2c-9db4-338790f3f5c3",
+            "id": "f0f05e06-eda4-480c-8069-ee99d7f0fdd7",
             "metadata": [],
             "number": "D84591",
             "products": [
@@ -2922,7 +2922,7 @@ with UnifiedTo(
                 },
             ],
             "rebate_amount": 500.0,
-            "sold_at": parse_datetime("2022-08-22T07:13:18.389Z"),
+            "sold_at": parse_datetime("2022-08-22T15:51:19.579Z"),
             "source": "Website",
             "status": shared.DmsVehiclesaleStatus.SOLD,
             "tax_amount": 0.0,
@@ -2936,7 +2936,7 @@ with UnifiedTo(
             "total_amount": 7891.0,
             "trade_ins": [],
             "type": shared.DmsVehiclesaleType.RETAIL,
-            "updated_at": parse_datetime("2025-05-02T18:41:07.976Z"),
+            "updated_at": parse_datetime("2025-05-03T13:04:01.183Z"),
             "vehicles": [],
         },
         "connection_id": "<id>",

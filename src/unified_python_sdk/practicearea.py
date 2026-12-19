@@ -24,7 +24,7 @@ class Practicearea(BaseSDK):
     ) -> operations.CreateLegalPracticeareaResponse:
         r"""Create a practicearea
 
-        Creates a LegalPracticearea. Provide the unified LegalPracticearea fields in the request body; they are mapped to the provider's API. Returns the created LegalPracticearea.
+        Creates a LegalPracticearea. Provide the unified LegalPracticearea fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalPracticearea.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -127,7 +127,7 @@ class Practicearea(BaseSDK):
     ) -> operations.CreateLegalPracticeareaResponse:
         r"""Create a practicearea
 
-        Creates a LegalPracticearea. Provide the unified LegalPracticearea fields in the request body; they are mapped to the provider's API. Returns the created LegalPracticearea.
+        Creates a LegalPracticearea. Provide the unified LegalPracticearea fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalPracticearea.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -606,7 +606,7 @@ class Practicearea(BaseSDK):
     ) -> operations.PatchLegalPracticeareaResponse:
         r"""Update a practicearea
 
-        Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body.
+        Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -707,7 +707,7 @@ class Practicearea(BaseSDK):
     ) -> operations.PatchLegalPracticeareaResponse:
         r"""Update a practicearea
 
-        Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body.
+        Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1010,7 +1010,7 @@ class Practicearea(BaseSDK):
     ) -> operations.UpdateLegalPracticeareaResponse:
         r"""Update a practicearea
 
-        Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body.
+        Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1113,7 +1113,7 @@ class Practicearea(BaseSDK):
     ) -> operations.UpdateLegalPracticeareaResponse:
         r"""Update a practicearea
 
-        Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body.
+        Updates the LegalPracticearea identified by `id`. Provide the unified LegalPracticearea fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

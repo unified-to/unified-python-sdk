@@ -13,7 +13,7 @@
 
 ## create_property_prospect
 
-Creates a PropertyProspect. Provide the unified PropertyProspect fields in the request body; they are mapped to the provider's API. Returns the created PropertyProspect.
+Creates a PropertyProspect. Provide the unified PropertyProspect fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyProspect.
 
 ### Example Usage
 
@@ -42,7 +42,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Kristian",
-            "id": "8ab312aa-d246-4ed3-a00a-5084859a51e4",
+            "id": "049b34bd-27cb-4346-b4e9-643ea2ca6b70",
             "last_name": "Howe",
             "max_rent_amount": 1113.0,
             "metadata": [],
@@ -55,7 +55,7 @@ with UnifiedTo(
                     "type": shared.PropertyTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2026-11-12T19:03:40.058Z"),
+            "updated_at": parse_datetime("2026-11-13T18:56:40.574Z"),
         },
         "connection_id": "<id>",
     })
@@ -179,7 +179,7 @@ with UnifiedTo(
 
 ## patch_property_prospect
 
-Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body.
+Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -208,7 +208,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Kristian",
-            "id": "54a3c5d0-968e-4831-a85d-f664041b8b00",
+            "id": "9e7033d7-de99-4f19-9fde-242dcfcc55b0",
             "last_name": "Howe",
             "max_rent_amount": 1113.0,
             "metadata": [],
@@ -221,7 +221,7 @@ with UnifiedTo(
                     "type": shared.PropertyTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2026-11-12T19:03:40.067Z"),
+            "updated_at": parse_datetime("2026-11-13T18:56:40.581Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -300,7 +300,7 @@ with UnifiedTo(
 
 ## update_property_prospect
 
-Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body.
+Updates the PropertyProspect identified by `id`. Provide the unified PropertyProspect fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -329,7 +329,7 @@ with UnifiedTo(
                 },
             ],
             "first_name": "Kristian",
-            "id": "54a3c5d0-968e-4831-a85d-f664041b8b00",
+            "id": "9e7033d7-de99-4f19-9fde-242dcfcc55b0",
             "last_name": "Howe",
             "max_rent_amount": 1113.0,
             "metadata": [],
@@ -342,7 +342,7 @@ with UnifiedTo(
                     "type": shared.PropertyTelephoneType.MOBILE,
                 },
             ],
-            "updated_at": parse_datetime("2026-11-12T19:03:40.067Z"),
+            "updated_at": parse_datetime("2026-11-13T18:56:40.581Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

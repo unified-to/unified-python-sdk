@@ -13,7 +13,7 @@
 
 ## create_shipping_shipment
 
-Creates a ShippingShipment. Provide the unified ShippingShipment fields in the request body; they are mapped to the provider's API. Returns the created ShippingShipment.
+Creates a ShippingShipment. Provide the unified ShippingShipment fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ShippingShipment.
 
 ### Example Usage
 
@@ -33,7 +33,7 @@ with UnifiedTo(
     res = unified_to.shipment.create_shipping_shipment(request={
         "shipping_shipment": {
             "created_at": parse_datetime("2022-09-12T03:11:28.960Z"),
-            "id": "fc38b4ee-a81a-4654-8d9f-5dca20f6a6d6",
+            "id": "7e8ea5c8-0dc2-4d61-8703-bbbb54226751",
             "is_return": False,
             "lineitems": [],
             "metadata": [],
@@ -43,7 +43,7 @@ with UnifiedTo(
             "service_code": "OVERNIGHT",
             "shipped_at": parse_datetime("2022-09-12T07:26:48.479Z"),
             "status": shared.ShippingShipmentStatus.DELIVERED,
-            "updated_at": parse_datetime("2022-11-17T18:16:15.390Z"),
+            "updated_at": parse_datetime("2022-11-17T19:18:31.505Z"),
         },
         "connection_id": "<id>",
     })
@@ -167,7 +167,7 @@ with UnifiedTo(
 
 ## patch_shipping_shipment
 
-Updates the ShippingShipment identified by `id`. Provide the unified ShippingShipment fields to change in the request body.
+Updates the ShippingShipment identified by `id`. Provide the unified ShippingShipment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -187,7 +187,7 @@ with UnifiedTo(
     res = unified_to.shipment.patch_shipping_shipment(request={
         "shipping_shipment": {
             "created_at": parse_datetime("2022-09-12T03:11:28.960Z"),
-            "id": "f763e3b4-b868-4657-b83e-0e5cdfdd5497",
+            "id": "7dfe10ad-2c68-4f85-bf96-6d6236bc8bfc",
             "is_return": False,
             "lineitems": [],
             "metadata": [],
@@ -197,7 +197,7 @@ with UnifiedTo(
             "service_code": "OVERNIGHT",
             "shipped_at": parse_datetime("2022-09-12T07:26:48.479Z"),
             "status": shared.ShippingShipmentStatus.DELIVERED,
-            "updated_at": parse_datetime("2022-11-17T18:16:15.391Z"),
+            "updated_at": parse_datetime("2022-11-17T19:18:31.507Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -276,7 +276,7 @@ with UnifiedTo(
 
 ## update_shipping_shipment
 
-Updates the ShippingShipment identified by `id`. Provide the unified ShippingShipment fields to change in the request body.
+Updates the ShippingShipment identified by `id`. Provide the unified ShippingShipment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -296,7 +296,7 @@ with UnifiedTo(
     res = unified_to.shipment.update_shipping_shipment(request={
         "shipping_shipment": {
             "created_at": parse_datetime("2022-09-12T03:11:28.960Z"),
-            "id": "f763e3b4-b868-4657-b83e-0e5cdfdd5497",
+            "id": "7dfe10ad-2c68-4f85-bf96-6d6236bc8bfc",
             "is_return": False,
             "lineitems": [],
             "metadata": [],
@@ -306,7 +306,7 @@ with UnifiedTo(
             "service_code": "OVERNIGHT",
             "shipped_at": parse_datetime("2022-09-12T07:26:48.479Z"),
             "status": shared.ShippingShipmentStatus.DELIVERED,
-            "updated_at": parse_datetime("2022-11-17T18:16:15.391Z"),
+            "updated_at": parse_datetime("2022-11-17T19:18:31.507Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

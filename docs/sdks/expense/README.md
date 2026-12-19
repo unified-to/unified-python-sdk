@@ -19,7 +19,7 @@
 
 ## create_accounting_expense
 
-Creates a AccountingExpense. Provide the unified AccountingExpense fields in the request body; they are mapped to the provider's API. Returns the created AccountingExpense.
+Creates a AccountingExpense. Provide the unified AccountingExpense fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingExpense.
 
 ### Example Usage
 
@@ -41,13 +41,13 @@ with UnifiedTo(
             "attachments": [
                 {
                     "download_url": "https://avaricious-larva.biz",
-                    "id": "04e47089-1359-43ca-9d84-6ba536174d1b",
+                    "id": "9b6f55b4-738c-44b7-a82a-bbf8d9be8abd",
                     "mime_type": "application/pdf",
                     "name": "receipt-9696.pdf",
                 },
                 {
                     "download_url": "https://precious-comparison.net/",
-                    "id": "2b832e0b-c72c-4bdc-a7f3-bc95b67a117e",
+                    "id": "161c7aed-b933-4b00-88a6-909c9eafa32c",
                     "mime_type": "application/pdf",
                     "name": "receipt-9696-1.pdf",
                 },
@@ -56,10 +56,10 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-06-11T03:39:37.305Z"),
             "currency": "GBP",
             "external_number": "EXP-38303",
-            "id": "8fc02d4a-9c40-4102-bb89-582e40cc4465",
+            "id": "442ba87e-a45c-4865-ac90-b388d49e338a",
             "lineitems": [
                 {
-                    "id": "e1e17ebd-3b5b-402a-af18-0a0677c29fc2",
+                    "id": "eb3e0ebb-1bac-44bd-b97d-8b6e4a2593a0",
                     "item_name": "Client dinner",
                     "tax_amount": 0.0,
                     "total_amount": 364.74,
@@ -67,7 +67,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "f2ff64c1-2cff-46ca-ab34-0ac42bf2d25a",
+                    "id": "aa70bee5-4125-4537-9491-4b890da79d89",
                     "item_name": "Client dinner",
                     "tax_amount": 0.0,
                     "total_amount": 258.35,
@@ -75,7 +75,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "277db072-7378-44b2-8a46-ec8b1934605f",
+                    "id": "381fda44-41e2-4c0f-b5fd-ec75ddd1963d",
                     "item_name": "Conference ticket",
                     "notes": "Sint spiculum carcer ago charisma.",
                     "tax_amount": 0.0,
@@ -84,7 +84,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "62d84b0c-7ff3-4955-a817-415ca83022f0",
+                    "id": "5cb2832f-db79-4b79-aa0a-6dc7ad5963cc",
                     "item_name": "Hotel",
                     "tax_amount": 0.0,
                     "total_amount": 157.04,
@@ -92,7 +92,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "ed40b337-7c48-4673-b3c9-a6985e4238ce",
+                    "id": "64d7dba0-601d-4339-8b59-5eaa7d734942",
                     "item_name": "Hotel",
                     "tax_amount": 0.0,
                     "total_amount": 164.02,
@@ -108,7 +108,7 @@ with UnifiedTo(
             "tax_amount": 0.0,
             "total_amount": 972.29,
             "type": shared.AccountingExpenseType.COMPANY,
-            "updated_at": parse_datetime("2020-09-04T09:05:05.492Z"),
+            "updated_at": parse_datetime("2020-09-04T09:57:12.506Z"),
         },
         "connection_id": "<id>",
     })
@@ -139,7 +139,7 @@ with UnifiedTo(
 
 ## create_legal_expense
 
-Creates a LegalExpense. Provide the unified LegalExpense fields in the request body; they are mapped to the provider's API. Returns the created LegalExpense.
+Creates a LegalExpense. Provide the unified LegalExpense fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalExpense.
 
 ### Example Usage
 
@@ -162,7 +162,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-11-08T00:41:42.356Z"),
             "currency": "GBP",
             "description": "Nihil sono villa voluptate cohibeo quas volo succurro.",
-            "id": "bb9c485f-19ce-42ef-840e-f5006e0720e3",
+            "id": "7450cf24-f3af-4a35-a2fb-fd46fa6100bd",
             "incurred_at": parse_datetime("2020-11-08T00:41:42.356Z"),
             "is_billed": False,
             "metadata": [],
@@ -170,7 +170,7 @@ with UnifiedTo(
             "quantity": 3.0,
             "total_amount": 300.0,
             "type": shared.LegalExpenseType.OTHER,
-            "updated_at": parse_datetime("2024-05-03T00:31:08.510Z"),
+            "updated_at": parse_datetime("2024-05-03T14:21:14.037Z"),
         },
         "connection_id": "<id>",
     })
@@ -387,7 +387,7 @@ with UnifiedTo(
 
 ## patch_accounting_expense
 
-Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body.
+Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -409,13 +409,13 @@ with UnifiedTo(
             "attachments": [
                 {
                     "download_url": "https://avaricious-larva.biz",
-                    "id": "bc14b8c7-6d04-4ba1-946a-2abb680befa2",
+                    "id": "19771ab8-c9ed-44d4-89d2-1c3fd52046e5",
                     "mime_type": "application/pdf",
                     "name": "receipt-9696.pdf",
                 },
                 {
                     "download_url": "https://precious-comparison.net/",
-                    "id": "9fd917d1-670b-413e-9730-d12604910fbe",
+                    "id": "362a3ea2-d69f-4e35-98a3-05053f1ff3d9",
                     "mime_type": "application/pdf",
                     "name": "receipt-9696-1.pdf",
                 },
@@ -424,10 +424,10 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-06-11T03:39:37.305Z"),
             "currency": "GBP",
             "external_number": "EXP-38303",
-            "id": "956bee49-ee59-469b-bfaa-3e6608d6f6c5",
+            "id": "651b5ed0-566a-4e56-8077-1d915733ddfb",
             "lineitems": [
                 {
-                    "id": "f4b5d704-8107-4115-b6aa-2d66bd6d658e",
+                    "id": "187c2415-a0c2-45f5-ac84-2adca4ef5e7a",
                     "item_name": "Client dinner",
                     "tax_amount": 0.0,
                     "total_amount": 364.74,
@@ -435,7 +435,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "bca7364d-c048-40de-b4e4-28db90be4b8c",
+                    "id": "7ab0face-78d0-497d-8088-71dab4e1102d",
                     "item_name": "Client dinner",
                     "tax_amount": 0.0,
                     "total_amount": 258.35,
@@ -443,7 +443,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "82f716d5-7ff1-4640-a6bc-875e61483eef",
+                    "id": "5f6d3b8b-89b4-42be-9a4e-c5d0cda0929f",
                     "item_name": "Conference ticket",
                     "notes": "Sint spiculum carcer ago charisma.",
                     "tax_amount": 0.0,
@@ -452,7 +452,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "8fa4c619-7ce4-450f-a777-4af46e237dab",
+                    "id": "feec5ab0-40d5-4d5b-a2d6-3f704d3b1e55",
                     "item_name": "Hotel",
                     "tax_amount": 0.0,
                     "total_amount": 157.04,
@@ -460,7 +460,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "25f7eaa2-3a32-4d75-9444-b829aec91ca1",
+                    "id": "1ca7d707-c4b3-46ef-9e1e-a028b7205896",
                     "item_name": "Hotel",
                     "tax_amount": 0.0,
                     "total_amount": 164.02,
@@ -476,7 +476,7 @@ with UnifiedTo(
             "tax_amount": 0.0,
             "total_amount": 972.29,
             "type": shared.AccountingExpenseType.COMPANY,
-            "updated_at": parse_datetime("2020-09-04T09:05:05.492Z"),
+            "updated_at": parse_datetime("2020-09-04T09:57:12.506Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -508,7 +508,7 @@ with UnifiedTo(
 
 ## patch_legal_expense
 
-Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body.
+Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -531,7 +531,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-11-08T00:41:42.356Z"),
             "currency": "GBP",
             "description": "Nihil sono villa voluptate cohibeo quas volo succurro.",
-            "id": "27138a46-82de-44f8-ac83-7d50ae4f68f3",
+            "id": "100a75d3-543c-4663-adea-21d25acf40a3",
             "incurred_at": parse_datetime("2020-11-08T00:41:42.356Z"),
             "is_billed": False,
             "metadata": [],
@@ -539,7 +539,7 @@ with UnifiedTo(
             "quantity": 3.0,
             "total_amount": 300.0,
             "type": shared.LegalExpenseType.OTHER,
-            "updated_at": parse_datetime("2024-05-03T00:31:08.513Z"),
+            "updated_at": parse_datetime("2024-05-03T14:21:14.040Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -665,7 +665,7 @@ with UnifiedTo(
 
 ## update_accounting_expense
 
-Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body.
+Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -687,13 +687,13 @@ with UnifiedTo(
             "attachments": [
                 {
                     "download_url": "https://avaricious-larva.biz",
-                    "id": "bc14b8c7-6d04-4ba1-946a-2abb680befa2",
+                    "id": "19771ab8-c9ed-44d4-89d2-1c3fd52046e5",
                     "mime_type": "application/pdf",
                     "name": "receipt-9696.pdf",
                 },
                 {
                     "download_url": "https://precious-comparison.net/",
-                    "id": "9fd917d1-670b-413e-9730-d12604910fbe",
+                    "id": "362a3ea2-d69f-4e35-98a3-05053f1ff3d9",
                     "mime_type": "application/pdf",
                     "name": "receipt-9696-1.pdf",
                 },
@@ -702,10 +702,10 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-06-11T03:39:37.305Z"),
             "currency": "GBP",
             "external_number": "EXP-38303",
-            "id": "956bee49-ee59-469b-bfaa-3e6608d6f6c5",
+            "id": "651b5ed0-566a-4e56-8077-1d915733ddfb",
             "lineitems": [
                 {
-                    "id": "f4b5d704-8107-4115-b6aa-2d66bd6d658e",
+                    "id": "187c2415-a0c2-45f5-ac84-2adca4ef5e7a",
                     "item_name": "Client dinner",
                     "tax_amount": 0.0,
                     "total_amount": 364.74,
@@ -713,7 +713,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "bca7364d-c048-40de-b4e4-28db90be4b8c",
+                    "id": "7ab0face-78d0-497d-8088-71dab4e1102d",
                     "item_name": "Client dinner",
                     "tax_amount": 0.0,
                     "total_amount": 258.35,
@@ -721,7 +721,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "82f716d5-7ff1-4640-a6bc-875e61483eef",
+                    "id": "5f6d3b8b-89b4-42be-9a4e-c5d0cda0929f",
                     "item_name": "Conference ticket",
                     "notes": "Sint spiculum carcer ago charisma.",
                     "tax_amount": 0.0,
@@ -730,7 +730,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "8fa4c619-7ce4-450f-a777-4af46e237dab",
+                    "id": "feec5ab0-40d5-4d5b-a2d6-3f704d3b1e55",
                     "item_name": "Hotel",
                     "tax_amount": 0.0,
                     "total_amount": 157.04,
@@ -738,7 +738,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "25f7eaa2-3a32-4d75-9444-b829aec91ca1",
+                    "id": "1ca7d707-c4b3-46ef-9e1e-a028b7205896",
                     "item_name": "Hotel",
                     "tax_amount": 0.0,
                     "total_amount": 164.02,
@@ -754,7 +754,7 @@ with UnifiedTo(
             "tax_amount": 0.0,
             "total_amount": 972.29,
             "type": shared.AccountingExpenseType.COMPANY,
-            "updated_at": parse_datetime("2020-09-04T09:05:05.492Z"),
+            "updated_at": parse_datetime("2020-09-04T09:57:12.506Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -786,7 +786,7 @@ with UnifiedTo(
 
 ## update_legal_expense
 
-Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body.
+Updates the LegalExpense identified by `id`. Provide the unified LegalExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -809,7 +809,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-11-08T00:41:42.356Z"),
             "currency": "GBP",
             "description": "Nihil sono villa voluptate cohibeo quas volo succurro.",
-            "id": "27138a46-82de-44f8-ac83-7d50ae4f68f3",
+            "id": "100a75d3-543c-4663-adea-21d25acf40a3",
             "incurred_at": parse_datetime("2020-11-08T00:41:42.356Z"),
             "is_billed": False,
             "metadata": [],
@@ -817,7 +817,7 @@ with UnifiedTo(
             "quantity": 3.0,
             "total_amount": 300.0,
             "type": shared.LegalExpenseType.OTHER,
-            "updated_at": parse_datetime("2024-05-03T00:31:08.513Z"),
+            "updated_at": parse_datetime("2024-05-03T14:21:14.040Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

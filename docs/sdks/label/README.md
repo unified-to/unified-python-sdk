@@ -13,7 +13,7 @@
 
 ## create_shipping_label
 
-Creates a ShippingLabel. Provide the unified ShippingLabel fields in the request body; they are mapped to the provider's API. Returns the created ShippingLabel.
+Creates a ShippingLabel. Provide the unified ShippingLabel fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ShippingLabel.
 
 ### Example Usage
 
@@ -33,17 +33,17 @@ with UnifiedTo(
     res = unified_to.label.create_shipping_label(request={
         "shipping_label": {
             "created_at": parse_datetime("2022-11-18T16:45:38.067Z"),
-            "id": "73a7ba7f-095c-4ff1-b5ff-910086b8589d",
+            "id": "b89312ae-394c-43dc-ac39-e742dab6df7a",
             "is_voided": False,
             "label_cost": 40.83653403213248,
             "label_cost_currency": "USD",
             "label_format": shared.LabelFormat.PNG,
-            "label_url": "https://labels.example.com/73a7ba7f-095c-4ff1-b5ff-910086b8589d.pdf",
+            "label_url": "https://labels.example.com/b89312ae-394c-43dc-ac39-e742dab6df7a.pdf",
             "metadata": [],
             "service_code": "GIz",
             "status": shared.ShippingLabelStatus.EXCEPTION,
             "tracking_number": "0FOIBUJ6DZYJ",
-            "updated_at": parse_datetime("2024-05-20T05:57:22.879Z"),
+            "updated_at": parse_datetime("2024-05-20T14:53:16.832Z"),
         },
         "connection_id": "<id>",
     })
@@ -167,7 +167,7 @@ with UnifiedTo(
 
 ## patch_shipping_label
 
-Updates the ShippingLabel identified by `id`. Provide the unified ShippingLabel fields to change in the request body.
+Updates the ShippingLabel identified by `id`. Provide the unified ShippingLabel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -187,17 +187,17 @@ with UnifiedTo(
     res = unified_to.label.patch_shipping_label(request={
         "shipping_label": {
             "created_at": parse_datetime("2022-11-18T16:45:38.067Z"),
-            "id": "cbe062ae-c53f-4e65-804c-96df1954bc7a",
+            "id": "efc1d3d2-eb0e-4fa9-aa4c-48f10d097e10",
             "is_voided": False,
             "label_cost": 40.83653403213248,
             "label_cost_currency": "USD",
             "label_format": shared.LabelFormat.PNG,
-            "label_url": "https://labels.example.com/cbe062ae-c53f-4e65-804c-96df1954bc7a.pdf",
+            "label_url": "https://labels.example.com/efc1d3d2-eb0e-4fa9-aa4c-48f10d097e10.pdf",
             "metadata": [],
             "service_code": "GIz",
             "status": shared.ShippingLabelStatus.EXCEPTION,
             "tracking_number": "0FOIBUJ6DZYJ",
-            "updated_at": parse_datetime("2024-05-20T05:57:22.882Z"),
+            "updated_at": parse_datetime("2024-05-20T14:53:16.834Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -276,7 +276,7 @@ with UnifiedTo(
 
 ## update_shipping_label
 
-Updates the ShippingLabel identified by `id`. Provide the unified ShippingLabel fields to change in the request body.
+Updates the ShippingLabel identified by `id`. Provide the unified ShippingLabel fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -296,17 +296,17 @@ with UnifiedTo(
     res = unified_to.label.update_shipping_label(request={
         "shipping_label": {
             "created_at": parse_datetime("2022-11-18T16:45:38.067Z"),
-            "id": "cbe062ae-c53f-4e65-804c-96df1954bc7a",
+            "id": "efc1d3d2-eb0e-4fa9-aa4c-48f10d097e10",
             "is_voided": False,
             "label_cost": 40.83653403213248,
             "label_cost_currency": "USD",
             "label_format": shared.LabelFormat.PNG,
-            "label_url": "https://labels.example.com/cbe062ae-c53f-4e65-804c-96df1954bc7a.pdf",
+            "label_url": "https://labels.example.com/efc1d3d2-eb0e-4fa9-aa4c-48f10d097e10.pdf",
             "metadata": [],
             "service_code": "GIz",
             "status": shared.ShippingLabelStatus.EXCEPTION,
             "tracking_number": "0FOIBUJ6DZYJ",
-            "updated_at": parse_datetime("2024-05-20T05:57:22.882Z"),
+            "updated_at": parse_datetime("2024-05-20T14:53:16.834Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

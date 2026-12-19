@@ -12,7 +12,7 @@
 
 ## create_dms_vehiclesale
 
-Creates a DmsVehiclesale. Provide the unified DmsVehiclesale fields in the request body; they are mapped to the provider's API. Returns the created DmsVehiclesale.
+Creates a DmsVehiclesale. Provide the unified DmsVehiclesale fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsVehiclesale.
 
 ### Example Usage
 
@@ -50,7 +50,7 @@ with UnifiedTo(
             ],
             "finance": {
                 "financed_amount": 0.0,
-                "first_payment_at": parse_datetime("2022-08-23T22:28:52.667Z"),
+                "first_payment_at": parse_datetime("2022-08-24T07:06:53.858Z"),
                 "interest_rate": 6.68,
                 "lender_name": "Mueller, Yundt and Murray Financial",
                 "payment_amount": 339.0,
@@ -58,7 +58,7 @@ with UnifiedTo(
                 "term_months": 72.0,
             },
             "finance_type": shared.FinanceType.FINANCE,
-            "id": "c72a039d-a63a-4716-a700-c34d027a50a2",
+            "id": "949e21fd-e10a-4492-bdf1-91934485b681",
             "metadata": [],
             "number": "D84591",
             "products": [
@@ -83,7 +83,7 @@ with UnifiedTo(
                 },
             ],
             "rebate_amount": 500.0,
-            "sold_at": parse_datetime("2022-08-22T07:13:18.380Z"),
+            "sold_at": parse_datetime("2022-08-22T15:51:19.571Z"),
             "source": "Website",
             "status": shared.DmsVehiclesaleStatus.SOLD,
             "tax_amount": 0.0,
@@ -97,7 +97,7 @@ with UnifiedTo(
             "total_amount": 7891.0,
             "trade_ins": [],
             "type": shared.DmsVehiclesaleType.RETAIL,
-            "updated_at": parse_datetime("2025-05-02T18:41:07.956Z"),
+            "updated_at": parse_datetime("2025-05-03T13:04:01.165Z"),
             "vehicles": [],
         },
         "connection_id": "<id>",
@@ -222,7 +222,7 @@ with UnifiedTo(
 
 ## patch_dms_vehiclesale
 
-Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change in the request body.
+Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -260,7 +260,7 @@ with UnifiedTo(
             ],
             "finance": {
                 "financed_amount": 0.0,
-                "first_payment_at": parse_datetime("2022-08-23T22:28:52.676Z"),
+                "first_payment_at": parse_datetime("2022-08-24T07:06:53.866Z"),
                 "interest_rate": 6.68,
                 "lender_name": "Mueller, Yundt and Murray Financial",
                 "payment_amount": 339.0,
@@ -268,7 +268,7 @@ with UnifiedTo(
                 "term_months": 72.0,
             },
             "finance_type": shared.FinanceType.FINANCE,
-            "id": "a84dea0e-25a4-4e2c-9db4-338790f3f5c3",
+            "id": "f0f05e06-eda4-480c-8069-ee99d7f0fdd7",
             "metadata": [],
             "number": "D84591",
             "products": [
@@ -293,7 +293,7 @@ with UnifiedTo(
                 },
             ],
             "rebate_amount": 500.0,
-            "sold_at": parse_datetime("2022-08-22T07:13:18.389Z"),
+            "sold_at": parse_datetime("2022-08-22T15:51:19.579Z"),
             "source": "Website",
             "status": shared.DmsVehiclesaleStatus.SOLD,
             "tax_amount": 0.0,
@@ -307,7 +307,7 @@ with UnifiedTo(
             "total_amount": 7891.0,
             "trade_ins": [],
             "type": shared.DmsVehiclesaleType.RETAIL,
-            "updated_at": parse_datetime("2025-05-02T18:41:07.976Z"),
+            "updated_at": parse_datetime("2025-05-03T13:04:01.183Z"),
             "vehicles": [],
         },
         "connection_id": "<id>",
@@ -340,7 +340,7 @@ with UnifiedTo(
 
 ## update_dms_vehiclesale
 
-Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change in the request body.
+Updates the DmsVehiclesale identified by `id`. Provide the unified DmsVehiclesale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -378,7 +378,7 @@ with UnifiedTo(
             ],
             "finance": {
                 "financed_amount": 0.0,
-                "first_payment_at": parse_datetime("2022-08-23T22:28:52.676Z"),
+                "first_payment_at": parse_datetime("2022-08-24T07:06:53.866Z"),
                 "interest_rate": 6.68,
                 "lender_name": "Mueller, Yundt and Murray Financial",
                 "payment_amount": 339.0,
@@ -386,7 +386,7 @@ with UnifiedTo(
                 "term_months": 72.0,
             },
             "finance_type": shared.FinanceType.FINANCE,
-            "id": "a84dea0e-25a4-4e2c-9db4-338790f3f5c3",
+            "id": "f0f05e06-eda4-480c-8069-ee99d7f0fdd7",
             "metadata": [],
             "number": "D84591",
             "products": [
@@ -411,7 +411,7 @@ with UnifiedTo(
                 },
             ],
             "rebate_amount": 500.0,
-            "sold_at": parse_datetime("2022-08-22T07:13:18.389Z"),
+            "sold_at": parse_datetime("2022-08-22T15:51:19.579Z"),
             "source": "Website",
             "status": shared.DmsVehiclesaleStatus.SOLD,
             "tax_amount": 0.0,
@@ -425,7 +425,7 @@ with UnifiedTo(
             "total_amount": 7891.0,
             "trade_ins": [],
             "type": shared.DmsVehiclesaleType.RETAIL,
-            "updated_at": parse_datetime("2025-05-02T18:41:07.976Z"),
+            "updated_at": parse_datetime("2025-05-03T13:04:01.183Z"),
             "vehicles": [],
         },
         "connection_id": "<id>",

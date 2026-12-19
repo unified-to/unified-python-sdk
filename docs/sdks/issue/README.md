@@ -14,7 +14,7 @@
 
 ## create_qms_issue
 
-Creates a QmsIssue. Provide the unified QmsIssue fields in the request body; they are mapped to the provider's API. Returns the created QmsIssue.
+Creates a QmsIssue. Provide the unified QmsIssue fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsIssue.
 
 ### Example Usage
 
@@ -45,20 +45,20 @@ with UnifiedTo(
             "change_ids": [],
             "created_at": parse_datetime("2020-06-10T05:10:42.904Z"),
             "description": "Contabesco convoco uxor avaritia volaticus dens casso.",
-            "due_at": parse_datetime("2024-08-09T18:45:43.866Z"),
+            "due_at": parse_datetime("2024-08-10T10:09:33.981Z"),
             "file_ids": [],
-            "id": "b15b7430-5ea7-4575-b7dc-35784cde21c3",
+            "id": "24a94a59-9be6-4f71-b30c-dd5310ca19ec",
             "lifecycle_state": "In Progress",
             "metadata": [],
             "name": "Labeling error on individual",
             "number": "CMP-5154",
-            "opened_at": parse_datetime("2024-07-30T13:23:53.837Z"),
+            "opened_at": parse_datetime("2024-07-31T04:47:43.952Z"),
             "original_type": "Customer Complaint",
             "severity": shared.Severity.MEDIUM,
             "source": shared.QmsIssueSource.CUSTOMER,
             "status": shared.QmsIssueStatus.IN_PROGRESS,
             "type": shared.QmsIssueType.COMPLAINT,
-            "updated_at": parse_datetime("2021-03-17T04:44:03.456Z"),
+            "updated_at": parse_datetime("2021-03-17T07:35:12.078Z"),
             "url": "https://edible-vicinity.com/",
         },
         "connection_id": "<id>",
@@ -273,7 +273,7 @@ with UnifiedTo(
 
 ## patch_qms_issue
 
-Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body.
+Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -304,20 +304,20 @@ with UnifiedTo(
             "change_ids": [],
             "created_at": parse_datetime("2020-06-10T05:10:42.904Z"),
             "description": "Contabesco convoco uxor avaritia volaticus dens casso.",
-            "due_at": parse_datetime("2024-08-09T18:45:43.875Z"),
+            "due_at": parse_datetime("2024-08-10T10:09:33.987Z"),
             "file_ids": [],
-            "id": "03ff17b1-75d6-432a-9015-005f58063fd8",
+            "id": "8e0a3069-c4a3-4245-a9c4-c786af2b6be2",
             "lifecycle_state": "In Progress",
             "metadata": [],
             "name": "Labeling error on individual",
             "number": "CMP-5154",
-            "opened_at": parse_datetime("2024-07-30T13:23:53.846Z"),
+            "opened_at": parse_datetime("2024-07-31T04:47:43.958Z"),
             "original_type": "Customer Complaint",
             "severity": shared.Severity.MEDIUM,
             "source": shared.QmsIssueSource.CUSTOMER,
             "status": shared.QmsIssueStatus.IN_PROGRESS,
             "type": shared.QmsIssueType.COMPLAINT,
-            "updated_at": parse_datetime("2021-03-17T04:44:03.457Z"),
+            "updated_at": parse_datetime("2021-03-17T07:35:12.080Z"),
             "url": "https://edible-vicinity.com/",
         },
         "connection_id": "<id>",
@@ -350,7 +350,7 @@ with UnifiedTo(
 
 ## update_qms_issue
 
-Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body.
+Updates the QmsIssue identified by `id`. Provide the unified QmsIssue fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -381,20 +381,20 @@ with UnifiedTo(
             "change_ids": [],
             "created_at": parse_datetime("2020-06-10T05:10:42.904Z"),
             "description": "Contabesco convoco uxor avaritia volaticus dens casso.",
-            "due_at": parse_datetime("2024-08-09T18:45:43.875Z"),
+            "due_at": parse_datetime("2024-08-10T10:09:33.987Z"),
             "file_ids": [],
-            "id": "03ff17b1-75d6-432a-9015-005f58063fd8",
+            "id": "8e0a3069-c4a3-4245-a9c4-c786af2b6be2",
             "lifecycle_state": "In Progress",
             "metadata": [],
             "name": "Labeling error on individual",
             "number": "CMP-5154",
-            "opened_at": parse_datetime("2024-07-30T13:23:53.846Z"),
+            "opened_at": parse_datetime("2024-07-31T04:47:43.958Z"),
             "original_type": "Customer Complaint",
             "severity": shared.Severity.MEDIUM,
             "source": shared.QmsIssueSource.CUSTOMER,
             "status": shared.QmsIssueStatus.IN_PROGRESS,
             "type": shared.QmsIssueType.COMPLAINT,
-            "updated_at": parse_datetime("2021-03-17T04:44:03.457Z"),
+            "updated_at": parse_datetime("2021-03-17T07:35:12.080Z"),
             "url": "https://edible-vicinity.com/",
         },
         "connection_id": "<id>",

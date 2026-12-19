@@ -22,7 +22,7 @@
 
 ## create_affiliate_partner
 
-Creates a AffiliatePartner. Provide the unified AffiliatePartner fields in the request body; they are mapped to the provider's API. Returns the created AffiliatePartner.
+Creates a AffiliatePartner. Provide the unified AffiliatePartner fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AffiliatePartner.
 
 ### Example Usage
 
@@ -45,7 +45,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-05-07T10:20:02.883Z"),
             "description": "Vaco corrumpo deleo censura soleo defaeco stillicidium eligendi.",
             "has_collaborated": False,
-            "id": "f25e14e7-1a38-4e45-b0b9-80440d04bc05",
+            "id": "127e5422-55c8-487e-8bc7-dc480ac2cd57",
             "metadata": [],
             "metrics": [
                 {
@@ -68,7 +68,7 @@ with UnifiedTo(
             ],
             "name": "Harry Schumm",
             "region": "VN",
-            "updated_at": parse_datetime("2024-09-01T14:11:44.809Z"),
+            "updated_at": parse_datetime("2024-09-02T06:02:55.943Z"),
             "username": "harry.grant",
         },
         "connection_id": "<id>",
@@ -100,7 +100,7 @@ with UnifiedTo(
 
 ## create_affiliate_program
 
-Creates a AffiliateProgram. Provide the unified AffiliateProgram fields in the request body; they are mapped to the provider's API. Returns the created AffiliateProgram.
+Creates a AffiliateProgram. Provide the unified AffiliateProgram fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AffiliateProgram.
 
 ### Example Usage
 
@@ -122,9 +122,9 @@ with UnifiedTo(
             "commission_rate": 23.1,
             "created_at": parse_datetime("2022-01-28T02:01:16.336Z"),
             "description": "Summopere acervus triumphus est necessitatibus.",
-            "end_at": parse_datetime("2025-03-29T01:42:09.478Z"),
+            "end_at": parse_datetime("2025-03-29T17:09:41.647Z"),
             "has_free_sample": True,
-            "id": "a01757e4-6464-4b60-bd3c-c9a72a5871a5",
+            "id": "14b837e0-83a2-400e-b390-de5ddc62ee20",
             "item_ids": [],
             "metadata": [],
             "metrics": [
@@ -139,10 +139,10 @@ with UnifiedTo(
             ],
             "name": "Handcrafted Baby collaboration",
             "partner_ids": [],
-            "start_at": parse_datetime("2025-03-10T05:15:04.345Z"),
+            "start_at": parse_datetime("2025-03-10T20:42:36.514Z"),
             "status": shared.AffiliateProgramStatus.ACTIVE,
             "type": shared.AffiliateProgramType.OTHER,
-            "updated_at": parse_datetime("2026-07-29T04:37:24.630Z"),
+            "updated_at": parse_datetime("2026-07-30T02:57:39.515Z"),
         },
         "connection_id": "<id>",
     })
@@ -498,7 +498,7 @@ with UnifiedTo(
 
 ## patch_affiliate_partner
 
-Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body.
+Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -521,7 +521,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-05-07T10:20:02.883Z"),
             "description": "Vaco corrumpo deleo censura soleo defaeco stillicidium eligendi.",
             "has_collaborated": False,
-            "id": "9bcbae1d-d68b-40f0-a951-af1954b0c257",
+            "id": "51d16c21-7cdb-44df-bb2b-442985581d2a",
             "metadata": [],
             "metrics": [
                 {
@@ -544,7 +544,7 @@ with UnifiedTo(
             ],
             "name": "Harry Schumm",
             "region": "VN",
-            "updated_at": parse_datetime("2024-09-01T14:11:44.814Z"),
+            "updated_at": parse_datetime("2024-09-02T06:02:55.947Z"),
             "username": "harry.grant",
         },
         "connection_id": "<id>",
@@ -577,7 +577,7 @@ with UnifiedTo(
 
 ## patch_affiliate_program
 
-Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to change in the request body.
+Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -599,9 +599,9 @@ with UnifiedTo(
             "commission_rate": 23.1,
             "created_at": parse_datetime("2022-01-28T02:01:16.336Z"),
             "description": "Summopere acervus triumphus est necessitatibus.",
-            "end_at": parse_datetime("2025-03-29T01:42:09.486Z"),
+            "end_at": parse_datetime("2025-03-29T17:09:41.651Z"),
             "has_free_sample": True,
-            "id": "1f1c0eee-b1fb-40c4-b7d5-3dfbe34c41ed",
+            "id": "6806471b-5a3f-4df7-b312-7ec50c7254c9",
             "item_ids": [],
             "metadata": [],
             "metrics": [
@@ -616,10 +616,10 @@ with UnifiedTo(
             ],
             "name": "Handcrafted Baby collaboration",
             "partner_ids": [],
-            "start_at": parse_datetime("2025-03-10T05:15:04.353Z"),
+            "start_at": parse_datetime("2025-03-10T20:42:36.518Z"),
             "status": shared.AffiliateProgramStatus.ACTIVE,
             "type": shared.AffiliateProgramType.OTHER,
-            "updated_at": parse_datetime("2026-07-29T04:37:24.641Z"),
+            "updated_at": parse_datetime("2026-07-30T02:57:39.522Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -745,7 +745,7 @@ with UnifiedTo(
 
 ## update_affiliate_partner
 
-Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body.
+Updates the AffiliatePartner identified by `id`. Provide the unified AffiliatePartner fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -768,7 +768,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-05-07T10:20:02.883Z"),
             "description": "Vaco corrumpo deleo censura soleo defaeco stillicidium eligendi.",
             "has_collaborated": False,
-            "id": "9bcbae1d-d68b-40f0-a951-af1954b0c257",
+            "id": "51d16c21-7cdb-44df-bb2b-442985581d2a",
             "metadata": [],
             "metrics": [
                 {
@@ -791,7 +791,7 @@ with UnifiedTo(
             ],
             "name": "Harry Schumm",
             "region": "VN",
-            "updated_at": parse_datetime("2024-09-01T14:11:44.814Z"),
+            "updated_at": parse_datetime("2024-09-02T06:02:55.947Z"),
             "username": "harry.grant",
         },
         "connection_id": "<id>",
@@ -824,7 +824,7 @@ with UnifiedTo(
 
 ## update_affiliate_program
 
-Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to change in the request body.
+Updates the AffiliateProgram identified by `id`. Provide the unified AffiliateProgram fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
 ### Example Usage
 
@@ -846,9 +846,9 @@ with UnifiedTo(
             "commission_rate": 23.1,
             "created_at": parse_datetime("2022-01-28T02:01:16.336Z"),
             "description": "Summopere acervus triumphus est necessitatibus.",
-            "end_at": parse_datetime("2025-03-29T01:42:09.486Z"),
+            "end_at": parse_datetime("2025-03-29T17:09:41.651Z"),
             "has_free_sample": True,
-            "id": "1f1c0eee-b1fb-40c4-b7d5-3dfbe34c41ed",
+            "id": "6806471b-5a3f-4df7-b312-7ec50c7254c9",
             "item_ids": [],
             "metadata": [],
             "metrics": [
@@ -863,10 +863,10 @@ with UnifiedTo(
             ],
             "name": "Handcrafted Baby collaboration",
             "partner_ids": [],
-            "start_at": parse_datetime("2025-03-10T05:15:04.353Z"),
+            "start_at": parse_datetime("2025-03-10T20:42:36.518Z"),
             "status": shared.AffiliateProgramStatus.ACTIVE,
             "type": shared.AffiliateProgramType.OTHER,
-            "updated_at": parse_datetime("2026-07-29T04:37:24.641Z"),
+            "updated_at": parse_datetime("2026-07-30T02:57:39.522Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

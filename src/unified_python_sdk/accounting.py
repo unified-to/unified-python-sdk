@@ -25,7 +25,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingAccountResponse:
         r"""Create an account
 
-        Creates a AccountingAccount. Provide the unified AccountingAccount fields in the request body; they are mapped to the provider's API. Returns the created AccountingAccount.
+        Creates a AccountingAccount. Provide the unified AccountingAccount fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingAccount.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -128,7 +128,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingAccountResponse:
         r"""Create an account
 
-        Creates a AccountingAccount. Provide the unified AccountingAccount fields in the request body; they are mapped to the provider's API. Returns the created AccountingAccount.
+        Creates a AccountingAccount. Provide the unified AccountingAccount fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingAccount.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -231,7 +231,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingBankfeedaccountResponse:
         r"""Create a bankfeedaccount
 
-        Creates a AccountingBankfeedaccount. Provide the unified AccountingBankfeedaccount fields in the request body; they are mapped to the provider's API. Returns the created AccountingBankfeedaccount.
+        Creates a AccountingBankfeedaccount. Provide the unified AccountingBankfeedaccount fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBankfeedaccount.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -334,7 +334,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingBankfeedaccountResponse:
         r"""Create a bankfeedaccount
 
-        Creates a AccountingBankfeedaccount. Provide the unified AccountingBankfeedaccount fields in the request body; they are mapped to the provider's API. Returns the created AccountingBankfeedaccount.
+        Creates a AccountingBankfeedaccount. Provide the unified AccountingBankfeedaccount fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBankfeedaccount.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -437,7 +437,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingBankfeedtransactionResponse:
         r"""Create a bankfeedtransaction
 
-        Creates a AccountingBankfeedtransaction. Provide the unified AccountingBankfeedtransaction fields in the request body; they are mapped to the provider's API. Returns the created AccountingBankfeedtransaction.
+        Creates a AccountingBankfeedtransaction. Provide the unified AccountingBankfeedtransaction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBankfeedtransaction.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -540,7 +540,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingBankfeedtransactionResponse:
         r"""Create a bankfeedtransaction
 
-        Creates a AccountingBankfeedtransaction. Provide the unified AccountingBankfeedtransaction fields in the request body; they are mapped to the provider's API. Returns the created AccountingBankfeedtransaction.
+        Creates a AccountingBankfeedtransaction. Provide the unified AccountingBankfeedtransaction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBankfeedtransaction.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -643,7 +643,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingBillResponse:
         r"""Create a bill
 
-        Creates a AccountingBill. Provide the unified AccountingBill fields in the request body; they are mapped to the provider's API. Returns the created AccountingBill.
+        Creates a AccountingBill. Provide the unified AccountingBill fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBill.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -740,7 +740,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingBillResponse:
         r"""Create a bill
 
-        Creates a AccountingBill. Provide the unified AccountingBill fields in the request body; they are mapped to the provider's API. Returns the created AccountingBill.
+        Creates a AccountingBill. Provide the unified AccountingBill fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBill.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -837,7 +837,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingCategoryResponse:
         r"""Create a category
 
-        Creates a AccountingCategory. Provide the unified AccountingCategory fields in the request body; they are mapped to the provider's API. Returns the created AccountingCategory.
+        Creates a AccountingCategory. Provide the unified AccountingCategory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingCategory.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -940,7 +940,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingCategoryResponse:
         r"""Create a category
 
-        Creates a AccountingCategory. Provide the unified AccountingCategory fields in the request body; they are mapped to the provider's API. Returns the created AccountingCategory.
+        Creates a AccountingCategory. Provide the unified AccountingCategory fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingCategory.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1043,7 +1043,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingContactResponse:
         r"""Create a contact
 
-        Creates a AccountingContact. Provide the unified AccountingContact fields in the request body; they are mapped to the provider's API. Returns the created AccountingContact.
+        Creates a AccountingContact. Provide the unified AccountingContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingContact.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1146,7 +1146,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingContactResponse:
         r"""Create a contact
 
-        Creates a AccountingContact. Provide the unified AccountingContact fields in the request body; they are mapped to the provider's API. Returns the created AccountingContact.
+        Creates a AccountingContact. Provide the unified AccountingContact fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingContact.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1249,7 +1249,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingCreditmemoResponse:
         r"""Create a creditmemo
 
-        Creates a AccountingCreditmemo. Provide the unified AccountingCreditmemo fields in the request body; they are mapped to the provider's API. Returns the created AccountingCreditmemo.
+        Creates a AccountingCreditmemo. Provide the unified AccountingCreditmemo fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingCreditmemo.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1352,7 +1352,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingCreditmemoResponse:
         r"""Create a creditmemo
 
-        Creates a AccountingCreditmemo. Provide the unified AccountingCreditmemo fields in the request body; they are mapped to the provider's API. Returns the created AccountingCreditmemo.
+        Creates a AccountingCreditmemo. Provide the unified AccountingCreditmemo fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingCreditmemo.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1455,7 +1455,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingExpenseResponse:
         r"""Create an expense
 
-        Creates a AccountingExpense. Provide the unified AccountingExpense fields in the request body; they are mapped to the provider's API. Returns the created AccountingExpense.
+        Creates a AccountingExpense. Provide the unified AccountingExpense fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingExpense.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1558,7 +1558,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingExpenseResponse:
         r"""Create an expense
 
-        Creates a AccountingExpense. Provide the unified AccountingExpense fields in the request body; they are mapped to the provider's API. Returns the created AccountingExpense.
+        Creates a AccountingExpense. Provide the unified AccountingExpense fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingExpense.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1661,7 +1661,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingExpensereportResponse:
         r"""Create an expensereport
 
-        Creates a AccountingExpensereport. Provide the unified AccountingExpensereport fields in the request body; they are mapped to the provider's API. Returns the created AccountingExpensereport.
+        Creates a AccountingExpensereport. Provide the unified AccountingExpensereport fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingExpensereport.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1764,7 +1764,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingExpensereportResponse:
         r"""Create an expensereport
 
-        Creates a AccountingExpensereport. Provide the unified AccountingExpensereport fields in the request body; they are mapped to the provider's API. Returns the created AccountingExpensereport.
+        Creates a AccountingExpensereport. Provide the unified AccountingExpensereport fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingExpensereport.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1867,7 +1867,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingInvoiceResponse:
         r"""Create an invoice
 
-        Creates a AccountingInvoice. Provide the unified AccountingInvoice fields in the request body; they are mapped to the provider's API. Returns the created AccountingInvoice.
+        Creates a AccountingInvoice. Provide the unified AccountingInvoice fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingInvoice.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -1970,7 +1970,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingInvoiceResponse:
         r"""Create an invoice
 
-        Creates a AccountingInvoice. Provide the unified AccountingInvoice fields in the request body; they are mapped to the provider's API. Returns the created AccountingInvoice.
+        Creates a AccountingInvoice. Provide the unified AccountingInvoice fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingInvoice.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2073,7 +2073,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingJournalResponse:
         r"""Create a journal
 
-        Creates a AccountingJournal. Provide the unified AccountingJournal fields in the request body; they are mapped to the provider's API. Returns the created AccountingJournal.
+        Creates a AccountingJournal. Provide the unified AccountingJournal fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingJournal.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2176,7 +2176,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingJournalResponse:
         r"""Create a journal
 
-        Creates a AccountingJournal. Provide the unified AccountingJournal fields in the request body; they are mapped to the provider's API. Returns the created AccountingJournal.
+        Creates a AccountingJournal. Provide the unified AccountingJournal fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingJournal.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2282,7 +2282,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingOrderResponse:
         r"""Create an order
 
-        Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are mapped to the provider's API. Returns the created AccountingOrder.
+        Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingOrder.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2382,7 +2382,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingOrderResponse:
         r"""Create an order
 
-        Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are mapped to the provider's API. Returns the created AccountingOrder.
+        Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingOrder.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2479,7 +2479,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingPaymenttermResponse:
         r"""Create a paymentterm
 
-        Creates a AccountingPaymentterm. Provide the unified AccountingPaymentterm fields in the request body; they are mapped to the provider's API. Returns the created AccountingPaymentterm.
+        Creates a AccountingPaymentterm. Provide the unified AccountingPaymentterm fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingPaymentterm.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2582,7 +2582,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingPaymenttermResponse:
         r"""Create a paymentterm
 
-        Creates a AccountingPaymentterm. Provide the unified AccountingPaymentterm fields in the request body; they are mapped to the provider's API. Returns the created AccountingPaymentterm.
+        Creates a AccountingPaymentterm. Provide the unified AccountingPaymentterm fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingPaymentterm.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2685,7 +2685,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingProjectResponse:
         r"""Create a project
 
-        Creates a AccountingProject. Provide the unified AccountingProject fields in the request body; they are mapped to the provider's API. Returns the created AccountingProject.
+        Creates a AccountingProject. Provide the unified AccountingProject fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingProject.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2788,7 +2788,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingProjectResponse:
         r"""Create a project
 
-        Creates a AccountingProject. Provide the unified AccountingProject fields in the request body; they are mapped to the provider's API. Returns the created AccountingProject.
+        Creates a AccountingProject. Provide the unified AccountingProject fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingProject.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2891,7 +2891,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingPurchaseorderResponse:
         r"""Create a purchaseorder
 
-        Creates a AccountingPurchaseorder. Provide the unified AccountingPurchaseorder fields in the request body; they are mapped to the provider's API. Returns the created AccountingPurchaseorder.
+        Creates a AccountingPurchaseorder. Provide the unified AccountingPurchaseorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingPurchaseorder.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2994,7 +2994,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingPurchaseorderResponse:
         r"""Create a purchaseorder
 
-        Creates a AccountingPurchaseorder. Provide the unified AccountingPurchaseorder fields in the request body; they are mapped to the provider's API. Returns the created AccountingPurchaseorder.
+        Creates a AccountingPurchaseorder. Provide the unified AccountingPurchaseorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingPurchaseorder.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3097,7 +3097,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingQuoteResponse:
         r"""Create a quote
 
-        Creates a AccountingQuote. Provide the unified AccountingQuote fields in the request body; they are mapped to the provider's API. Returns the created AccountingQuote.
+        Creates a AccountingQuote. Provide the unified AccountingQuote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingQuote.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3194,7 +3194,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingQuoteResponse:
         r"""Create a quote
 
-        Creates a AccountingQuote. Provide the unified AccountingQuote fields in the request body; they are mapped to the provider's API. Returns the created AccountingQuote.
+        Creates a AccountingQuote. Provide the unified AccountingQuote fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingQuote.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3291,7 +3291,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingSalesorderResponse:
         r"""Create a salesorder
 
-        Creates a AccountingSalesorder. Provide the unified AccountingSalesorder fields in the request body; they are mapped to the provider's API. Returns the created AccountingSalesorder.
+        Creates a AccountingSalesorder. Provide the unified AccountingSalesorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingSalesorder.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3394,7 +3394,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingSalesorderResponse:
         r"""Create a salesorder
 
-        Creates a AccountingSalesorder. Provide the unified AccountingSalesorder fields in the request body; they are mapped to the provider's API. Returns the created AccountingSalesorder.
+        Creates a AccountingSalesorder. Provide the unified AccountingSalesorder fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingSalesorder.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3497,7 +3497,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingTaxrateResponse:
         r"""Create a taxrate
 
-        Creates a AccountingTaxrate. Provide the unified AccountingTaxrate fields in the request body; they are mapped to the provider's API. Returns the created AccountingTaxrate.
+        Creates a AccountingTaxrate. Provide the unified AccountingTaxrate fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingTaxrate.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3600,7 +3600,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingTaxrateResponse:
         r"""Create a taxrate
 
-        Creates a AccountingTaxrate. Provide the unified AccountingTaxrate fields in the request body; they are mapped to the provider's API. Returns the created AccountingTaxrate.
+        Creates a AccountingTaxrate. Provide the unified AccountingTaxrate fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingTaxrate.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3703,7 +3703,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingTransactionResponse:
         r"""Create a transaction
 
-        Creates a AccountingTransaction. Provide the unified AccountingTransaction fields in the request body; they are mapped to the provider's API. Returns the created AccountingTransaction.
+        Creates a AccountingTransaction. Provide the unified AccountingTransaction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingTransaction.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3806,7 +3806,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingTransactionResponse:
         r"""Create a transaction
 
-        Creates a AccountingTransaction. Provide the unified AccountingTransaction fields in the request body; they are mapped to the provider's API. Returns the created AccountingTransaction.
+        Creates a AccountingTransaction. Provide the unified AccountingTransaction fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingTransaction.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -3909,7 +3909,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingVendorcreditResponse:
         r"""Create a vendorcredit
 
-        Creates a AccountingVendorcredit. Provide the unified AccountingVendorcredit fields in the request body; they are mapped to the provider's API. Returns the created AccountingVendorcredit.
+        Creates a AccountingVendorcredit. Provide the unified AccountingVendorcredit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingVendorcredit.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -4012,7 +4012,7 @@ class Accounting(BaseSDK):
     ) -> operations.CreateAccountingVendorcreditResponse:
         r"""Create a vendorcredit
 
-        Creates a AccountingVendorcredit. Provide the unified AccountingVendorcredit fields in the request body; they are mapped to the provider's API. Returns the created AccountingVendorcredit.
+        Creates a AccountingVendorcredit. Provide the unified AccountingVendorcredit fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingVendorcredit.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -15175,7 +15175,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingAccountResponse:
         r"""Update an account
 
-        Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body.
+        Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -15276,7 +15276,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingAccountResponse:
         r"""Update an account
 
-        Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body.
+        Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -15377,7 +15377,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingBankfeedaccountResponse:
         r"""Update a bankfeedaccount
 
-        Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body.
+        Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -15480,7 +15480,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingBankfeedaccountResponse:
         r"""Update a bankfeedaccount
 
-        Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body.
+        Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -15583,7 +15583,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingBankfeedtransactionResponse:
         r"""Update a bankfeedtransaction
 
-        Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body.
+        Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -15686,7 +15686,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingBankfeedtransactionResponse:
         r"""Update a bankfeedtransaction
 
-        Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body.
+        Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -15789,7 +15789,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingBillResponse:
         r"""Update a bill
 
-        Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body.
+        Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -15886,7 +15886,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingBillResponse:
         r"""Update a bill
 
-        Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body.
+        Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -15983,7 +15983,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingCategoryResponse:
         r"""Update a category
 
-        Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body.
+        Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -16086,7 +16086,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingCategoryResponse:
         r"""Update a category
 
-        Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body.
+        Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -16189,7 +16189,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingContactResponse:
         r"""Update a contact
 
-        Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body.
+        Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -16290,7 +16290,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingContactResponse:
         r"""Update a contact
 
-        Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body.
+        Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -16391,7 +16391,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingCreditmemoResponse:
         r"""Update a creditmemo
 
-        Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body.
+        Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -16494,7 +16494,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingCreditmemoResponse:
         r"""Update a creditmemo
 
-        Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body.
+        Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -16597,7 +16597,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingExpenseResponse:
         r"""Update an expense
 
-        Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body.
+        Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -16698,7 +16698,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingExpenseResponse:
         r"""Update an expense
 
-        Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body.
+        Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -16799,7 +16799,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingExpensereportResponse:
         r"""Update an expensereport
 
-        Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body.
+        Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -16902,7 +16902,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingExpensereportResponse:
         r"""Update an expensereport
 
-        Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body.
+        Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -17005,7 +17005,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingInvoiceResponse:
         r"""Update an invoice
 
-        Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body.
+        Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -17106,7 +17106,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingInvoiceResponse:
         r"""Update an invoice
 
-        Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body.
+        Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -17207,7 +17207,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingJournalResponse:
         r"""Update a journal
 
-        Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body.
+        Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -17308,7 +17308,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingJournalResponse:
         r"""Update a journal
 
-        Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body.
+        Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -17412,7 +17412,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingOrderResponse:
         r"""Update an order
 
-        Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body.
+        Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -17512,7 +17512,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingOrderResponse:
         r"""Update an order
 
-        Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body.
+        Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -17609,7 +17609,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingPaymenttermResponse:
         r"""Update a paymentterm
 
-        Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body.
+        Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -17712,7 +17712,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingPaymenttermResponse:
         r"""Update a paymentterm
 
-        Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body.
+        Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -17815,7 +17815,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingProjectResponse:
         r"""Update a project
 
-        Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body.
+        Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -17916,7 +17916,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingProjectResponse:
         r"""Update a project
 
-        Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body.
+        Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -18017,7 +18017,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingPurchaseorderResponse:
         r"""Update a purchaseorder
 
-        Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body.
+        Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -18120,7 +18120,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingPurchaseorderResponse:
         r"""Update a purchaseorder
 
-        Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body.
+        Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -18223,7 +18223,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingQuoteResponse:
         r"""Update a quote
 
-        Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body.
+        Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -18320,7 +18320,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingQuoteResponse:
         r"""Update a quote
 
-        Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body.
+        Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -18417,7 +18417,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingSalesorderResponse:
         r"""Update a salesorder
 
-        Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body.
+        Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -18520,7 +18520,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingSalesorderResponse:
         r"""Update a salesorder
 
-        Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body.
+        Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -18623,7 +18623,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingTaxrateResponse:
         r"""Update a taxrate
 
-        Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body.
+        Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -18724,7 +18724,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingTaxrateResponse:
         r"""Update a taxrate
 
-        Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body.
+        Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -18825,7 +18825,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingTransactionResponse:
         r"""Update a transaction
 
-        Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body.
+        Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -18928,7 +18928,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingTransactionResponse:
         r"""Update a transaction
 
-        Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body.
+        Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -19031,7 +19031,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingVendorcreditResponse:
         r"""Update a vendorcredit
 
-        Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body.
+        Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -19134,7 +19134,7 @@ class Accounting(BaseSDK):
     ) -> operations.PatchAccountingVendorcreditResponse:
         r"""Update a vendorcredit
 
-        Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body.
+        Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -23271,7 +23271,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingAccountResponse:
         r"""Update an account
 
-        Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body.
+        Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -23374,7 +23374,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingAccountResponse:
         r"""Update an account
 
-        Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body.
+        Updates the AccountingAccount identified by `id`. Provide the unified AccountingAccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -23477,7 +23477,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingBankfeedaccountResponse:
         r"""Update a bankfeedaccount
 
-        Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body.
+        Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -23580,7 +23580,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingBankfeedaccountResponse:
         r"""Update a bankfeedaccount
 
-        Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body.
+        Updates the AccountingBankfeedaccount identified by `id`. Provide the unified AccountingBankfeedaccount fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -23683,7 +23683,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingBankfeedtransactionResponse:
         r"""Update a bankfeedtransaction
 
-        Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body.
+        Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -23786,7 +23786,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingBankfeedtransactionResponse:
         r"""Update a bankfeedtransaction
 
-        Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body.
+        Updates the AccountingBankfeedtransaction identified by `id`. Provide the unified AccountingBankfeedtransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -23889,7 +23889,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingBillResponse:
         r"""Update a bill
 
-        Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body.
+        Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -23986,7 +23986,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingBillResponse:
         r"""Update a bill
 
-        Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body.
+        Updates the AccountingBill identified by `id`. Provide the unified AccountingBill fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -24083,7 +24083,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingCategoryResponse:
         r"""Update a category
 
-        Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body.
+        Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -24186,7 +24186,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingCategoryResponse:
         r"""Update a category
 
-        Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body.
+        Updates the AccountingCategory identified by `id`. Provide the unified AccountingCategory fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -24289,7 +24289,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingContactResponse:
         r"""Update a contact
 
-        Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body.
+        Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -24392,7 +24392,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingContactResponse:
         r"""Update a contact
 
-        Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body.
+        Updates the AccountingContact identified by `id`. Provide the unified AccountingContact fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -24495,7 +24495,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingCreditmemoResponse:
         r"""Update a creditmemo
 
-        Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body.
+        Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -24598,7 +24598,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingCreditmemoResponse:
         r"""Update a creditmemo
 
-        Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body.
+        Updates the AccountingCreditmemo identified by `id`. Provide the unified AccountingCreditmemo fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -24701,7 +24701,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingExpenseResponse:
         r"""Update an expense
 
-        Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body.
+        Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -24804,7 +24804,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingExpenseResponse:
         r"""Update an expense
 
-        Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body.
+        Updates the AccountingExpense identified by `id`. Provide the unified AccountingExpense fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -24907,7 +24907,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingExpensereportResponse:
         r"""Update an expensereport
 
-        Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body.
+        Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -25010,7 +25010,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingExpensereportResponse:
         r"""Update an expensereport
 
-        Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body.
+        Updates the AccountingExpensereport identified by `id`. Provide the unified AccountingExpensereport fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -25113,7 +25113,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingInvoiceResponse:
         r"""Update an invoice
 
-        Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body.
+        Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -25216,7 +25216,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingInvoiceResponse:
         r"""Update an invoice
 
-        Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body.
+        Updates the AccountingInvoice identified by `id`. Provide the unified AccountingInvoice fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -25319,7 +25319,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingJournalResponse:
         r"""Update a journal
 
-        Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body.
+        Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -25422,7 +25422,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingJournalResponse:
         r"""Update a journal
 
-        Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body.
+        Updates the AccountingJournal identified by `id`. Provide the unified AccountingJournal fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -25528,7 +25528,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingOrderResponse:
         r"""Update an order
 
-        Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body.
+        Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -25628,7 +25628,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingOrderResponse:
         r"""Update an order
 
-        Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body.
+        Updates the AccountingOrder identified by `id`. Provide the unified AccountingOrder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -25725,7 +25725,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingPaymenttermResponse:
         r"""Update a paymentterm
 
-        Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body.
+        Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -25828,7 +25828,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingPaymenttermResponse:
         r"""Update a paymentterm
 
-        Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body.
+        Updates the AccountingPaymentterm identified by `id`. Provide the unified AccountingPaymentterm fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -25931,7 +25931,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingProjectResponse:
         r"""Update a project
 
-        Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body.
+        Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -26034,7 +26034,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingProjectResponse:
         r"""Update a project
 
-        Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body.
+        Updates the AccountingProject identified by `id`. Provide the unified AccountingProject fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -26137,7 +26137,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingPurchaseorderResponse:
         r"""Update a purchaseorder
 
-        Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body.
+        Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -26240,7 +26240,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingPurchaseorderResponse:
         r"""Update a purchaseorder
 
-        Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body.
+        Updates the AccountingPurchaseorder identified by `id`. Provide the unified AccountingPurchaseorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -26343,7 +26343,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingQuoteResponse:
         r"""Update a quote
 
-        Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body.
+        Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -26440,7 +26440,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingQuoteResponse:
         r"""Update a quote
 
-        Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body.
+        Updates the AccountingQuote identified by `id`. Provide the unified AccountingQuote fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -26537,7 +26537,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingSalesorderResponse:
         r"""Update a salesorder
 
-        Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body.
+        Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -26640,7 +26640,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingSalesorderResponse:
         r"""Update a salesorder
 
-        Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body.
+        Updates the AccountingSalesorder identified by `id`. Provide the unified AccountingSalesorder fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -26743,7 +26743,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingTaxrateResponse:
         r"""Update a taxrate
 
-        Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body.
+        Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -26846,7 +26846,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingTaxrateResponse:
         r"""Update a taxrate
 
-        Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body.
+        Updates the AccountingTaxrate identified by `id`. Provide the unified AccountingTaxrate fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -26949,7 +26949,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingTransactionResponse:
         r"""Update a transaction
 
-        Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body.
+        Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -27052,7 +27052,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingTransactionResponse:
         r"""Update a transaction
 
-        Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body.
+        Updates the AccountingTransaction identified by `id`. Provide the unified AccountingTransaction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -27155,7 +27155,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingVendorcreditResponse:
         r"""Update a vendorcredit
 
-        Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body.
+        Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -27258,7 +27258,7 @@ class Accounting(BaseSDK):
     ) -> operations.UpdateAccountingVendorcreditResponse:
         r"""Update a vendorcredit
 
-        Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body.
+        Updates the AccountingVendorcredit identified by `id`. Provide the unified AccountingVendorcredit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

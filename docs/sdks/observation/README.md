@@ -12,7 +12,7 @@
 
 ## create_healthcare_observation
 
-Creates a HealthcareObservation. Provide the unified HealthcareObservation fields in the request body; they are mapped to the provider's API. Returns the created HealthcareObservation.
+Creates a HealthcareObservation. Provide the unified HealthcareObservation fields in the request body; they are mapped to the provider's API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareObservation.
 
 ### Example Usage
 
@@ -63,15 +63,15 @@ with UnifiedTo(
                 },
             ],
             "created_at": parse_datetime("2022-12-06T21:34:04.293Z"),
-            "id": "07dc430c-6933-4981-b1dd-632eed7750cd",
+            "id": "4189e92c-37f0-436f-a984-524fcfd032d2",
             "interpretation": shared.Interpretation.CRITICAL_HIGH,
-            "issued_at": parse_datetime("2025-06-16T18:37:43.939Z"),
+            "issued_at": parse_datetime("2025-06-17T09:50:28.290Z"),
             "metadata": [],
             "name": "Blood pressure panel",
-            "observed_at": parse_datetime("2025-02-20T22:40:45.948Z"),
+            "observed_at": parse_datetime("2025-02-21T11:58:56.774Z"),
             "status": shared.HealthcareObservationStatus.CORRECTED,
             "type": shared.HealthcareObservationType.VITAL_SIGNS,
-            "updated_at": parse_datetime("2026-05-12T14:13:53.668Z"),
+            "updated_at": parse_datetime("2026-05-13T10:52:49.633Z"),
         },
         "connection_id": "<id>",
     })
