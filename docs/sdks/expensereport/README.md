@@ -32,16 +32,16 @@ with UnifiedTo(
 
     res = unified_to.expensereport.create_accounting_expensereport(request={
         "accounting_expensereport": {
-            "approved_at": parse_datetime("2021-04-27T16:39:01.301Z"),
+            "approved_at": parse_datetime("2021-04-27T20:07:42.589Z"),
             "attachments": [],
             "category_ids": [],
             "created_at": parse_datetime("2020-05-29T02:04:59.078Z"),
             "currency": "GBP",
             "external_number": "ER-31240",
-            "id": "53cd309b-fca2-46c2-993d-aeddffdf2603",
+            "id": "2a9d5bd4-b7e6-4b1a-a6c5-be15ca4f2044",
             "lineitems": [
                 {
-                    "id": "adff0ce8-1425-44e1-9c6e-cdcabeb6c992",
+                    "id": "e0bc4c2c-a167-47a1-8312-d3200d9ab370",
                     "item_name": "Conference ticket",
                     "tax_amount": 0.0,
                     "total_amount": 39.9,
@@ -49,7 +49,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "63953f34-6e78-4e2a-83eb-7403931ed7ec",
+                    "id": "d4a4ab4d-f544-4947-ad90-4130b955a272",
                     "item_name": "Flight",
                     "notes": "Aliquam soluta omnis dolor.",
                     "tax_amount": 0.0,
@@ -58,7 +58,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "e3b5e76b-cf89-4503-a679-20b7289253ab",
+                    "id": "788a97fa-552a-463f-b9b0-df8a33afe92a",
                     "item_name": "Client dinner",
                     "notes": "Altus caveo capio.",
                     "tax_amount": 0.0,
@@ -67,7 +67,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "0f4887bd-0ec8-42e9-ae71-56fdb410002a",
+                    "id": "6a79447a-528d-415b-8c39-7cfff69e1e6b",
                     "item_name": "Flight",
                     "tax_amount": 0.0,
                     "total_amount": 445.27,
@@ -79,11 +79,11 @@ with UnifiedTo(
             "name": "Jamil Christiansen - October expenses",
             "posted_at": parse_datetime("2020-05-29T02:04:59.078Z"),
             "reimbursed_amount": 908.46,
-            "reimbursed_at": parse_datetime("2021-04-27T16:39:01.301Z"),
+            "reimbursed_at": parse_datetime("2021-04-27T20:07:42.589Z"),
             "status": shared.AccountingExpensereportStatus.PAID,
             "tax_amount": 0.0,
             "total_amount": 908.46,
-            "updated_at": parse_datetime("2021-04-27T16:39:01.301Z"),
+            "updated_at": parse_datetime("2021-04-27T20:07:42.589Z"),
         },
         "connection_id": "<id>",
     })
@@ -226,16 +226,16 @@ with UnifiedTo(
 
     res = unified_to.expensereport.patch_accounting_expensereport(request={
         "accounting_expensereport": {
-            "approved_at": parse_datetime("2021-04-27T16:39:01.304Z"),
+            "approved_at": parse_datetime("2021-04-27T20:07:42.591Z"),
             "attachments": [],
             "category_ids": [],
             "created_at": parse_datetime("2020-05-29T02:04:59.078Z"),
             "currency": "GBP",
             "external_number": "ER-31240",
-            "id": "edfcd0c8-34b3-4a49-8121-d6df81904f57",
+            "id": "a5bb6b9a-bca3-45c8-a0a5-66fcbbd170b6",
             "lineitems": [
                 {
-                    "id": "1cbfcf81-6c13-4842-8d56-c97c778c3934",
+                    "id": "8cc7741a-9420-499b-9368-024bb1eadeb2",
                     "item_name": "Conference ticket",
                     "tax_amount": 0.0,
                     "total_amount": 39.9,
@@ -243,7 +243,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "1972c76b-94f5-4786-b6c5-325f31d417e2",
+                    "id": "b45c363a-9593-45c0-93cd-e2e129d88312",
                     "item_name": "Flight",
                     "notes": "Aliquam soluta omnis dolor.",
                     "tax_amount": 0.0,
@@ -252,7 +252,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "b4d0dbfe-1c07-4a5b-b65a-38407973c483",
+                    "id": "4942b334-7657-4383-8cff-cad09d2dca0d",
                     "item_name": "Client dinner",
                     "notes": "Altus caveo capio.",
                     "tax_amount": 0.0,
@@ -261,7 +261,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "e19029ab-e617-49b1-81a0-af7c99677bae",
+                    "id": "77b4bab7-e8f3-43d7-83a0-928446d82991",
                     "item_name": "Flight",
                     "tax_amount": 0.0,
                     "total_amount": 445.27,
@@ -273,11 +273,11 @@ with UnifiedTo(
             "name": "Jamil Christiansen - October expenses",
             "posted_at": parse_datetime("2020-05-29T02:04:59.078Z"),
             "reimbursed_amount": 908.46,
-            "reimbursed_at": parse_datetime("2021-04-27T16:39:01.304Z"),
+            "reimbursed_at": parse_datetime("2021-04-27T20:07:42.591Z"),
             "status": shared.AccountingExpensereportStatus.PAID,
             "tax_amount": 0.0,
             "total_amount": 908.46,
-            "updated_at": parse_datetime("2021-04-27T16:39:01.304Z"),
+            "updated_at": parse_datetime("2021-04-27T20:07:42.591Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -375,16 +375,16 @@ with UnifiedTo(
 
     res = unified_to.expensereport.update_accounting_expensereport(request={
         "accounting_expensereport": {
-            "approved_at": parse_datetime("2021-04-27T16:39:01.304Z"),
+            "approved_at": parse_datetime("2021-04-27T20:07:42.591Z"),
             "attachments": [],
             "category_ids": [],
             "created_at": parse_datetime("2020-05-29T02:04:59.078Z"),
             "currency": "GBP",
             "external_number": "ER-31240",
-            "id": "edfcd0c8-34b3-4a49-8121-d6df81904f57",
+            "id": "a5bb6b9a-bca3-45c8-a0a5-66fcbbd170b6",
             "lineitems": [
                 {
-                    "id": "1cbfcf81-6c13-4842-8d56-c97c778c3934",
+                    "id": "8cc7741a-9420-499b-9368-024bb1eadeb2",
                     "item_name": "Conference ticket",
                     "tax_amount": 0.0,
                     "total_amount": 39.9,
@@ -392,7 +392,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "1972c76b-94f5-4786-b6c5-325f31d417e2",
+                    "id": "b45c363a-9593-45c0-93cd-e2e129d88312",
                     "item_name": "Flight",
                     "notes": "Aliquam soluta omnis dolor.",
                     "tax_amount": 0.0,
@@ -401,7 +401,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "b4d0dbfe-1c07-4a5b-b65a-38407973c483",
+                    "id": "4942b334-7657-4383-8cff-cad09d2dca0d",
                     "item_name": "Client dinner",
                     "notes": "Altus caveo capio.",
                     "tax_amount": 0.0,
@@ -410,7 +410,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "e19029ab-e617-49b1-81a0-af7c99677bae",
+                    "id": "77b4bab7-e8f3-43d7-83a0-928446d82991",
                     "item_name": "Flight",
                     "tax_amount": 0.0,
                     "total_amount": 445.27,
@@ -422,11 +422,11 @@ with UnifiedTo(
             "name": "Jamil Christiansen - October expenses",
             "posted_at": parse_datetime("2020-05-29T02:04:59.078Z"),
             "reimbursed_amount": 908.46,
-            "reimbursed_at": parse_datetime("2021-04-27T16:39:01.304Z"),
+            "reimbursed_at": parse_datetime("2021-04-27T20:07:42.591Z"),
             "status": shared.AccountingExpensereportStatus.PAID,
             "tax_amount": 0.0,
             "total_amount": 908.46,
-            "updated_at": parse_datetime("2021-04-27T16:39:01.304Z"),
+            "updated_at": parse_datetime("2021-04-27T20:07:42.591Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

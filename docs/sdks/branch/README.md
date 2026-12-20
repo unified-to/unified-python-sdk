@@ -33,11 +33,11 @@ with UnifiedTo(
     res = unified_to.branch.create_repo_branch(request={
         "repo_branch": {
             "created_at": parse_datetime("2019-02-24T09:33:48.540Z"),
-            "id": "90d831c1-471d-4214-9b9a-bb82bead210f",
+            "id": "cb7ca3f5-fa9e-44e2-a9e2-f7481ceae13d",
             "metadata": [],
             "name": "feed-generate",
             "repo_id": "<id>",
-            "updated_at": parse_datetime("2020-01-14T00:30:40.133Z"),
+            "updated_at": parse_datetime("2020-01-14T03:20:30.619Z"),
         },
         "connection_id": "<id>",
     })
@@ -181,11 +181,11 @@ with UnifiedTo(
     res = unified_to.branch.patch_repo_branch(request={
         "repo_branch": {
             "created_at": parse_datetime("2019-02-24T09:33:48.540Z"),
-            "id": "5626a9a0-4056-49a9-9158-77644cba25b8",
+            "id": "824b1604-1a8a-4698-87b4-d483abda231e",
             "metadata": [],
             "name": "feed-generate",
             "repo_id": "<id>",
-            "updated_at": parse_datetime("2020-01-14T00:30:40.133Z"),
+            "updated_at": parse_datetime("2020-01-14T03:20:30.620Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -284,11 +284,11 @@ with UnifiedTo(
     res = unified_to.branch.update_repo_branch(request={
         "repo_branch": {
             "created_at": parse_datetime("2019-02-24T09:33:48.540Z"),
-            "id": "5626a9a0-4056-49a9-9158-77644cba25b8",
+            "id": "824b1604-1a8a-4698-87b4-d483abda231e",
             "metadata": [],
             "name": "feed-generate",
             "repo_id": "<id>",
-            "updated_at": parse_datetime("2020-01-14T00:30:40.133Z"),
+            "updated_at": parse_datetime("2020-01-14T03:20:30.620Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
