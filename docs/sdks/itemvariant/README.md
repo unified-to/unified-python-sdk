@@ -36,7 +36,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-01-20T13:49:12.968Z"),
             "description": "Our dog-friendly Bacon ensures pessimistic comfort for your pets",
             "height": 54.0,
-            "id": "269de030-aa3e-47a8-8955-edce3fbabe17",
+            "id": "ae99e199-9069-4a77-858b-2a6b1d343dfc",
             "is_active": True,
             "is_featured": False,
             "is_visible": False,
@@ -45,10 +45,10 @@ with UnifiedTo(
                 {
                     "alt": "Calcar delibero cursim summisse.",
                     "height": 961.0,
-                    "id": "2e7ec30d-a88e-4dff-876e-fed1b1e7809f",
+                    "id": "735bca5e-9f8a-4999-b3f7-d697daec4a4b",
                     "metadata": [
                         {
-                            "id": "13da2657-7a1e-4f98-81f7-174e70f2b8ab",
+                            "id": "337b1ff4-2f85-4cc1-911a-d2bd3ee80bb7",
                             "slug": "illo",
                             "value": "quia",
                         },
@@ -65,7 +65,7 @@ with UnifiedTo(
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CommerceMetadataFormat.TEXT,
-                    "id": "468e7069-2dab-4a27-b999-3c3a77612ff1",
+                    "id": "0ca9f38f-5659-436e-aff5-cc28f3e09007",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "colligo",
@@ -74,7 +74,7 @@ with UnifiedTo(
             "name": "Table",
             "options": [
                 {
-                    "id": "d6b80b3f-148b-4cb9-9504-4b29d53237ff",
+                    "id": "aa14055c-6f9c-45af-8b9b-b2354ec01bda",
                     "name": "Color",
                     "position": 1.0,
                     "values": [
@@ -82,7 +82,7 @@ with UnifiedTo(
                     ],
                 },
                 {
-                    "id": "92cae427-ce98-4935-bdf8-11780f7b379f",
+                    "id": "139fb503-e940-4eb6-95f5-7b64c4913463",
                     "name": "Size",
                     "position": 2.0,
                     "values": [
@@ -105,7 +105,7 @@ with UnifiedTo(
                 "labore",
             ],
             "total_stock": 436.0,
-            "updated_at": parse_datetime("2026-04-30T21:35:21.308Z"),
+            "updated_at": parse_datetime("2026-04-30T22:22:28.824Z"),
             "weight": 46.0,
             "weight_unit": shared.CommerceItemvariantWeightUnit.OZ,
             "width": 40.0,
@@ -255,7 +255,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-01-20T13:49:12.968Z"),
             "description": "Our dog-friendly Bacon ensures pessimistic comfort for your pets",
             "height": 54.0,
-            "id": "009512df-9e2f-4b71-8924-0069496b7871",
+            "id": "086e6050-6b72-43b3-ad7d-da280821c7a2",
             "is_active": True,
             "is_featured": False,
             "is_visible": False,
@@ -264,10 +264,10 @@ with UnifiedTo(
                 {
                     "alt": "Calcar delibero cursim summisse.",
                     "height": 961.0,
-                    "id": "202ec3f3-7ed3-4029-9dfe-f2828ee56af4",
+                    "id": "9ddb0289-43d8-41ec-891a-0eb30db1e183",
                     "metadata": [
                         {
-                            "id": "24e18039-83d3-4b6f-95aa-50f697ddfecc",
+                            "id": "ec22a919-cb9a-4e91-80bd-809b2b347f84",
                             "slug": "illo",
                             "value": "quia",
                         },
@@ -284,7 +284,7 @@ with UnifiedTo(
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CommerceMetadataFormat.TEXT,
-                    "id": "961ab539-2911-47f7-af4a-6b5d31eb90c6",
+                    "id": "95e92786-83da-4a31-a304-637be0cc6aec",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "colligo",
@@ -293,7 +293,7 @@ with UnifiedTo(
             "name": "Table",
             "options": [
                 {
-                    "id": "6689ef1a-aa8e-416a-ad76-a779f657f1de",
+                    "id": "6f50e431-43ae-401e-a7b2-e86d0dbee661",
                     "name": "Color",
                     "position": 1.0,
                     "values": [
@@ -301,7 +301,7 @@ with UnifiedTo(
                     ],
                 },
                 {
-                    "id": "c26fd1d6-5951-4067-8914-2c7a989e7cab",
+                    "id": "14c36338-39cf-4540-a4bd-1abc508d820f",
                     "name": "Size",
                     "position": 2.0,
                     "values": [
@@ -324,7 +324,7 @@ with UnifiedTo(
                 "labore",
             ],
             "total_stock": 436.0,
-            "updated_at": parse_datetime("2026-04-30T21:35:21.316Z"),
+            "updated_at": parse_datetime("2026-04-30T22:22:28.835Z"),
             "weight": 46.0,
             "weight_unit": shared.CommerceItemvariantWeightUnit.OZ,
             "width": 40.0,
@@ -429,7 +429,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2022-01-20T13:49:12.968Z"),
             "description": "Our dog-friendly Bacon ensures pessimistic comfort for your pets",
             "height": 54.0,
-            "id": "009512df-9e2f-4b71-8924-0069496b7871",
+            "id": "086e6050-6b72-43b3-ad7d-da280821c7a2",
             "is_active": True,
             "is_featured": False,
             "is_visible": False,
@@ -438,10 +438,10 @@ with UnifiedTo(
                 {
                     "alt": "Calcar delibero cursim summisse.",
                     "height": 961.0,
-                    "id": "202ec3f3-7ed3-4029-9dfe-f2828ee56af4",
+                    "id": "9ddb0289-43d8-41ec-891a-0eb30db1e183",
                     "metadata": [
                         {
-                            "id": "24e18039-83d3-4b6f-95aa-50f697ddfecc",
+                            "id": "ec22a919-cb9a-4e91-80bd-809b2b347f84",
                             "slug": "illo",
                             "value": "quia",
                         },
@@ -458,7 +458,7 @@ with UnifiedTo(
                         "display_name": "Custom Property",
                     },
                     "format_": shared.CommerceMetadataFormat.TEXT,
-                    "id": "961ab539-2911-47f7-af4a-6b5d31eb90c6",
+                    "id": "95e92786-83da-4a31-a304-637be0cc6aec",
                     "namespace": "custom",
                     "slug": "custom_property",
                     "value": "colligo",
@@ -467,7 +467,7 @@ with UnifiedTo(
             "name": "Table",
             "options": [
                 {
-                    "id": "6689ef1a-aa8e-416a-ad76-a779f657f1de",
+                    "id": "6f50e431-43ae-401e-a7b2-e86d0dbee661",
                     "name": "Color",
                     "position": 1.0,
                     "values": [
@@ -475,7 +475,7 @@ with UnifiedTo(
                     ],
                 },
                 {
-                    "id": "c26fd1d6-5951-4067-8914-2c7a989e7cab",
+                    "id": "14c36338-39cf-4540-a4bd-1abc508d820f",
                     "name": "Size",
                     "position": 2.0,
                     "values": [
@@ -498,7 +498,7 @@ with UnifiedTo(
                 "labore",
             ],
             "total_stock": 436.0,
-            "updated_at": parse_datetime("2026-04-30T21:35:21.316Z"),
+            "updated_at": parse_datetime("2026-04-30T22:22:28.835Z"),
             "weight": 46.0,
             "weight_unit": shared.CommerceItemvariantWeightUnit.OZ,
             "width": 40.0,

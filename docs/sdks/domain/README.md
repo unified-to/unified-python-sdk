@@ -33,12 +33,12 @@ with UnifiedTo(
     res = unified_to.domain.create_compute_domain(request={
         "compute_domain": {
             "created_at": parse_datetime("2019-11-22T16:38:26.009Z"),
-            "id": "7db2d58e-38be-47fb-b05c-209cdca2cc89",
+            "id": "395d6029-6e28-4553-b666-75c666d0cfac",
             "is_primary": False,
             "metadata": [],
             "name": "steel-hovercraft.humiliating-lender.com",
             "status": shared.ComputeDomainStatus.PENDING,
-            "updated_at": parse_datetime("2023-12-07T21:57:39.426Z"),
+            "updated_at": parse_datetime("2023-12-07T22:28:35.826Z"),
         },
         "connection_id": "<id>",
     })
@@ -182,12 +182,12 @@ with UnifiedTo(
     res = unified_to.domain.patch_compute_domain(request={
         "compute_domain": {
             "created_at": parse_datetime("2019-11-22T16:38:26.009Z"),
-            "id": "36b943f7-5c01-4768-928e-aaaf93c56df4",
+            "id": "da449288-6936-497e-98c6-45cad1786296",
             "is_primary": False,
             "metadata": [],
             "name": "steel-hovercraft.humiliating-lender.com",
             "status": shared.ComputeDomainStatus.PENDING,
-            "updated_at": parse_datetime("2023-12-07T21:57:39.429Z"),
+            "updated_at": parse_datetime("2023-12-07T22:28:35.830Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -286,12 +286,12 @@ with UnifiedTo(
     res = unified_to.domain.update_compute_domain(request={
         "compute_domain": {
             "created_at": parse_datetime("2019-11-22T16:38:26.009Z"),
-            "id": "36b943f7-5c01-4768-928e-aaaf93c56df4",
+            "id": "da449288-6936-497e-98c6-45cad1786296",
             "is_primary": False,
             "metadata": [],
             "name": "steel-hovercraft.humiliating-lender.com",
             "status": shared.ComputeDomainStatus.PENDING,
-            "updated_at": parse_datetime("2023-12-07T21:57:39.429Z"),
+            "updated_at": parse_datetime("2023-12-07T22:28:35.830Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
