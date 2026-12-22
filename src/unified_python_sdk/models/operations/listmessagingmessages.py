@@ -52,6 +52,8 @@ class ListMessagingMessagesRequestTypedDict(TypedDict):
     r"""ID of the connection"""
     channel_id: NotRequired[str]
     r"""The channel ID to filter by. You can also use these aliases; INBOX, SENT or DRAFT (reference to MessagingChannel)"""
+    channel_type: NotRequired[str]
+    r"""Comma-separated conversation types to filter by: `public`, `private`, `direct` or `group`. Prefix a type with `!` to exclude it (e.g. `!public`)."""
     end_lt: NotRequired[str]
     r"""The end date to filter by (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     expand: NotRequired[bool]
@@ -90,6 +92,12 @@ class ListMessagingMessagesRequest(BaseModel):
         FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
     ] = None
     r"""The channel ID to filter by. You can also use these aliases; INBOX, SENT or DRAFT (reference to MessagingChannel)"""
+
+    channel_type: Annotated[
+        Optional[str],
+        FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
+    ] = None
+    r"""Comma-separated conversation types to filter by: `public`, `private`, `direct` or `group`. Prefix a type with `!` to exclude it (e.g. `!public`)."""
 
     end_lt: Annotated[
         Optional[str],
@@ -184,6 +192,7 @@ class ListMessagingMessagesRequest(BaseModel):
         optional_fields = set(
             [
                 "channel_id",
+                "channel_type",
                 "end_lt",
                 "expand",
                 "fields",

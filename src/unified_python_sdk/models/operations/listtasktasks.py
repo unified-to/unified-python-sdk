@@ -60,6 +60,8 @@ class ListTaskTasksRequestTypedDict(TypedDict):
     r"""The assigned user/employee ID to filter by (reference to HrisEmployee)"""
     end_lt: NotRequired[str]
     r"""The end date to filter by (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+    expand: NotRequired[bool]
+    r"""Whether to flatten grouped or recurring items into individual entries."""
     fields: NotRequired[List[ListTaskTasksQueryParamFields]]
     r"""Fields to return"""
     limit: NotRequired[float]
@@ -101,6 +103,12 @@ class ListTaskTasksRequest(BaseModel):
         FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
     ] = None
     r"""The end date to filter by (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+
+    expand: Annotated[
+        Optional[bool],
+        FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
+    ] = None
+    r"""Whether to flatten grouped or recurring items into individual entries."""
 
     fields: Annotated[
         Optional[List[ListTaskTasksQueryParamFields]],
@@ -185,6 +193,7 @@ class ListTaskTasksRequest(BaseModel):
             [
                 "assigned_user_id",
                 "end_lt",
+                "expand",
                 "fields",
                 "limit",
                 "offset",
