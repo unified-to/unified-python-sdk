@@ -3180,6 +3180,11 @@ if TYPE_CHECKING:
         PropertyDmsPartsaleShippingAddress,
         PropertyDmsPartsaleShippingAddressTypedDict,
     )
+    from .property_dmsvehicle_vin_decoded import (
+        PropertyDmsVehicleVinDecoded,
+        PropertyDmsVehicleVinDecodedFuelType,
+        PropertyDmsVehicleVinDecodedTypedDict,
+    )
     from .property_dmsvehiclesale_finance import (
         PaymentFrequency,
         PropertyDmsVehiclesaleFinance,
@@ -6832,6 +6837,9 @@ __all__ = [
     "PropertyDatastoreQueryResponseTypedDict",
     "PropertyDmsPartsaleShippingAddress",
     "PropertyDmsPartsaleShippingAddressTypedDict",
+    "PropertyDmsVehicleVinDecoded",
+    "PropertyDmsVehicleVinDecodedFuelType",
+    "PropertyDmsVehicleVinDecodedTypedDict",
     "PropertyDmsVehiclesaleFinance",
     "PropertyDmsVehiclesaleFinanceTypedDict",
     "PropertyEmail",
@@ -10286,6 +10294,9 @@ _dynamic_imports: dict[str, str] = {
     "PropertyDatastoreQueryExpandFilterTypedDict": ".property_datastorequeryexpand_filter",
     "PropertyDmsPartsaleShippingAddress": ".property_dmspartsale_shipping_address",
     "PropertyDmsPartsaleShippingAddressTypedDict": ".property_dmspartsale_shipping_address",
+    "PropertyDmsVehicleVinDecoded": ".property_dmsvehicle_vin_decoded",
+    "PropertyDmsVehicleVinDecodedFuelType": ".property_dmsvehicle_vin_decoded",
+    "PropertyDmsVehicleVinDecodedTypedDict": ".property_dmsvehicle_vin_decoded",
     "PaymentFrequency": ".property_dmsvehiclesale_finance",
     "PropertyDmsVehiclesaleFinance": ".property_dmsvehiclesale_finance",
     "PropertyDmsVehiclesaleFinanceTypedDict": ".property_dmsvehiclesale_finance",

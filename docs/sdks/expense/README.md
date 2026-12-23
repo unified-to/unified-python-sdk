@@ -41,13 +41,13 @@ with UnifiedTo(
             "attachments": [
                 {
                     "download_url": "https://avaricious-larva.biz",
-                    "id": "75fa2aa3-c934-40fb-b603-71f278154437",
+                    "id": "73a5671a-375b-4aef-80a4-985c686ee142",
                     "mime_type": "application/pdf",
                     "name": "receipt-9696.pdf",
                 },
                 {
                     "download_url": "https://precious-comparison.net/",
-                    "id": "9d991743-e408-4148-8cdf-edb4ac8a4ff6",
+                    "id": "643cbb45-fff4-4c9b-ae78-d41ea6c29a57",
                     "mime_type": "application/pdf",
                     "name": "receipt-9696-1.pdf",
                 },
@@ -56,10 +56,10 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-06-11T03:39:37.305Z"),
             "currency": "GBP",
             "external_number": "EXP-38303",
-            "id": "030c3595-7708-49d1-a45d-9f31754b8bf8",
+            "id": "f7893909-7341-4e51-93fc-0ef90c274f70",
             "lineitems": [
                 {
-                    "id": "6b3732ad-15e8-4212-9349-adbeda7bbc5d",
+                    "id": "7c40a2df-7d8b-4b53-9c3d-0a14047aec91",
                     "item_name": "Client dinner",
                     "tax_amount": 0.0,
                     "total_amount": 364.74,
@@ -67,7 +67,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "453313ed-6de1-46b3-a5ed-cf4a8fb2dd44",
+                    "id": "9fd5cec4-ef11-427b-90e4-96cd3eda43ed",
                     "item_name": "Client dinner",
                     "tax_amount": 0.0,
                     "total_amount": 258.35,
@@ -75,7 +75,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "ca7ea9a3-877a-48c4-8e4c-3e9963b8a603",
+                    "id": "7867196c-3ac5-4125-92fa-5ecf0ae6e22e",
                     "item_name": "Conference ticket",
                     "notes": "Sint spiculum carcer ago charisma.",
                     "tax_amount": 0.0,
@@ -84,7 +84,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "d4777102-88cf-4eb3-a677-937565cda2f9",
+                    "id": "dedc1cf1-9ddf-49a0-a9e0-e6dbb7c62b02",
                     "item_name": "Hotel",
                     "tax_amount": 0.0,
                     "total_amount": 157.04,
@@ -92,7 +92,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "a688749d-8819-4f8b-9b09-e87f28e4fddd",
+                    "id": "8565715d-0295-4ef4-89cd-50c9798d4c39",
                     "item_name": "Hotel",
                     "tax_amount": 0.0,
                     "total_amount": 164.02,
@@ -108,7 +108,7 @@ with UnifiedTo(
             "tax_amount": 0.0,
             "total_amount": 972.29,
             "type": shared.AccountingExpenseType.COMPANY,
-            "updated_at": parse_datetime("2020-09-04T12:26:58.910Z"),
+            "updated_at": parse_datetime("2020-09-04T13:23:59.080Z"),
         },
         "connection_id": "<id>",
     })
@@ -162,7 +162,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-11-08T00:41:42.356Z"),
             "currency": "GBP",
             "description": "Nihil sono villa voluptate cohibeo quas volo succurro.",
-            "id": "73d060e2-ae2c-45b4-8bc2-c5b1b71eeba6",
+            "id": "c43c086f-9160-442d-b374-7963308e453e",
             "incurred_at": parse_datetime("2020-11-08T00:41:42.356Z"),
             "is_billed": False,
             "metadata": [],
@@ -170,7 +170,7 @@ with UnifiedTo(
             "quantity": 3.0,
             "total_amount": 300.0,
             "type": shared.LegalExpenseType.OTHER,
-            "updated_at": parse_datetime("2024-05-05T06:06:45.637Z"),
+            "updated_at": parse_datetime("2024-05-05T21:14:41.155Z"),
         },
         "connection_id": "<id>",
     })
@@ -409,13 +409,13 @@ with UnifiedTo(
             "attachments": [
                 {
                     "download_url": "https://avaricious-larva.biz",
-                    "id": "4dfac6ec-c342-4462-a006-7aaa70a3b6a9",
+                    "id": "e1ecf7de-4dcf-4425-a1f4-f2beb27f3879",
                     "mime_type": "application/pdf",
                     "name": "receipt-9696.pdf",
                 },
                 {
                     "download_url": "https://precious-comparison.net/",
-                    "id": "dc1b4e3f-6c47-4d19-ad2f-583d4d3ca522",
+                    "id": "1d541d94-9abd-4f70-b113-fb49a385568b",
                     "mime_type": "application/pdf",
                     "name": "receipt-9696-1.pdf",
                 },
@@ -424,10 +424,10 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-06-11T03:39:37.305Z"),
             "currency": "GBP",
             "external_number": "EXP-38303",
-            "id": "02389477-ffad-4a72-a9ef-30b6eef16d57",
+            "id": "1b63ec10-55fd-4902-b37c-09d250e19dcf",
             "lineitems": [
                 {
-                    "id": "84598428-66b6-4cbe-bcc7-b537cce5e74f",
+                    "id": "832700ab-013a-47c6-bd85-0ad655e58ff7",
                     "item_name": "Client dinner",
                     "tax_amount": 0.0,
                     "total_amount": 364.74,
@@ -435,7 +435,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "aaa5f329-9141-4e3e-83aa-e95aff252b4e",
+                    "id": "42da9104-8501-4b53-8f34-9303c7b0968a",
                     "item_name": "Client dinner",
                     "tax_amount": 0.0,
                     "total_amount": 258.35,
@@ -443,7 +443,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "625bb989-6594-4650-893c-720d638a9952",
+                    "id": "09120de1-bf77-4fa6-8a06-fcd31da81e06",
                     "item_name": "Conference ticket",
                     "notes": "Sint spiculum carcer ago charisma.",
                     "tax_amount": 0.0,
@@ -452,7 +452,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "62b834ef-2614-47c4-951e-31624fd6c4bd",
+                    "id": "56419d5c-f3e0-4011-9168-33b655db1c3f",
                     "item_name": "Hotel",
                     "tax_amount": 0.0,
                     "total_amount": 157.04,
@@ -460,7 +460,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "a3f21ecf-d6ba-4912-b4a2-28999d1a18f9",
+                    "id": "75d247b4-b9a3-45ec-b721-c5779b8e2bbb",
                     "item_name": "Hotel",
                     "tax_amount": 0.0,
                     "total_amount": 164.02,
@@ -476,7 +476,7 @@ with UnifiedTo(
             "tax_amount": 0.0,
             "total_amount": 972.29,
             "type": shared.AccountingExpenseType.COMPANY,
-            "updated_at": parse_datetime("2020-09-04T12:26:58.910Z"),
+            "updated_at": parse_datetime("2020-09-04T13:23:59.081Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -531,7 +531,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-11-08T00:41:42.356Z"),
             "currency": "GBP",
             "description": "Nihil sono villa voluptate cohibeo quas volo succurro.",
-            "id": "50d473ea-776a-4fb0-9b89-bf26c904d387",
+            "id": "7ffd5938-5efb-472d-8704-0e9b12b23ede",
             "incurred_at": parse_datetime("2020-11-08T00:41:42.356Z"),
             "is_billed": False,
             "metadata": [],
@@ -539,7 +539,7 @@ with UnifiedTo(
             "quantity": 3.0,
             "total_amount": 300.0,
             "type": shared.LegalExpenseType.OTHER,
-            "updated_at": parse_datetime("2024-05-05T06:06:45.641Z"),
+            "updated_at": parse_datetime("2024-05-05T21:14:41.159Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -687,13 +687,13 @@ with UnifiedTo(
             "attachments": [
                 {
                     "download_url": "https://avaricious-larva.biz",
-                    "id": "4dfac6ec-c342-4462-a006-7aaa70a3b6a9",
+                    "id": "e1ecf7de-4dcf-4425-a1f4-f2beb27f3879",
                     "mime_type": "application/pdf",
                     "name": "receipt-9696.pdf",
                 },
                 {
                     "download_url": "https://precious-comparison.net/",
-                    "id": "dc1b4e3f-6c47-4d19-ad2f-583d4d3ca522",
+                    "id": "1d541d94-9abd-4f70-b113-fb49a385568b",
                     "mime_type": "application/pdf",
                     "name": "receipt-9696-1.pdf",
                 },
@@ -702,10 +702,10 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-06-11T03:39:37.305Z"),
             "currency": "GBP",
             "external_number": "EXP-38303",
-            "id": "02389477-ffad-4a72-a9ef-30b6eef16d57",
+            "id": "1b63ec10-55fd-4902-b37c-09d250e19dcf",
             "lineitems": [
                 {
-                    "id": "84598428-66b6-4cbe-bcc7-b537cce5e74f",
+                    "id": "832700ab-013a-47c6-bd85-0ad655e58ff7",
                     "item_name": "Client dinner",
                     "tax_amount": 0.0,
                     "total_amount": 364.74,
@@ -713,7 +713,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "aaa5f329-9141-4e3e-83aa-e95aff252b4e",
+                    "id": "42da9104-8501-4b53-8f34-9303c7b0968a",
                     "item_name": "Client dinner",
                     "tax_amount": 0.0,
                     "total_amount": 258.35,
@@ -721,7 +721,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "625bb989-6594-4650-893c-720d638a9952",
+                    "id": "09120de1-bf77-4fa6-8a06-fcd31da81e06",
                     "item_name": "Conference ticket",
                     "notes": "Sint spiculum carcer ago charisma.",
                     "tax_amount": 0.0,
@@ -730,7 +730,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "62b834ef-2614-47c4-951e-31624fd6c4bd",
+                    "id": "56419d5c-f3e0-4011-9168-33b655db1c3f",
                     "item_name": "Hotel",
                     "tax_amount": 0.0,
                     "total_amount": 157.04,
@@ -738,7 +738,7 @@ with UnifiedTo(
                     "unit_quantity": 1.0,
                 },
                 {
-                    "id": "a3f21ecf-d6ba-4912-b4a2-28999d1a18f9",
+                    "id": "75d247b4-b9a3-45ec-b721-c5779b8e2bbb",
                     "item_name": "Hotel",
                     "tax_amount": 0.0,
                     "total_amount": 164.02,
@@ -754,7 +754,7 @@ with UnifiedTo(
             "tax_amount": 0.0,
             "total_amount": 972.29,
             "type": shared.AccountingExpenseType.COMPANY,
-            "updated_at": parse_datetime("2020-09-04T12:26:58.910Z"),
+            "updated_at": parse_datetime("2020-09-04T13:23:59.081Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -809,7 +809,7 @@ with UnifiedTo(
             "created_at": parse_datetime("2020-11-08T00:41:42.356Z"),
             "currency": "GBP",
             "description": "Nihil sono villa voluptate cohibeo quas volo succurro.",
-            "id": "50d473ea-776a-4fb0-9b89-bf26c904d387",
+            "id": "7ffd5938-5efb-472d-8704-0e9b12b23ede",
             "incurred_at": parse_datetime("2020-11-08T00:41:42.356Z"),
             "is_billed": False,
             "metadata": [],
@@ -817,7 +817,7 @@ with UnifiedTo(
             "quantity": 3.0,
             "total_amount": 300.0,
             "type": shared.LegalExpenseType.OTHER,
-            "updated_at": parse_datetime("2024-05-05T06:06:45.641Z"),
+            "updated_at": parse_datetime("2024-05-05T21:14:41.159Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

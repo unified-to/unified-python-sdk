@@ -3,6 +3,10 @@
 from __future__ import annotations
 from .dmsmetadata import DmsMetadata, DmsMetadataTypedDict
 from .dmsvehicleoption import DmsVehicleOption, DmsVehicleOptionTypedDict
+from .property_dmsvehicle_vin_decoded import (
+    PropertyDmsVehicleVinDecoded,
+    PropertyDmsVehicleVinDecodedTypedDict,
+)
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
@@ -144,6 +148,8 @@ class DmsVehicleTypedDict(TypedDict):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     vin: NotRequired[str]
     r"""Vehicle identification number, or serial number / HIN for non-road units"""
+    vin_decoded: NotRequired[PropertyDmsVehicleVinDecodedTypedDict]
+    r"""Specification decoded from the VIN by Unified (US-market vehicles). Only returned when requested in `fields`, or by default for workspaces with slow fields opt-in"""
     warranty_expires_at: NotRequired[datetime]
     r"""Factory warranty expiry date (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     year: NotRequired[float]
@@ -266,6 +272,9 @@ class DmsVehicle(BaseModel):
     vin: Optional[str] = None
     r"""Vehicle identification number, or serial number / HIN for non-road units"""
 
+    vin_decoded: Optional[PropertyDmsVehicleVinDecoded] = None
+    r"""Specification decoded from the VIN by Unified (US-market vehicles). Only returned when requested in `fields`, or by default for workspaces with slow fields opt-in"""
+
     warranty_expires_at: Optional[datetime] = None
     r"""Factory warranty expiry date (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
@@ -366,6 +375,7 @@ class DmsVehicle(BaseModel):
                 "type",
                 "updated_at",
                 "vin",
+                "vin_decoded",
                 "warranty_expires_at",
                 "year",
             ]
