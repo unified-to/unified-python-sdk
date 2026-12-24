@@ -429,6 +429,7 @@ class UnifiedTo(BaseSDK):
     submission: "Submission"
     genai: "Genai"
     agent: "Agent"
+    conversation: "Conversation"
     decision: "Decision"
     embedding: "Embedding"
     memory: "Memory"
@@ -489,7 +490,6 @@ class UnifiedTo(BaseSDK):
     product: "Product"
     building: "Building"
     charge: "Charge"
-    conversation: "Conversation"
     guest: "Guest"
     lease: "Lease"
     listing: "Listing"
@@ -706,6 +706,7 @@ class UnifiedTo(BaseSDK):
         "submission": ("unified_python_sdk.submission", "Submission"),
         "genai": ("unified_python_sdk.genai", "Genai"),
         "agent": ("unified_python_sdk.agent", "Agent"),
+        "conversation": ("unified_python_sdk.conversation", "Conversation"),
         "decision": ("unified_python_sdk.decision", "Decision"),
         "embedding": ("unified_python_sdk.embedding", "Embedding"),
         "memory": ("unified_python_sdk.memory", "Memory"),
@@ -766,7 +767,6 @@ class UnifiedTo(BaseSDK):
         "product": ("unified_python_sdk.product", "Product"),
         "building": ("unified_python_sdk.building", "Building"),
         "charge": ("unified_python_sdk.charge", "Charge"),
-        "conversation": ("unified_python_sdk.conversation", "Conversation"),
         "guest": ("unified_python_sdk.guest", "Guest"),
         "lease": ("unified_python_sdk.lease", "Lease"),
         "listing": ("unified_python_sdk.listing", "Listing"),

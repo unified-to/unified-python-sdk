@@ -220,6 +220,7 @@ class PropertyWorkspaceIntegrationPermissions(str, Enum, metaclass=utils.OpenEnu
     GENAI_SKILL_WRITE = "genai_skill_write"
     GENAI_MEMORY_READ = "genai_memory_read"
     GENAI_MEMORY_WRITE = "genai_memory_write"
+    GENAI_CONVERSATION_READ = "genai_conversation_read"
     MESSAGING_MESSAGE_READ = "messaging_message_read"
     MESSAGING_MESSAGE_WRITE = "messaging_message_write"
     MESSAGING_CHANNEL_READ = "messaging_channel_read"

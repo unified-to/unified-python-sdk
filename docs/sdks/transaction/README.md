@@ -33,12 +33,12 @@ with UnifiedTo(
     res = unified_to.transaction.create_accounting_transaction(request={
         "accounting_transaction": {
             "created_at": parse_datetime("2019-09-25T11:40:42.574Z"),
-            "id": "d7c8a95d-b1ef-4a80-8e85-4faf151595be",
+            "id": "557df8d6-92a8-4d74-9bcc-62bafdcdfada",
             "lineitems": [
                 {
                     "category_ids": [],
                     "description": "The Wilma Car is the latest in a series of beneficial products from Fritsch Group",
-                    "id": "3ecb7a20-f01a-42db-be47-52e281d62afa",
+                    "id": "d1ac4be8-76f0-4416-ad65-b5b81074cc72",
                     "name": "Table",
                     "total_amount": 10184.0,
                     "unit_amount": 536.0,
@@ -51,7 +51,7 @@ with UnifiedTo(
             "tax_amount": 0.0,
             "total_amount": 10184.0,
             "transaction_at": parse_datetime("2019-09-25T11:40:42.574Z"),
-            "updated_at": parse_datetime("2019-10-14T17:07:40.846Z"),
+            "updated_at": parse_datetime("2019-10-14T17:17:54.495Z"),
         },
         "connection_id": "<id>",
     })
@@ -195,12 +195,12 @@ with UnifiedTo(
     res = unified_to.transaction.patch_accounting_transaction(request={
         "accounting_transaction": {
             "created_at": parse_datetime("2019-09-25T11:40:42.574Z"),
-            "id": "271ff88f-f5c7-41c2-bc6d-38daff83f638",
+            "id": "6ddd21fe-e862-4c67-94e4-69575315faac",
             "lineitems": [
                 {
                     "category_ids": [],
                     "description": "The Wilma Car is the latest in a series of beneficial products from Fritsch Group",
-                    "id": "ebc23b32-6947-440e-aee5-93d1c312b102",
+                    "id": "c7408ab7-fb34-40d1-95f8-13112add8258",
                     "name": "Table",
                     "total_amount": 10184.0,
                     "unit_amount": 536.0,
@@ -213,7 +213,7 @@ with UnifiedTo(
             "tax_amount": 0.0,
             "total_amount": 10184.0,
             "transaction_at": parse_datetime("2019-09-25T11:40:42.574Z"),
-            "updated_at": parse_datetime("2019-10-14T17:07:40.846Z"),
+            "updated_at": parse_datetime("2019-10-14T17:17:54.495Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -312,12 +312,12 @@ with UnifiedTo(
     res = unified_to.transaction.update_accounting_transaction(request={
         "accounting_transaction": {
             "created_at": parse_datetime("2019-09-25T11:40:42.574Z"),
-            "id": "271ff88f-f5c7-41c2-bc6d-38daff83f638",
+            "id": "6ddd21fe-e862-4c67-94e4-69575315faac",
             "lineitems": [
                 {
                     "category_ids": [],
                     "description": "The Wilma Car is the latest in a series of beneficial products from Fritsch Group",
-                    "id": "ebc23b32-6947-440e-aee5-93d1c312b102",
+                    "id": "c7408ab7-fb34-40d1-95f8-13112add8258",
                     "name": "Table",
                     "total_amount": 10184.0,
                     "unit_amount": 536.0,
@@ -330,7 +330,7 @@ with UnifiedTo(
             "tax_amount": 0.0,
             "total_amount": 10184.0,
             "transaction_at": parse_datetime("2019-09-25T11:40:42.574Z"),
-            "updated_at": parse_datetime("2019-10-14T17:07:40.846Z"),
+            "updated_at": parse_datetime("2019-10-14T17:17:54.495Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

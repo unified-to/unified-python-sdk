@@ -134,6 +134,7 @@ value = WebhookObjectType.ACCOUNTING_ACCOUNT
 | `GENAI_ORGANIZATION`             | genai_organization               |
 | `GENAI_SKILL`                    | genai_skill                      |
 | `GENAI_MEMORY`                   | genai_memory                     |
+| `GENAI_CONVERSATION`             | genai_conversation               |
 | `MESSAGING_MESSAGE`              | messaging_message                |
 | `MESSAGING_CHANNEL`              | messaging_channel                |
 | `MESSAGING_EVENT`                | messaging_event                  |

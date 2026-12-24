@@ -1410,6 +1410,7 @@ if TYPE_CHECKING:
         GenaiAnswerProbabilityTypedDict,
     )
     from .genaicontent import GenaiContent, GenaiContentTypedDict, Role
+    from .genaiconversation import GenaiConversation, GenaiConversationTypedDict
     from .genaidecision import GenaiDecision, GenaiDecisionTypedDict
     from .genaiembedding import EncodingFormat, GenaiEmbedding, GenaiEmbeddingTypedDict
     from .genaiembeddingcontent import (
@@ -5585,6 +5586,8 @@ __all__ = [
     "GenaiAnswerTypedDict",
     "GenaiContent",
     "GenaiContentTypedDict",
+    "GenaiConversation",
+    "GenaiConversationTypedDict",
     "GenaiDecision",
     "GenaiDecisionTypedDict",
     "GenaiEmbedding",
@@ -8975,6 +8978,8 @@ _dynamic_imports: dict[str, str] = {
     "GenaiContent": ".genaicontent",
     "GenaiContentTypedDict": ".genaicontent",
     "Role": ".genaicontent",
+    "GenaiConversation": ".genaiconversation",
+    "GenaiConversationTypedDict": ".genaiconversation",
     "GenaiDecision": ".genaidecision",
     "GenaiDecisionTypedDict": ".genaidecision",
     "EncodingFormat": ".genaiembedding",

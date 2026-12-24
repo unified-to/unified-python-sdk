@@ -258,6 +258,7 @@ class PropertyWorkspaceIntegrationOverridenScopesTypedDict(TypedDict):
     forms_submission_write: NotRequired[str]
     genai_agent_read: NotRequired[str]
     genai_agent_write: NotRequired[str]
+    genai_conversation_read: NotRequired[str]
     genai_decision_read: NotRequired[str]
     genai_decision_write: NotRequired[str]
     genai_embedding_read: NotRequired[str]
@@ -1023,6 +1024,8 @@ class PropertyWorkspaceIntegrationOverridenScopes(BaseModel):
     genai_agent_read: Optional[str] = None
 
     genai_agent_write: Optional[str] = None
+
+    genai_conversation_read: Optional[str] = None
 
     genai_decision_read: Optional[str] = None
 
@@ -1825,6 +1828,7 @@ class PropertyWorkspaceIntegrationOverridenScopes(BaseModel):
                 "forms_submission_write",
                 "genai_agent_read",
                 "genai_agent_write",
+                "genai_conversation_read",
                 "genai_decision_read",
                 "genai_decision_write",
                 "genai_embedding_read",
