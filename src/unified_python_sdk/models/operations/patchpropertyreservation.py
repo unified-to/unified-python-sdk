@@ -58,6 +58,7 @@ class PatchPropertyReservationQueryParamFields(str, Enum):
     RATEPLAN_IDS = "rateplan_ids"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchPropertyReservationRequestTypedDict(TypedDict):

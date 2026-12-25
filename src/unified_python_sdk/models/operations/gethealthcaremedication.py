@@ -44,6 +44,7 @@ class GetHealthcareMedicationQueryParamFields(str, Enum):
     DOSE_UNIT = "dose_unit"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetHealthcareMedicationRequestTypedDict(TypedDict):

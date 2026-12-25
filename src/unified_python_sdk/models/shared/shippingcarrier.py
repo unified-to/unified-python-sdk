@@ -4,8 +4,8 @@ from __future__ import annotations
 from .shippingmetadata import ShippingMetadata, ShippingMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -13,6 +13,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class ShippingCarrier1TypedDict(TypedDict):
+    pass
+
+
+class ShippingCarrier1(BaseModel):
+    pass
+
+
+ShippingCarrier5TypedDict = TypeAliasType(
+    "ShippingCarrier5TypedDict", Union[ShippingCarrier1TypedDict, str, float, bool]
+)
+
+
+ShippingCarrier5 = TypeAliasType(
+    "ShippingCarrier5", Union[ShippingCarrier1, str, float, bool]
+)
+
+
+ShippingCarrierMappedTypedDict = TypeAliasType(
+    "ShippingCarrierMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[ShippingCarrier5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+ShippingCarrierMapped = TypeAliasType(
+    "ShippingCarrierMapped",
+    Union[Dict[str, Any], str, float, bool, List[ShippingCarrier5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class ShippingCarrierTypedDict(TypedDict):
@@ -26,6 +58,8 @@ class ShippingCarrierTypedDict(TypedDict):
     r"""Whether the carrier is currently active"""
     logo_url: NotRequired[str]
     r"""Carrier logo URL"""
+    mapped: NotRequired[ShippingCarrierMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[ShippingMetadataTypedDict]]
     name: NotRequired[str]
     r"""The name of the carrier"""
@@ -53,6 +87,9 @@ class ShippingCarrier(BaseModel):
     logo_url: Optional[str] = None
     r"""Carrier logo URL"""
 
+    mapped: Optional[ShippingCarrierMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     metadata: Optional[List[ShippingMetadata]] = None
 
     name: Optional[str] = None
@@ -79,6 +116,7 @@ class ShippingCarrier(BaseModel):
                 "id",
                 "is_active",
                 "logo_url",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

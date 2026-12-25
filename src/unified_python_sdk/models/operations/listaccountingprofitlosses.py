@@ -41,6 +41,7 @@ class ListAccountingProfitlossesQueryParamFields(str, Enum):
     COST_OF_GOODS_SOLD_SECTIONS = "cost_of_goods_sold_sections"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListAccountingProfitlossesRequestTypedDict(TypedDict):

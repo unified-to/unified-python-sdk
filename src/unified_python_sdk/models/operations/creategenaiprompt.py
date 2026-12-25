@@ -37,6 +37,7 @@ class CreateGenaiPromptQueryParamFields(str, Enum):
     PARENT_ID = "parent_id"
     HAS_THREAD = "has_thread"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateGenaiPromptRequestTypedDict(TypedDict):

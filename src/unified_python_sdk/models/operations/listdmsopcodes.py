@@ -42,6 +42,7 @@ class ListDmsOpcodesQueryParamFields(str, Enum):
     PARTS = "parts"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListDmsOpcodesRequestTypedDict(TypedDict):

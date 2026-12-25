@@ -5,8 +5,8 @@ from .formfield import FormField, FormFieldTypedDict
 from .formsmetadata import FormsMetadata, FormsMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -14,6 +14,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class FormsForm1TypedDict(TypedDict):
+    pass
+
+
+class FormsForm1(BaseModel):
+    pass
+
+
+FormsForm5TypedDict = TypeAliasType(
+    "FormsForm5TypedDict", Union[FormsForm1TypedDict, str, float, bool]
+)
+
+
+FormsForm5 = TypeAliasType("FormsForm5", Union[FormsForm1, str, float, bool])
+
+
+FormsFormMappedTypedDict = TypeAliasType(
+    "FormsFormMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[FormsForm5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+FormsFormMapped = TypeAliasType(
+    "FormsFormMapped", Union[Dict[str, Any], str, float, bool, List[FormsForm5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class FormsFormTypedDict(TypedDict):
@@ -28,6 +57,8 @@ class FormsFormTypedDict(TypedDict):
     has_shuffle_questions: NotRequired[bool]
     id: NotRequired[str]
     is_active: NotRequired[bool]
+    mapped: NotRequired[FormsFormMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[FormsMetadataTypedDict]]
     name: NotRequired[str]
     published_url: NotRequired[str]
@@ -59,6 +90,9 @@ class FormsForm(BaseModel):
 
     is_active: Optional[bool] = None
 
+    mapped: Optional[FormsFormMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     metadata: Optional[List[FormsMetadata]] = None
 
     name: Optional[str] = None
@@ -89,6 +123,7 @@ class FormsForm(BaseModel):
                 "has_shuffle_questions",
                 "id",
                 "is_active",
+                "mapped",
                 "metadata",
                 "name",
                 "published_url",

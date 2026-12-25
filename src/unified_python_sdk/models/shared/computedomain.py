@@ -5,8 +5,8 @@ from .computemetadata import ComputeMetadata, ComputeMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,37 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class ComputeDomain1TypedDict(TypedDict):
+    pass
+
+
+class ComputeDomain1(BaseModel):
+    pass
+
+
+ComputeDomain5TypedDict = TypeAliasType(
+    "ComputeDomain5TypedDict", Union[ComputeDomain1TypedDict, str, float, bool]
+)
+
+
+ComputeDomain5 = TypeAliasType(
+    "ComputeDomain5", Union[ComputeDomain1, str, float, bool]
+)
+
+
+ComputeDomainMappedTypedDict = TypeAliasType(
+    "ComputeDomainMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[ComputeDomain5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+ComputeDomainMapped = TypeAliasType(
+    "ComputeDomainMapped", Union[Dict[str, Any], str, float, bool, List[ComputeDomain5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class ComputeDomainStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -34,6 +65,8 @@ class ComputeDomainTypedDict(TypedDict):
     r"""Unique identifier for the domain"""
     is_primary: NotRequired[bool]
     r"""Whether this is the service's primary domain"""
+    mapped: NotRequired[ComputeDomainMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[ComputeMetadataTypedDict]]
     name: NotRequired[str]
     r"""The hostname (eg. app.example.com)"""
@@ -58,6 +91,9 @@ class ComputeDomain(BaseModel):
 
     is_primary: Optional[bool] = None
     r"""Whether this is the service's primary domain"""
+
+    mapped: Optional[ComputeDomainMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[ComputeMetadata]] = None
 
@@ -98,6 +134,7 @@ class ComputeDomain(BaseModel):
                 "created_at",
                 "id",
                 "is_primary",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

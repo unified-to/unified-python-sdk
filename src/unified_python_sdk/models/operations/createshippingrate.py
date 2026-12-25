@@ -34,6 +34,7 @@ class CreateShippingRateQueryParamFields(str, Enum):
     RATES = "rates"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateShippingRateRequestTypedDict(TypedDict):

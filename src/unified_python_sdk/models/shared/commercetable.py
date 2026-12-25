@@ -9,8 +9,8 @@ from .property_commercetable_layout import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -20,6 +20,37 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class CommerceTable1TypedDict(TypedDict):
+    pass
+
+
+class CommerceTable1(BaseModel):
+    pass
+
+
+CommerceTable5TypedDict = TypeAliasType(
+    "CommerceTable5TypedDict", Union[CommerceTable1TypedDict, str, float, bool]
+)
+
+
+CommerceTable5 = TypeAliasType(
+    "CommerceTable5", Union[CommerceTable1, str, float, bool]
+)
+
+
+CommerceTableMappedTypedDict = TypeAliasType(
+    "CommerceTableMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[CommerceTable5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+CommerceTableMapped = TypeAliasType(
+    "CommerceTableMapped", Union[Dict[str, Any], str, float, bool, List[CommerceTable5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class CommerceTableStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -50,6 +81,8 @@ class CommerceTableTypedDict(TypedDict):
     r"""position and shape of the table on its floorplan"""
     location_id: NotRequired[str]
     r"""reference to a commerce_location (the restaurant/site) (reference to CommerceLocation)"""
+    mapped: NotRequired[CommerceTableMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[CommerceMetadataTypedDict]]
     name: NotRequired[str]
     r"""display label of the table, e.g. \"Table 1\" or \"Patio 4\" """
@@ -93,6 +126,9 @@ class CommerceTable(BaseModel):
 
     location_id: Optional[str] = None
     r"""reference to a commerce_location (the restaurant/site) (reference to CommerceLocation)"""
+
+    mapped: Optional[CommerceTableMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[CommerceMetadata]] = None
 
@@ -142,6 +178,7 @@ class CommerceTable(BaseModel):
                 "is_active",
                 "layout",
                 "location_id",
+                "mapped",
                 "metadata",
                 "name",
                 "number",

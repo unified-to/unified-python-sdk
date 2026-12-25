@@ -5,8 +5,8 @@ from .commercemetadata import CommerceMetadata, CommerceMetadataTypedDict
 from .commercereference import CommerceReference, CommerceReferenceTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -14,6 +14,39 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class CommerceSaleschannel1TypedDict(TypedDict):
+    pass
+
+
+class CommerceSaleschannel1(BaseModel):
+    pass
+
+
+CommerceSaleschannel5TypedDict = TypeAliasType(
+    "CommerceSaleschannel5TypedDict",
+    Union[CommerceSaleschannel1TypedDict, str, float, bool],
+)
+
+
+CommerceSaleschannel5 = TypeAliasType(
+    "CommerceSaleschannel5", Union[CommerceSaleschannel1, str, float, bool]
+)
+
+
+CommerceSaleschannelMappedTypedDict = TypeAliasType(
+    "CommerceSaleschannelMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[CommerceSaleschannel5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+CommerceSaleschannelMapped = TypeAliasType(
+    "CommerceSaleschannelMapped",
+    Union[Dict[str, Any], str, float, bool, List[CommerceSaleschannel5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class CommerceSaleschannelTypedDict(TypedDict):
@@ -24,6 +57,8 @@ class CommerceSaleschannelTypedDict(TypedDict):
     description: NotRequired[str]
     id: NotRequired[str]
     is_active: NotRequired[bool]
+    mapped: NotRequired[CommerceSaleschannelMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[CommerceMetadataTypedDict]]
     raw: NotRequired[Dict[str, Any]]
     slug: NotRequired[str]
@@ -44,6 +79,9 @@ class CommerceSaleschannel(BaseModel):
     id: Optional[str] = None
 
     is_active: Optional[bool] = None
+
+    mapped: Optional[CommerceSaleschannelMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[CommerceMetadata]] = None
 
@@ -67,6 +105,7 @@ class CommerceSaleschannel(BaseModel):
                 "description",
                 "id",
                 "is_active",
+                "mapped",
                 "metadata",
                 "raw",
                 "slug",

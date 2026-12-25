@@ -48,6 +48,7 @@ class ListAffiliateConversionsQueryParamFields(str, Enum):
     DELIVERED_AT = "delivered_at"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListAffiliateConversionsRequestTypedDict(TypedDict):

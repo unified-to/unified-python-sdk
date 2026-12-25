@@ -24,3 +24,4 @@ value = UpdateDatastoreDatabaseQueryParamFields.ID
 | `REGION`      | region        |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

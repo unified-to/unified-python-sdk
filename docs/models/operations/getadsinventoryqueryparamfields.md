@@ -23,3 +23,4 @@ value = GetAdsInventoryQueryParamFields.ID
 | `SIZES`      | sizes        |
 | `METADATA`   | metadata     |
 | `RAW`        | raw          |
+| `MAPPED`     | mapped       |

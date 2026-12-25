@@ -6,8 +6,8 @@ from .paymentpayoutlineitem import PaymentPayoutLineitem, PaymentPayoutLineitemT
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -17,6 +17,37 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PaymentPayout1TypedDict(TypedDict):
+    pass
+
+
+class PaymentPayout1(BaseModel):
+    pass
+
+
+PaymentPayout5TypedDict = TypeAliasType(
+    "PaymentPayout5TypedDict", Union[PaymentPayout1TypedDict, str, float, bool]
+)
+
+
+PaymentPayout5 = TypeAliasType(
+    "PaymentPayout5", Union[PaymentPayout1, str, float, bool]
+)
+
+
+PaymentPayoutMappedTypedDict = TypeAliasType(
+    "PaymentPayoutMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PaymentPayout5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PaymentPayoutMapped = TypeAliasType(
+    "PaymentPayoutMapped", Union[Dict[str, Any], str, float, bool, List[PaymentPayout5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PaymentPayoutStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -39,6 +70,8 @@ class PaymentPayoutTypedDict(TypedDict):
     id: NotRequired[str]
     lineitems: NotRequired[List[PaymentPayoutLineitemTypedDict]]
     r"""The transactions included in this payout"""
+    mapped: NotRequired[PaymentPayoutMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[PaymentMetadataTypedDict]]
     net_amount: NotRequired[float]
     r"""total_amount minus fee_amount"""
@@ -69,6 +102,9 @@ class PaymentPayout(BaseModel):
 
     lineitems: Optional[List[PaymentPayoutLineitem]] = None
     r"""The transactions included in this payout"""
+
+    mapped: Optional[PaymentPayoutMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[PaymentMetadata]] = None
 
@@ -109,6 +145,7 @@ class PaymentPayout(BaseModel):
                 "fee_amount",
                 "id",
                 "lineitems",
+                "mapped",
                 "metadata",
                 "net_amount",
                 "notes",

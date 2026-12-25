@@ -35,6 +35,7 @@ class GetAtsCompanyQueryParamFields(str, Enum):
     FEES = "fees"
     LOGO_URL = "logo_url"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetAtsCompanyRequestTypedDict(TypedDict):

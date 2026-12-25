@@ -33,6 +33,7 @@ class CreateComputeDomainQueryParamFields(str, Enum):
     REDIRECT_URL = "redirect_url"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateComputeDomainRequestTypedDict(TypedDict):

@@ -40,6 +40,7 @@ class GetPropertyReviewQueryParamFields(str, Enum):
     IS_PUBLIC = "is_public"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetPropertyReviewRequestTypedDict(TypedDict):

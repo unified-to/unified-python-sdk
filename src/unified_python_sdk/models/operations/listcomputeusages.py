@@ -35,6 +35,7 @@ class ListComputeUsagesQueryParamFields(str, Enum):
     CURRENCY = "currency"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListComputeUsagesRequestTypedDict(TypedDict):

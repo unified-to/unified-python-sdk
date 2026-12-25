@@ -6,8 +6,8 @@ from .atsscorecardquestion import AtsScorecardQuestion, AtsScorecardQuestionType
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -17,6 +17,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AtsScorecard1TypedDict(TypedDict):
+    pass
+
+
+class AtsScorecard1(BaseModel):
+    pass
+
+
+AtsScorecard5TypedDict = TypeAliasType(
+    "AtsScorecard5TypedDict", Union[AtsScorecard1TypedDict, str, float, bool]
+)
+
+
+AtsScorecard5 = TypeAliasType("AtsScorecard5", Union[AtsScorecard1, str, float, bool])
+
+
+AtsScorecardMappedTypedDict = TypeAliasType(
+    "AtsScorecardMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AtsScorecard5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AtsScorecardMapped = TypeAliasType(
+    "AtsScorecardMapped", Union[Dict[str, Any], str, float, bool, List[AtsScorecard5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class Recommendation(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -36,6 +65,8 @@ class AtsScorecardTypedDict(TypedDict):
     interview_id: NotRequired[str]
     interviewer_id: NotRequired[str]
     job_id: NotRequired[str]
+    mapped: NotRequired[AtsScorecardMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AtsMetadataTypedDict]]
     questions: NotRequired[List[AtsScorecardQuestionTypedDict]]
     raw: NotRequired[Dict[str, Any]]
@@ -61,6 +92,9 @@ class AtsScorecard(BaseModel):
     interviewer_id: Optional[str] = None
 
     job_id: Optional[str] = None
+
+    mapped: Optional[AtsScorecardMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AtsMetadata]] = None
 
@@ -97,6 +131,7 @@ class AtsScorecard(BaseModel):
                 "interview_id",
                 "interviewer_id",
                 "job_id",
+                "mapped",
                 "metadata",
                 "questions",
                 "raw",

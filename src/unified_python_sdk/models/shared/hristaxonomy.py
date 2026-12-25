@@ -5,8 +5,8 @@ from .hrismetadata import HrisMetadata, HrisMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class HrisTaxonomy1TypedDict(TypedDict):
+    pass
+
+
+class HrisTaxonomy1(BaseModel):
+    pass
+
+
+HrisTaxonomy5TypedDict = TypeAliasType(
+    "HrisTaxonomy5TypedDict", Union[HrisTaxonomy1TypedDict, str, float, bool]
+)
+
+
+HrisTaxonomy5 = TypeAliasType("HrisTaxonomy5", Union[HrisTaxonomy1, str, float, bool])
+
+
+HrisTaxonomyMappedTypedDict = TypeAliasType(
+    "HrisTaxonomyMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HrisTaxonomy5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HrisTaxonomyMapped = TypeAliasType(
+    "HrisTaxonomyMapped", Union[Dict[str, Any], str, float, bool, List[HrisTaxonomy5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class HrisTaxonomyType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -43,6 +72,8 @@ class HrisTaxonomyTypedDict(TypedDict):
     r"""1st-level grouping (broadest)"""
     id: NotRequired[str]
     is_active: NotRequired[bool]
+    mapped: NotRequired[HrisTaxonomyMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[HrisMetadataTypedDict]]
     name: NotRequired[str]
     r"""the preferred label of the skill/role"""
@@ -79,6 +110,9 @@ class HrisTaxonomy(BaseModel):
     id: Optional[str] = None
 
     is_active: Optional[bool] = None
+
+    mapped: Optional[HrisTaxonomyMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[HrisMetadata]] = None
 
@@ -128,6 +162,7 @@ class HrisTaxonomy(BaseModel):
                 "domain",
                 "id",
                 "is_active",
+                "mapped",
                 "metadata",
                 "name",
                 "parent_id",

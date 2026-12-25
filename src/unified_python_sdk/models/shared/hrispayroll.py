@@ -5,8 +5,8 @@ from .hrismetadata import HrisMetadata, HrisMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class HrisPayroll1TypedDict(TypedDict):
+    pass
+
+
+class HrisPayroll1(BaseModel):
+    pass
+
+
+HrisPayroll5TypedDict = TypeAliasType(
+    "HrisPayroll5TypedDict", Union[HrisPayroll1TypedDict, str, float, bool]
+)
+
+
+HrisPayroll5 = TypeAliasType("HrisPayroll5", Union[HrisPayroll1, str, float, bool])
+
+
+HrisPayrollMappedTypedDict = TypeAliasType(
+    "HrisPayrollMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HrisPayroll5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HrisPayrollMapped = TypeAliasType(
+    "HrisPayrollMapped", Union[Dict[str, Any], str, float, bool, List[HrisPayroll5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class HrisPayrollStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -57,6 +86,8 @@ class HrisPayrollTypedDict(TypedDict):
     group_id: NotRequired[str]
     r"""the pay group (hris_group of type PAY_GROUP) (reference to HrisGroup)"""
     id: NotRequired[str]
+    mapped: NotRequired[HrisPayrollMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[HrisMetadataTypedDict]]
     net_amount: NotRequired[float]
     paid_at: NotRequired[datetime]
@@ -106,6 +137,9 @@ class HrisPayroll(BaseModel):
     r"""the pay group (hris_group of type PAY_GROUP) (reference to HrisGroup)"""
 
     id: Optional[str] = None
+
+    mapped: Optional[HrisPayrollMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[HrisMetadata]] = None
 
@@ -171,6 +205,7 @@ class HrisPayroll(BaseModel):
                 "gross_amount",
                 "group_id",
                 "id",
+                "mapped",
                 "metadata",
                 "net_amount",
                 "paid_at",

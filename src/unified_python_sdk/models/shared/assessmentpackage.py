@@ -10,8 +10,8 @@ from .assessmentparameter import AssessmentParameter, AssessmentParameterTypedDi
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -21,6 +21,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AssessmentPackage1TypedDict(TypedDict):
+    pass
+
+
+class AssessmentPackage1(BaseModel):
+    pass
+
+
+AssessmentPackage5TypedDict = TypeAliasType(
+    "AssessmentPackage5TypedDict", Union[AssessmentPackage1TypedDict, str, float, bool]
+)
+
+
+AssessmentPackage5 = TypeAliasType(
+    "AssessmentPackage5", Union[AssessmentPackage1, str, float, bool]
+)
+
+
+AssessmentPackageMappedTypedDict = TypeAliasType(
+    "AssessmentPackageMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AssessmentPackage5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AssessmentPackageMapped = TypeAliasType(
+    "AssessmentPackageMapped",
+    Union[Dict[str, Any], str, float, bool, List[AssessmentPackage5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AssessmentPackageType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -54,6 +86,8 @@ class AssessmentPackageTypedDict(TypedDict):
     r"""URL to find additional information about this package"""
     integration_types: NotRequired[List[str]]
     r"""Integration types that support this package"""
+    mapped: NotRequired[AssessmentPackageMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     max_score: NotRequired[float]
     r"""Maximum possible score if this assessment returns a score"""
     metadata: NotRequired[List[AssessmentMetadataTypedDict]]
@@ -104,6 +138,9 @@ class AssessmentPackage(BaseModel):
 
     integration_types: Optional[List[str]] = None
     r"""Integration types that support this package"""
+
+    mapped: Optional[AssessmentPackageMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     max_score: Optional[float] = None
     r"""Maximum possible score if this assessment returns a score"""
@@ -157,6 +194,7 @@ class AssessmentPackage(BaseModel):
                 "id",
                 "info_url",
                 "integration_types",
+                "mapped",
                 "max_score",
                 "metadata",
                 "name",

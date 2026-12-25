@@ -55,6 +55,7 @@ class PatchAdsCreativeQueryParamFields(str, Enum):
     LABELS = "labels"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
     HEADLINES = "headlines"
     DESCRIPTIONS = "descriptions"
     HAS_END_CARD = "has_end_card"

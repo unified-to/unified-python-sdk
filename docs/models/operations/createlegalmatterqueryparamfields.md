@@ -38,3 +38,4 @@ value = CreateLegalMatterQueryParamFields.ID
 | `STATUTE_OF_LIMITATIONS_AT` | statute_of_limitations_at   |
 | `METADATA`                  | metadata                    |
 | `RAW`                       | raw                         |
+| `MAPPED`                    | mapped                      |

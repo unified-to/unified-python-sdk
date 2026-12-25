@@ -37,3 +37,4 @@ value = ListAffiliateConversionsQueryParamFields.ID
 | `DELIVERED_AT`            | delivered_at              |
 | `METADATA`                | metadata                  |
 | `RAW`                     | raw                       |
+| `MAPPED`                  | mapped                    |

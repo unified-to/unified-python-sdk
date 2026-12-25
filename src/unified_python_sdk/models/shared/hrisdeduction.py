@@ -5,8 +5,8 @@ from .hrismetadata import HrisMetadata, HrisMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -60,6 +60,37 @@ class GarnishmentType(str, Enum, metaclass=utils.OpenEnumMeta):
     OTHER = "OTHER"
 
 
+class HrisDeduction1TypedDict(TypedDict):
+    pass
+
+
+class HrisDeduction1(BaseModel):
+    pass
+
+
+HrisDeduction5TypedDict = TypeAliasType(
+    "HrisDeduction5TypedDict", Union[HrisDeduction1TypedDict, str, float, bool]
+)
+
+
+HrisDeduction5 = TypeAliasType(
+    "HrisDeduction5", Union[HrisDeduction1, str, float, bool]
+)
+
+
+HrisDeductionMappedTypedDict = TypeAliasType(
+    "HrisDeductionMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HrisDeduction5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HrisDeductionMapped = TypeAliasType(
+    "HrisDeductionMapped", Union[Dict[str, Any], str, float, bool, List[HrisDeduction5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class HrisDeductionType(str, Enum, metaclass=utils.OpenEnumMeta):
     FIXED = "FIXED"
     PERCENTAGE = "PERCENTAGE"
@@ -90,6 +121,8 @@ class HrisDeductionTypedDict(TypedDict):
     is_active: NotRequired[bool]
     loan_identifier: NotRequired[str]
     r"""the payroll system's identifier for the retirement-plan loan this deduction repays"""
+    mapped: NotRequired[HrisDeductionMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     max_amount: NotRequired[float]
     r"""annual maximum employee amount (always money)"""
     metadata: NotRequired[List[HrisMetadataTypedDict]]
@@ -143,6 +176,9 @@ class HrisDeduction(BaseModel):
 
     loan_identifier: Optional[str] = None
     r"""the payroll system's identifier for the retirement-plan loan this deduction repays"""
+
+    mapped: Optional[HrisDeductionMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     max_amount: Optional[float] = None
     r"""annual maximum employee amount (always money)"""
@@ -232,6 +268,7 @@ class HrisDeduction(BaseModel):
                 "id",
                 "is_active",
                 "loan_identifier",
+                "mapped",
                 "max_amount",
                 "metadata",
                 "notes",

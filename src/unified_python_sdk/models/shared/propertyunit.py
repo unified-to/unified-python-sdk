@@ -9,8 +9,8 @@ from .propertymetadata import PropertyMetadata, PropertyMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -20,6 +20,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PropertyUnit1TypedDict(TypedDict):
+    pass
+
+
+class PropertyUnit1(BaseModel):
+    pass
+
+
+PropertyUnit5TypedDict = TypeAliasType(
+    "PropertyUnit5TypedDict", Union[PropertyUnit1TypedDict, str, float, bool]
+)
+
+
+PropertyUnit5 = TypeAliasType("PropertyUnit5", Union[PropertyUnit1, str, float, bool])
+
+
+PropertyUnitMappedTypedDict = TypeAliasType(
+    "PropertyUnitMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PropertyUnit5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PropertyUnitMapped = TypeAliasType(
+    "PropertyUnitMapped", Union[Dict[str, Any], str, float, bool, List[PropertyUnit5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PropertyUnitStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -61,6 +90,8 @@ class PropertyUnitTypedDict(TypedDict):
     r"""URLs of the unit pictures"""
     is_available: NotRequired[bool]
     r"""whether the unit is available to lease"""
+    mapped: NotRequired[PropertyUnitMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     market_rent_amount: NotRequired[float]
     r"""the market rent per month"""
     metadata: NotRequired[List[PropertyMetadataTypedDict]]
@@ -122,6 +153,9 @@ class PropertyUnit(BaseModel):
     is_available: Optional[bool] = None
     r"""whether the unit is available to lease"""
 
+    mapped: Optional[PropertyUnitMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     market_rent_amount: Optional[float] = None
     r"""the market rent per month"""
 
@@ -176,6 +210,7 @@ class PropertyUnit(BaseModel):
                 "id",
                 "image_urls",
                 "is_available",
+                "mapped",
                 "market_rent_amount",
                 "metadata",
                 "name",

@@ -32,3 +32,4 @@ value = UpdatePerformanceGoalQueryParamFields.ID
 | `MILESTONES`   | milestones     |
 | `METADATA`     | metadata       |
 | `RAW`          | raw            |
+| `MAPPED`       | mapped         |

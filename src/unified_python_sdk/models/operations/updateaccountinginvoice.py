@@ -70,6 +70,7 @@ class UpdateAccountingInvoiceQueryParamFields(str, Enum):
     SERVICE_START_AT = "service_start_at"
     SERVICE_END_AT = "service_end_at"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class UpdateAccountingInvoiceRequestTypedDict(TypedDict):

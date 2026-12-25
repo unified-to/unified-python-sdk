@@ -5,8 +5,8 @@ from .genaicontent import GenaiContent, GenaiContentTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class GenaiTask1TypedDict(TypedDict):
+    pass
+
+
+class GenaiTask1(BaseModel):
+    pass
+
+
+GenaiTask5TypedDict = TypeAliasType(
+    "GenaiTask5TypedDict", Union[GenaiTask1TypedDict, str, float, bool]
+)
+
+
+GenaiTask5 = TypeAliasType("GenaiTask5", Union[GenaiTask1, str, float, bool])
+
+
+GenaiTaskMappedTypedDict = TypeAliasType(
+    "GenaiTaskMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[GenaiTask5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+GenaiTaskMapped = TypeAliasType(
+    "GenaiTaskMapped", Union[Dict[str, Any], str, float, bool, List[GenaiTask5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class GenaiTaskStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -44,6 +73,8 @@ class GenaiTaskTypedDict(TypedDict):
     r"""The natural-language instructions given to the coding agent."""
     lines_added: NotRequired[float]
     lines_deleted: NotRequired[float]
+    mapped: NotRequired[GenaiTaskMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     messages: NotRequired[List[GenaiContentTypedDict]]
     r"""The conversation between the user and the coding agent."""
     model_id: NotRequired[str]
@@ -97,6 +128,9 @@ class GenaiTask(BaseModel):
     lines_added: Optional[float] = None
 
     lines_deleted: Optional[float] = None
+
+    mapped: Optional[GenaiTaskMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     messages: Optional[List[GenaiContent]] = None
     r"""The conversation between the user and the coding agent."""
@@ -167,6 +201,7 @@ class GenaiTask(BaseModel):
                 "instructions",
                 "lines_added",
                 "lines_deleted",
+                "mapped",
                 "messages",
                 "model_id",
                 "name",

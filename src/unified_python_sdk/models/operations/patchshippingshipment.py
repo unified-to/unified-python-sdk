@@ -64,6 +64,7 @@ class PatchShippingShipmentQueryParamFields(str, Enum):
     LINEITEMS = "lineitems"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchShippingShipmentRequestTypedDict(TypedDict):

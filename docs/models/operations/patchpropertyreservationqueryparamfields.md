@@ -46,3 +46,4 @@ value = PatchPropertyReservationQueryParamFields.ID
 | `RATEPLAN_IDS`             | rateplan_ids               |
 | `METADATA`                 | metadata                   |
 | `RAW`                      | raw                        |
+| `MAPPED`                   | mapped                     |

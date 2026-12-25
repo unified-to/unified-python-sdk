@@ -11,8 +11,8 @@ from .property_lmsstudent_address import (
 from datetime import datetime
 import pydantic
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import Annotated, NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import Annotated, NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -20,6 +20,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class LmsStudent1TypedDict(TypedDict):
+    pass
+
+
+class LmsStudent1(BaseModel):
+    pass
+
+
+LmsStudent5TypedDict = TypeAliasType(
+    "LmsStudent5TypedDict", Union[LmsStudent1TypedDict, str, float, bool]
+)
+
+
+LmsStudent5 = TypeAliasType("LmsStudent5", Union[LmsStudent1, str, float, bool])
+
+
+LmsStudentMappedTypedDict = TypeAliasType(
+    "LmsStudentMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[LmsStudent5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+LmsStudentMapped = TypeAliasType(
+    "LmsStudentMapped", Union[Dict[str, Any], str, float, bool, List[LmsStudent5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class LmsStudentTypedDict(TypedDict):
@@ -33,6 +62,8 @@ class LmsStudentTypedDict(TypedDict):
     id: NotRequired[str]
     image_url: NotRequired[str]
     last_name: NotRequired[str]
+    mapped: NotRequired[LmsStudentMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[LmsMetadataTypedDict]]
     name: NotRequired[str]
     raw: NotRequired[Dict[str, Any]]
@@ -62,6 +93,9 @@ class LmsStudent(BaseModel):
 
     last_name: Optional[str] = None
 
+    mapped: Optional[LmsStudentMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     metadata: Optional[List[LmsMetadata]] = None
 
     name: Optional[str] = None
@@ -88,6 +122,7 @@ class LmsStudent(BaseModel):
                 "id",
                 "image_url",
                 "last_name",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

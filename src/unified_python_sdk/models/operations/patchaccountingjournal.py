@@ -46,6 +46,7 @@ class PatchAccountingJournalQueryParamFields(str, Enum):
     IS_INCLUSIVE_OF_TAX = "is_inclusive_of_tax"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchAccountingJournalRequestTypedDict(TypedDict):

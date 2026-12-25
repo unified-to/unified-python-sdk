@@ -26,3 +26,4 @@ value = ListPropertyAvailabilitiesQueryParamFields.LISTING_ID
 | `RESERVATION_IDS` | reservation_ids   |
 | `RATEPLAN_ID`     | rateplan_id       |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

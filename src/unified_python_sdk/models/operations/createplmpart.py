@@ -45,6 +45,7 @@ class CreatePlmPartQueryParamFields(str, Enum):
     URL = "url"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreatePlmPartRequestTypedDict(TypedDict):

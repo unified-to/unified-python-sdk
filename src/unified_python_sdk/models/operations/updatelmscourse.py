@@ -45,6 +45,7 @@ class UpdateLmsCourseQueryParamFields(str, Enum):
     TIME_ESTIMATE_MINUTES = "time_estimate_minutes"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class UpdateLmsCourseRequestTypedDict(TypedDict):

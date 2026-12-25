@@ -5,8 +5,8 @@ from .atsmetadata import AtsMetadata, AtsMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AtsInterview1TypedDict(TypedDict):
+    pass
+
+
+class AtsInterview1(BaseModel):
+    pass
+
+
+AtsInterview5TypedDict = TypeAliasType(
+    "AtsInterview5TypedDict", Union[AtsInterview1TypedDict, str, float, bool]
+)
+
+
+AtsInterview5 = TypeAliasType("AtsInterview5", Union[AtsInterview1, str, float, bool])
+
+
+AtsInterviewMappedTypedDict = TypeAliasType(
+    "AtsInterviewMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AtsInterview5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AtsInterviewMapped = TypeAliasType(
+    "AtsInterviewMapped", Union[Dict[str, Any], str, float, bool, List[AtsInterview5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AtsInterviewStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -38,6 +67,8 @@ class AtsInterviewTypedDict(TypedDict):
     id: NotRequired[str]
     job_id: NotRequired[str]
     location: NotRequired[str]
+    mapped: NotRequired[AtsInterviewMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     meeting_url: NotRequired[str]
     r"""the URL of the virtual/video meeting (eg. Zoom, Google Meet, Microsoft Teams)"""
     metadata: NotRequired[List[AtsMetadataTypedDict]]
@@ -69,6 +100,9 @@ class AtsInterview(BaseModel):
     job_id: Optional[str] = None
 
     location: Optional[str] = None
+
+    mapped: Optional[AtsInterviewMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     meeting_url: Optional[str] = None
     r"""the URL of the virtual/video meeting (eg. Zoom, Google Meet, Microsoft Teams)"""
@@ -111,6 +145,7 @@ class AtsInterview(BaseModel):
                 "id",
                 "job_id",
                 "location",
+                "mapped",
                 "meeting_url",
                 "metadata",
                 "raw",

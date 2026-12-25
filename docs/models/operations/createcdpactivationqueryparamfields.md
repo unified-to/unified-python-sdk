@@ -26,3 +26,4 @@ value = CreateCdpActivationQueryParamFields.ID
 | `IS_ENABLED`     | is_enabled       |
 | `METADATA`       | metadata         |
 | `RAW`            | raw              |
+| `MAPPED`         | mapped           |

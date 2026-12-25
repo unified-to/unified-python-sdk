@@ -5,8 +5,8 @@ from .performancemetadata import PerformanceMetadata, PerformanceMetadataTypedDi
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PerformanceCycle1TypedDict(TypedDict):
+    pass
+
+
+class PerformanceCycle1(BaseModel):
+    pass
+
+
+PerformanceCycle5TypedDict = TypeAliasType(
+    "PerformanceCycle5TypedDict", Union[PerformanceCycle1TypedDict, str, float, bool]
+)
+
+
+PerformanceCycle5 = TypeAliasType(
+    "PerformanceCycle5", Union[PerformanceCycle1, str, float, bool]
+)
+
+
+PerformanceCycleMappedTypedDict = TypeAliasType(
+    "PerformanceCycleMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PerformanceCycle5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PerformanceCycleMapped = TypeAliasType(
+    "PerformanceCycleMapped",
+    Union[Dict[str, Any], str, float, bool, List[PerformanceCycle5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PerformanceCycleStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -43,6 +75,8 @@ class PerformanceCycleTypedDict(TypedDict):
     end_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     id: NotRequired[str]
+    mapped: NotRequired[PerformanceCycleMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[PerformanceMetadataTypedDict]]
     name: NotRequired[str]
     raw: NotRequired[Dict[str, Any]]
@@ -68,6 +102,9 @@ class PerformanceCycle(BaseModel):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     id: Optional[str] = None
+
+    mapped: Optional[PerformanceCycleMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[PerformanceMetadata]] = None
 
@@ -116,6 +153,7 @@ class PerformanceCycle(BaseModel):
                 "due_at",
                 "end_at",
                 "id",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

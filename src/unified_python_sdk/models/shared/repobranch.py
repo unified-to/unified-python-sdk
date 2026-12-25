@@ -4,8 +4,8 @@ from __future__ import annotations
 from .repometadata import RepoMetadata, RepoMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -15,6 +15,35 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class RepoBranch1TypedDict(TypedDict):
+    pass
+
+
+class RepoBranch1(BaseModel):
+    pass
+
+
+RepoBranch5TypedDict = TypeAliasType(
+    "RepoBranch5TypedDict", Union[RepoBranch1TypedDict, str, float, bool]
+)
+
+
+RepoBranch5 = TypeAliasType("RepoBranch5", Union[RepoBranch1, str, float, bool])
+
+
+RepoBranchMappedTypedDict = TypeAliasType(
+    "RepoBranchMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[RepoBranch5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+RepoBranchMapped = TypeAliasType(
+    "RepoBranchMapped", Union[Dict[str, Any], str, float, bool, List[RepoBranch5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class RepoBranchTypedDict(TypedDict):
     name: str
     repo_id: str
@@ -22,6 +51,8 @@ class RepoBranchTypedDict(TypedDict):
     created_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     id: NotRequired[str]
+    mapped: NotRequired[RepoBranchMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[RepoMetadataTypedDict]]
     raw: NotRequired[Dict[str, Any]]
     updated_at: NotRequired[datetime]
@@ -39,6 +70,9 @@ class RepoBranch(BaseModel):
 
     id: Optional[str] = None
 
+    mapped: Optional[RepoBranchMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     metadata: Optional[List[RepoMetadata]] = None
 
     raw: Optional[Dict[str, Any]] = None
@@ -51,7 +85,9 @@ class RepoBranch(BaseModel):
         return serialize_with_info(self.serialize_model, handler, info)
 
     def serialize_model(self, handler):
-        optional_fields = set(["created_at", "id", "metadata", "raw", "updated_at"])
+        optional_fields = set(
+            ["created_at", "id", "mapped", "metadata", "raw", "updated_at"]
+        )
         exclude_none = current_exclude_none()
         skip_filtered = exclude_none is False or current_filtered_dump()
         serialized = handler(self)

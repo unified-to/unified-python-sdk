@@ -5,8 +5,8 @@ from .hrismetadata import HrisMetadata, HrisMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -57,6 +57,35 @@ class HrisBenefitFrequency(str, Enum, metaclass=utils.OpenEnumMeta):
     WEEK = "WEEK"
     BIWEEKLY = "BIWEEKLY"
     SEMIMONTHLY = "SEMIMONTHLY"
+
+
+class HrisBenefit1TypedDict(TypedDict):
+    pass
+
+
+class HrisBenefit1(BaseModel):
+    pass
+
+
+HrisBenefit5TypedDict = TypeAliasType(
+    "HrisBenefit5TypedDict", Union[HrisBenefit1TypedDict, str, float, bool]
+)
+
+
+HrisBenefit5 = TypeAliasType("HrisBenefit5", Union[HrisBenefit1, str, float, bool])
+
+
+HrisBenefitMappedTypedDict = TypeAliasType(
+    "HrisBenefitMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HrisBenefit5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HrisBenefitMapped = TypeAliasType(
+    "HrisBenefitMapped", Union[Dict[str, Any], str, float, bool, List[HrisBenefit5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class RetirementPlanType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -135,6 +164,8 @@ class HrisBenefitTypedDict(TypedDict):
     r"""Frequency that costs accrue for this benefit. For insurance/benefits, usually \"MONTHLY\". For compensation, matches pay cycle (WEEKLY, BIWEEKLY, etc)."""
     id: NotRequired[str]
     is_active: NotRequired[bool]
+    mapped: NotRequired[HrisBenefitMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[HrisMetadataTypedDict]]
     name: NotRequired[str]
     r"""e.g. \"401(k) Plan\" """
@@ -184,6 +215,9 @@ class HrisBenefit(BaseModel):
     id: Optional[str] = None
 
     is_active: Optional[bool] = None
+
+    mapped: Optional[HrisBenefitMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[HrisMetadata]] = None
 
@@ -286,6 +320,7 @@ class HrisBenefit(BaseModel):
                 "frequency",
                 "id",
                 "is_active",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

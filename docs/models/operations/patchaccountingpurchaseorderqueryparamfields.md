@@ -30,3 +30,4 @@ value = PatchAccountingPurchaseorderQueryParamFields.ID
 | `METADATA`         | metadata           |
 | `ATTACHMENTS`      | attachments        |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

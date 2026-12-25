@@ -36,3 +36,4 @@ value = CreateComputeServiceQueryParamFields.ID
 | `ENV`                | env                  |
 | `METADATA`           | metadata             |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |

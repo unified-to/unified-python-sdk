@@ -5,8 +5,8 @@ from .performancemetadata import PerformanceMetadata, PerformanceMetadataTypedDi
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,39 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PerformanceFeedback1TypedDict(TypedDict):
+    pass
+
+
+class PerformanceFeedback1(BaseModel):
+    pass
+
+
+PerformanceFeedback5TypedDict = TypeAliasType(
+    "PerformanceFeedback5TypedDict",
+    Union[PerformanceFeedback1TypedDict, str, float, bool],
+)
+
+
+PerformanceFeedback5 = TypeAliasType(
+    "PerformanceFeedback5", Union[PerformanceFeedback1, str, float, bool]
+)
+
+
+PerformanceFeedbackMappedTypedDict = TypeAliasType(
+    "PerformanceFeedbackMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PerformanceFeedback5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PerformanceFeedbackMapped = TypeAliasType(
+    "PerformanceFeedbackMapped",
+    Union[Dict[str, Any], str, float, bool, List[PerformanceFeedback5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PerformanceFeedbackType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -37,6 +70,8 @@ class PerformanceFeedbackTypedDict(TypedDict):
     id: NotRequired[str]
     is_visible: NotRequired[bool]
     r"""true when publicly visible (e.g. praise wall); false when private or manager-only"""
+    mapped: NotRequired[PerformanceFeedbackMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     message: NotRequired[str]
     metadata: NotRequired[List[PerformanceMetadataTypedDict]]
     raw: NotRequired[Dict[str, Any]]
@@ -62,6 +97,9 @@ class PerformanceFeedback(BaseModel):
 
     is_visible: Optional[bool] = None
     r"""true when publicly visible (e.g. praise wall); false when private or manager-only"""
+
+    mapped: Optional[PerformanceFeedbackMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     message: Optional[str] = None
 
@@ -98,6 +136,7 @@ class PerformanceFeedback(BaseModel):
                 "created_at",
                 "id",
                 "is_visible",
+                "mapped",
                 "message",
                 "metadata",
                 "raw",

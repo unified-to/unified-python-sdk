@@ -5,8 +5,8 @@ from .hriscompensation import HrisCompensation, HrisCompensationTypedDict
 from .hrismetadata import HrisMetadata, HrisMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -14,6 +14,37 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class HrisTimeshift1TypedDict(TypedDict):
+    pass
+
+
+class HrisTimeshift1(BaseModel):
+    pass
+
+
+HrisTimeshift5TypedDict = TypeAliasType(
+    "HrisTimeshift5TypedDict", Union[HrisTimeshift1TypedDict, str, float, bool]
+)
+
+
+HrisTimeshift5 = TypeAliasType(
+    "HrisTimeshift5", Union[HrisTimeshift1, str, float, bool]
+)
+
+
+HrisTimeshiftMappedTypedDict = TypeAliasType(
+    "HrisTimeshiftMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HrisTimeshift5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HrisTimeshiftMapped = TypeAliasType(
+    "HrisTimeshiftMapped", Union[Dict[str, Any], str, float, bool, List[HrisTimeshift5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class HrisTimeshiftTypedDict(TypedDict):
@@ -37,6 +68,8 @@ class HrisTimeshiftTypedDict(TypedDict):
     is_approved: NotRequired[bool]
     location_id: NotRequired[str]
     r"""(reference to HrisLocation)"""
+    mapped: NotRequired[HrisTimeshiftMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[HrisMetadataTypedDict]]
     raw: NotRequired[Dict[str, Any]]
     start_at: NotRequired[datetime]
@@ -78,6 +111,9 @@ class HrisTimeshift(BaseModel):
     location_id: Optional[str] = None
     r"""(reference to HrisLocation)"""
 
+    mapped: Optional[HrisTimeshiftMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     metadata: Optional[List[HrisMetadata]] = None
 
     raw: Optional[Dict[str, Any]] = None
@@ -106,6 +142,7 @@ class HrisTimeshift(BaseModel):
                 "id",
                 "is_approved",
                 "location_id",
+                "mapped",
                 "metadata",
                 "raw",
                 "start_at",

@@ -9,8 +9,8 @@ from .property_calendarlocation_address import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -20,6 +20,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class CalendarLocation1TypedDict(TypedDict):
+    pass
+
+
+class CalendarLocation1(BaseModel):
+    pass
+
+
+CalendarLocation5TypedDict = TypeAliasType(
+    "CalendarLocation5TypedDict", Union[CalendarLocation1TypedDict, str, float, bool]
+)
+
+
+CalendarLocation5 = TypeAliasType(
+    "CalendarLocation5", Union[CalendarLocation1, str, float, bool]
+)
+
+
+CalendarLocationMappedTypedDict = TypeAliasType(
+    "CalendarLocationMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[CalendarLocation5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+CalendarLocationMapped = TypeAliasType(
+    "CalendarLocationMapped",
+    Union[Dict[str, Any], str, float, bool, List[CalendarLocation5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class CalendarLocationType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -37,6 +69,8 @@ class CalendarLocationTypedDict(TypedDict):
     created_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     id: NotRequired[str]
+    mapped: NotRequired[CalendarLocationMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[CalendarMetadataTypedDict]]
     name: NotRequired[str]
     parent_id: NotRequired[str]
@@ -54,6 +88,9 @@ class CalendarLocation(BaseModel):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     id: Optional[str] = None
+
+    mapped: Optional[CalendarLocationMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[CalendarMetadata]] = None
 
@@ -89,6 +126,7 @@ class CalendarLocation(BaseModel):
                 "address",
                 "created_at",
                 "id",
+                "mapped",
                 "metadata",
                 "name",
                 "parent_id",

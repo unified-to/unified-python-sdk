@@ -5,8 +5,8 @@ from .accountingmetadata import AccountingMetadata, AccountingMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -24,6 +24,39 @@ class Category(str, Enum, metaclass=utils.OpenEnumMeta):
     STANDARD = "STANDARD"
     DATE_DRIVEN = "DATE_DRIVEN"
     OTHER = "OTHER"
+
+
+class AccountingPaymentterm1TypedDict(TypedDict):
+    pass
+
+
+class AccountingPaymentterm1(BaseModel):
+    pass
+
+
+AccountingPaymentterm5TypedDict = TypeAliasType(
+    "AccountingPaymentterm5TypedDict",
+    Union[AccountingPaymentterm1TypedDict, str, float, bool],
+)
+
+
+AccountingPaymentterm5 = TypeAliasType(
+    "AccountingPaymentterm5", Union[AccountingPaymentterm1, str, float, bool]
+)
+
+
+AccountingPaymenttermMappedTypedDict = TypeAliasType(
+    "AccountingPaymenttermMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AccountingPaymentterm5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AccountingPaymenttermMapped = TypeAliasType(
+    "AccountingPaymenttermMapped",
+    Union[Dict[str, Any], str, float, bool, List[AccountingPaymentterm5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AccountingPaymenttermType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -60,6 +93,8 @@ class AccountingPaymenttermTypedDict(TypedDict):
     r"""(date-driven) if invoiced within N days of month-end, due next month"""
     id: NotRequired[str]
     is_active: NotRequired[bool]
+    mapped: NotRequired[AccountingPaymenttermMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AccountingMetadataTypedDict]]
     name: NotRequired[str]
     r"""term label, e.g. \"Net 30\" """
@@ -100,6 +135,9 @@ class AccountingPaymentterm(BaseModel):
     id: Optional[str] = None
 
     is_active: Optional[bool] = None
+
+    mapped: Optional[AccountingPaymenttermMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AccountingMetadata]] = None
 
@@ -151,6 +189,7 @@ class AccountingPaymentterm(BaseModel):
                 "due_next_month_days",
                 "id",
                 "is_active",
+                "mapped",
                 "metadata",
                 "name",
                 "organization_id",

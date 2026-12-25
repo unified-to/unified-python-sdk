@@ -5,8 +5,8 @@ from .kmspagemetadata import KmsPageMetadata, KmsPageMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class KmsPage1TypedDict(TypedDict):
+    pass
+
+
+class KmsPage1(BaseModel):
+    pass
+
+
+KmsPage5TypedDict = TypeAliasType(
+    "KmsPage5TypedDict", Union[KmsPage1TypedDict, str, float, bool]
+)
+
+
+KmsPage5 = TypeAliasType("KmsPage5", Union[KmsPage1, str, float, bool])
+
+
+KmsPageMappedTypedDict = TypeAliasType(
+    "KmsPageMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[KmsPage5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+KmsPageMapped = TypeAliasType(
+    "KmsPageMapped", Union[Dict[str, Any], str, float, bool, List[KmsPage5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class KmsPageType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -35,6 +64,8 @@ class KmsPageTypedDict(TypedDict):
     has_children: NotRequired[bool]
     id: NotRequired[str]
     is_active: NotRequired[bool]
+    mapped: NotRequired[KmsPageMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[KmsPageMetadataTypedDict]]
     parent_id: NotRequired[str]
     raw: NotRequired[Dict[str, Any]]
@@ -65,6 +96,9 @@ class KmsPage(BaseModel):
     id: Optional[str] = None
 
     is_active: Optional[bool] = None
+
+    mapped: Optional[KmsPageMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[KmsPageMetadata]] = None
 
@@ -108,6 +142,7 @@ class KmsPage(BaseModel):
                 "has_children",
                 "id",
                 "is_active",
+                "mapped",
                 "metadata",
                 "parent_id",
                 "raw",

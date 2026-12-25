@@ -25,3 +25,4 @@ value = PatchMetadataMetadataQueryParamFields.ID
 | `OBJECTS`         | objects           |
 | `IS_REQUIRED`     | is_required       |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

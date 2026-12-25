@@ -28,8 +28,8 @@ from .property_adsgroup_targeting import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -143,6 +143,35 @@ class AdsGroupEffectiveStatus(str, Enum, metaclass=utils.OpenEnumMeta):
     REMOVED = "REMOVED"
 
 
+class AdsGroup1TypedDict(TypedDict):
+    pass
+
+
+class AdsGroup1(BaseModel):
+    pass
+
+
+AdsGroup5TypedDict = TypeAliasType(
+    "AdsGroup5TypedDict", Union[AdsGroup1TypedDict, str, float, bool]
+)
+
+
+AdsGroup5 = TypeAliasType("AdsGroup5", Union[AdsGroup1, str, float, bool])
+
+
+AdsGroupMappedTypedDict = TypeAliasType(
+    "AdsGroupMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AdsGroup5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AdsGroupMapped = TypeAliasType(
+    "AdsGroupMapped", Union[Dict[str, Any], str, float, bool, List[AdsGroup5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class OptimizationGoal(str, Enum, metaclass=utils.OpenEnumMeta):
     r"""Optimization goals for ads_group (cross-platform; platform-specific values allowed as pass-through)"""
 
@@ -235,6 +264,8 @@ class AdsGroupTypedDict(TypedDict):
     insertionorder_id: NotRequired[str]
     language_locale: NotRequired[str]
     r"""Language + region, ISO 639-1 with region (e.g. en-US); LinkedIn locale"""
+    mapped: NotRequired[AdsGroupMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AdsMetadataTypedDict]]
     name: NotRequired[str]
     r"""The ad group's name"""
@@ -329,6 +360,9 @@ class AdsGroup(BaseModel):
 
     language_locale: Optional[str] = None
     r"""Language + region, ISO 639-1 with region (e.g. en-US); LinkedIn locale"""
+
+    mapped: Optional[AdsGroupMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AdsMetadata]] = None
 
@@ -509,6 +543,7 @@ class AdsGroup(BaseModel):
                 "id",
                 "insertionorder_id",
                 "language_locale",
+                "mapped",
                 "metadata",
                 "name",
                 "optimization_goal",

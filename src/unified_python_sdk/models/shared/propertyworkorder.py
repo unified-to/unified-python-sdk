@@ -5,8 +5,8 @@ from .propertymetadata import PropertyMetadata, PropertyMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PropertyWorkorder1TypedDict(TypedDict):
+    pass
+
+
+class PropertyWorkorder1(BaseModel):
+    pass
+
+
+PropertyWorkorder5TypedDict = TypeAliasType(
+    "PropertyWorkorder5TypedDict", Union[PropertyWorkorder1TypedDict, str, float, bool]
+)
+
+
+PropertyWorkorder5 = TypeAliasType(
+    "PropertyWorkorder5", Union[PropertyWorkorder1, str, float, bool]
+)
+
+
+PropertyWorkorderMappedTypedDict = TypeAliasType(
+    "PropertyWorkorderMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PropertyWorkorder5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PropertyWorkorderMapped = TypeAliasType(
+    "PropertyWorkorderMapped",
+    Union[Dict[str, Any], str, float, bool, List[PropertyWorkorder5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class Priority(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -59,6 +91,8 @@ class PropertyWorkorderTypedDict(TypedDict):
     r"""unique identifier for the work order"""
     is_entry_permitted: NotRequired[bool]
     r"""whether staff may enter the unit without the resident"""
+    mapped: NotRequired[PropertyWorkorderMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[PropertyMetadataTypedDict]]
     r"""custom field values"""
     name: NotRequired[str]
@@ -113,6 +147,9 @@ class PropertyWorkorder(BaseModel):
 
     is_entry_permitted: Optional[bool] = None
     r"""whether staff may enter the unit without the resident"""
+
+    mapped: Optional[PropertyWorkorderMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[PropertyMetadata]] = None
     r"""custom field values"""
@@ -182,6 +219,7 @@ class PropertyWorkorder(BaseModel):
                 "due_at",
                 "id",
                 "is_entry_permitted",
+                "mapped",
                 "metadata",
                 "name",
                 "priority",

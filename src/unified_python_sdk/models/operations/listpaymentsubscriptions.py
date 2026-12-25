@@ -46,6 +46,7 @@ class ListPaymentSubscriptionsQueryParamFields(str, Enum):
     LINEITEMS = "lineitems"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListPaymentSubscriptionsRequestTypedDict(TypedDict):

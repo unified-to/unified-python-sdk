@@ -5,8 +5,8 @@ from .crmmetadata import CrmMetadata, CrmMetadataTypedDict
 from .crmstage import CrmStage, CrmStageTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -16,6 +16,35 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class CrmPipeline1TypedDict(TypedDict):
+    pass
+
+
+class CrmPipeline1(BaseModel):
+    pass
+
+
+CrmPipeline5TypedDict = TypeAliasType(
+    "CrmPipeline5TypedDict", Union[CrmPipeline1TypedDict, str, float, bool]
+)
+
+
+CrmPipeline5 = TypeAliasType("CrmPipeline5", Union[CrmPipeline1, str, float, bool])
+
+
+CrmPipelineMappedTypedDict = TypeAliasType(
+    "CrmPipelineMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[CrmPipeline5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+CrmPipelineMapped = TypeAliasType(
+    "CrmPipelineMapped", Union[Dict[str, Any], str, float, bool, List[CrmPipeline5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class CrmPipelineTypedDict(TypedDict):
     created_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
@@ -23,6 +52,8 @@ class CrmPipelineTypedDict(TypedDict):
     display_order: NotRequired[float]
     id: NotRequired[str]
     is_active: NotRequired[bool]
+    mapped: NotRequired[CrmPipelineMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[CrmMetadataTypedDict]]
     name: NotRequired[str]
     raw: NotRequired[Dict[str, Any]]
@@ -42,6 +73,9 @@ class CrmPipeline(BaseModel):
     id: Optional[str] = None
 
     is_active: Optional[bool] = None
+
+    mapped: Optional[CrmPipelineMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[CrmMetadata]] = None
 
@@ -66,6 +100,7 @@ class CrmPipeline(BaseModel):
                 "display_order",
                 "id",
                 "is_active",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

@@ -42,6 +42,7 @@ class PatchComputeDeploymentQueryParamFields(str, Enum):
     ERROR = "error"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchComputeDeploymentRequestTypedDict(TypedDict):

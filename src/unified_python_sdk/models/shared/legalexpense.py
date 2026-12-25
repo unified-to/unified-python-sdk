@@ -5,8 +5,8 @@ from .legalmetadata import LegalMetadata, LegalMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class LegalExpense1TypedDict(TypedDict):
+    pass
+
+
+class LegalExpense1(BaseModel):
+    pass
+
+
+LegalExpense5TypedDict = TypeAliasType(
+    "LegalExpense5TypedDict", Union[LegalExpense1TypedDict, str, float, bool]
+)
+
+
+LegalExpense5 = TypeAliasType("LegalExpense5", Union[LegalExpense1, str, float, bool])
+
+
+LegalExpenseMappedTypedDict = TypeAliasType(
+    "LegalExpenseMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[LegalExpense5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+LegalExpenseMapped = TypeAliasType(
+    "LegalExpenseMapped", Union[Dict[str, Any], str, float, bool, List[LegalExpense5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class LegalExpenseType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -47,6 +76,8 @@ class LegalExpenseTypedDict(TypedDict):
     r"""whether the expense is billable"""
     is_billed: NotRequired[bool]
     r"""whether the expense has been billed"""
+    mapped: NotRequired[LegalExpenseMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     matter_id: NotRequired[str]
     r"""pointer to the Legal Matter this expense is recorded against"""
     metadata: NotRequired[List[LegalMetadataTypedDict]]
@@ -97,6 +128,9 @@ class LegalExpense(BaseModel):
 
     is_billed: Optional[bool] = None
     r"""whether the expense has been billed"""
+
+    mapped: Optional[LegalExpenseMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     matter_id: Optional[str] = None
     r"""pointer to the Legal Matter this expense is recorded against"""
@@ -151,6 +185,7 @@ class LegalExpense(BaseModel):
                 "invoice_id",
                 "is_billable",
                 "is_billed",
+                "mapped",
                 "matter_id",
                 "metadata",
                 "price_amount",

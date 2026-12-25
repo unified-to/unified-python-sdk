@@ -34,6 +34,7 @@ class ListLmsClassesQueryParamFields(str, Enum):
     STUDENTS = "students"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListLmsClassesRequestTypedDict(TypedDict):

@@ -35,6 +35,7 @@ class GetHealthcareSlotQueryParamFields(str, Enum):
     NOTES = "notes"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetHealthcareSlotRequestTypedDict(TypedDict):

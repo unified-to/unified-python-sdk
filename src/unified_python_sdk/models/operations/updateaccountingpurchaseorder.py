@@ -42,6 +42,7 @@ class UpdateAccountingPurchaseorderQueryParamFields(str, Enum):
     METADATA = "metadata"
     ATTACHMENTS = "attachments"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class UpdateAccountingPurchaseorderRequestTypedDict(TypedDict):

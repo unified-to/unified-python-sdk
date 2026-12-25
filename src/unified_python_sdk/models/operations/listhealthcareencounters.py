@@ -39,6 +39,7 @@ class ListHealthcareEncountersQueryParamFields(str, Enum):
     END_AT = "end_at"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListHealthcareEncountersRequestTypedDict(TypedDict):

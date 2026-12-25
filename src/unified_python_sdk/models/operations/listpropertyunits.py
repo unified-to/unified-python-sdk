@@ -44,6 +44,7 @@ class ListPropertyUnitsQueryParamFields(str, Enum):
     IMAGE_URLS = "image_urls"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListPropertyUnitsRequestTypedDict(TypedDict):

@@ -38,6 +38,7 @@ class CreatePrintingQuoteQueryParamFields(str, Enum):
     SHIPPING_OPTIONS = "shipping_options"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreatePrintingQuoteRequestTypedDict(TypedDict):

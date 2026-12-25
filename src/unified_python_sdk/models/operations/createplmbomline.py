@@ -37,6 +37,7 @@ class CreatePlmBomlineQueryParamFields(str, Enum):
     EXPIRES_AT = "expires_at"
     NOTES = "notes"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreatePlmBomlineRequestTypedDict(TypedDict):

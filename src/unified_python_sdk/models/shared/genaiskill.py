@@ -3,8 +3,8 @@
 from __future__ import annotations
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -14,12 +14,43 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class GenaiSkill1TypedDict(TypedDict):
+    pass
+
+
+class GenaiSkill1(BaseModel):
+    pass
+
+
+GenaiSkill5TypedDict = TypeAliasType(
+    "GenaiSkill5TypedDict", Union[GenaiSkill1TypedDict, str, float, bool]
+)
+
+
+GenaiSkill5 = TypeAliasType("GenaiSkill5", Union[GenaiSkill1, str, float, bool])
+
+
+GenaiSkillMappedTypedDict = TypeAliasType(
+    "GenaiSkillMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[GenaiSkill5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+GenaiSkillMapped = TypeAliasType(
+    "GenaiSkillMapped", Union[Dict[str, Any], str, float, bool, List[GenaiSkill5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class GenaiSkillTypedDict(TypedDict):
     created_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     description: NotRequired[str]
     r"""What the skill does and when to use it."""
     id: NotRequired[str]
+    mapped: NotRequired[GenaiSkillMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     name: NotRequired[str]
     raw: NotRequired[Dict[str, Any]]
     updated_at: NotRequired[datetime]
@@ -37,6 +68,9 @@ class GenaiSkill(BaseModel):
 
     id: Optional[str] = None
 
+    mapped: Optional[GenaiSkillMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     name: Optional[str] = None
 
     raw: Optional[Dict[str, Any]] = None
@@ -53,7 +87,16 @@ class GenaiSkill(BaseModel):
 
     def serialize_model(self, handler):
         optional_fields = set(
-            ["created_at", "description", "id", "name", "raw", "updated_at", "version"]
+            [
+                "created_at",
+                "description",
+                "id",
+                "mapped",
+                "name",
+                "raw",
+                "updated_at",
+                "version",
+            ]
         )
         exclude_none = current_exclude_none()
         skip_filtered = exclude_none is False or current_filtered_dump()

@@ -31,3 +31,4 @@ value = CreatePrintingOrderQueryParamFields.ID
 | `SHIPMENTS`           | shipments             |
 | `METADATA`            | metadata              |
 | `RAW`                 | raw                   |
+| `MAPPED`              | mapped                |

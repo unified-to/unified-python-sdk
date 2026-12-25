@@ -39,6 +39,7 @@ class ListUcRecordingsQueryParamFields(str, Enum):
     CONVERSATION_IDENTIFIER = "conversation_identifier"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListUcRecordingsRequestTypedDict(TypedDict):

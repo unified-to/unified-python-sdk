@@ -8,8 +8,8 @@ from .commercereference import CommerceReference, CommerceReferenceTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -19,6 +19,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class CommerceItem1TypedDict(TypedDict):
+    pass
+
+
+class CommerceItem1(BaseModel):
+    pass
+
+
+CommerceItem5TypedDict = TypeAliasType(
+    "CommerceItem5TypedDict", Union[CommerceItem1TypedDict, str, float, bool]
+)
+
+
+CommerceItem5 = TypeAliasType("CommerceItem5", Union[CommerceItem1, str, float, bool])
+
+
+CommerceItemMappedTypedDict = TypeAliasType(
+    "CommerceItemMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[CommerceItem5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+CommerceItemMapped = TypeAliasType(
+    "CommerceItemMapped", Union[Dict[str, Any], str, float, bool, List[CommerceItem5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class WeightUnit(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -47,6 +76,8 @@ class CommerceItemTypedDict(TypedDict):
     is_visible: NotRequired[bool]
     location_id: NotRequired[str]
     r"""(reference to CommerceLocation)"""
+    mapped: NotRequired[CommerceItemMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     media: NotRequired[List[CommerceItemMediaTypedDict]]
     metadata: NotRequired[List[CommerceMetadataTypedDict]]
     name: NotRequired[str]
@@ -101,6 +132,9 @@ class CommerceItem(BaseModel):
 
     location_id: Optional[str] = None
     r"""(reference to CommerceLocation)"""
+
+    mapped: Optional[CommerceItemMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     media: Optional[List[CommerceItemMedia]] = None
 
@@ -169,6 +203,7 @@ class CommerceItem(BaseModel):
                 "is_taxable",
                 "is_visible",
                 "location_id",
+                "mapped",
                 "media",
                 "metadata",
                 "name",

@@ -36,3 +36,4 @@ value = ListHrisPayrollsQueryParamFields.ID
 | `PAYSLIP_IDS`                  | payslip_ids                    |
 | `METADATA`                     | metadata                       |
 | `RAW`                          | raw                            |
+| `MAPPED`                       | mapped                         |

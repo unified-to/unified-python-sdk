@@ -36,6 +36,7 @@ class PatchAtsScorecardQueryParamFields(str, Enum):
     QUESTIONS = "questions"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchAtsScorecardRequestTypedDict(TypedDict):

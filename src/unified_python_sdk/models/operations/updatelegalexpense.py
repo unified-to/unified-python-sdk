@@ -42,6 +42,7 @@ class UpdateLegalExpenseQueryParamFields(str, Enum):
     EXPENSE_CODE = "expense_code"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class UpdateLegalExpenseRequestTypedDict(TypedDict):

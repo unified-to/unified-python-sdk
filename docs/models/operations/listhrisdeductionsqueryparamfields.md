@@ -35,3 +35,4 @@ value = ListHrisDeductionsQueryParamFields.ID
 | `LOAN_IDENTIFIER`  | loan_identifier    |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

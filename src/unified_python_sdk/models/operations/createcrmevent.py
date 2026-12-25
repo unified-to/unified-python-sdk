@@ -42,6 +42,7 @@ class CreateCrmEventQueryParamFields(str, Enum):
     USER_ID = "user_id"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateCrmEventRequestTypedDict(TypedDict):

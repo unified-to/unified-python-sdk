@@ -22,3 +22,4 @@ value = ListGenaiAgentsQueryParamFields.ID
 | `MODEL_ID`     | model_id       |
 | `IS_ACTIVE`    | is_active      |
 | `RAW`          | raw            |
+| `MAPPED`       | mapped         |

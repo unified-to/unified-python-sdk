@@ -36,6 +36,7 @@ class GetPaymentRefundQueryParamFields(str, Enum):
     TENDER_TYPE = "tender_type"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetPaymentRefundRequestTypedDict(TypedDict):

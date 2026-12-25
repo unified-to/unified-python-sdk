@@ -6,8 +6,8 @@ from .qmsmetadata import QmsMetadata, QmsMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -26,6 +26,35 @@ class Disposition(str, Enum, metaclass=utils.OpenEnumMeta):
     SCRAP = "SCRAP"
     RETURN_TO_VENDOR = "RETURN_TO_VENDOR"
     OTHER = "OTHER"
+
+
+class QmsIssue1TypedDict(TypedDict):
+    pass
+
+
+class QmsIssue1(BaseModel):
+    pass
+
+
+QmsIssue5TypedDict = TypeAliasType(
+    "QmsIssue5TypedDict", Union[QmsIssue1TypedDict, str, float, bool]
+)
+
+
+QmsIssue5 = TypeAliasType("QmsIssue5", Union[QmsIssue1, str, float, bool])
+
+
+QmsIssueMappedTypedDict = TypeAliasType(
+    "QmsIssueMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[QmsIssue5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+QmsIssueMapped = TypeAliasType(
+    "QmsIssueMapped", Union[Dict[str, Any], str, float, bool, List[QmsIssue5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class Severity(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -80,6 +109,8 @@ class QmsIssueTypedDict(TypedDict):
     id: NotRequired[str]
     lifecycle_state: NotRequired[str]
     r"""Vendor's own state or workflow step name"""
+    mapped: NotRequired[QmsIssueMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[QmsMetadataTypedDict]]
     name: NotRequired[str]
     number: NotRequired[str]
@@ -138,6 +169,9 @@ class QmsIssue(BaseModel):
 
     lifecycle_state: Optional[str] = None
     r"""Vendor's own state or workflow step name"""
+
+    mapped: Optional[QmsIssueMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[QmsMetadata]] = None
 
@@ -243,6 +277,7 @@ class QmsIssue(BaseModel):
                 "file_ids",
                 "id",
                 "lifecycle_state",
+                "mapped",
                 "metadata",
                 "name",
                 "number",

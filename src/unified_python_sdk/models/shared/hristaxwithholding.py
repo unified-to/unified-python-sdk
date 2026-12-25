@@ -5,8 +5,8 @@ from .hrismetadata import HrisMetadata, HrisMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -41,6 +41,39 @@ class JurisdictionType(str, Enum, metaclass=utils.OpenEnumMeta):
     FEDERAL = "FEDERAL"
     STATE = "STATE"
     LOCAL = "LOCAL"
+
+
+class HrisTaxwithholding1TypedDict(TypedDict):
+    pass
+
+
+class HrisTaxwithholding1(BaseModel):
+    pass
+
+
+HrisTaxwithholding5TypedDict = TypeAliasType(
+    "HrisTaxwithholding5TypedDict",
+    Union[HrisTaxwithholding1TypedDict, str, float, bool],
+)
+
+
+HrisTaxwithholding5 = TypeAliasType(
+    "HrisTaxwithholding5", Union[HrisTaxwithholding1, str, float, bool]
+)
+
+
+HrisTaxwithholdingMappedTypedDict = TypeAliasType(
+    "HrisTaxwithholdingMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HrisTaxwithholding5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HrisTaxwithholdingMapped = TypeAliasType(
+    "HrisTaxwithholdingMapped",
+    Union[Dict[str, Any], str, float, bool, List[HrisTaxwithholding5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class OverrideType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -85,6 +118,8 @@ class HrisTaxwithholdingTypedDict(TypedDict):
     jurisdiction: NotRequired[str]
     r"""region/locality code within the country (eg. CA, NY, NY-NYC); empty for FEDERAL"""
     jurisdiction_type: NotRequired[JurisdictionType]
+    mapped: NotRequired[HrisTaxwithholdingMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[HrisMetadataTypedDict]]
     other_deductions_amount: NotRequired[float]
     r"""W-4 step 4b: deductions amount"""
@@ -153,6 +188,9 @@ class HrisTaxwithholding(BaseModel):
     r"""region/locality code within the country (eg. CA, NY, NY-NYC); empty for FEDERAL"""
 
     jurisdiction_type: Optional[JurisdictionType] = None
+
+    mapped: Optional[HrisTaxwithholdingMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[HrisMetadata]] = None
 
@@ -239,6 +277,7 @@ class HrisTaxwithholding(BaseModel):
                 "is_resident",
                 "jurisdiction",
                 "jurisdiction_type",
+                "mapped",
                 "metadata",
                 "other_deductions_amount",
                 "other_income_amount",

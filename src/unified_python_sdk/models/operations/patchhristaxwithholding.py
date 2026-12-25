@@ -51,6 +51,7 @@ class PatchHrisTaxwithholdingQueryParamFields(str, Enum):
     EFFECTIVE_AT = "effective_at"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchHrisTaxwithholdingRequestTypedDict(TypedDict):

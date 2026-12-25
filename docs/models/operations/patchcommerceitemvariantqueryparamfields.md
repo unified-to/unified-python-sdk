@@ -41,3 +41,4 @@ value = PatchCommerceItemvariantQueryParamFields.ID
 | `METADATA`           | metadata             |
 | `ITEMS`              | items                |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |

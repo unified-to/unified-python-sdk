@@ -10,8 +10,8 @@ from .property_dmsvehicle_vin_decoded import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -39,6 +39,35 @@ class FuelType(str, Enum, metaclass=utils.OpenEnumMeta):
     LPG = "LPG"
     NATURAL_GAS = "NATURAL_GAS"
     OTHER = "OTHER"
+
+
+class DmsVehicle1TypedDict(TypedDict):
+    pass
+
+
+class DmsVehicle1(BaseModel):
+    pass
+
+
+DmsVehicle5TypedDict = TypeAliasType(
+    "DmsVehicle5TypedDict", Union[DmsVehicle1TypedDict, str, float, bool]
+)
+
+
+DmsVehicle5 = TypeAliasType("DmsVehicle5", Union[DmsVehicle1, str, float, bool])
+
+
+DmsVehicleMappedTypedDict = TypeAliasType(
+    "DmsVehicleMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[DmsVehicle5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+DmsVehicleMapped = TypeAliasType(
+    "DmsVehicleMapped", Union[Dict[str, Any], str, float, bool, List[DmsVehicle5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class DmsVehicleOdometerUnit(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -116,6 +145,8 @@ class DmsVehicleTypedDict(TypedDict):
     r"""Last service visit (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     license_plate: NotRequired[str]
     make: NotRequired[str]
+    mapped: NotRequired[DmsVehicleMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[DmsMetadataTypedDict]]
     model: NotRequired[str]
     model_code: NotRequired[str]
@@ -221,6 +252,9 @@ class DmsVehicle(BaseModel):
     license_plate: Optional[str] = None
 
     make: Optional[str] = None
+
+    mapped: Optional[DmsVehicleMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[DmsMetadata]] = None
 
@@ -357,6 +391,7 @@ class DmsVehicle(BaseModel):
                 "last_service_at",
                 "license_plate",
                 "make",
+                "mapped",
                 "metadata",
                 "model",
                 "model_code",

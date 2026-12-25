@@ -9,8 +9,8 @@ from .accountingmetadata import AccountingMetadata, AccountingMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -20,6 +20,30 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class OneTypedDict(TypedDict):
+    pass
+
+
+class One(BaseModel):
+    pass
+
+
+FiveTypedDict = TypeAliasType("FiveTypedDict", Union[OneTypedDict, str, float, bool])
+
+
+Five = TypeAliasType("Five", Union[One, str, float, bool])
+
+
+MappedTypedDict = TypeAliasType(
+    "MappedTypedDict", Union[Dict[str, Any], str, float, bool, List[FiveTypedDict]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+Mapped = TypeAliasType("Mapped", Union[Dict[str, Any], str, float, bool, List[Five]])
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class Status(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -61,6 +85,8 @@ class AccountingAccountTypedDict(TypedDict):
     r"""Identifier used by the SaaS application to uniquely identify the Account"""
     is_payable: NotRequired[bool]
     r"""True if the account is an “accounts payable” account"""
+    mapped: NotRequired[MappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AccountingMetadataTypedDict]]
     name: NotRequired[str]
     r"""Account name"""
@@ -101,6 +127,9 @@ class AccountingAccount(BaseModel):
 
     is_payable: Optional[bool] = None
     r"""True if the account is an “accounts payable” account"""
+
+    mapped: Optional[Mapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AccountingMetadata]] = None
 
@@ -158,6 +187,7 @@ class AccountingAccount(BaseModel):
                 "description",
                 "id",
                 "is_payable",
+                "mapped",
                 "metadata",
                 "name",
                 "organization_id",

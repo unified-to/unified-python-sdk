@@ -8,8 +8,8 @@ from .propertycategoryrating import (
 from .propertymetadata import PropertyMetadata, PropertyMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -17,6 +17,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PropertyReview1TypedDict(TypedDict):
+    pass
+
+
+class PropertyReview1(BaseModel):
+    pass
+
+
+PropertyReview5TypedDict = TypeAliasType(
+    "PropertyReview5TypedDict", Union[PropertyReview1TypedDict, str, float, bool]
+)
+
+
+PropertyReview5 = TypeAliasType(
+    "PropertyReview5", Union[PropertyReview1, str, float, bool]
+)
+
+
+PropertyReviewMappedTypedDict = TypeAliasType(
+    "PropertyReviewMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PropertyReview5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PropertyReviewMapped = TypeAliasType(
+    "PropertyReviewMapped",
+    Union[Dict[str, Any], str, float, bool, List[PropertyReview5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PropertyReviewTypedDict(TypedDict):
@@ -36,6 +68,8 @@ class PropertyReviewTypedDict(TypedDict):
     r"""whether the review is publicly visible"""
     listing_id: NotRequired[str]
     r"""pointer to the Property Listing that was reviewed"""
+    mapped: NotRequired[PropertyReviewMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[PropertyMetadataTypedDict]]
     r"""custom field values"""
     private_feedback: NotRequired[str]
@@ -83,6 +117,9 @@ class PropertyReview(BaseModel):
     listing_id: Optional[str] = None
     r"""pointer to the Property Listing that was reviewed"""
 
+    mapped: Optional[PropertyReviewMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     metadata: Optional[List[PropertyMetadata]] = None
     r"""custom field values"""
 
@@ -128,6 +165,7 @@ class PropertyReview(BaseModel):
                 "id",
                 "is_public",
                 "listing_id",
+                "mapped",
                 "metadata",
                 "private_feedback",
                 "rating",

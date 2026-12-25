@@ -5,8 +5,8 @@ from .adsmetadata import AdsMetadata, AdsMetadataTypedDict
 from .adsreportmetrics import AdsReportMetrics, AdsReportMetricsTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -16,6 +16,35 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class AdsReport1TypedDict(TypedDict):
+    pass
+
+
+class AdsReport1(BaseModel):
+    pass
+
+
+AdsReport5TypedDict = TypeAliasType(
+    "AdsReport5TypedDict", Union[AdsReport1TypedDict, str, float, bool]
+)
+
+
+AdsReport5 = TypeAliasType("AdsReport5", Union[AdsReport1, str, float, bool])
+
+
+AdsReportMappedTypedDict = TypeAliasType(
+    "AdsReportMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AdsReport5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AdsReportMapped = TypeAliasType(
+    "AdsReportMapped", Union[Dict[str, Any], str, float, bool, List[AdsReport5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class AdsReportTypedDict(TypedDict):
     created_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
@@ -23,6 +52,8 @@ class AdsReportTypedDict(TypedDict):
     end_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     id: NotRequired[str]
+    mapped: NotRequired[AdsReportMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AdsMetadataTypedDict]]
     metrics: NotRequired[List[AdsReportMetricsTypedDict]]
     organization_id: NotRequired[str]
@@ -43,6 +74,9 @@ class AdsReport(BaseModel):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     id: Optional[str] = None
+
+    mapped: Optional[AdsReportMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AdsMetadata]] = None
 
@@ -69,6 +103,7 @@ class AdsReport(BaseModel):
                 "currency",
                 "end_at",
                 "id",
+                "mapped",
                 "metadata",
                 "metrics",
                 "organization_id",

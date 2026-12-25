@@ -42,6 +42,7 @@ class GetHealthcareProcedureQueryParamFields(str, Enum):
     NOTES = "notes"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetHealthcareProcedureRequestTypedDict(TypedDict):

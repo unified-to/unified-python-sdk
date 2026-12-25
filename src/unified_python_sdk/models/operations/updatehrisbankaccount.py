@@ -45,6 +45,7 @@ class UpdateHrisBankaccountQueryParamFields(str, Enum):
     HOLDER_NAME = "holder_name"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class UpdateHrisBankaccountRequestTypedDict(TypedDict):

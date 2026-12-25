@@ -24,8 +24,8 @@ from datetime import datetime
 from enum import Enum
 import pydantic
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import Annotated, NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import Annotated, NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -35,6 +35,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AccountingContact1TypedDict(TypedDict):
+    pass
+
+
+class AccountingContact1(BaseModel):
+    pass
+
+
+AccountingContact5TypedDict = TypeAliasType(
+    "AccountingContact5TypedDict", Union[AccountingContact1TypedDict, str, float, bool]
+)
+
+
+AccountingContact5 = TypeAliasType(
+    "AccountingContact5", Union[AccountingContact1, str, float, bool]
+)
+
+
+AccountingContactMappedTypedDict = TypeAliasType(
+    "AccountingContactMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AccountingContact5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AccountingContactMapped = TypeAliasType(
+    "AccountingContactMapped",
+    Union[Dict[str, Any], str, float, bool, List[AccountingContact5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AccountingContactPaymentTerms(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -86,6 +118,8 @@ class AccountingContactTypedDict(TypedDict):
     is_customer: NotRequired[bool]
     is_supplier: NotRequired[bool]
     last_name: NotRequired[str]
+    mapped: NotRequired[AccountingContactMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AccountingMetadataTypedDict]]
     name: NotRequired[str]
     r"""The contact's display name: the company name for a business, or the person's full name"""
@@ -146,6 +180,9 @@ class AccountingContact(BaseModel):
     is_supplier: Optional[bool] = None
 
     last_name: Optional[str] = None
+
+    mapped: Optional[AccountingContactMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AccountingMetadata]] = None
 
@@ -224,6 +261,7 @@ class AccountingContact(BaseModel):
                 "is_customer",
                 "is_supplier",
                 "last_name",
+                "mapped",
                 "metadata",
                 "name",
                 "notes",

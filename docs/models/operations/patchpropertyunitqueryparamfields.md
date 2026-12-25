@@ -35,3 +35,4 @@ value = PatchPropertyUnitQueryParamFields.ID
 | `IMAGE_URLS`         | image_urls           |
 | `METADATA`           | metadata             |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |

@@ -42,6 +42,7 @@ class CreateAccountingPaymenttermQueryParamFields(str, Enum):
     ORGANIZATION_ID = "organization_id"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateAccountingPaymenttermRequestTypedDict(TypedDict):

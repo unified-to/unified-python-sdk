@@ -7,8 +7,8 @@ from .healthcaremetadata import HealthcareMetadata, HealthcareMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -18,6 +18,39 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class HealthcareCoverage1TypedDict(TypedDict):
+    pass
+
+
+class HealthcareCoverage1(BaseModel):
+    pass
+
+
+HealthcareCoverage5TypedDict = TypeAliasType(
+    "HealthcareCoverage5TypedDict",
+    Union[HealthcareCoverage1TypedDict, str, float, bool],
+)
+
+
+HealthcareCoverage5 = TypeAliasType(
+    "HealthcareCoverage5", Union[HealthcareCoverage1, str, float, bool]
+)
+
+
+HealthcareCoverageMappedTypedDict = TypeAliasType(
+    "HealthcareCoverageMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HealthcareCoverage5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HealthcareCoverageMapped = TypeAliasType(
+    "HealthcareCoverageMapped",
+    Union[Dict[str, Any], str, float, bool, List[HealthcareCoverage5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class Relationship(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -54,6 +87,8 @@ class HealthcareCoverageTypedDict(TypedDict):
     r"""Unique identifier for the coverage"""
     identifiers: NotRequired[List[HealthcareIdentifierTypedDict]]
     r"""Business identifiers for the coverage"""
+    mapped: NotRequired[HealthcareCoverageMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     member_identifier: NotRequired[str]
     r"""Member/subscriber number on the insurance card"""
     metadata: NotRequired[List[HealthcareMetadataTypedDict]]
@@ -101,6 +136,9 @@ class HealthcareCoverage(BaseModel):
 
     identifiers: Optional[List[HealthcareIdentifier]] = None
     r"""Business identifiers for the coverage"""
+
+    mapped: Optional[HealthcareCoverageMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     member_identifier: Optional[str] = None
     r"""Member/subscriber number on the insurance card"""
@@ -170,6 +208,7 @@ class HealthcareCoverage(BaseModel):
                 "group_name",
                 "id",
                 "identifiers",
+                "mapped",
                 "member_identifier",
                 "metadata",
                 "patient_id",

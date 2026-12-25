@@ -44,6 +44,7 @@ class GetHrisDeductionQueryParamFields(str, Enum):
     LOAN_IDENTIFIER = "loan_identifier"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetHrisDeductionRequestTypedDict(TypedDict):

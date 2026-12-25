@@ -6,8 +6,8 @@ from .adssize import AdsSize, AdsSizeTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -17,6 +17,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AdsInventory1TypedDict(TypedDict):
+    pass
+
+
+class AdsInventory1(BaseModel):
+    pass
+
+
+AdsInventory5TypedDict = TypeAliasType(
+    "AdsInventory5TypedDict", Union[AdsInventory1TypedDict, str, float, bool]
+)
+
+
+AdsInventory5 = TypeAliasType("AdsInventory5", Union[AdsInventory1, str, float, bool])
+
+
+AdsInventoryMappedTypedDict = TypeAliasType(
+    "AdsInventoryMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AdsInventory5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AdsInventoryMapped = TypeAliasType(
+    "AdsInventoryMapped", Union[Dict[str, Any], str, float, bool, List[AdsInventory5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AdsInventoryStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -46,6 +75,8 @@ class AdsInventoryTypedDict(TypedDict):
     created_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     id: NotRequired[str]
+    mapped: NotRequired[AdsInventoryMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AdsMetadataTypedDict]]
     name: NotRequired[str]
     parent_id: NotRequired[str]
@@ -64,6 +95,9 @@ class AdsInventory(BaseModel):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     id: Optional[str] = None
+
+    mapped: Optional[AdsInventoryMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AdsMetadata]] = None
 
@@ -109,6 +143,7 @@ class AdsInventory(BaseModel):
             [
                 "created_at",
                 "id",
+                "mapped",
                 "metadata",
                 "name",
                 "parent_id",

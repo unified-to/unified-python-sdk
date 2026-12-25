@@ -42,6 +42,7 @@ class UpdatePerformanceGoalQueryParamFields(str, Enum):
     MILESTONES = "milestones"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class UpdatePerformanceGoalRequestTypedDict(TypedDict):

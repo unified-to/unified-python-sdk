@@ -5,8 +5,8 @@ from .printingmetadata import PrintingMetadata, PrintingMetadataTypedDict
 from .printingplacement import PrintingPlacement, PrintingPlacementTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -16,6 +16,38 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class PrintingTemplate1TypedDict(TypedDict):
+    pass
+
+
+class PrintingTemplate1(BaseModel):
+    pass
+
+
+PrintingTemplate5TypedDict = TypeAliasType(
+    "PrintingTemplate5TypedDict", Union[PrintingTemplate1TypedDict, str, float, bool]
+)
+
+
+PrintingTemplate5 = TypeAliasType(
+    "PrintingTemplate5", Union[PrintingTemplate1, str, float, bool]
+)
+
+
+PrintingTemplateMappedTypedDict = TypeAliasType(
+    "PrintingTemplateMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PrintingTemplate5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PrintingTemplateMapped = TypeAliasType(
+    "PrintingTemplateMapped",
+    Union[Dict[str, Any], str, float, bool, List[PrintingTemplate5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class PrintingTemplateTypedDict(TypedDict):
     r"""A saved design template: a blank product with artwork placed on it"""
 
@@ -23,6 +55,8 @@ class PrintingTemplateTypedDict(TypedDict):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     description: NotRequired[str]
     id: NotRequired[str]
+    mapped: NotRequired[PrintingTemplateMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[PrintingMetadataTypedDict]]
     name: NotRequired[str]
     placements: NotRequired[List[PrintingPlacementTypedDict]]
@@ -48,6 +82,9 @@ class PrintingTemplate(BaseModel):
     description: Optional[str] = None
 
     id: Optional[str] = None
+
+    mapped: Optional[PrintingTemplateMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[PrintingMetadata]] = None
 
@@ -81,6 +118,7 @@ class PrintingTemplate(BaseModel):
                 "created_at",
                 "description",
                 "id",
+                "mapped",
                 "metadata",
                 "name",
                 "placements",

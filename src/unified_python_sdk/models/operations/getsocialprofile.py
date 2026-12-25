@@ -42,6 +42,7 @@ class GetSocialProfileQueryParamFields(str, Enum):
     PLATFORM = "platform"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetSocialProfileRequestTypedDict(TypedDict):

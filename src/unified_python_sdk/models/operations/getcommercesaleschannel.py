@@ -33,6 +33,7 @@ class GetCommerceSaleschannelQueryParamFields(str, Enum):
     COLLECTIONS = "collections"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetCommerceSaleschannelRequestTypedDict(TypedDict):

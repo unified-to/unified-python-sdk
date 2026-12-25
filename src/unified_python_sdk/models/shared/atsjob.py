@@ -13,8 +13,8 @@ from .atsreference import AtsReference, AtsReferenceTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -37,6 +37,35 @@ class EmploymentType(str, Enum, metaclass=utils.OpenEnumMeta):
     SEASONAL = "SEASONAL"
     FREELANCE = "FREELANCE"
     OTHER = "OTHER"
+
+
+class AtsJob1TypedDict(TypedDict):
+    pass
+
+
+class AtsJob1(BaseModel):
+    pass
+
+
+AtsJob5TypedDict = TypeAliasType(
+    "AtsJob5TypedDict", Union[AtsJob1TypedDict, str, float, bool]
+)
+
+
+AtsJob5 = TypeAliasType("AtsJob5", Union[AtsJob1, str, float, bool])
+
+
+AtsJobMappedTypedDict = TypeAliasType(
+    "AtsJobMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AtsJob5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AtsJobMapped = TypeAliasType(
+    "AtsJobMapped", Union[Dict[str, Any], str, float, bool, List[AtsJob5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AtsJobStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -68,6 +97,8 @@ class AtsJobTypedDict(TypedDict):
     industry: NotRequired[str]
     language_locale: NotRequired[str]
     r"""Preferred language for the job, in ISO 639-1 format (e.g., U.S. English is en-us)"""
+    mapped: NotRequired[AtsJobMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AtsMetadataTypedDict]]
     minimum_degree: NotRequired[str]
     minimum_experience_years: NotRequired[float]
@@ -128,6 +159,9 @@ class AtsJob(BaseModel):
 
     language_locale: Optional[str] = None
     r"""Preferred language for the job, in ISO 639-1 format (e.g., U.S. English is en-us)"""
+
+    mapped: Optional[AtsJobMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AtsMetadata]] = None
 
@@ -209,6 +243,7 @@ class AtsJob(BaseModel):
                 "id",
                 "industry",
                 "language_locale",
+                "mapped",
                 "metadata",
                 "minimum_degree",
                 "minimum_experience_years",

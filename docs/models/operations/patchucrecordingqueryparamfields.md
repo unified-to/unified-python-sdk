@@ -30,3 +30,4 @@ value = PatchUcRecordingQueryParamFields.ID
 | `CONVERSATION_IDENTIFIER` | conversation_identifier   |
 | `METADATA`                | metadata                  |
 | `RAW`                     | raw                       |
+| `MAPPED`                  | mapped                    |

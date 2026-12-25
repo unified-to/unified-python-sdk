@@ -51,6 +51,7 @@ class CreateHrisTaxwithholdingQueryParamFields(str, Enum):
     EFFECTIVE_AT = "effective_at"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateHrisTaxwithholdingRequestTypedDict(TypedDict):

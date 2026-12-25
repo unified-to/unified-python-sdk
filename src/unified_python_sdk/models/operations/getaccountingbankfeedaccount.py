@@ -41,6 +41,7 @@ class GetAccountingBankfeedaccountQueryParamFields(str, Enum):
     STATUS = "status"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetAccountingBankfeedaccountRequestTypedDict(TypedDict):

@@ -34,3 +34,4 @@ value = GetPropertyWorkorderQueryParamFields.ID
 | `COST_AMOUNT`        | cost_amount          |
 | `METADATA`           | metadata             |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |

@@ -6,8 +6,8 @@ from .healthcaremetadata import HealthcareMetadata, HealthcareMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -32,6 +32,38 @@ class AchievementStatus(str, Enum, metaclass=utils.OpenEnumMeta):
     NO_PROGRESS = "NO_PROGRESS"
     NOT_ATTAINABLE = "NOT_ATTAINABLE"
     OTHER = "OTHER"
+
+
+class HealthcareGoal1TypedDict(TypedDict):
+    pass
+
+
+class HealthcareGoal1(BaseModel):
+    pass
+
+
+HealthcareGoal5TypedDict = TypeAliasType(
+    "HealthcareGoal5TypedDict", Union[HealthcareGoal1TypedDict, str, float, bool]
+)
+
+
+HealthcareGoal5 = TypeAliasType(
+    "HealthcareGoal5", Union[HealthcareGoal1, str, float, bool]
+)
+
+
+HealthcareGoalMappedTypedDict = TypeAliasType(
+    "HealthcareGoalMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HealthcareGoal5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HealthcareGoalMapped = TypeAliasType(
+    "HealthcareGoalMapped",
+    Union[Dict[str, Any], str, float, bool, List[HealthcareGoal5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class HealthcareGoalStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -62,6 +94,8 @@ class HealthcareGoalTypedDict(TypedDict):
     r"""When the goal should be reached (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     id: NotRequired[str]
     r"""Unique identifier for the goal"""
+    mapped: NotRequired[HealthcareGoalMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[HealthcareMetadataTypedDict]]
     r"""Custom field values"""
     name: NotRequired[str]
@@ -100,6 +134,9 @@ class HealthcareGoal(BaseModel):
 
     id: Optional[str] = None
     r"""Unique identifier for the goal"""
+
+    mapped: Optional[HealthcareGoalMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[HealthcareMetadata]] = None
     r"""Custom field values"""
@@ -159,6 +196,7 @@ class HealthcareGoal(BaseModel):
                 "created_at",
                 "due_at",
                 "id",
+                "mapped",
                 "metadata",
                 "name",
                 "notes",

@@ -6,8 +6,8 @@ from .hrismetadata import HrisMetadata, HrisMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -22,6 +22,35 @@ from unified_python_sdk.types.basemodel import current_filtered_dump
 class DurationType(str, Enum, metaclass=utils.OpenEnumMeta):
     HOUR = "HOUR"
     DAY = "DAY"
+
+
+class HrisTimeoff1TypedDict(TypedDict):
+    pass
+
+
+class HrisTimeoff1(BaseModel):
+    pass
+
+
+HrisTimeoff5TypedDict = TypeAliasType(
+    "HrisTimeoff5TypedDict", Union[HrisTimeoff1TypedDict, str, float, bool]
+)
+
+
+HrisTimeoff5 = TypeAliasType("HrisTimeoff5", Union[HrisTimeoff1, str, float, bool])
+
+
+HrisTimeoffMappedTypedDict = TypeAliasType(
+    "HrisTimeoffMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HrisTimeoff5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HrisTimeoffMapped = TypeAliasType(
+    "HrisTimeoffMapped", Union[Dict[str, Any], str, float, bool, List[HrisTimeoff5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class HrisTimeoffStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -62,6 +91,8 @@ class HrisTimeoffTypedDict(TypedDict):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     id: NotRequired[str]
     is_paid: NotRequired[bool]
+    mapped: NotRequired[HrisTimeoffMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[HrisMetadataTypedDict]]
     original_type: NotRequired[str]
     r"""integration leave-type label before normalization"""
@@ -106,6 +137,9 @@ class HrisTimeoff(BaseModel):
     id: Optional[str] = None
 
     is_paid: Optional[bool] = None
+
+    mapped: Optional[HrisTimeoffMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[HrisMetadata]] = None
 
@@ -171,6 +205,7 @@ class HrisTimeoff(BaseModel):
                 "end_at",
                 "id",
                 "is_paid",
+                "mapped",
                 "metadata",
                 "original_type",
                 "raw",

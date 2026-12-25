@@ -5,8 +5,8 @@ from .calendarmetadata import CalendarMetadata, CalendarMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class CalendarRoom1TypedDict(TypedDict):
+    pass
+
+
+class CalendarRoom1(BaseModel):
+    pass
+
+
+CalendarRoom5TypedDict = TypeAliasType(
+    "CalendarRoom5TypedDict", Union[CalendarRoom1TypedDict, str, float, bool]
+)
+
+
+CalendarRoom5 = TypeAliasType("CalendarRoom5", Union[CalendarRoom1, str, float, bool])
+
+
+CalendarRoomMappedTypedDict = TypeAliasType(
+    "CalendarRoomMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[CalendarRoom5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+CalendarRoomMapped = TypeAliasType(
+    "CalendarRoomMapped", Union[Dict[str, Any], str, float, bool, List[CalendarRoom5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class CalendarRoomType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -40,6 +69,8 @@ class CalendarRoomTypedDict(TypedDict):
     is_active: NotRequired[bool]
     is_bookable: NotRequired[bool]
     location_id: NotRequired[str]
+    mapped: NotRequired[CalendarRoomMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[CalendarMetadataTypedDict]]
     name: NotRequired[str]
     raw: NotRequired[Dict[str, Any]]
@@ -76,6 +107,9 @@ class CalendarRoom(BaseModel):
     is_bookable: Optional[bool] = None
 
     location_id: Optional[str] = None
+
+    mapped: Optional[CalendarRoomMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[CalendarMetadata]] = None
 
@@ -119,6 +153,7 @@ class CalendarRoom(BaseModel):
                 "is_active",
                 "is_bookable",
                 "location_id",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

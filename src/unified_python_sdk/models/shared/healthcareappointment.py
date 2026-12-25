@@ -6,8 +6,8 @@ from .healthcaremetadata import HealthcareMetadata, HealthcareMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -17,6 +17,39 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class HealthcareAppointment1TypedDict(TypedDict):
+    pass
+
+
+class HealthcareAppointment1(BaseModel):
+    pass
+
+
+HealthcareAppointment5TypedDict = TypeAliasType(
+    "HealthcareAppointment5TypedDict",
+    Union[HealthcareAppointment1TypedDict, str, float, bool],
+)
+
+
+HealthcareAppointment5 = TypeAliasType(
+    "HealthcareAppointment5", Union[HealthcareAppointment1, str, float, bool]
+)
+
+
+HealthcareAppointmentMappedTypedDict = TypeAliasType(
+    "HealthcareAppointmentMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HealthcareAppointment5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HealthcareAppointmentMapped = TypeAliasType(
+    "HealthcareAppointmentMapped",
+    Union[Dict[str, Any], str, float, bool, List[HealthcareAppointment5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class HealthcareAppointmentStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -50,6 +83,8 @@ class HealthcareAppointmentTypedDict(TypedDict):
     r"""Whether the appointment is a telehealth/virtual visit"""
     location_id: NotRequired[str]
     r"""Where the appointment takes place"""
+    mapped: NotRequired[HealthcareAppointmentMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     meeting_url: NotRequired[str]
     r"""Join link for a telehealth/virtual visit"""
     metadata: NotRequired[List[HealthcareMetadataTypedDict]]
@@ -97,6 +132,9 @@ class HealthcareAppointment(BaseModel):
 
     location_id: Optional[str] = None
     r"""Where the appointment takes place"""
+
+    mapped: Optional[HealthcareAppointmentMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     meeting_url: Optional[str] = None
     r"""Join link for a telehealth/virtual visit"""
@@ -157,6 +195,7 @@ class HealthcareAppointment(BaseModel):
                 "id",
                 "is_virtual",
                 "location_id",
+                "mapped",
                 "meeting_url",
                 "metadata",
                 "notes",

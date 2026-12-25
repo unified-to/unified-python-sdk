@@ -32,3 +32,4 @@ value = ListHealthcareCoveragesQueryParamFields.ID
 | `IDENTIFIERS`       | identifiers         |
 | `METADATA`          | metadata            |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

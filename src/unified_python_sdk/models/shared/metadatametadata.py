@@ -5,8 +5,8 @@ from datetime import datetime
 from enum import Enum
 import pydantic
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import Annotated, NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import Annotated, NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -36,6 +36,38 @@ class MetadataMetadataFormat(str, Enum, metaclass=utils.OpenEnumMeta):
     URL = "URL"
 
 
+class MetadataMetadata1TypedDict(TypedDict):
+    pass
+
+
+class MetadataMetadata1(BaseModel):
+    pass
+
+
+MetadataMetadata5TypedDict = TypeAliasType(
+    "MetadataMetadata5TypedDict", Union[MetadataMetadata1TypedDict, str, float, bool]
+)
+
+
+MetadataMetadata5 = TypeAliasType(
+    "MetadataMetadata5", Union[MetadataMetadata1, str, float, bool]
+)
+
+
+MetadataMetadataMappedTypedDict = TypeAliasType(
+    "MetadataMetadataMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[MetadataMetadata5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+MetadataMetadataMapped = TypeAliasType(
+    "MetadataMetadataMapped",
+    Union[Dict[str, Any], str, float, bool, List[MetadataMetadata5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class MetadataMetadataTypedDict(TypedDict):
     name: str
     r"""The display name of the custom field"""
@@ -48,6 +80,8 @@ class MetadataMetadataTypedDict(TypedDict):
     id: NotRequired[str]
     is_required: NotRequired[bool]
     r"""When true, this metadata slug is required for create for this integration."""
+    mapped: NotRequired[MetadataMetadataMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     objects: NotRequired[Dict[str, str]]
     options: NotRequired[List[str]]
     original_format: NotRequired[str]
@@ -76,6 +110,9 @@ class MetadataMetadata(BaseModel):
 
     is_required: Optional[bool] = None
     r"""When true, this metadata slug is required for create for this integration."""
+
+    mapped: Optional[MetadataMetadataMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     objects: Optional[Dict[str, str]] = None
 
@@ -110,6 +147,7 @@ class MetadataMetadata(BaseModel):
                 "format",
                 "id",
                 "is_required",
+                "mapped",
                 "objects",
                 "options",
                 "original_format",

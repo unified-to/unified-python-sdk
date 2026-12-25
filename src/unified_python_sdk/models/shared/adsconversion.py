@@ -6,8 +6,8 @@ from .adsmetadata import AdsMetadata, AdsMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -39,6 +39,37 @@ class CountType(str, Enum, metaclass=utils.OpenEnumMeta):
 
     ONE = "ONE"
     EVERY = "EVERY"
+
+
+class AdsConversion1TypedDict(TypedDict):
+    pass
+
+
+class AdsConversion1(BaseModel):
+    pass
+
+
+AdsConversion5TypedDict = TypeAliasType(
+    "AdsConversion5TypedDict", Union[AdsConversion1TypedDict, str, float, bool]
+)
+
+
+AdsConversion5 = TypeAliasType(
+    "AdsConversion5", Union[AdsConversion1, str, float, bool]
+)
+
+
+AdsConversionMappedTypedDict = TypeAliasType(
+    "AdsConversionMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AdsConversion5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AdsConversionMapped = TypeAliasType(
+    "AdsConversionMapped", Union[Dict[str, Any], str, float, bool, List[AdsConversion5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AdsConversionStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -74,6 +105,8 @@ class AdsConversionTypedDict(TypedDict):
     id: NotRequired[str]
     is_primary: NotRequired[bool]
     r"""Counted in the main conversions metric and used for bidding"""
+    mapped: NotRequired[AdsConversionMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AdsMetadataTypedDict]]
     name: NotRequired[str]
     organization_id: NotRequired[str]
@@ -110,6 +143,9 @@ class AdsConversion(BaseModel):
 
     is_primary: Optional[bool] = None
     r"""Counted in the main conversions metric and used for bidding"""
+
+    mapped: Optional[AdsConversionMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AdsMetadata]] = None
 
@@ -189,6 +225,7 @@ class AdsConversion(BaseModel):
                 "default_value_amount",
                 "id",
                 "is_primary",
+                "mapped",
                 "metadata",
                 "name",
                 "organization_id",

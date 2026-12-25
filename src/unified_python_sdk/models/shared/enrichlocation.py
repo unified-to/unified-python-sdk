@@ -8,8 +8,8 @@ from .property_enrichlocation_address import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -19,6 +19,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class EnrichLocation1TypedDict(TypedDict):
+    pass
+
+
+class EnrichLocation1(BaseModel):
+    pass
+
+
+EnrichLocation5TypedDict = TypeAliasType(
+    "EnrichLocation5TypedDict", Union[EnrichLocation1TypedDict, str, float, bool]
+)
+
+
+EnrichLocation5 = TypeAliasType(
+    "EnrichLocation5", Union[EnrichLocation1, str, float, bool]
+)
+
+
+EnrichLocationMappedTypedDict = TypeAliasType(
+    "EnrichLocationMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[EnrichLocation5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+EnrichLocationMapped = TypeAliasType(
+    "EnrichLocationMapped",
+    Union[Dict[str, Any], str, float, bool, List[EnrichLocation5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class EnrichLocationType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -53,6 +85,8 @@ class EnrichLocationTypedDict(TypedDict):
     r"""The latitude of the location, in decimal degrees (WGS 84)"""
     longitude: NotRequired[float]
     r"""The longitude of the location, in decimal degrees (WGS 84)"""
+    mapped: NotRequired[EnrichLocationMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     raw: NotRequired[Dict[str, Any]]
     r"""The raw data returned by the integration for this location"""
     type: NotRequired[EnrichLocationType]
@@ -84,6 +118,9 @@ class EnrichLocation(BaseModel):
 
     longitude: Optional[float] = None
     r"""The longitude of the location, in decimal degrees (WGS 84)"""
+
+    mapped: Optional[EnrichLocationMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     raw: Optional[Dict[str, Any]] = None
     r"""The raw data returned by the integration for this location"""
@@ -117,6 +154,7 @@ class EnrichLocation(BaseModel):
                 "id",
                 "latitude",
                 "longitude",
+                "mapped",
                 "raw",
                 "type",
                 "updated_at",

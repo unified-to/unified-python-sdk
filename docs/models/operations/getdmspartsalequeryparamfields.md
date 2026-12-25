@@ -38,3 +38,4 @@ value = GetDmsPartsaleQueryParamFields.ID
 | `LINES`                 | lines                   |
 | `METADATA`              | metadata                |
 | `RAW`                   | raw                     |
+| `MAPPED`                | mapped                  |

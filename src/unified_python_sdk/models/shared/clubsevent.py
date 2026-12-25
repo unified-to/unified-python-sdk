@@ -5,8 +5,8 @@ from .clubsmetadata import ClubsMetadata, ClubsMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class ClubsEvent1TypedDict(TypedDict):
+    pass
+
+
+class ClubsEvent1(BaseModel):
+    pass
+
+
+ClubsEvent5TypedDict = TypeAliasType(
+    "ClubsEvent5TypedDict", Union[ClubsEvent1TypedDict, str, float, bool]
+)
+
+
+ClubsEvent5 = TypeAliasType("ClubsEvent5", Union[ClubsEvent1, str, float, bool])
+
+
+ClubsEventMappedTypedDict = TypeAliasType(
+    "ClubsEventMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[ClubsEvent5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+ClubsEventMapped = TypeAliasType(
+    "ClubsEventMapped", Union[Dict[str, Any], str, float, bool, List[ClubsEvent5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class ClubsEventStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -64,6 +93,8 @@ class ClubsEventTypedDict(TypedDict):
     r"""The id of the location for this event (reference to ClubsLocation)"""
     location_name: NotRequired[str]
     r"""The name of the location for this event"""
+    mapped: NotRequired[ClubsEventMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[ClubsMetadataTypedDict]]
     name: NotRequired[str]
     r"""The event name (or a \"Home vs Away\" matchup label)"""
@@ -132,6 +163,9 @@ class ClubsEvent(BaseModel):
 
     location_name: Optional[str] = None
     r"""The name of the location for this event"""
+
+    mapped: Optional[ClubsEventMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[ClubsMetadata]] = None
 
@@ -209,6 +243,7 @@ class ClubsEvent(BaseModel):
                 "is_home",
                 "location_id",
                 "location_name",
+                "mapped",
                 "metadata",
                 "name",
                 "opponent_id",

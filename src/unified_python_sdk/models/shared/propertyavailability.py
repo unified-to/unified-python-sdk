@@ -4,8 +4,8 @@ from __future__ import annotations
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -15,6 +15,39 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PropertyAvailability1TypedDict(TypedDict):
+    pass
+
+
+class PropertyAvailability1(BaseModel):
+    pass
+
+
+PropertyAvailability5TypedDict = TypeAliasType(
+    "PropertyAvailability5TypedDict",
+    Union[PropertyAvailability1TypedDict, str, float, bool],
+)
+
+
+PropertyAvailability5 = TypeAliasType(
+    "PropertyAvailability5", Union[PropertyAvailability1, str, float, bool]
+)
+
+
+PropertyAvailabilityMappedTypedDict = TypeAliasType(
+    "PropertyAvailabilityMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PropertyAvailability5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PropertyAvailabilityMapped = TypeAliasType(
+    "PropertyAvailabilityMapped",
+    Union[Dict[str, Any], str, float, bool, List[PropertyAvailability5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PropertyAvailabilityStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -32,6 +65,8 @@ class PropertyAvailabilityTypedDict(TypedDict):
     r"""the end of the availability period (exclusive) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     listing_id: NotRequired[str]
     r"""pointer to the Property Listing"""
+    mapped: NotRequired[PropertyAvailabilityMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     max_nights: NotRequired[float]
     r"""maximum length of stay, in nights, for arrivals in this period"""
     min_nights: NotRequired[float]
@@ -63,6 +98,9 @@ class PropertyAvailability(BaseModel):
 
     listing_id: Optional[str] = None
     r"""pointer to the Property Listing"""
+
+    mapped: Optional[PropertyAvailabilityMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     max_nights: Optional[float] = None
     r"""maximum length of stay, in nights, for arrivals in this period"""
@@ -113,6 +151,7 @@ class PropertyAvailability(BaseModel):
                 "currency",
                 "end_at",
                 "listing_id",
+                "mapped",
                 "max_nights",
                 "min_nights",
                 "price_amount",

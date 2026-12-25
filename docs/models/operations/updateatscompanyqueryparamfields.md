@@ -26,3 +26,4 @@ value = UpdateAtsCompanyQueryParamFields.ID
 | `FEES`          | fees            |
 | `LOGO_URL`      | logo_url        |
 | `RAW`           | raw             |
+| `MAPPED`        | mapped          |

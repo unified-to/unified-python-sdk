@@ -7,8 +7,8 @@ from .ucrecordingmedia import UcRecordingMedia, UcRecordingMediaTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -18,6 +18,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class UcRecording1TypedDict(TypedDict):
+    pass
+
+
+class UcRecording1(BaseModel):
+    pass
+
+
+UcRecording5TypedDict = TypeAliasType(
+    "UcRecording5TypedDict", Union[UcRecording1TypedDict, str, float, bool]
+)
+
+
+UcRecording5 = TypeAliasType("UcRecording5", Union[UcRecording1, str, float, bool])
+
+
+UcRecordingMappedTypedDict = TypeAliasType(
+    "UcRecordingMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[UcRecording5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+UcRecordingMapped = TypeAliasType(
+    "UcRecordingMapped", Union[Dict[str, Any], str, float, bool, List[UcRecording5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class UcRecordingType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -37,6 +66,8 @@ class UcRecordingTypedDict(TypedDict):
     expires_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     id: NotRequired[str]
+    mapped: NotRequired[UcRecordingMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     media: NotRequired[List[UcRecordingMediaTypedDict]]
     metadata: NotRequired[List[UcMetadataTypedDict]]
     raw: NotRequired[Dict[str, Any]]
@@ -70,6 +101,9 @@ class UcRecording(BaseModel):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     id: Optional[str] = None
+
+    mapped: Optional[UcRecordingMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     media: Optional[List[UcRecordingMedia]] = None
 
@@ -117,6 +151,7 @@ class UcRecording(BaseModel):
                 "end_at",
                 "expires_at",
                 "id",
+                "mapped",
                 "media",
                 "metadata",
                 "raw",

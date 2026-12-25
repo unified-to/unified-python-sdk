@@ -4,8 +4,8 @@ from __future__ import annotations
 from .kmspagemetadata import KmsPageMetadata, KmsPageMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -15,12 +15,43 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class KmsSpace1TypedDict(TypedDict):
+    pass
+
+
+class KmsSpace1(BaseModel):
+    pass
+
+
+KmsSpace5TypedDict = TypeAliasType(
+    "KmsSpace5TypedDict", Union[KmsSpace1TypedDict, str, float, bool]
+)
+
+
+KmsSpace5 = TypeAliasType("KmsSpace5", Union[KmsSpace1, str, float, bool])
+
+
+KmsSpaceMappedTypedDict = TypeAliasType(
+    "KmsSpaceMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[KmsSpace5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+KmsSpaceMapped = TypeAliasType(
+    "KmsSpaceMapped", Union[Dict[str, Any], str, float, bool, List[KmsSpace5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class KmsSpaceTypedDict(TypedDict):
     created_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     description: NotRequired[str]
     id: NotRequired[str]
     is_active: NotRequired[bool]
+    mapped: NotRequired[KmsSpaceMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[KmsPageMetadataTypedDict]]
     name: NotRequired[str]
     parent_id: NotRequired[str]
@@ -42,6 +73,9 @@ class KmsSpace(BaseModel):
     id: Optional[str] = None
 
     is_active: Optional[bool] = None
+
+    mapped: Optional[KmsSpaceMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[KmsPageMetadata]] = None
 
@@ -71,6 +105,7 @@ class KmsSpace(BaseModel):
                 "description",
                 "id",
                 "is_active",
+                "mapped",
                 "metadata",
                 "name",
                 "parent_id",

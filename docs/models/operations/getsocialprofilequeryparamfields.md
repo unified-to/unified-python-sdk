@@ -33,3 +33,4 @@ value = GetSocialProfileQueryParamFields.ID
 | `PLATFORM`    | platform      |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

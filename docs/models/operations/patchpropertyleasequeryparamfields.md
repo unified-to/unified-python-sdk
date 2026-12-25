@@ -34,3 +34,4 @@ value = PatchPropertyLeaseQueryParamFields.ID
 | `NOTES`             | notes               |
 | `METADATA`          | metadata            |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

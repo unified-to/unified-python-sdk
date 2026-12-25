@@ -39,6 +39,7 @@ class CreateSocialCommentQueryParamFields(str, Enum):
     IS_FROM_PROFILE = "is_from_profile"
     METRICS = "metrics"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateSocialCommentRequestTypedDict(TypedDict):

@@ -39,6 +39,7 @@ class ListComputeGputypesQueryParamFields(str, Enum):
     AVAILABILITY = "availability"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListComputeGputypesRequestTypedDict(TypedDict):

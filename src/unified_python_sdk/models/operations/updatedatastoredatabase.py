@@ -36,6 +36,7 @@ class UpdateDatastoreDatabaseQueryParamFields(str, Enum):
     REGION = "region"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class UpdateDatastoreDatabaseRequestTypedDict(TypedDict):

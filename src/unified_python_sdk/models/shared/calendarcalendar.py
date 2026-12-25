@@ -4,8 +4,8 @@ from __future__ import annotations
 from .calendarmetadata import CalendarMetadata, CalendarMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -15,12 +15,46 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class CalendarCalendar1TypedDict(TypedDict):
+    pass
+
+
+class CalendarCalendar1(BaseModel):
+    pass
+
+
+CalendarCalendar5TypedDict = TypeAliasType(
+    "CalendarCalendar5TypedDict", Union[CalendarCalendar1TypedDict, str, float, bool]
+)
+
+
+CalendarCalendar5 = TypeAliasType(
+    "CalendarCalendar5", Union[CalendarCalendar1, str, float, bool]
+)
+
+
+CalendarCalendarMappedTypedDict = TypeAliasType(
+    "CalendarCalendarMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[CalendarCalendar5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+CalendarCalendarMapped = TypeAliasType(
+    "CalendarCalendarMapped",
+    Union[Dict[str, Any], str, float, bool, List[CalendarCalendar5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class CalendarCalendarTypedDict(TypedDict):
     created_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     description: NotRequired[str]
     id: NotRequired[str]
     is_primary: NotRequired[bool]
+    mapped: NotRequired[CalendarCalendarMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[CalendarMetadataTypedDict]]
     name: NotRequired[str]
     raw: NotRequired[Dict[str, Any]]
@@ -38,6 +72,9 @@ class CalendarCalendar(BaseModel):
     id: Optional[str] = None
 
     is_primary: Optional[bool] = None
+
+    mapped: Optional[CalendarCalendarMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[CalendarMetadata]] = None
 
@@ -61,6 +98,7 @@ class CalendarCalendar(BaseModel):
                 "description",
                 "id",
                 "is_primary",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

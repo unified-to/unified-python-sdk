@@ -29,6 +29,7 @@ class GetAtsApplicationstatusQueryParamFields(str, Enum):
     DESCRIPTION = "description"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetAtsApplicationstatusRequestTypedDict(TypedDict):

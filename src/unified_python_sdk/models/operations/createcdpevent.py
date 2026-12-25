@@ -34,6 +34,7 @@ class CreateCdpEventQueryParamFields(str, Enum):
     SOURCE = "source"
     SOURCE_ID = "source_id"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateCdpEventRequestTypedDict(TypedDict):

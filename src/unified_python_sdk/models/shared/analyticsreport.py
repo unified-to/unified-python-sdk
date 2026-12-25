@@ -8,8 +8,8 @@ from .analyticsreportmetrics import (
 )
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -19,12 +19,46 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class AnalyticsReport1TypedDict(TypedDict):
+    pass
+
+
+class AnalyticsReport1(BaseModel):
+    pass
+
+
+AnalyticsReport5TypedDict = TypeAliasType(
+    "AnalyticsReport5TypedDict", Union[AnalyticsReport1TypedDict, str, float, bool]
+)
+
+
+AnalyticsReport5 = TypeAliasType(
+    "AnalyticsReport5", Union[AnalyticsReport1, str, float, bool]
+)
+
+
+AnalyticsReportMappedTypedDict = TypeAliasType(
+    "AnalyticsReportMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AnalyticsReport5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AnalyticsReportMapped = TypeAliasType(
+    "AnalyticsReportMapped",
+    Union[Dict[str, Any], str, float, bool, List[AnalyticsReport5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class AnalyticsReportTypedDict(TypedDict):
     created_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     end_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     id: NotRequired[str]
+    mapped: NotRequired[AnalyticsReportMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AnalyticsMetadataTypedDict]]
     metrics: NotRequired[List[AnalyticsReportMetricsTypedDict]]
     property_id: NotRequired[str]
@@ -44,6 +78,9 @@ class AnalyticsReport(BaseModel):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     id: Optional[str] = None
+
+    mapped: Optional[AnalyticsReportMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AnalyticsMetadata]] = None
 
@@ -70,6 +107,7 @@ class AnalyticsReport(BaseModel):
                 "created_at",
                 "end_at",
                 "id",
+                "mapped",
                 "metadata",
                 "metrics",
                 "property_id",

@@ -41,3 +41,4 @@ value = ListHrisPayslipsQueryParamFields.ID
 | `YTD_HOURS`                    | ytd_hours                      |
 | `METADATA`                     | metadata                       |
 | `RAW`                          | raw                            |
+| `MAPPED`                       | mapped                         |

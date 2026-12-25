@@ -5,8 +5,8 @@ from .plmmetadata import PlmMetadata, PlmMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PlmDocument1TypedDict(TypedDict):
+    pass
+
+
+class PlmDocument1(BaseModel):
+    pass
+
+
+PlmDocument5TypedDict = TypeAliasType(
+    "PlmDocument5TypedDict", Union[PlmDocument1TypedDict, str, float, bool]
+)
+
+
+PlmDocument5 = TypeAliasType("PlmDocument5", Union[PlmDocument1, str, float, bool])
+
+
+PlmDocumentMappedTypedDict = TypeAliasType(
+    "PlmDocumentMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PlmDocument5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PlmDocumentMapped = TypeAliasType(
+    "PlmDocumentMapped", Union[Dict[str, Any], str, float, bool, List[PlmDocument5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PlmDocumentStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -51,6 +80,8 @@ class PlmDocumentTypedDict(TypedDict):
     r"""Attachment IDs retrievable from StorageFile"""
     id: NotRequired[str]
     lifecycle_state: NotRequired[str]
+    mapped: NotRequired[PlmDocumentMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     master_identifier: NotRequired[str]
     r"""Vendor ID shared by every revision of the same document; not a unified object"""
     metadata: NotRequired[List[PlmMetadataTypedDict]]
@@ -91,6 +122,9 @@ class PlmDocument(BaseModel):
     id: Optional[str] = None
 
     lifecycle_state: Optional[str] = None
+
+    mapped: Optional[PlmDocumentMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     master_identifier: Optional[str] = None
     r"""Vendor ID shared by every revision of the same document; not a unified object"""
@@ -157,6 +191,7 @@ class PlmDocument(BaseModel):
                 "file_ids",
                 "id",
                 "lifecycle_state",
+                "mapped",
                 "master_identifier",
                 "metadata",
                 "name",

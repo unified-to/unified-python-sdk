@@ -41,6 +41,7 @@ class CreateMartechListQueryParamFields(str, Enum):
     SENDER_PHONE = "sender_phone"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateMartechListRequestTypedDict(TypedDict):

@@ -5,8 +5,8 @@ from .taskmetadata import TaskMetadata, TaskMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class TaskTask1TypedDict(TypedDict):
+    pass
+
+
+class TaskTask1(BaseModel):
+    pass
+
+
+TaskTask5TypedDict = TypeAliasType(
+    "TaskTask5TypedDict", Union[TaskTask1TypedDict, str, float, bool]
+)
+
+
+TaskTask5 = TypeAliasType("TaskTask5", Union[TaskTask1, str, float, bool])
+
+
+TaskTaskMappedTypedDict = TypeAliasType(
+    "TaskTaskMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[TaskTask5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+TaskTaskMapped = TypeAliasType(
+    "TaskTaskMapped", Union[Dict[str, Any], str, float, bool, List[TaskTask5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class TaskTaskStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -42,6 +71,8 @@ class TaskTaskTypedDict(TypedDict):
     group_ids: NotRequired[List[str]]
     has_children: NotRequired[bool]
     id: NotRequired[str]
+    mapped: NotRequired[TaskTaskMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[TaskMetadataTypedDict]]
     name: NotRequired[str]
     r"""The task's title"""
@@ -97,6 +128,9 @@ class TaskTask(BaseModel):
     has_children: Optional[bool] = None
 
     id: Optional[str] = None
+
+    mapped: Optional[TaskTaskMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[TaskMetadata]] = None
 
@@ -168,6 +202,7 @@ class TaskTask(BaseModel):
                 "group_ids",
                 "has_children",
                 "id",
+                "mapped",
                 "metadata",
                 "name",
                 "notes",

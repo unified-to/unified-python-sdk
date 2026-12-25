@@ -13,8 +13,8 @@ from .property_messagingmessage_author_member import (
 )
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -22,6 +22,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class MessagingMessage1TypedDict(TypedDict):
+    pass
+
+
+class MessagingMessage1(BaseModel):
+    pass
+
+
+MessagingMessage5TypedDict = TypeAliasType(
+    "MessagingMessage5TypedDict", Union[MessagingMessage1TypedDict, str, float, bool]
+)
+
+
+MessagingMessage5 = TypeAliasType(
+    "MessagingMessage5", Union[MessagingMessage1, str, float, bool]
+)
+
+
+MessagingMessageMappedTypedDict = TypeAliasType(
+    "MessagingMessageMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[MessagingMessage5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+MessagingMessageMapped = TypeAliasType(
+    "MessagingMessageMapped",
+    Union[Dict[str, Any], str, float, bool, List[MessagingMessage5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class MessagingMessageTypedDict(TypedDict):
@@ -40,6 +72,8 @@ class MessagingMessageTypedDict(TypedDict):
     r"""for email systems, this field represents the BCC value"""
     id: NotRequired[str]
     is_unread: NotRequired[bool]
+    mapped: NotRequired[MessagingMessageMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     mentioned_members: NotRequired[List[MessagingMemberTypedDict]]
     r"""for email systems, this field represents the CC value"""
     message: NotRequired[str]
@@ -86,6 +120,9 @@ class MessagingMessage(BaseModel):
     id: Optional[str] = None
 
     is_unread: Optional[bool] = None
+
+    mapped: Optional[MessagingMessageMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     mentioned_members: Optional[List[MessagingMember]] = None
     r"""for email systems, this field represents the CC value"""
@@ -136,6 +173,7 @@ class MessagingMessage(BaseModel):
                 "hidden_members",
                 "id",
                 "is_unread",
+                "mapped",
                 "mentioned_members",
                 "message",
                 "message_html",

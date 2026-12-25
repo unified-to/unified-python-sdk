@@ -21,8 +21,8 @@ from .property_messagingevent_user import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -32,6 +32,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class MessagingEvent1TypedDict(TypedDict):
+    pass
+
+
+class MessagingEvent1(BaseModel):
+    pass
+
+
+MessagingEvent5TypedDict = TypeAliasType(
+    "MessagingEvent5TypedDict", Union[MessagingEvent1TypedDict, str, float, bool]
+)
+
+
+MessagingEvent5 = TypeAliasType(
+    "MessagingEvent5", Union[MessagingEvent1, str, float, bool]
+)
+
+
+MessagingEventMappedTypedDict = TypeAliasType(
+    "MessagingEventMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[MessagingEvent5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+MessagingEventMapped = TypeAliasType(
+    "MessagingEventMapped",
+    Union[Dict[str, Any], str, float, bool, List[MessagingEvent5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class MessagingEventType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -58,6 +90,8 @@ class MessagingEventTypedDict(TypedDict):
     id: NotRequired[str]
     r"""not used"""
     is_replacing_original: NotRequired[bool]
+    mapped: NotRequired[MessagingEventMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     message: NotRequired[PropertyMessagingEventMessageTypedDict]
     metadata: NotRequired[List[MessagingMetadataTypedDict]]
     raw: NotRequired[Dict[str, Any]]
@@ -77,6 +111,9 @@ class MessagingEvent(BaseModel):
     r"""not used"""
 
     is_replacing_original: Optional[bool] = None
+
+    mapped: Optional[MessagingEventMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     message: Optional[PropertyMessagingEventMessage] = None
 
@@ -109,6 +146,7 @@ class MessagingEvent(BaseModel):
                 "created_at",
                 "id",
                 "is_replacing_original",
+                "mapped",
                 "message",
                 "metadata",
                 "raw",

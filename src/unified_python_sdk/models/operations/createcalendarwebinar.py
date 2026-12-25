@@ -58,6 +58,7 @@ class CreateCalendarWebinarQueryParamFields(str, Enum):
     HAS_RECORDING = "has_recording"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateCalendarWebinarRequestTypedDict(TypedDict):

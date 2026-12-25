@@ -13,8 +13,8 @@ from .property_messagingevent_message_author_member import (
 )
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -22,6 +22,42 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PropertyMessagingEventMessage1TypedDict(TypedDict):
+    pass
+
+
+class PropertyMessagingEventMessage1(BaseModel):
+    pass
+
+
+PropertyMessagingEventMessage5TypedDict = TypeAliasType(
+    "PropertyMessagingEventMessage5TypedDict",
+    Union[PropertyMessagingEventMessage1TypedDict, str, float, bool],
+)
+
+
+PropertyMessagingEventMessage5 = TypeAliasType(
+    "PropertyMessagingEventMessage5",
+    Union[PropertyMessagingEventMessage1, str, float, bool],
+)
+
+
+PropertyMessagingEventMessageMappedTypedDict = TypeAliasType(
+    "PropertyMessagingEventMessageMappedTypedDict",
+    Union[
+        Dict[str, Any], str, float, bool, List[PropertyMessagingEventMessage5TypedDict]
+    ],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PropertyMessagingEventMessageMapped = TypeAliasType(
+    "PropertyMessagingEventMessageMapped",
+    Union[Dict[str, Any], str, float, bool, List[PropertyMessagingEventMessage5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PropertyMessagingEventMessageTypedDict(TypedDict):
@@ -40,6 +76,8 @@ class PropertyMessagingEventMessageTypedDict(TypedDict):
     r"""for email systems, this field represents the BCC value"""
     id: NotRequired[str]
     is_unread: NotRequired[bool]
+    mapped: NotRequired[PropertyMessagingEventMessageMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     mentioned_members: NotRequired[List[MessagingMemberTypedDict]]
     r"""for email systems, this field represents the CC value"""
     message: NotRequired[str]
@@ -86,6 +124,9 @@ class PropertyMessagingEventMessage(BaseModel):
     id: Optional[str] = None
 
     is_unread: Optional[bool] = None
+
+    mapped: Optional[PropertyMessagingEventMessageMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     mentioned_members: Optional[List[MessagingMember]] = None
     r"""for email systems, this field represents the CC value"""
@@ -136,6 +177,7 @@ class PropertyMessagingEventMessage(BaseModel):
                 "hidden_members",
                 "id",
                 "is_unread",
+                "mapped",
                 "mentioned_members",
                 "message",
                 "message_html",

@@ -38,6 +38,7 @@ class PatchComputeKeyQueryParamFields(str, Enum):
     EXPIRES_AT = "expires_at"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchComputeKeyRequestTypedDict(TypedDict):

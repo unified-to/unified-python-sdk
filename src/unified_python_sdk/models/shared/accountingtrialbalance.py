@@ -8,8 +8,8 @@ from .accountingtrialbalancesubitem import (
 )
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -19,6 +19,39 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class AccountingTrialbalance1TypedDict(TypedDict):
+    pass
+
+
+class AccountingTrialbalance1(BaseModel):
+    pass
+
+
+AccountingTrialbalance5TypedDict = TypeAliasType(
+    "AccountingTrialbalance5TypedDict",
+    Union[AccountingTrialbalance1TypedDict, str, float, bool],
+)
+
+
+AccountingTrialbalance5 = TypeAliasType(
+    "AccountingTrialbalance5", Union[AccountingTrialbalance1, str, float, bool]
+)
+
+
+AccountingTrialbalanceMappedTypedDict = TypeAliasType(
+    "AccountingTrialbalanceMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AccountingTrialbalance5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AccountingTrialbalanceMapped = TypeAliasType(
+    "AccountingTrialbalanceMapped",
+    Union[Dict[str, Any], str, float, bool, List[AccountingTrialbalance5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class AccountingTrialbalanceTypedDict(TypedDict):
     created_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
@@ -26,6 +59,8 @@ class AccountingTrialbalanceTypedDict(TypedDict):
     end_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     id: NotRequired[str]
+    mapped: NotRequired[AccountingTrialbalanceMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AccountingMetadataTypedDict]]
     name: NotRequired[str]
     raw: NotRequired[Dict[str, Any]]
@@ -48,6 +83,9 @@ class AccountingTrialbalance(BaseModel):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     id: Optional[str] = None
+
+    mapped: Optional[AccountingTrialbalanceMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AccountingMetadata]] = None
 
@@ -78,6 +116,7 @@ class AccountingTrialbalance(BaseModel):
                 "currency",
                 "end_at",
                 "id",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

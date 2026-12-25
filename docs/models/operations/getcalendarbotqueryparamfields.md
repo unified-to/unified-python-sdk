@@ -30,3 +30,4 @@ value = GetCalendarBotQueryParamFields.ID
 | `PARTICIPANTS`     | participants       |
 | `RECORDING_ID`     | recording_id       |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

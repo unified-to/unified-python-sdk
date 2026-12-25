@@ -32,6 +32,7 @@ class ListAdsInventoriesQueryParamFields(str, Enum):
     SIZES = "sizes"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListAdsInventoriesRequestTypedDict(TypedDict):

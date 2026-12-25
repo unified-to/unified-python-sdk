@@ -11,8 +11,8 @@ from .property_datastorequery_response import (
     PropertyDatastoreQueryResponseTypedDict,
 )
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -22,8 +22,42 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class DatastoreQuery1TypedDict(TypedDict):
+    pass
+
+
+class DatastoreQuery1(BaseModel):
+    pass
+
+
+DatastoreQuery5TypedDict = TypeAliasType(
+    "DatastoreQuery5TypedDict", Union[DatastoreQuery1TypedDict, str, float, bool]
+)
+
+
+DatastoreQuery5 = TypeAliasType(
+    "DatastoreQuery5", Union[DatastoreQuery1, str, float, bool]
+)
+
+
+DatastoreQueryMappedTypedDict = TypeAliasType(
+    "DatastoreQueryMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[DatastoreQuery5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+DatastoreQueryMapped = TypeAliasType(
+    "DatastoreQueryMapped",
+    Union[Dict[str, Any], str, float, bool, List[DatastoreQuery5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class DatastoreQueryTypedDict(TypedDict):
     database_id: NotRequired[str]
+    mapped: NotRequired[DatastoreQueryMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[DatastoreMetadataTypedDict]]
     query: NotRequired[PropertyDatastoreQueryQueryTypedDict]
     r"""What to run: a raw `sql` statement, or a structured query (select, filter, sort, limit/offset, aggregate)"""
@@ -34,6 +68,9 @@ class DatastoreQueryTypedDict(TypedDict):
 
 class DatastoreQuery(BaseModel):
     database_id: Optional[str] = None
+
+    mapped: Optional[DatastoreQueryMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[DatastoreMetadata]] = None
 
@@ -52,7 +89,15 @@ class DatastoreQuery(BaseModel):
 
     def serialize_model(self, handler):
         optional_fields = set(
-            ["database_id", "metadata", "query", "raw", "response", "table_id"]
+            [
+                "database_id",
+                "mapped",
+                "metadata",
+                "query",
+                "raw",
+                "response",
+                "table_id",
+            ]
         )
         exclude_none = current_exclude_none()
         skip_filtered = exclude_none is False or current_filtered_dump()

@@ -2,8 +2,8 @@
 
 from __future__ import annotations
 from pydantic import model_serializer
-from typing import Any, Dict, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -11,6 +11,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class GenaiModel1TypedDict(TypedDict):
+    pass
+
+
+class GenaiModel1(BaseModel):
+    pass
+
+
+GenaiModel5TypedDict = TypeAliasType(
+    "GenaiModel5TypedDict", Union[GenaiModel1TypedDict, str, float, bool]
+)
+
+
+GenaiModel5 = TypeAliasType("GenaiModel5", Union[GenaiModel1, str, float, bool])
+
+
+GenaiModelMappedTypedDict = TypeAliasType(
+    "GenaiModelMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[GenaiModel5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+GenaiModelMapped = TypeAliasType(
+    "GenaiModelMapped", Union[Dict[str, Any], str, float, bool, List[GenaiModel5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class GenaiModelTypedDict(TypedDict):
@@ -22,6 +51,8 @@ class GenaiModelTypedDict(TypedDict):
     has_vision: NotRequired[bool]
     r"""Whether the model accepts images as input (see the images on each prompt message)."""
     id: NotRequired[str]
+    mapped: NotRequired[GenaiModelMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     max_tokens: NotRequired[float]
     r"""The maximum number of tokens that the model can process in a single response. This limits ensures computational efficiency and resource management."""
     name: NotRequired[str]
@@ -42,6 +73,9 @@ class GenaiModel(BaseModel):
     r"""Whether the model accepts images as input (see the images on each prompt message)."""
 
     id: Optional[str] = None
+
+    mapped: Optional[GenaiModelMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     max_tokens: Optional[float] = None
     r"""The maximum number of tokens that the model can process in a single response. This limits ensures computational efficiency and resource management."""
@@ -64,6 +98,7 @@ class GenaiModel(BaseModel):
                 "has_temperature",
                 "has_vision",
                 "id",
+                "mapped",
                 "max_tokens",
                 "name",
                 "raw",

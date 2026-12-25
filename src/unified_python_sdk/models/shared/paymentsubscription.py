@@ -6,8 +6,8 @@ from .paymentmetadata import PaymentMetadata, PaymentMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -24,6 +24,39 @@ class IntervalUnit(str, Enum, metaclass=utils.OpenEnumMeta):
     MONTH = "MONTH"
     WEEK = "WEEK"
     DAY = "DAY"
+
+
+class PaymentSubscription1TypedDict(TypedDict):
+    pass
+
+
+class PaymentSubscription1(BaseModel):
+    pass
+
+
+PaymentSubscription5TypedDict = TypeAliasType(
+    "PaymentSubscription5TypedDict",
+    Union[PaymentSubscription1TypedDict, str, float, bool],
+)
+
+
+PaymentSubscription5 = TypeAliasType(
+    "PaymentSubscription5", Union[PaymentSubscription1, str, float, bool]
+)
+
+
+PaymentSubscriptionMappedTypedDict = TypeAliasType(
+    "PaymentSubscriptionMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PaymentSubscription5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PaymentSubscriptionMapped = TypeAliasType(
+    "PaymentSubscriptionMapped",
+    Union[Dict[str, Any], str, float, bool, List[PaymentSubscription5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PaymentSubscriptionStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -59,6 +92,8 @@ class PaymentSubscriptionTypedDict(TypedDict):
     invoice_id: NotRequired[str]
     r"""a reference to an Accounting Invoice (reference to AccountingInvoice)"""
     lineitems: NotRequired[List[PaymentLineitemTypedDict]]
+    mapped: NotRequired[PaymentSubscriptionMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[PaymentMetadataTypedDict]]
     month: NotRequired[float]
     r"""the month on which to charge a customer (1-12). Only applies when the interval_unit is YEAR."""
@@ -111,6 +146,9 @@ class PaymentSubscription(BaseModel):
     r"""a reference to an Accounting Invoice (reference to AccountingInvoice)"""
 
     lineitems: Optional[List[PaymentLineitem]] = None
+
+    mapped: Optional[PaymentSubscriptionMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[PaymentMetadata]] = None
 
@@ -169,6 +207,7 @@ class PaymentSubscription(BaseModel):
                 "interval_unit",
                 "invoice_id",
                 "lineitems",
+                "mapped",
                 "metadata",
                 "month",
                 "raw",

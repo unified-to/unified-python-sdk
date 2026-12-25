@@ -42,6 +42,7 @@ class CreatePropertyBuildingQueryParamFields(str, Enum):
     WEB_URL = "web_url"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreatePropertyBuildingRequestTypedDict(TypedDict):

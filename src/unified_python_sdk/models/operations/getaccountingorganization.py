@@ -43,6 +43,7 @@ class GetAccountingOrganizationQueryParamFields(str, Enum):
     METADATA = "metadata"
     REGISTRATION_NUMBER = "registration_number"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetAccountingOrganizationRequestTypedDict(TypedDict):

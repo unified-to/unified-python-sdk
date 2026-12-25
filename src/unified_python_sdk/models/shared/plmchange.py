@@ -6,8 +6,8 @@ from .plmmetadata import PlmMetadata, PlmMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -17,6 +17,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PlmChange1TypedDict(TypedDict):
+    pass
+
+
+class PlmChange1(BaseModel):
+    pass
+
+
+PlmChange5TypedDict = TypeAliasType(
+    "PlmChange5TypedDict", Union[PlmChange1TypedDict, str, float, bool]
+)
+
+
+PlmChange5 = TypeAliasType("PlmChange5", Union[PlmChange1, str, float, bool])
+
+
+PlmChangeMappedTypedDict = TypeAliasType(
+    "PlmChangeMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PlmChange5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PlmChangeMapped = TypeAliasType(
+    "PlmChangeMapped", Union[Dict[str, Any], str, float, bool, List[PlmChange5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PlmChangeStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -54,6 +83,8 @@ class PlmChangeTypedDict(TypedDict):
     id: NotRequired[str]
     implemented_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+    mapped: NotRequired[PlmChangeMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[PlmMetadataTypedDict]]
     name: NotRequired[str]
     number: NotRequired[str]
@@ -97,6 +128,9 @@ class PlmChange(BaseModel):
 
     implemented_at: Optional[datetime] = None
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+
+    mapped: Optional[PlmChangeMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[PlmMetadata]] = None
 
@@ -157,6 +191,7 @@ class PlmChange(BaseModel):
                 "expires_at",
                 "id",
                 "implemented_at",
+                "mapped",
                 "metadata",
                 "name",
                 "number",

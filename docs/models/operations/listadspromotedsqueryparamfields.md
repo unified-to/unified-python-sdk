@@ -18,3 +18,4 @@ value = ListAdsPromotedsQueryParamFields.ID
 | `TYPE`     | type       |
 | `METADATA` | metadata   |
 | `RAW`      | raw        |
+| `MAPPED`   | mapped     |

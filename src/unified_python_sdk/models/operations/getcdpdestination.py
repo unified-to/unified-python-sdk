@@ -32,6 +32,7 @@ class GetCdpDestinationQueryParamFields(str, Enum):
     IS_ENABLED = "is_enabled"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetCdpDestinationRequestTypedDict(TypedDict):

@@ -53,6 +53,7 @@ class CreateCommerceItemvariantQueryParamFields(str, Enum):
     METADATA = "metadata"
     ITEMS = "items"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateCommerceItemvariantRequestTypedDict(TypedDict):

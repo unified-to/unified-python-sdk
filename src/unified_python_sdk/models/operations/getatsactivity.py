@@ -43,6 +43,7 @@ class GetAtsActivityQueryParamFields(str, Enum):
     COMPANY_ID = "company_id"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetAtsActivityRequestTypedDict(TypedDict):

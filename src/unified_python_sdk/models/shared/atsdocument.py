@@ -5,8 +5,8 @@ from .atsmetadata import AtsMetadata, AtsMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AtsDocument1TypedDict(TypedDict):
+    pass
+
+
+class AtsDocument1(BaseModel):
+    pass
+
+
+AtsDocument5TypedDict = TypeAliasType(
+    "AtsDocument5TypedDict", Union[AtsDocument1TypedDict, str, float, bool]
+)
+
+
+AtsDocument5 = TypeAliasType("AtsDocument5", Union[AtsDocument1, str, float, bool])
+
+
+AtsDocumentMappedTypedDict = TypeAliasType(
+    "AtsDocumentMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AtsDocument5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AtsDocumentMapped = TypeAliasType(
+    "AtsDocumentMapped", Union[Dict[str, Any], str, float, bool, List[AtsDocument5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AtsDocumentType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -43,6 +72,8 @@ class AtsDocumentTypedDict(TypedDict):
     r"""The document's file name, including its extension (e.g. resume.pdf)"""
     id: NotRequired[str]
     job_id: NotRequired[str]
+    mapped: NotRequired[AtsDocumentMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AtsMetadataTypedDict]]
     raw: NotRequired[Dict[str, Any]]
     type: NotRequired[AtsDocumentType]
@@ -74,6 +105,9 @@ class AtsDocument(BaseModel):
     id: Optional[str] = None
 
     job_id: Optional[str] = None
+
+    mapped: Optional[AtsDocumentMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AtsMetadata]] = None
 
@@ -112,6 +146,7 @@ class AtsDocument(BaseModel):
                 "filename",
                 "id",
                 "job_id",
+                "mapped",
                 "metadata",
                 "raw",
                 "type",

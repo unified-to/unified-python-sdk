@@ -39,6 +39,7 @@ class ListAdsKeywordsQueryParamFields(str, Enum):
     FINAL_URL = "final_url"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListAdsKeywordsRequestTypedDict(TypedDict):

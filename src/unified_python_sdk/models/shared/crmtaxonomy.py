@@ -4,8 +4,8 @@ from __future__ import annotations
 from .crmmetadata import CrmMetadata, CrmMetadataTypedDict
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -17,6 +17,35 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class CrmTaxonomy1TypedDict(TypedDict):
+    pass
+
+
+class CrmTaxonomy1(BaseModel):
+    pass
+
+
+CrmTaxonomy5TypedDict = TypeAliasType(
+    "CrmTaxonomy5TypedDict", Union[CrmTaxonomy1TypedDict, str, float, bool]
+)
+
+
+CrmTaxonomy5 = TypeAliasType("CrmTaxonomy5", Union[CrmTaxonomy1, str, float, bool])
+
+
+CrmTaxonomyMappedTypedDict = TypeAliasType(
+    "CrmTaxonomyMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[CrmTaxonomy5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+CrmTaxonomyMapped = TypeAliasType(
+    "CrmTaxonomyMapped", Union[Dict[str, Any], str, float, bool, List[CrmTaxonomy5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class CrmTaxonomyType(str, Enum, metaclass=utils.OpenEnumMeta):
     INDUSTRY = "INDUSTRY"
 
@@ -24,6 +53,8 @@ class CrmTaxonomyType(str, Enum, metaclass=utils.OpenEnumMeta):
 class CrmTaxonomyTypedDict(TypedDict):
     id: str
     label: NotRequired[str]
+    mapped: NotRequired[CrmTaxonomyMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[CrmMetadataTypedDict]]
     name: NotRequired[str]
     raw: NotRequired[Dict[str, Any]]
@@ -34,6 +65,9 @@ class CrmTaxonomy(BaseModel):
     id: str
 
     label: Optional[str] = None
+
+    mapped: Optional[CrmTaxonomyMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[CrmMetadata]] = None
 
@@ -57,7 +91,7 @@ class CrmTaxonomy(BaseModel):
         return serialize_with_info(self.serialize_model, handler, info)
 
     def serialize_model(self, handler):
-        optional_fields = set(["label", "metadata", "name", "raw", "type"])
+        optional_fields = set(["label", "mapped", "metadata", "name", "raw", "type"])
         exclude_none = current_exclude_none()
         skip_filtered = exclude_none is False or current_filtered_dump()
         serialized = handler(self)

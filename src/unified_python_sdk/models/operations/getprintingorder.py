@@ -40,6 +40,7 @@ class GetPrintingOrderQueryParamFields(str, Enum):
     SHIPMENTS = "shipments"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetPrintingOrderRequestTypedDict(TypedDict):

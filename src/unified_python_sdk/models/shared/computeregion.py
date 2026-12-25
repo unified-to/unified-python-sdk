@@ -5,8 +5,8 @@ from .computemetadata import ComputeMetadata, ComputeMetadataTypedDict
 from .property_computeregion_gpu_models import PropertyComputeRegionGpuModels
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -14,6 +14,37 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class ComputeRegion1TypedDict(TypedDict):
+    pass
+
+
+class ComputeRegion1(BaseModel):
+    pass
+
+
+ComputeRegion5TypedDict = TypeAliasType(
+    "ComputeRegion5TypedDict", Union[ComputeRegion1TypedDict, str, float, bool]
+)
+
+
+ComputeRegion5 = TypeAliasType(
+    "ComputeRegion5", Union[ComputeRegion1, str, float, bool]
+)
+
+
+ComputeRegionMappedTypedDict = TypeAliasType(
+    "ComputeRegionMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[ComputeRegion5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+ComputeRegionMapped = TypeAliasType(
+    "ComputeRegionMapped", Union[Dict[str, Any], str, float, bool, List[ComputeRegion5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class ComputeRegionTypedDict(TypedDict):
@@ -27,6 +58,8 @@ class ComputeRegionTypedDict(TypedDict):
     r"""Unique identifier for the region or data center"""
     location: NotRequired[str]
     r"""Free-text location (eg. city or state)"""
+    mapped: NotRequired[ComputeRegionMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[ComputeMetadataTypedDict]]
     name: NotRequired[str]
     r"""Display name of the region"""
@@ -52,6 +85,9 @@ class ComputeRegion(BaseModel):
     location: Optional[str] = None
     r"""Free-text location (eg. city or state)"""
 
+    mapped: Optional[ComputeRegionMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     metadata: Optional[List[ComputeMetadata]] = None
 
     name: Optional[str] = None
@@ -75,6 +111,7 @@ class ComputeRegion(BaseModel):
                 "gpu_models",
                 "id",
                 "location",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

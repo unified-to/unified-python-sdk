@@ -63,6 +63,7 @@ class GetShippingShipmentQueryParamFields(str, Enum):
     LINEITEMS = "lineitems"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetShippingShipmentRequestTypedDict(TypedDict):

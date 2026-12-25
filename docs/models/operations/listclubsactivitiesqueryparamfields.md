@@ -57,3 +57,4 @@ value = ListClubsActivitiesQueryParamFields.ID
 | `PR_COUNT`               | pr_count                 |
 | `METADATA`               | metadata                 |
 | `RAW`                    | raw                      |
+| `MAPPED`                 | mapped                   |

@@ -58,6 +58,7 @@ class UpdatePropertyReservationQueryParamFields(str, Enum):
     RATEPLAN_IDS = "rateplan_ids"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class UpdatePropertyReservationRequestTypedDict(TypedDict):

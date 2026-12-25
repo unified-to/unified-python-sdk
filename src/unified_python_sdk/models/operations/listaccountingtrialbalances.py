@@ -36,6 +36,7 @@ class ListAccountingTrialbalancesQueryParamFields(str, Enum):
     SUB_ITEMS = "sub_items"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListAccountingTrialbalancesRequestTypedDict(TypedDict):

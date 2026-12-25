@@ -4,8 +4,8 @@ from __future__ import annotations
 from .datastoremetadata import DatastoreMetadata, DatastoreMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -15,12 +15,46 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class DatastoreDatabase1TypedDict(TypedDict):
+    pass
+
+
+class DatastoreDatabase1(BaseModel):
+    pass
+
+
+DatastoreDatabase5TypedDict = TypeAliasType(
+    "DatastoreDatabase5TypedDict", Union[DatastoreDatabase1TypedDict, str, float, bool]
+)
+
+
+DatastoreDatabase5 = TypeAliasType(
+    "DatastoreDatabase5", Union[DatastoreDatabase1, str, float, bool]
+)
+
+
+DatastoreDatabaseMappedTypedDict = TypeAliasType(
+    "DatastoreDatabaseMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[DatastoreDatabase5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+DatastoreDatabaseMapped = TypeAliasType(
+    "DatastoreDatabaseMapped",
+    Union[Dict[str, Any], str, float, bool, List[DatastoreDatabase5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class DatastoreDatabaseTypedDict(TypedDict):
     created_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     description: NotRequired[str]
     id: NotRequired[str]
     is_active: NotRequired[bool]
+    mapped: NotRequired[DatastoreDatabaseMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[DatastoreMetadataTypedDict]]
     name: NotRequired[str]
     r"""The database's name"""
@@ -41,6 +75,9 @@ class DatastoreDatabase(BaseModel):
     id: Optional[str] = None
 
     is_active: Optional[bool] = None
+
+    mapped: Optional[DatastoreDatabaseMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[DatastoreMetadata]] = None
 
@@ -69,6 +106,7 @@ class DatastoreDatabase(BaseModel):
                 "description",
                 "id",
                 "is_active",
+                "mapped",
                 "metadata",
                 "name",
                 "password",

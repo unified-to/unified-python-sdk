@@ -4,8 +4,8 @@ from __future__ import annotations
 from .legalmetadata import LegalMetadata, LegalMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -13,6 +13,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class LegalTimeentry1TypedDict(TypedDict):
+    pass
+
+
+class LegalTimeentry1(BaseModel):
+    pass
+
+
+LegalTimeentry5TypedDict = TypeAliasType(
+    "LegalTimeentry5TypedDict", Union[LegalTimeentry1TypedDict, str, float, bool]
+)
+
+
+LegalTimeentry5 = TypeAliasType(
+    "LegalTimeentry5", Union[LegalTimeentry1, str, float, bool]
+)
+
+
+LegalTimeentryMappedTypedDict = TypeAliasType(
+    "LegalTimeentryMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[LegalTimeentry5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+LegalTimeentryMapped = TypeAliasType(
+    "LegalTimeentryMapped",
+    Union[Dict[str, Any], str, float, bool, List[LegalTimeentry5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class LegalTimeentryTypedDict(TypedDict):
@@ -34,6 +66,8 @@ class LegalTimeentryTypedDict(TypedDict):
     r"""whether the time entry is billable"""
     is_billed: NotRequired[bool]
     r"""whether the time entry has been billed"""
+    mapped: NotRequired[LegalTimeentryMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     matter_id: NotRequired[str]
     r"""pointer to the Legal Matter this time is recorded against"""
     metadata: NotRequired[List[LegalMetadataTypedDict]]
@@ -84,6 +118,9 @@ class LegalTimeentry(BaseModel):
     is_billed: Optional[bool] = None
     r"""whether the time entry has been billed"""
 
+    mapped: Optional[LegalTimeentryMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     matter_id: Optional[str] = None
     r"""pointer to the Legal Matter this time is recorded against"""
 
@@ -130,6 +167,7 @@ class LegalTimeentry(BaseModel):
                 "invoice_id",
                 "is_billable",
                 "is_billed",
+                "mapped",
                 "matter_id",
                 "metadata",
                 "minutes",

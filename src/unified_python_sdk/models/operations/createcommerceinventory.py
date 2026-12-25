@@ -34,6 +34,7 @@ class CreateCommerceInventoryQueryParamFields(str, Enum):
     AVAILABLE = "available"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateCommerceInventoryRequestTypedDict(TypedDict):

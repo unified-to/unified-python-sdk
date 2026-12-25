@@ -4,8 +4,8 @@ from __future__ import annotations
 from .analyticsmetadata import AnalyticsMetadata, AnalyticsMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -13,6 +13,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AnalyticsSession1TypedDict(TypedDict):
+    pass
+
+
+class AnalyticsSession1(BaseModel):
+    pass
+
+
+AnalyticsSession5TypedDict = TypeAliasType(
+    "AnalyticsSession5TypedDict", Union[AnalyticsSession1TypedDict, str, float, bool]
+)
+
+
+AnalyticsSession5 = TypeAliasType(
+    "AnalyticsSession5", Union[AnalyticsSession1, str, float, bool]
+)
+
+
+AnalyticsSessionMappedTypedDict = TypeAliasType(
+    "AnalyticsSessionMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AnalyticsSession5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AnalyticsSessionMapped = TypeAliasType(
+    "AnalyticsSessionMapped",
+    Union[Dict[str, Any], str, float, bool, List[AnalyticsSession5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AnalyticsSessionTypedDict(TypedDict):
@@ -37,6 +69,8 @@ class AnalyticsSessionTypedDict(TypedDict):
     r"""Engagement"""
     landing_page: NotRequired[str]
     r"""Session attributes"""
+    mapped: NotRequired[AnalyticsSessionMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     medium: NotRequired[str]
     metadata: NotRequired[List[AnalyticsMetadataTypedDict]]
     os: NotRequired[str]
@@ -90,6 +124,9 @@ class AnalyticsSession(BaseModel):
     landing_page: Optional[str] = None
     r"""Session attributes"""
 
+    mapped: Optional[AnalyticsSessionMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     medium: Optional[str] = None
 
     metadata: Optional[List[AnalyticsMetadata]] = None
@@ -136,6 +173,7 @@ class AnalyticsSession(BaseModel):
                 "is_bounce",
                 "is_conversion",
                 "landing_page",
+                "mapped",
                 "medium",
                 "metadata",
                 "os",

@@ -4,8 +4,8 @@ from __future__ import annotations
 from .ticketingmetadata import TicketingMetadata, TicketingMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -15,12 +15,46 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class TicketingCategory1TypedDict(TypedDict):
+    pass
+
+
+class TicketingCategory1(BaseModel):
+    pass
+
+
+TicketingCategory5TypedDict = TypeAliasType(
+    "TicketingCategory5TypedDict", Union[TicketingCategory1TypedDict, str, float, bool]
+)
+
+
+TicketingCategory5 = TypeAliasType(
+    "TicketingCategory5", Union[TicketingCategory1, str, float, bool]
+)
+
+
+TicketingCategoryMappedTypedDict = TypeAliasType(
+    "TicketingCategoryMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[TicketingCategory5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+TicketingCategoryMapped = TypeAliasType(
+    "TicketingCategoryMapped",
+    Union[Dict[str, Any], str, float, bool, List[TicketingCategory5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class TicketingCategoryTypedDict(TypedDict):
     created_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     description: NotRequired[str]
     id: NotRequired[str]
     is_active: NotRequired[bool]
+    mapped: NotRequired[TicketingCategoryMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[TicketingMetadataTypedDict]]
     name: NotRequired[str]
     parent_id: NotRequired[str]
@@ -38,6 +72,9 @@ class TicketingCategory(BaseModel):
     id: Optional[str] = None
 
     is_active: Optional[bool] = None
+
+    mapped: Optional[TicketingCategoryMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[TicketingMetadata]] = None
 
@@ -61,6 +98,7 @@ class TicketingCategory(BaseModel):
                 "description",
                 "id",
                 "is_active",
+                "mapped",
                 "metadata",
                 "name",
                 "parent_id",

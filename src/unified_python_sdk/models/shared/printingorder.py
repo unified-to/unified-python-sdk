@@ -11,8 +11,8 @@ from .property_printingorder_shipping_address import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -22,6 +22,37 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PrintingOrder1TypedDict(TypedDict):
+    pass
+
+
+class PrintingOrder1(BaseModel):
+    pass
+
+
+PrintingOrder5TypedDict = TypeAliasType(
+    "PrintingOrder5TypedDict", Union[PrintingOrder1TypedDict, str, float, bool]
+)
+
+
+PrintingOrder5 = TypeAliasType(
+    "PrintingOrder5", Union[PrintingOrder1, str, float, bool]
+)
+
+
+PrintingOrderMappedTypedDict = TypeAliasType(
+    "PrintingOrderMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PrintingOrder5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PrintingOrderMapped = TypeAliasType(
+    "PrintingOrderMapped", Union[Dict[str, Any], str, float, bool, List[PrintingOrder5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PrintingOrderStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -51,6 +82,8 @@ class PrintingOrderTypedDict(TypedDict):
     r"""Order identifier from the ordering system"""
     id: NotRequired[str]
     lineitems: NotRequired[List[PrintingLineitemTypedDict]]
+    mapped: NotRequired[PrintingOrderMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[PrintingMetadataTypedDict]]
     raw: NotRequired[Dict[str, Any]]
     r"""Raw data from integration"""
@@ -92,6 +125,9 @@ class PrintingOrder(BaseModel):
     id: Optional[str] = None
 
     lineitems: Optional[List[PrintingLineitem]] = None
+
+    mapped: Optional[PrintingOrderMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[PrintingMetadata]] = None
 
@@ -146,6 +182,7 @@ class PrintingOrder(BaseModel):
                 "external_identifier",
                 "id",
                 "lineitems",
+                "mapped",
                 "metadata",
                 "raw",
                 "shipments",

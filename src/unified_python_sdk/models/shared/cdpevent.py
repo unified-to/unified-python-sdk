@@ -6,8 +6,8 @@ from .cdpmetadata import CdpMetadata, CdpMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -17,6 +17,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class CdpEvent1TypedDict(TypedDict):
+    pass
+
+
+class CdpEvent1(BaseModel):
+    pass
+
+
+CdpEvent5TypedDict = TypeAliasType(
+    "CdpEvent5TypedDict", Union[CdpEvent1TypedDict, str, float, bool]
+)
+
+
+CdpEvent5 = TypeAliasType("CdpEvent5", Union[CdpEvent1, str, float, bool])
+
+
+CdpEventMappedTypedDict = TypeAliasType(
+    "CdpEventMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[CdpEvent5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+CdpEventMapped = TypeAliasType(
+    "CdpEventMapped", Union[Dict[str, Any], str, float, bool, List[CdpEvent5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class CdpEventType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -37,6 +66,8 @@ class CdpEventTypedDict(TypedDict):
     r"""Unique identifier for this event object"""
     identifiers: NotRequired[List[CdpIdentifierTypedDict]]
     r"""The identifiers that link this event to a profile"""
+    mapped: NotRequired[CdpEventMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[CdpMetadataTypedDict]]
     r"""The event payload/properties"""
     name: NotRequired[str]
@@ -64,6 +95,9 @@ class CdpEvent(BaseModel):
 
     identifiers: Optional[List[CdpIdentifier]] = None
     r"""The identifiers that link this event to a profile"""
+
+    mapped: Optional[CdpEventMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[CdpMetadata]] = None
     r"""The event payload/properties"""
@@ -108,6 +142,7 @@ class CdpEvent(BaseModel):
                 "created_at",
                 "id",
                 "identifiers",
+                "mapped",
                 "metadata",
                 "name",
                 "occurred_at",

@@ -53,6 +53,7 @@ class UpdateCommerceItemQueryParamFields(str, Enum):
     LOCATION_ID = "location_id"
     DURATION = "duration"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class UpdateCommerceItemRequestTypedDict(TypedDict):

@@ -25,3 +25,4 @@ value = UpdateAdsOrganizationQueryParamFields.ID
 | `MANAGERS`       | managers         |
 | `METADATA`       | metadata         |
 | `RAW`            | raw              |
+| `MAPPED`         | mapped           |

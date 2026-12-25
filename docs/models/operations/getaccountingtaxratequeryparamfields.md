@@ -30,3 +30,4 @@ value = GetAccountingTaxrateQueryParamFields.ID
 | `COUNTRY`         | country           |
 | `REGION`          | region            |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

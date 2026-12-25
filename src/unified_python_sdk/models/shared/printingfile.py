@@ -5,8 +5,8 @@ from .printingmetadata import PrintingMetadata, PrintingMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PrintingFile1TypedDict(TypedDict):
+    pass
+
+
+class PrintingFile1(BaseModel):
+    pass
+
+
+PrintingFile5TypedDict = TypeAliasType(
+    "PrintingFile5TypedDict", Union[PrintingFile1TypedDict, str, float, bool]
+)
+
+
+PrintingFile5 = TypeAliasType("PrintingFile5", Union[PrintingFile1, str, float, bool])
+
+
+PrintingFileMappedTypedDict = TypeAliasType(
+    "PrintingFileMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PrintingFile5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PrintingFileMapped = TypeAliasType(
+    "PrintingFileMapped", Union[Dict[str, Any], str, float, bool, List[PrintingFile5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PrintingFileStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -37,6 +66,8 @@ class PrintingFileTypedDict(TypedDict):
     height: NotRequired[float]
     r"""Height in pixels"""
     id: NotRequired[str]
+    mapped: NotRequired[PrintingFileMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[PrintingMetadataTypedDict]]
     mime_type: NotRequired[str]
     name: NotRequired[str]
@@ -70,6 +101,9 @@ class PrintingFile(BaseModel):
     r"""Height in pixels"""
 
     id: Optional[str] = None
+
+    mapped: Optional[PrintingFileMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[PrintingMetadata]] = None
 
@@ -119,6 +153,7 @@ class PrintingFile(BaseModel):
                 "dpi",
                 "height",
                 "id",
+                "mapped",
                 "metadata",
                 "mime_type",
                 "name",

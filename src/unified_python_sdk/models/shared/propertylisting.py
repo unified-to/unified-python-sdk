@@ -10,8 +10,8 @@ from .propertymetadata import PropertyMetadata, PropertyMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -21,6 +21,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PropertyListing1TypedDict(TypedDict):
+    pass
+
+
+class PropertyListing1(BaseModel):
+    pass
+
+
+PropertyListing5TypedDict = TypeAliasType(
+    "PropertyListing5TypedDict", Union[PropertyListing1TypedDict, str, float, bool]
+)
+
+
+PropertyListing5 = TypeAliasType(
+    "PropertyListing5", Union[PropertyListing1, str, float, bool]
+)
+
+
+PropertyListingMappedTypedDict = TypeAliasType(
+    "PropertyListingMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PropertyListing5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PropertyListingMapped = TypeAliasType(
+    "PropertyListingMapped",
+    Union[Dict[str, Any], str, float, bool, List[PropertyListing5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PropertyListingType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -81,6 +113,8 @@ class PropertyListingTypedDict(TypedDict):
     r"""latitude of the listing"""
     longitude: NotRequired[float]
     r"""longitude of the listing"""
+    mapped: NotRequired[PropertyListingMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     max_nights: NotRequired[float]
     r"""maximum length of stay, in nights"""
     max_occupancy: NotRequired[float]
@@ -177,6 +211,9 @@ class PropertyListing(BaseModel):
     longitude: Optional[float] = None
     r"""longitude of the listing"""
 
+    mapped: Optional[PropertyListingMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     max_nights: Optional[float] = None
     r"""maximum length of stay, in nights"""
 
@@ -259,6 +296,7 @@ class PropertyListing(BaseModel):
                 "is_active",
                 "latitude",
                 "longitude",
+                "mapped",
                 "max_nights",
                 "max_occupancy",
                 "metadata",

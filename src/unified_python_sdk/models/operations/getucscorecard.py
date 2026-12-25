@@ -35,6 +35,7 @@ class GetUcScorecardQueryParamFields(str, Enum):
     QUESTIONS = "questions"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetUcScorecardRequestTypedDict(TypedDict):

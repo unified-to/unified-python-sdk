@@ -46,6 +46,7 @@ class UpdatePropertyWorkorderQueryParamFields(str, Enum):
     COST_AMOUNT = "cost_amount"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class UpdatePropertyWorkorderRequestTypedDict(TypedDict):

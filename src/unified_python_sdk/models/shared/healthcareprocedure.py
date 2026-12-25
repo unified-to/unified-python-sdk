@@ -6,8 +6,8 @@ from .healthcaremetadata import HealthcareMetadata, HealthcareMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -17,6 +17,39 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class HealthcareProcedure1TypedDict(TypedDict):
+    pass
+
+
+class HealthcareProcedure1(BaseModel):
+    pass
+
+
+HealthcareProcedure5TypedDict = TypeAliasType(
+    "HealthcareProcedure5TypedDict",
+    Union[HealthcareProcedure1TypedDict, str, float, bool],
+)
+
+
+HealthcareProcedure5 = TypeAliasType(
+    "HealthcareProcedure5", Union[HealthcareProcedure1, str, float, bool]
+)
+
+
+HealthcareProcedureMappedTypedDict = TypeAliasType(
+    "HealthcareProcedureMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HealthcareProcedure5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HealthcareProcedureMapped = TypeAliasType(
+    "HealthcareProcedureMapped",
+    Union[Dict[str, Any], str, float, bool, List[HealthcareProcedure5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class HealthcareProcedureStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -50,6 +83,8 @@ class HealthcareProcedureTypedDict(TypedDict):
     r"""Unique identifier for the procedure"""
     location_id: NotRequired[str]
     r"""Where the procedure was performed"""
+    mapped: NotRequired[HealthcareProcedureMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[HealthcareMetadataTypedDict]]
     r"""Custom field values"""
     name: NotRequired[str]
@@ -96,6 +131,9 @@ class HealthcareProcedure(BaseModel):
 
     location_id: Optional[str] = None
     r"""Where the procedure was performed"""
+
+    mapped: Optional[HealthcareProcedureMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[HealthcareMetadata]] = None
     r"""Custom field values"""
@@ -151,6 +189,7 @@ class HealthcareProcedure(BaseModel):
                 "end_at",
                 "id",
                 "location_id",
+                "mapped",
                 "metadata",
                 "name",
                 "notes",

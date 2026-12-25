@@ -8,8 +8,8 @@ from .adspromoted import AdsPromoted, AdsPromotedTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -42,6 +42,35 @@ class HostingSource(str, Enum, metaclass=utils.OpenEnumMeta):
     HOSTED = "HOSTED"
     RICH_MEDIA = "RICH_MEDIA"
     PUBLISHER_HOSTED = "PUBLISHER_HOSTED"
+
+
+class AdsCreative1TypedDict(TypedDict):
+    pass
+
+
+class AdsCreative1(BaseModel):
+    pass
+
+
+AdsCreative5TypedDict = TypeAliasType(
+    "AdsCreative5TypedDict", Union[AdsCreative1TypedDict, str, float, bool]
+)
+
+
+AdsCreative5 = TypeAliasType("AdsCreative5", Union[AdsCreative1, str, float, bool])
+
+
+AdsCreativeMappedTypedDict = TypeAliasType(
+    "AdsCreativeMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AdsCreative5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AdsCreativeMapped = TypeAliasType(
+    "AdsCreativeMapped", Union[Dict[str, Any], str, float, bool, List[AdsCreative5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AdsCreativeStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -88,6 +117,8 @@ class AdsCreativeTypedDict(TypedDict):
     labels: NotRequired[List[str]]
     link_url: NotRequired[str]
     r"""Destination URL for creatives with links"""
+    mapped: NotRequired[AdsCreativeMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AdsMetadataTypedDict]]
     name: NotRequired[str]
     r"""The creative's name"""
@@ -163,6 +194,9 @@ class AdsCreative(BaseModel):
 
     link_url: Optional[str] = None
     r"""Destination URL for creatives with links"""
+
+    mapped: Optional[AdsCreativeMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AdsMetadata]] = None
 
@@ -253,6 +287,7 @@ class AdsCreative(BaseModel):
                 "item_id",
                 "labels",
                 "link_url",
+                "mapped",
                 "metadata",
                 "name",
                 "organization_id",

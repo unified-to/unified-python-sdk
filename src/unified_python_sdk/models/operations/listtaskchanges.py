@@ -30,6 +30,7 @@ class ListTaskChangesQueryParamFields(str, Enum):
     ITEMS = "items"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListTaskChangesRequestTypedDict(TypedDict):

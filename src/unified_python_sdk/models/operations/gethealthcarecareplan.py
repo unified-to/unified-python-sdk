@@ -41,6 +41,7 @@ class GetHealthcareCareplanQueryParamFields(str, Enum):
     NOTES = "notes"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetHealthcareCareplanRequestTypedDict(TypedDict):

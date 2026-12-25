@@ -34,6 +34,7 @@ class PatchCommerceSaleschannelQueryParamFields(str, Enum):
     COLLECTIONS = "collections"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchCommerceSaleschannelRequestTypedDict(TypedDict):

@@ -18,8 +18,8 @@ from datetime import datetime
 from enum import Enum
 import pydantic
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import Annotated, NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import Annotated, NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -38,6 +38,38 @@ class HealthcarePatientGender(str, Enum, metaclass=utils.OpenEnumMeta):
     FEMALE = "FEMALE"
     OTHER = "OTHER"
     UNKNOWN = "UNKNOWN"
+
+
+class HealthcarePatient1TypedDict(TypedDict):
+    pass
+
+
+class HealthcarePatient1(BaseModel):
+    pass
+
+
+HealthcarePatient5TypedDict = TypeAliasType(
+    "HealthcarePatient5TypedDict", Union[HealthcarePatient1TypedDict, str, float, bool]
+)
+
+
+HealthcarePatient5 = TypeAliasType(
+    "HealthcarePatient5", Union[HealthcarePatient1, str, float, bool]
+)
+
+
+HealthcarePatientMappedTypedDict = TypeAliasType(
+    "HealthcarePatientMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HealthcarePatient5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HealthcarePatientMapped = TypeAliasType(
+    "HealthcarePatientMapped",
+    Union[Dict[str, Any], str, float, bool, List[HealthcarePatient5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class MaritalStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -87,6 +119,8 @@ class HealthcarePatientTypedDict(TypedDict):
     r"""Preferred language code of the patient"""
     last_name: NotRequired[str]
     r"""Family name of the patient"""
+    mapped: NotRequired[HealthcarePatientMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     marital_status: NotRequired[MaritalStatus]
     r"""Marital status of the patient"""
     metadata: NotRequired[List[HealthcareMetadataTypedDict]]
@@ -156,6 +190,9 @@ class HealthcarePatient(BaseModel):
     last_name: Optional[str] = None
     r"""Family name of the patient"""
 
+    mapped: Optional[HealthcarePatientMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     marital_status: Optional[MaritalStatus] = None
     r"""Marital status of the patient"""
 
@@ -221,6 +258,7 @@ class HealthcarePatient(BaseModel):
                 "is_deceased",
                 "language",
                 "last_name",
+                "mapped",
                 "marital_status",
                 "metadata",
                 "name",

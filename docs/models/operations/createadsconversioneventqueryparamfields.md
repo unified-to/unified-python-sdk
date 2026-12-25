@@ -49,3 +49,4 @@ value = CreateAdsConversioneventQueryParamFields.ID
 | `AD_PERSONALIZATION_CONSENT` | ad_personalization_consent   |
 | `METADATA`                   | metadata                     |
 | `RAW`                        | raw                          |
+| `MAPPED`                     | mapped                       |

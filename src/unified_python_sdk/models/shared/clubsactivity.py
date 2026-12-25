@@ -5,8 +5,8 @@ from .clubsmetadata import ClubsMetadata, ClubsMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,37 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class ClubsActivity1TypedDict(TypedDict):
+    pass
+
+
+class ClubsActivity1(BaseModel):
+    pass
+
+
+ClubsActivity5TypedDict = TypeAliasType(
+    "ClubsActivity5TypedDict", Union[ClubsActivity1TypedDict, str, float, bool]
+)
+
+
+ClubsActivity5 = TypeAliasType(
+    "ClubsActivity5", Union[ClubsActivity1, str, float, bool]
+)
+
+
+ClubsActivityMappedTypedDict = TypeAliasType(
+    "ClubsActivityMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[ClubsActivity5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+ClubsActivityMapped = TypeAliasType(
+    "ClubsActivityMapped", Union[Dict[str, Any], str, float, bool, List[ClubsActivity5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class ClubsActivityType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -87,6 +118,8 @@ class ClubsActivityTypedDict(TypedDict):
     r"""The detailed polyline of the activity's map"""
     map_summary_polyline: NotRequired[str]
     r"""The summary polyline of the activity's map"""
+    mapped: NotRequired[ClubsActivityMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     max_heartrate: NotRequired[float]
     r"""The activity's max heart rate, in beats per minute"""
     max_speed: NotRequired[float]
@@ -206,6 +239,9 @@ class ClubsActivity(BaseModel):
     map_summary_polyline: Optional[str] = None
     r"""The summary polyline of the activity's map"""
 
+    mapped: Optional[ClubsActivityMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     max_heartrate: Optional[float] = None
     r"""The activity's max heart rate, in beats per minute"""
 
@@ -299,6 +335,7 @@ class ClubsActivity(BaseModel):
                 "kudos_count",
                 "map_polyline",
                 "map_summary_polyline",
+                "mapped",
                 "max_heartrate",
                 "max_speed",
                 "max_watts",

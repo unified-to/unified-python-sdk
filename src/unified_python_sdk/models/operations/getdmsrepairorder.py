@@ -63,6 +63,7 @@ class GetDmsRepairorderQueryParamFields(str, Enum):
     JOBS = "jobs"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetDmsRepairorderRequestTypedDict(TypedDict):

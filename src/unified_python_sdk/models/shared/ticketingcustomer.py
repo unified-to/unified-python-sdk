@@ -7,8 +7,8 @@ from .ticketingtelephone import TicketingTelephone, TicketingTelephoneTypedDict
 from datetime import datetime
 import pydantic
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import Annotated, NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import Annotated, NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -18,6 +18,38 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class TicketingCustomer1TypedDict(TypedDict):
+    pass
+
+
+class TicketingCustomer1(BaseModel):
+    pass
+
+
+TicketingCustomer5TypedDict = TypeAliasType(
+    "TicketingCustomer5TypedDict", Union[TicketingCustomer1TypedDict, str, float, bool]
+)
+
+
+TicketingCustomer5 = TypeAliasType(
+    "TicketingCustomer5", Union[TicketingCustomer1, str, float, bool]
+)
+
+
+TicketingCustomerMappedTypedDict = TypeAliasType(
+    "TicketingCustomerMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[TicketingCustomer5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+TicketingCustomerMapped = TypeAliasType(
+    "TicketingCustomerMapped",
+    Union[Dict[str, Any], str, float, bool, List[TicketingCustomer5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class TicketingCustomerTypedDict(TypedDict):
     unified_person_ids: NotRequired[List[str]]
     r"""Global unified person ids: the current id first, then every id merged into it. Two records are the same person when these arrays intersect. Only returned when requested in fields"""
@@ -25,6 +57,8 @@ class TicketingCustomerTypedDict(TypedDict):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     emails: NotRequired[List[TicketingEmailTypedDict]]
     id: NotRequired[str]
+    mapped: NotRequired[TicketingCustomerMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[TicketingMetadataTypedDict]]
     name: NotRequired[str]
     raw: NotRequired[Dict[str, Any]]
@@ -46,6 +80,9 @@ class TicketingCustomer(BaseModel):
     emails: Optional[List[TicketingEmail]] = None
 
     id: Optional[str] = None
+
+    mapped: Optional[TicketingCustomerMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[TicketingMetadata]] = None
 
@@ -71,6 +108,7 @@ class TicketingCustomer(BaseModel):
                 "created_at",
                 "emails",
                 "id",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

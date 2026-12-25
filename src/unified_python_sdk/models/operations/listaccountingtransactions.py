@@ -50,6 +50,7 @@ class ListAccountingTransactionsQueryParamFields(str, Enum):
     METADATA = "metadata"
     RECONCILE_STATUS = "reconcile_status"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListAccountingTransactionsRequestTypedDict(TypedDict):

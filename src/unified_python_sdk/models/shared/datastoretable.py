@@ -6,8 +6,8 @@ from .datastoremetadata import DatastoreMetadata, DatastoreMetadataTypedDict
 from .datastorerelationship import DatastoreRelationship, DatastoreRelationshipTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -15,6 +15,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class DatastoreTable1TypedDict(TypedDict):
+    pass
+
+
+class DatastoreTable1(BaseModel):
+    pass
+
+
+DatastoreTable5TypedDict = TypeAliasType(
+    "DatastoreTable5TypedDict", Union[DatastoreTable1TypedDict, str, float, bool]
+)
+
+
+DatastoreTable5 = TypeAliasType(
+    "DatastoreTable5", Union[DatastoreTable1, str, float, bool]
+)
+
+
+DatastoreTableMappedTypedDict = TypeAliasType(
+    "DatastoreTableMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[DatastoreTable5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+DatastoreTableMapped = TypeAliasType(
+    "DatastoreTableMapped",
+    Union[Dict[str, Any], str, float, bool, List[DatastoreTable5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class DatastoreTableTypedDict(TypedDict):
@@ -25,6 +57,8 @@ class DatastoreTableTypedDict(TypedDict):
     description: NotRequired[str]
     fields: NotRequired[List[DatastoreFieldTypedDict]]
     id: NotRequired[str]
+    mapped: NotRequired[DatastoreTableMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[DatastoreMetadataTypedDict]]
     name: NotRequired[str]
     parent_id: NotRequired[str]
@@ -47,6 +81,9 @@ class DatastoreTable(BaseModel):
     fields: Optional[List[DatastoreField]] = None
 
     id: Optional[str] = None
+
+    mapped: Optional[DatastoreTableMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[DatastoreMetadata]] = None
 
@@ -75,6 +112,7 @@ class DatastoreTable(BaseModel):
                 "description",
                 "fields",
                 "id",
+                "mapped",
                 "metadata",
                 "name",
                 "parent_id",

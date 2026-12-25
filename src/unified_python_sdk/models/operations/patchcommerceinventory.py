@@ -34,6 +34,7 @@ class PatchCommerceInventoryQueryParamFields(str, Enum):
     AVAILABLE = "available"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchCommerceInventoryRequestTypedDict(TypedDict):

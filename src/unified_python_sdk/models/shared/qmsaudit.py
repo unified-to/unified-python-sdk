@@ -5,8 +5,8 @@ from .qmsmetadata import QmsMetadata, QmsMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class QmsAudit1TypedDict(TypedDict):
+    pass
+
+
+class QmsAudit1(BaseModel):
+    pass
+
+
+QmsAudit5TypedDict = TypeAliasType(
+    "QmsAudit5TypedDict", Union[QmsAudit1TypedDict, str, float, bool]
+)
+
+
+QmsAudit5 = TypeAliasType("QmsAudit5", Union[QmsAudit1, str, float, bool])
+
+
+QmsAuditMappedTypedDict = TypeAliasType(
+    "QmsAuditMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[QmsAudit5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+QmsAuditMapped = TypeAliasType(
+    "QmsAuditMapped", Union[Dict[str, Any], str, float, bool, List[QmsAudit5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class QmsAuditStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -51,6 +80,8 @@ class QmsAuditTypedDict(TypedDict):
     r"""Findings, as QmsIssue IDs"""
     lifecycle_state: NotRequired[str]
     r"""Vendor's own state or workflow step name"""
+    mapped: NotRequired[QmsAuditMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[QmsMetadataTypedDict]]
     name: NotRequired[str]
     number: NotRequired[str]
@@ -100,6 +131,9 @@ class QmsAudit(BaseModel):
 
     lifecycle_state: Optional[str] = None
     r"""Vendor's own state or workflow step name"""
+
+    mapped: Optional[QmsAuditMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[QmsMetadata]] = None
 
@@ -172,6 +206,7 @@ class QmsAudit(BaseModel):
                 "id",
                 "issue_ids",
                 "lifecycle_state",
+                "mapped",
                 "metadata",
                 "name",
                 "number",

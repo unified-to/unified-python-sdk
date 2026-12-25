@@ -23,3 +23,4 @@ value = GetSocialInsightQueryParamFields.ID
 | `VALUE`      | value        |
 | `METADATA`   | metadata     |
 | `RAW`        | raw          |
+| `MAPPED`     | mapped       |

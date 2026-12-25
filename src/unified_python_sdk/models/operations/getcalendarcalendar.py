@@ -31,6 +31,7 @@ class GetCalendarCalendarQueryParamFields(str, Enum):
     IS_PRIMARY = "is_primary"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetCalendarCalendarRequestTypedDict(TypedDict):

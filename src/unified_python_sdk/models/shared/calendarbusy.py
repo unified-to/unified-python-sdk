@@ -4,8 +4,8 @@ from __future__ import annotations
 from .calendarmetadata import CalendarMetadata, CalendarMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -15,6 +15,35 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class CalendarBusy1TypedDict(TypedDict):
+    pass
+
+
+class CalendarBusy1(BaseModel):
+    pass
+
+
+CalendarBusy5TypedDict = TypeAliasType(
+    "CalendarBusy5TypedDict", Union[CalendarBusy1TypedDict, str, float, bool]
+)
+
+
+CalendarBusy5 = TypeAliasType("CalendarBusy5", Union[CalendarBusy1, str, float, bool])
+
+
+CalendarBusyMappedTypedDict = TypeAliasType(
+    "CalendarBusyMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[CalendarBusy5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+CalendarBusyMapped = TypeAliasType(
+    "CalendarBusyMapped", Union[Dict[str, Any], str, float, bool, List[CalendarBusy5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class CalendarBusyTypedDict(TypedDict):
     end_at: datetime
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
@@ -22,6 +51,8 @@ class CalendarBusyTypedDict(TypedDict):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     description: NotRequired[str]
     id: NotRequired[str]
+    mapped: NotRequired[CalendarBusyMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[CalendarMetadataTypedDict]]
     raw: NotRequired[Dict[str, Any]]
     timezone: NotRequired[str]
@@ -38,6 +69,9 @@ class CalendarBusy(BaseModel):
 
     id: Optional[str] = None
 
+    mapped: Optional[CalendarBusyMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     metadata: Optional[List[CalendarMetadata]] = None
 
     raw: Optional[Dict[str, Any]] = None
@@ -49,7 +83,9 @@ class CalendarBusy(BaseModel):
         return serialize_with_info(self.serialize_model, handler, info)
 
     def serialize_model(self, handler):
-        optional_fields = set(["description", "id", "metadata", "raw", "timezone"])
+        optional_fields = set(
+            ["description", "id", "mapped", "metadata", "raw", "timezone"]
+        )
         exclude_none = current_exclude_none()
         skip_filtered = exclude_none is False or current_filtered_dump()
         serialized = handler(self)

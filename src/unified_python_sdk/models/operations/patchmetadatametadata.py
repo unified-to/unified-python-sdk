@@ -35,6 +35,7 @@ class PatchMetadataMetadataQueryParamFields(str, Enum):
     OBJECTS = "objects"
     IS_REQUIRED = "is_required"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchMetadataMetadataRequestTypedDict(TypedDict):

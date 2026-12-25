@@ -81,6 +81,7 @@ class UpdateHrisEmployeeQueryParamFields(str, Enum):
     CERTIFICATIONS = "certifications"
     ETHNICITY = "ethnicity"
     RAW = "raw"
+    MAPPED = "mapped"
     UNIFIED_PERSON_IDS = "__unified_person_ids"
 
 

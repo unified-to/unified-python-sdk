@@ -33,6 +33,7 @@ class ListGenaiMemoriesQueryParamFields(str, Enum):
     DESCRIPTION = "description"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListGenaiMemoriesRequestTypedDict(TypedDict):

@@ -46,6 +46,7 @@ class CreatePropertyWorkorderQueryParamFields(str, Enum):
     COST_AMOUNT = "cost_amount"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreatePropertyWorkorderRequestTypedDict(TypedDict):

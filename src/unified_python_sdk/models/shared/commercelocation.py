@@ -11,8 +11,8 @@ from .property_commercelocation_address import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -32,6 +32,38 @@ class LocationType(str, Enum, metaclass=utils.OpenEnumMeta):
     OTHER = "OTHER"
 
 
+class CommerceLocation1TypedDict(TypedDict):
+    pass
+
+
+class CommerceLocation1(BaseModel):
+    pass
+
+
+CommerceLocation5TypedDict = TypeAliasType(
+    "CommerceLocation5TypedDict", Union[CommerceLocation1TypedDict, str, float, bool]
+)
+
+
+CommerceLocation5 = TypeAliasType(
+    "CommerceLocation5", Union[CommerceLocation1, str, float, bool]
+)
+
+
+CommerceLocationMappedTypedDict = TypeAliasType(
+    "CommerceLocationMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[CommerceLocation5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+CommerceLocationMapped = TypeAliasType(
+    "CommerceLocationMapped",
+    Union[Dict[str, Any], str, float, bool, List[CommerceLocation5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class CommerceLocationTypedDict(TypedDict):
     address: NotRequired[PropertyCommerceLocationAddressTypedDict]
     categories: NotRequired[List[str]]
@@ -46,6 +78,8 @@ class CommerceLocationTypedDict(TypedDict):
     latitude: NotRequired[float]
     location_type: NotRequired[LocationType]
     longitude: NotRequired[float]
+    mapped: NotRequired[CommerceLocationMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     media: NotRequired[List[CommerceItemMediaTypedDict]]
     metadata: NotRequired[List[CommerceMetadataTypedDict]]
     name: NotRequired[str]
@@ -85,6 +119,9 @@ class CommerceLocation(BaseModel):
     location_type: Optional[LocationType] = None
 
     longitude: Optional[float] = None
+
+    mapped: Optional[CommerceLocationMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     media: Optional[List[CommerceItemMedia]] = None
 
@@ -137,6 +174,7 @@ class CommerceLocation(BaseModel):
                 "latitude",
                 "location_type",
                 "longitude",
+                "mapped",
                 "media",
                 "metadata",
                 "name",

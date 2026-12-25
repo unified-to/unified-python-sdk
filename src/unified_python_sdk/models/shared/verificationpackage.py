@@ -7,8 +7,8 @@ from .verificationtime import VerificationTime, VerificationTimeTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -18,6 +18,39 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class VerificationPackage1TypedDict(TypedDict):
+    pass
+
+
+class VerificationPackage1(BaseModel):
+    pass
+
+
+VerificationPackage5TypedDict = TypeAliasType(
+    "VerificationPackage5TypedDict",
+    Union[VerificationPackage1TypedDict, str, float, bool],
+)
+
+
+VerificationPackage5 = TypeAliasType(
+    "VerificationPackage5", Union[VerificationPackage1, str, float, bool]
+)
+
+
+VerificationPackageMappedTypedDict = TypeAliasType(
+    "VerificationPackageMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[VerificationPackage5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+VerificationPackageMapped = TypeAliasType(
+    "VerificationPackageMapped",
+    Union[Dict[str, Any], str, float, bool, List[VerificationPackage5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class VerificationPackageType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -52,6 +85,8 @@ class VerificationPackageTypedDict(TypedDict):
     r"""Unique identifier for the verification type"""
     info_url: NotRequired[str]
     r"""where to find additional information"""
+    mapped: NotRequired[VerificationPackageMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     max_score: NotRequired[float]
     r"""if this verification returns a score, what is the maximum?"""
     metadata: NotRequired[List[VerificationMetadataTypedDict]]
@@ -100,6 +135,9 @@ class VerificationPackage(BaseModel):
     info_url: Optional[str] = None
     r"""where to find additional information"""
 
+    mapped: Optional[VerificationPackageMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     max_score: Optional[float] = None
     r"""if this verification returns a score, what is the maximum?"""
 
@@ -147,6 +185,7 @@ class VerificationPackage(BaseModel):
                 "has_target_url",
                 "id",
                 "info_url",
+                "mapped",
                 "max_score",
                 "metadata",
                 "needs_ip_address",

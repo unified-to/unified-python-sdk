@@ -4,8 +4,8 @@ from __future__ import annotations
 from .taskmetadata import TaskMetadata, TaskMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -13,6 +13,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class TaskProject1TypedDict(TypedDict):
+    pass
+
+
+class TaskProject1(BaseModel):
+    pass
+
+
+TaskProject5TypedDict = TypeAliasType(
+    "TaskProject5TypedDict", Union[TaskProject1TypedDict, str, float, bool]
+)
+
+
+TaskProject5 = TypeAliasType("TaskProject5", Union[TaskProject1, str, float, bool])
+
+
+TaskProjectMappedTypedDict = TypeAliasType(
+    "TaskProjectMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[TaskProject5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+TaskProjectMapped = TypeAliasType(
+    "TaskProjectMapped", Union[Dict[str, Any], str, float, bool, List[TaskProject5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class TaskProjectTypedDict(TypedDict):
@@ -25,6 +54,8 @@ class TaskProjectTypedDict(TypedDict):
     has_tasks: NotRequired[bool]
     r"""If you can use this project ID to list tasks. Default is true."""
     id: NotRequired[str]
+    mapped: NotRequired[TaskProjectMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[TaskMetadataTypedDict]]
     name: NotRequired[str]
     r"""The project's name"""
@@ -50,6 +81,9 @@ class TaskProject(BaseModel):
     r"""If you can use this project ID to list tasks. Default is true."""
 
     id: Optional[str] = None
+
+    mapped: Optional[TaskProjectMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[TaskMetadata]] = None
 
@@ -78,6 +112,7 @@ class TaskProject(BaseModel):
                 "has_children",
                 "has_tasks",
                 "id",
+                "mapped",
                 "metadata",
                 "name",
                 "parent_id",

@@ -25,8 +25,8 @@ from .property_crmevent_task import PropertyCrmEventTask, PropertyCrmEventTaskTy
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -36,6 +36,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class CrmEvent1TypedDict(TypedDict):
+    pass
+
+
+class CrmEvent1(BaseModel):
+    pass
+
+
+CrmEvent5TypedDict = TypeAliasType(
+    "CrmEvent5TypedDict", Union[CrmEvent1TypedDict, str, float, bool]
+)
+
+
+CrmEvent5 = TypeAliasType("CrmEvent5", Union[CrmEvent1, str, float, bool])
+
+
+CrmEventMappedTypedDict = TypeAliasType(
+    "CrmEventMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[CrmEvent5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+CrmEventMapped = TypeAliasType(
+    "CrmEventMapped", Union[Dict[str, Any], str, float, bool, List[CrmEvent5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class CrmEventType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -70,6 +99,8 @@ class CrmEventTypedDict(TypedDict):
     id: NotRequired[str]
     r"""Unique identifier for this event object"""
     lead_ids: NotRequired[List[str]]
+    mapped: NotRequired[CrmEventMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     marketing_email: NotRequired[PropertyCrmEventMarketingEmailTypedDict]
     meeting: NotRequired[PropertyCrmEventMeetingTypedDict]
     r"""The meeting object, when type = meeting"""
@@ -116,6 +147,9 @@ class CrmEvent(BaseModel):
     r"""Unique identifier for this event object"""
 
     lead_ids: Optional[List[str]] = None
+
+    mapped: Optional[CrmEventMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     marketing_email: Optional[PropertyCrmEventMarketingEmail] = None
 
@@ -169,6 +203,7 @@ class CrmEvent(BaseModel):
                 "form",
                 "id",
                 "lead_ids",
+                "mapped",
                 "marketing_email",
                 "meeting",
                 "metadata",

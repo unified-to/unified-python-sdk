@@ -7,8 +7,8 @@ from .computeprice import ComputePrice, ComputePriceTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -74,6 +74,38 @@ class GpuModel(str, Enum, metaclass=utils.OpenEnumMeta):
     OTHER = "OTHER"
 
 
+class ComputeGputype1TypedDict(TypedDict):
+    pass
+
+
+class ComputeGputype1(BaseModel):
+    pass
+
+
+ComputeGputype5TypedDict = TypeAliasType(
+    "ComputeGputype5TypedDict", Union[ComputeGputype1TypedDict, str, float, bool]
+)
+
+
+ComputeGputype5 = TypeAliasType(
+    "ComputeGputype5", Union[ComputeGputype1, str, float, bool]
+)
+
+
+ComputeGputypeMappedTypedDict = TypeAliasType(
+    "ComputeGputypeMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[ComputeGputype5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+ComputeGputypeMapped = TypeAliasType(
+    "ComputeGputypeMapped",
+    Union[Dict[str, Any], str, float, bool, List[ComputeGputype5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class ComputeGputypeTypedDict(TypedDict):
     architecture: NotRequired[Architecture]
     r"""CPU architecture"""
@@ -95,6 +127,8 @@ class ComputeGputypeTypedDict(TypedDict):
     r"""Normalized GPU model"""
     id: NotRequired[str]
     r"""Unique identifier for the GPU or instance type (vendor SKU)"""
+    mapped: NotRequired[ComputeGputypeMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     memory_mb: NotRequired[float]
     r"""System memory in MiB"""
     metadata: NotRequired[List[ComputeMetadataTypedDict]]
@@ -140,6 +174,9 @@ class ComputeGputype(BaseModel):
 
     id: Optional[str] = None
     r"""Unique identifier for the GPU or instance type (vendor SKU)"""
+
+    mapped: Optional[ComputeGputypeMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     memory_mb: Optional[float] = None
     r"""System memory in MiB"""
@@ -205,6 +242,7 @@ class ComputeGputype(BaseModel):
                 "gpu_memory_mb",
                 "gpu_model",
                 "id",
+                "mapped",
                 "memory_mb",
                 "metadata",
                 "name",

@@ -25,8 +25,8 @@ from .property_adsinsertionorder_pacing import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -42,6 +42,38 @@ class AdsInsertionorderBudgetUnit(str, Enum, metaclass=utils.OpenEnumMeta):
     UNSPECIFIED = "UNSPECIFIED"
     CURRENCY = "CURRENCY"
     IMPRESSIONS = "IMPRESSIONS"
+
+
+class AdsInsertionorder1TypedDict(TypedDict):
+    pass
+
+
+class AdsInsertionorder1(BaseModel):
+    pass
+
+
+AdsInsertionorder5TypedDict = TypeAliasType(
+    "AdsInsertionorder5TypedDict", Union[AdsInsertionorder1TypedDict, str, float, bool]
+)
+
+
+AdsInsertionorder5 = TypeAliasType(
+    "AdsInsertionorder5", Union[AdsInsertionorder1, str, float, bool]
+)
+
+
+AdsInsertionorderMappedTypedDict = TypeAliasType(
+    "AdsInsertionorderMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AdsInsertionorder5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AdsInsertionorderMapped = TypeAliasType(
+    "AdsInsertionorderMapped",
+    Union[Dict[str, Any], str, float, bool, List[AdsInsertionorder5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AdsInsertionorderStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -66,6 +98,8 @@ class AdsInsertionorderTypedDict(TypedDict):
     frequency_cap: NotRequired[PropertyAdsInsertionorderFrequencyCapTypedDict]
     id: NotRequired[str]
     kpi: NotRequired[PropertyAdsInsertionorderKpiTypedDict]
+    mapped: NotRequired[AdsInsertionorderMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AdsMetadataTypedDict]]
     name: NotRequired[str]
     organization_id: NotRequired[str]
@@ -96,6 +130,9 @@ class AdsInsertionorder(BaseModel):
     id: Optional[str] = None
 
     kpi: Optional[PropertyAdsInsertionorderKpi] = None
+
+    mapped: Optional[AdsInsertionorderMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AdsMetadata]] = None
 
@@ -148,6 +185,7 @@ class AdsInsertionorder(BaseModel):
                 "frequency_cap",
                 "id",
                 "kpi",
+                "mapped",
                 "metadata",
                 "name",
                 "organization_id",

@@ -5,8 +5,8 @@ from .affiliatemetadata import AffiliateMetadata, AffiliateMetadataTypedDict
 from .affiliatemetric import AffiliateMetric, AffiliateMetricTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -14,6 +14,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AffiliateReport1TypedDict(TypedDict):
+    pass
+
+
+class AffiliateReport1(BaseModel):
+    pass
+
+
+AffiliateReport5TypedDict = TypeAliasType(
+    "AffiliateReport5TypedDict", Union[AffiliateReport1TypedDict, str, float, bool]
+)
+
+
+AffiliateReport5 = TypeAliasType(
+    "AffiliateReport5", Union[AffiliateReport1, str, float, bool]
+)
+
+
+AffiliateReportMappedTypedDict = TypeAliasType(
+    "AffiliateReportMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AffiliateReport5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AffiliateReportMapped = TypeAliasType(
+    "AffiliateReportMapped",
+    Union[Dict[str, Any], str, float, bool, List[AffiliateReport5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AffiliateReportTypedDict(TypedDict):
@@ -27,6 +59,8 @@ class AffiliateReportTypedDict(TypedDict):
     id: NotRequired[str]
     item_id: NotRequired[str]
     r"""(reference to CommerceItem)"""
+    mapped: NotRequired[AffiliateReportMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AffiliateMetadataTypedDict]]
     metrics: NotRequired[List[AffiliateMetricTypedDict]]
     r"""e.g. videos, lives, commission rate"""
@@ -55,6 +89,9 @@ class AffiliateReport(BaseModel):
 
     item_id: Optional[str] = None
     r"""(reference to CommerceItem)"""
+
+    mapped: Optional[AffiliateReportMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AffiliateMetadata]] = None
 
@@ -86,6 +123,7 @@ class AffiliateReport(BaseModel):
                 "end_at",
                 "id",
                 "item_id",
+                "mapped",
                 "metadata",
                 "metrics",
                 "partner_id",

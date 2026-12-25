@@ -35,6 +35,7 @@ class GetPerformanceFeedbackQueryParamFields(str, Enum):
     IS_VISIBLE = "is_visible"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetPerformanceFeedbackRequestTypedDict(TypedDict):

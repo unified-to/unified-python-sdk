@@ -5,8 +5,8 @@ from .kmspagemetadata import KmsPageMetadata, KmsPageMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -25,6 +25,35 @@ class KmsCommentContentType(str, Enum, metaclass=utils.OpenEnumMeta):
     OTHER = "OTHER"
 
 
+class KmsComment1TypedDict(TypedDict):
+    pass
+
+
+class KmsComment1(BaseModel):
+    pass
+
+
+KmsComment5TypedDict = TypeAliasType(
+    "KmsComment5TypedDict", Union[KmsComment1TypedDict, str, float, bool]
+)
+
+
+KmsComment5 = TypeAliasType("KmsComment5", Union[KmsComment1, str, float, bool])
+
+
+KmsCommentMappedTypedDict = TypeAliasType(
+    "KmsCommentMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[KmsComment5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+KmsCommentMapped = TypeAliasType(
+    "KmsCommentMapped", Union[Dict[str, Any], str, float, bool, List[KmsComment5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class KmsCommentType(str, Enum, metaclass=utils.OpenEnumMeta):
     PAGE_INLINE = "PAGE_INLINE"
     PAGE = "PAGE"
@@ -36,6 +65,8 @@ class KmsCommentTypedDict(TypedDict):
     created_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     id: NotRequired[str]
+    mapped: NotRequired[KmsCommentMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[KmsPageMetadataTypedDict]]
     page_id: NotRequired[str]
     r"""(reference to KmsPage)"""
@@ -57,6 +88,9 @@ class KmsComment(BaseModel):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     id: Optional[str] = None
+
+    mapped: Optional[KmsCommentMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[KmsPageMetadata]] = None
 
@@ -104,6 +138,7 @@ class KmsComment(BaseModel):
                 "content_type",
                 "created_at",
                 "id",
+                "mapped",
                 "metadata",
                 "page_id",
                 "parent_id",

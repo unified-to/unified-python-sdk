@@ -7,8 +7,8 @@ from .adspromoted import AdsPromoted, AdsPromotedTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -75,6 +75,35 @@ class EffectiveStatus(str, Enum, metaclass=utils.OpenEnumMeta):
     REMOVED = "REMOVED"
 
 
+class AdsAd1TypedDict(TypedDict):
+    pass
+
+
+class AdsAd1(BaseModel):
+    pass
+
+
+AdsAd5TypedDict = TypeAliasType(
+    "AdsAd5TypedDict", Union[AdsAd1TypedDict, str, float, bool]
+)
+
+
+AdsAd5 = TypeAliasType("AdsAd5", Union[AdsAd1, str, float, bool])
+
+
+AdsAdMappedTypedDict = TypeAliasType(
+    "AdsAdMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AdsAd5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AdsAdMapped = TypeAliasType(
+    "AdsAdMapped", Union[Dict[str, Any], str, float, bool, List[AdsAd5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class AdsAdStatus(str, Enum, metaclass=utils.OpenEnumMeta):
     UNSPECIFIED = "UNSPECIFIED"
     ACTIVE = "ACTIVE"
@@ -118,6 +147,8 @@ class AdsAdTypedDict(TypedDict):
     id: NotRequired[str]
     logo_creative_id: NotRequired[str]
     long_headline: NotRequired[str]
+    mapped: NotRequired[AdsAdMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AdsMetadataTypedDict]]
     name: NotRequired[str]
     r"""The ad's name"""
@@ -187,6 +218,9 @@ class AdsAd(BaseModel):
     logo_creative_id: Optional[str] = None
 
     long_headline: Optional[str] = None
+
+    mapped: Optional[AdsAdMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AdsMetadata]] = None
 
@@ -286,6 +320,7 @@ class AdsAd(BaseModel):
                 "id",
                 "logo_creative_id",
                 "long_headline",
+                "mapped",
                 "metadata",
                 "name",
                 "organization_id",

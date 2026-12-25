@@ -4,8 +4,8 @@ from __future__ import annotations
 from .lmsmetadata import LmsMetadata, LmsMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -13,6 +13,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class LmsActivity1TypedDict(TypedDict):
+    pass
+
+
+class LmsActivity1(BaseModel):
+    pass
+
+
+LmsActivity5TypedDict = TypeAliasType(
+    "LmsActivity5TypedDict", Union[LmsActivity1TypedDict, str, float, bool]
+)
+
+
+LmsActivity5 = TypeAliasType("LmsActivity5", Union[LmsActivity1, str, float, bool])
+
+
+LmsActivityMappedTypedDict = TypeAliasType(
+    "LmsActivityMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[LmsActivity5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+LmsActivityMapped = TypeAliasType(
+    "LmsActivityMapped", Union[Dict[str, Any], str, float, bool, List[LmsActivity5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class LmsActivityTypedDict(TypedDict):
@@ -27,6 +56,8 @@ class LmsActivityTypedDict(TypedDict):
     duration_minutes: NotRequired[float]
     id: NotRequired[str]
     is_completed: NotRequired[bool]
+    mapped: NotRequired[LmsActivityMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[LmsMetadataTypedDict]]
     progress_percentage: NotRequired[float]
     raw: NotRequired[Dict[str, Any]]
@@ -58,6 +89,9 @@ class LmsActivity(BaseModel):
 
     is_completed: Optional[bool] = None
 
+    mapped: Optional[LmsActivityMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     metadata: Optional[List[LmsMetadata]] = None
 
     progress_percentage: Optional[float] = None
@@ -88,6 +122,7 @@ class LmsActivity(BaseModel):
                 "duration_minutes",
                 "id",
                 "is_completed",
+                "mapped",
                 "metadata",
                 "progress_percentage",
                 "raw",

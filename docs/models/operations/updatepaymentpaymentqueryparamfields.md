@@ -44,3 +44,4 @@ value = UpdatePaymentPaymentQueryParamFields.ID
 | `NET_AMOUNT`      | net_amount        |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

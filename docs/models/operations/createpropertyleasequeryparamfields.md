@@ -34,3 +34,4 @@ value = CreatePropertyLeaseQueryParamFields.ID
 | `NOTES`             | notes               |
 | `METADATA`          | metadata            |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

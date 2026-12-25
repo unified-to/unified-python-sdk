@@ -8,8 +8,8 @@ from .accountingbalancesheetitem import (
 from .accountingmetadata import AccountingMetadata, AccountingMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -17,6 +17,39 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AccountingBalancesheet1TypedDict(TypedDict):
+    pass
+
+
+class AccountingBalancesheet1(BaseModel):
+    pass
+
+
+AccountingBalancesheet5TypedDict = TypeAliasType(
+    "AccountingBalancesheet5TypedDict",
+    Union[AccountingBalancesheet1TypedDict, str, float, bool],
+)
+
+
+AccountingBalancesheet5 = TypeAliasType(
+    "AccountingBalancesheet5", Union[AccountingBalancesheet1, str, float, bool]
+)
+
+
+AccountingBalancesheetMappedTypedDict = TypeAliasType(
+    "AccountingBalancesheetMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AccountingBalancesheet5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AccountingBalancesheetMapped = TypeAliasType(
+    "AccountingBalancesheetMapped",
+    Union[Dict[str, Any], str, float, bool, List[AccountingBalancesheet5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AccountingBalancesheetTypedDict(TypedDict):
@@ -29,6 +62,8 @@ class AccountingBalancesheetTypedDict(TypedDict):
     equity: NotRequired[List[AccountingBalancesheetItemTypedDict]]
     id: NotRequired[str]
     liabilities: NotRequired[List[AccountingBalancesheetItemTypedDict]]
+    mapped: NotRequired[AccountingBalancesheetMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AccountingMetadataTypedDict]]
     name: NotRequired[str]
     net_assets_amount: NotRequired[float]
@@ -55,6 +90,9 @@ class AccountingBalancesheet(BaseModel):
     id: Optional[str] = None
 
     liabilities: Optional[List[AccountingBalancesheetItem]] = None
+
+    mapped: Optional[AccountingBalancesheetMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AccountingMetadata]] = None
 
@@ -84,6 +122,7 @@ class AccountingBalancesheet(BaseModel):
                 "equity",
                 "id",
                 "liabilities",
+                "mapped",
                 "metadata",
                 "name",
                 "net_assets_amount",

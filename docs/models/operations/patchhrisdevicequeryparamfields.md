@@ -34,3 +34,4 @@ value = PatchHrisDeviceQueryParamFields.ID
 | `IS_MISSING`           | is_missing             |
 | `METADATA`             | metadata               |
 | `RAW`                  | raw                    |
+| `MAPPED`               | mapped                 |

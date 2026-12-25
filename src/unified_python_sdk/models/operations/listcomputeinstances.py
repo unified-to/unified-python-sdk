@@ -63,6 +63,7 @@ class ListComputeInstancesQueryParamFields(str, Enum):
     TERMINATED_AT = "terminated_at"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListComputeInstancesRequestTypedDict(TypedDict):

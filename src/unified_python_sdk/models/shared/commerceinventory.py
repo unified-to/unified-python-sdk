@@ -4,8 +4,8 @@ from __future__ import annotations
 from .commercemetadata import CommerceMetadata, CommerceMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -13,6 +13,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class CommerceInventory1TypedDict(TypedDict):
+    pass
+
+
+class CommerceInventory1(BaseModel):
+    pass
+
+
+CommerceInventory5TypedDict = TypeAliasType(
+    "CommerceInventory5TypedDict", Union[CommerceInventory1TypedDict, str, float, bool]
+)
+
+
+CommerceInventory5 = TypeAliasType(
+    "CommerceInventory5", Union[CommerceInventory1, str, float, bool]
+)
+
+
+CommerceInventoryMappedTypedDict = TypeAliasType(
+    "CommerceInventoryMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[CommerceInventory5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+CommerceInventoryMapped = TypeAliasType(
+    "CommerceInventoryMapped",
+    Union[Dict[str, Any], str, float, bool, List[CommerceInventory5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class CommerceInventoryTypedDict(TypedDict):
@@ -25,6 +57,8 @@ class CommerceInventoryTypedDict(TypedDict):
     r"""(reference to CommerceCommerceItemvariant)"""
     location_id: NotRequired[str]
     r"""(reference to CommerceLocation)"""
+    mapped: NotRequired[CommerceInventoryMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[CommerceMetadataTypedDict]]
     raw: NotRequired[Dict[str, Any]]
     updated_at: NotRequired[datetime]
@@ -47,6 +81,9 @@ class CommerceInventory(BaseModel):
     location_id: Optional[str] = None
     r"""(reference to CommerceLocation)"""
 
+    mapped: Optional[CommerceInventoryMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     metadata: Optional[List[CommerceMetadata]] = None
 
     raw: Optional[Dict[str, Any]] = None
@@ -67,6 +104,7 @@ class CommerceInventory(BaseModel):
                 "item_option_id",
                 "item_variant_id",
                 "location_id",
+                "mapped",
                 "metadata",
                 "raw",
                 "updated_at",

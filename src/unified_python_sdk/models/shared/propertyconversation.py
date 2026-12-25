@@ -5,8 +5,8 @@ from .propertymessage import PropertyMessage, PropertyMessageTypedDict
 from .propertymetadata import PropertyMetadata, PropertyMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -14,6 +14,39 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PropertyConversation1TypedDict(TypedDict):
+    pass
+
+
+class PropertyConversation1(BaseModel):
+    pass
+
+
+PropertyConversation5TypedDict = TypeAliasType(
+    "PropertyConversation5TypedDict",
+    Union[PropertyConversation1TypedDict, str, float, bool],
+)
+
+
+PropertyConversation5 = TypeAliasType(
+    "PropertyConversation5", Union[PropertyConversation1, str, float, bool]
+)
+
+
+PropertyConversationMappedTypedDict = TypeAliasType(
+    "PropertyConversationMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PropertyConversation5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PropertyConversationMapped = TypeAliasType(
+    "PropertyConversationMapped",
+    Union[Dict[str, Any], str, float, bool, List[PropertyConversation5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PropertyConversationTypedDict(TypedDict):
@@ -33,6 +66,8 @@ class PropertyConversationTypedDict(TypedDict):
     r"""whether the conversation has unread messages"""
     listing_id: NotRequired[str]
     r"""pointer to the Property Listing this conversation is about"""
+    mapped: NotRequired[PropertyConversationMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     messages: NotRequired[List[PropertyMessageTypedDict]]
     r"""the messages in this conversation, oldest first"""
     metadata: NotRequired[List[PropertyMetadataTypedDict]]
@@ -72,6 +107,9 @@ class PropertyConversation(BaseModel):
     listing_id: Optional[str] = None
     r"""pointer to the Property Listing this conversation is about"""
 
+    mapped: Optional[PropertyConversationMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     messages: Optional[List[PropertyMessage]] = None
     r"""the messages in this conversation, oldest first"""
 
@@ -105,6 +143,7 @@ class PropertyConversation(BaseModel):
                 "id",
                 "is_unread",
                 "listing_id",
+                "mapped",
                 "messages",
                 "metadata",
                 "raw",

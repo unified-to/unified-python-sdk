@@ -10,8 +10,8 @@ from .accountingpurchasereceiptlineitem import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -21,6 +21,39 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AccountingPurchasereceipt1TypedDict(TypedDict):
+    pass
+
+
+class AccountingPurchasereceipt1(BaseModel):
+    pass
+
+
+AccountingPurchasereceipt5TypedDict = TypeAliasType(
+    "AccountingPurchasereceipt5TypedDict",
+    Union[AccountingPurchasereceipt1TypedDict, str, float, bool],
+)
+
+
+AccountingPurchasereceipt5 = TypeAliasType(
+    "AccountingPurchasereceipt5", Union[AccountingPurchasereceipt1, str, float, bool]
+)
+
+
+AccountingPurchasereceiptMappedTypedDict = TypeAliasType(
+    "AccountingPurchasereceiptMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AccountingPurchasereceipt5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AccountingPurchasereceiptMapped = TypeAliasType(
+    "AccountingPurchasereceiptMapped",
+    Union[Dict[str, Any], str, float, bool, List[AccountingPurchasereceipt5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AccountingPurchasereceiptStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -38,6 +71,8 @@ class AccountingPurchasereceiptTypedDict(TypedDict):
     currency: NotRequired[str]
     id: NotRequired[str]
     lineitems: NotRequired[List[AccountingPurchasereceiptLineitemTypedDict]]
+    mapped: NotRequired[AccountingPurchasereceiptMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AccountingMetadataTypedDict]]
     notes: NotRequired[str]
     r"""supplier delivery note / packing slip / memo — NOT a separate reference field"""
@@ -68,6 +103,9 @@ class AccountingPurchasereceipt(BaseModel):
     id: Optional[str] = None
 
     lineitems: Optional[List[AccountingPurchasereceiptLineitem]] = None
+
+    mapped: Optional[AccountingPurchasereceiptMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AccountingMetadata]] = None
 
@@ -115,6 +153,7 @@ class AccountingPurchasereceipt(BaseModel):
                 "currency",
                 "id",
                 "lineitems",
+                "mapped",
                 "metadata",
                 "notes",
                 "organization_id",

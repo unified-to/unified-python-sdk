@@ -5,8 +5,8 @@ from .propertymetadata import PropertyMetadata, PropertyMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PropertyCharge1TypedDict(TypedDict):
+    pass
+
+
+class PropertyCharge1(BaseModel):
+    pass
+
+
+PropertyCharge5TypedDict = TypeAliasType(
+    "PropertyCharge5TypedDict", Union[PropertyCharge1TypedDict, str, float, bool]
+)
+
+
+PropertyCharge5 = TypeAliasType(
+    "PropertyCharge5", Union[PropertyCharge1, str, float, bool]
+)
+
+
+PropertyChargeMappedTypedDict = TypeAliasType(
+    "PropertyChargeMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PropertyCharge5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PropertyChargeMapped = TypeAliasType(
+    "PropertyChargeMapped",
+    Union[Dict[str, Any], str, float, bool, List[PropertyCharge5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PropertyChargeType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -49,6 +81,8 @@ class PropertyChargeTypedDict(TypedDict):
     r"""whether the charge recurs"""
     lease_id: NotRequired[str]
     r"""pointer to the Property Lease"""
+    mapped: NotRequired[PropertyChargeMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[PropertyMetadataTypedDict]]
     r"""custom field values"""
     name: NotRequired[str]
@@ -96,6 +130,9 @@ class PropertyCharge(BaseModel):
 
     lease_id: Optional[str] = None
     r"""pointer to the Property Lease"""
+
+    mapped: Optional[PropertyChargeMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[PropertyMetadata]] = None
     r"""custom field values"""
@@ -149,6 +186,7 @@ class PropertyCharge(BaseModel):
                 "id",
                 "is_recurring",
                 "lease_id",
+                "mapped",
                 "metadata",
                 "name",
                 "posted_at",

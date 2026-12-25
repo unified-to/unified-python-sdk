@@ -33,3 +33,4 @@ value = CreateHrisTimeoffQueryParamFields.ID
 | `ATTACHMENTS`      | attachments        |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

@@ -5,8 +5,8 @@ from .taskchangeitem import TaskChangeItem, TaskChangeItemTypedDict
 from .taskmetadata import TaskMetadata, TaskMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -16,11 +16,42 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class TaskChange1TypedDict(TypedDict):
+    pass
+
+
+class TaskChange1(BaseModel):
+    pass
+
+
+TaskChange5TypedDict = TypeAliasType(
+    "TaskChange5TypedDict", Union[TaskChange1TypedDict, str, float, bool]
+)
+
+
+TaskChange5 = TypeAliasType("TaskChange5", Union[TaskChange1, str, float, bool])
+
+
+TaskChangeMappedTypedDict = TypeAliasType(
+    "TaskChangeMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[TaskChange5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+TaskChangeMapped = TypeAliasType(
+    "TaskChangeMapped", Union[Dict[str, Any], str, float, bool, List[TaskChange5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class TaskChangeTypedDict(TypedDict):
     created_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     id: NotRequired[str]
     items: NotRequired[List[TaskChangeItemTypedDict]]
+    mapped: NotRequired[TaskChangeMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[TaskMetadataTypedDict]]
     raw: NotRequired[Dict[str, Any]]
     task_id: NotRequired[str]
@@ -38,6 +69,9 @@ class TaskChange(BaseModel):
     id: Optional[str] = None
 
     items: Optional[List[TaskChangeItem]] = None
+
+    mapped: Optional[TaskChangeMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[TaskMetadata]] = None
 
@@ -62,6 +96,7 @@ class TaskChange(BaseModel):
                 "created_at",
                 "id",
                 "items",
+                "mapped",
                 "metadata",
                 "raw",
                 "task_id",

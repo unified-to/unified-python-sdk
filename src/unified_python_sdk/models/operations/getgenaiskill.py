@@ -29,6 +29,7 @@ class GetGenaiSkillQueryParamFields(str, Enum):
     DESCRIPTION = "description"
     VERSION = "version"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetGenaiSkillRequestTypedDict(TypedDict):

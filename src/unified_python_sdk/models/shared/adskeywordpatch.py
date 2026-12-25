@@ -5,8 +5,8 @@ from .adsmetadata import AdsMetadata, AdsMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -37,6 +37,38 @@ class AdsKeywordPatchEffectiveStatus(str, Enum, metaclass=utils.OpenEnumMeta):
     NOT_ELIGIBLE = "NOT_ELIGIBLE"
     ARCHIVED = "ARCHIVED"
     REMOVED = "REMOVED"
+
+
+class AdsKeywordPatch1TypedDict(TypedDict):
+    pass
+
+
+class AdsKeywordPatch1(BaseModel):
+    pass
+
+
+AdsKeywordPatch5TypedDict = TypeAliasType(
+    "AdsKeywordPatch5TypedDict", Union[AdsKeywordPatch1TypedDict, str, float, bool]
+)
+
+
+AdsKeywordPatch5 = TypeAliasType(
+    "AdsKeywordPatch5", Union[AdsKeywordPatch1, str, float, bool]
+)
+
+
+AdsKeywordPatchMappedTypedDict = TypeAliasType(
+    "AdsKeywordPatchMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AdsKeywordPatch5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AdsKeywordPatchMapped = TypeAliasType(
+    "AdsKeywordPatchMapped",
+    Union[Dict[str, Any], str, float, bool, List[AdsKeywordPatch5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AdsKeywordPatchMatchType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -73,6 +105,8 @@ class AdsKeywordPatchTypedDict(TypedDict):
     id: NotRequired[str]
     r"""Set when the keyword is an ads_keyword object; targeting entries leave the fields below unset"""
     is_negative: NotRequired[bool]
+    mapped: NotRequired[AdsKeywordPatchMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     match_type: NotRequired[AdsKeywordPatchMatchType]
     metadata: NotRequired[List[AdsMetadataTypedDict]]
     organization_id: NotRequired[str]
@@ -110,6 +144,9 @@ class AdsKeywordPatch(BaseModel):
     r"""Set when the keyword is an ads_keyword object; targeting entries leave the fields below unset"""
 
     is_negative: Optional[bool] = None
+
+    mapped: Optional[AdsKeywordPatchMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     match_type: Optional[AdsKeywordPatchMatchType] = None
 
@@ -181,6 +218,7 @@ class AdsKeywordPatch(BaseModel):
                 "group_id",
                 "id",
                 "is_negative",
+                "mapped",
                 "match_type",
                 "metadata",
                 "organization_id",

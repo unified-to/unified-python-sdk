@@ -37,6 +37,7 @@ class GetHrisPaycodeQueryParamFields(str, Enum):
     IS_RETIREMENT_ELIGIBLE = "is_retirement_eligible"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetHrisPaycodeRequestTypedDict(TypedDict):

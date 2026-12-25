@@ -44,3 +44,4 @@ value = PatchAtsJobQueryParamFields.ID
 | `SUMMARY`                  | summary                    |
 | `FEES`                     | fees                       |
 | `RAW`                      | raw                        |
+| `MAPPED`                   | mapped                     |

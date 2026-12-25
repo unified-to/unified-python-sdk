@@ -9,8 +9,8 @@ from .property_clubsgroup_address import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -30,6 +30,35 @@ class GroupType(str, Enum, metaclass=utils.OpenEnumMeta):
     SHOP = "SHOP"
     COMPANY = "COMPANY"
     OTHER = "OTHER"
+
+
+class ClubsGroup1TypedDict(TypedDict):
+    pass
+
+
+class ClubsGroup1(BaseModel):
+    pass
+
+
+ClubsGroup5TypedDict = TypeAliasType(
+    "ClubsGroup5TypedDict", Union[ClubsGroup1TypedDict, str, float, bool]
+)
+
+
+ClubsGroup5 = TypeAliasType("ClubsGroup5", Union[ClubsGroup1, str, float, bool])
+
+
+ClubsGroupMappedTypedDict = TypeAliasType(
+    "ClubsGroupMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[ClubsGroup5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+ClubsGroupMapped = TypeAliasType(
+    "ClubsGroupMapped", Union[Dict[str, Any], str, float, bool, List[ClubsGroup5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class MembershipStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -81,6 +110,8 @@ class ClubsGroupTypedDict(TypedDict):
     r"""Whether the group is private"""
     is_verified: NotRequired[bool]
     r"""Whether the group is verified"""
+    mapped: NotRequired[ClubsGroupMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     member_count: NotRequired[float]
     r"""The number of members in the group"""
     membership_status: NotRequired[MembershipStatus]
@@ -143,6 +174,9 @@ class ClubsGroup(BaseModel):
 
     is_verified: Optional[bool] = None
     r"""Whether the group is verified"""
+
+    mapped: Optional[ClubsGroupMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     member_count: Optional[float] = None
     r"""The number of members in the group"""
@@ -220,6 +254,7 @@ class ClubsGroup(BaseModel):
                 "is_owner",
                 "is_private",
                 "is_verified",
+                "mapped",
                 "member_count",
                 "membership_status",
                 "metadata",

@@ -31,6 +31,7 @@ class ListGenaiAgentsQueryParamFields(str, Enum):
     MODEL_ID = "model_id"
     IS_ACTIVE = "is_active"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListGenaiAgentsRequestTypedDict(TypedDict):

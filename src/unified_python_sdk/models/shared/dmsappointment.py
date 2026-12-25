@@ -6,8 +6,8 @@ from .dmsmetadata import DmsMetadata, DmsMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -17,6 +17,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class DmsAppointment1TypedDict(TypedDict):
+    pass
+
+
+class DmsAppointment1(BaseModel):
+    pass
+
+
+DmsAppointment5TypedDict = TypeAliasType(
+    "DmsAppointment5TypedDict", Union[DmsAppointment1TypedDict, str, float, bool]
+)
+
+
+DmsAppointment5 = TypeAliasType(
+    "DmsAppointment5", Union[DmsAppointment1, str, float, bool]
+)
+
+
+DmsAppointmentMappedTypedDict = TypeAliasType(
+    "DmsAppointmentMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[DmsAppointment5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+DmsAppointmentMapped = TypeAliasType(
+    "DmsAppointmentMapped",
+    Union[Dict[str, Any], str, float, bool, List[DmsAppointment5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class OdometerUnit(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -60,6 +92,8 @@ class DmsAppointmentTypedDict(TypedDict):
     end_at: NotRequired[datetime]
     r"""Promised ready (due-out) time (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     id: NotRequired[str]
+    mapped: NotRequired[DmsAppointmentMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[DmsMetadataTypedDict]]
     notes: NotRequired[str]
     number: NotRequired[str]
@@ -103,6 +137,9 @@ class DmsAppointment(BaseModel):
     r"""Promised ready (due-out) time (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     id: Optional[str] = None
+
+    mapped: Optional[DmsAppointmentMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[DmsMetadata]] = None
 
@@ -180,6 +217,7 @@ class DmsAppointment(BaseModel):
                 "created_at",
                 "end_at",
                 "id",
+                "mapped",
                 "metadata",
                 "notes",
                 "number",

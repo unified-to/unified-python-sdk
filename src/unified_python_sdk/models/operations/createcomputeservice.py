@@ -46,6 +46,7 @@ class CreateComputeServiceQueryParamFields(str, Enum):
     ENV = "env"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateComputeServiceRequestTypedDict(TypedDict):

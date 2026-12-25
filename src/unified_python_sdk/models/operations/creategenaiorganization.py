@@ -32,6 +32,7 @@ class CreateGenaiOrganizationQueryParamFields(str, Enum):
     DESCRIPTION = "description"
     IS_ACTIVE = "is_active"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateGenaiOrganizationRequestTypedDict(TypedDict):

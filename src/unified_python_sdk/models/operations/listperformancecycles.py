@@ -34,6 +34,7 @@ class ListPerformanceCyclesQueryParamFields(str, Enum):
     DUE_AT = "due_at"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListPerformanceCyclesRequestTypedDict(TypedDict):

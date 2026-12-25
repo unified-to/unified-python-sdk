@@ -12,8 +12,8 @@ from .property_cdpprofile_address import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -33,6 +33,35 @@ class CdpProfileGender(str, Enum, metaclass=utils.OpenEnumMeta):
     INTERSEX = "INTERSEX"
     TRANS = "TRANS"
     NON_BINARY = "NON_BINARY"
+
+
+class CdpProfile1TypedDict(TypedDict):
+    pass
+
+
+class CdpProfile1(BaseModel):
+    pass
+
+
+CdpProfile5TypedDict = TypeAliasType(
+    "CdpProfile5TypedDict", Union[CdpProfile1TypedDict, str, float, bool]
+)
+
+
+CdpProfile5 = TypeAliasType("CdpProfile5", Union[CdpProfile1, str, float, bool])
+
+
+CdpProfileMappedTypedDict = TypeAliasType(
+    "CdpProfileMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[CdpProfile5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+CdpProfileMapped = TypeAliasType(
+    "CdpProfileMapped", Union[Dict[str, Any], str, float, bool, List[CdpProfile5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class CdpProfileTypedDict(TypedDict):
@@ -60,6 +89,8 @@ class CdpProfileTypedDict(TypedDict):
     r"""Whether the profile is anonymous (no known identity)"""
     last_name: NotRequired[str]
     r"""The last name of the profile"""
+    mapped: NotRequired[CdpProfileMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[CdpMetadataTypedDict]]
     r"""The traits/attributes of the profile"""
     name: NotRequired[str]
@@ -115,6 +146,9 @@ class CdpProfile(BaseModel):
     last_name: Optional[str] = None
     r"""The last name of the profile"""
 
+    mapped: Optional[CdpProfileMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     metadata: Optional[List[CdpMetadata]] = None
     r"""The traits/attributes of the profile"""
 
@@ -167,6 +201,7 @@ class CdpProfile(BaseModel):
                 "identifiers",
                 "is_anonymous",
                 "last_name",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

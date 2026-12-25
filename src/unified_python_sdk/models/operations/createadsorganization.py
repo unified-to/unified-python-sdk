@@ -35,6 +35,7 @@ class CreateAdsOrganizationQueryParamFields(str, Enum):
     MANAGERS = "managers"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateAdsOrganizationRequestTypedDict(TypedDict):

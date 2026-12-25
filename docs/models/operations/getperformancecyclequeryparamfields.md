@@ -25,3 +25,4 @@ value = GetPerformanceCycleQueryParamFields.ID
 | `DUE_AT`      | due_at        |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

@@ -52,6 +52,7 @@ class CreateTaskTaskQueryParamFields(str, Enum):
     STORY_POINTS = "story_points"
     ORIGINAL_STATUS = "original_status"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateTaskTaskRequestTypedDict(TypedDict):

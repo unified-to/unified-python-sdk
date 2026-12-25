@@ -13,8 +13,8 @@ from .socialmetadata import SocialMetadata, SocialMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -24,6 +24,37 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class SocialProfile1TypedDict(TypedDict):
+    pass
+
+
+class SocialProfile1(BaseModel):
+    pass
+
+
+SocialProfile5TypedDict = TypeAliasType(
+    "SocialProfile5TypedDict", Union[SocialProfile1TypedDict, str, float, bool]
+)
+
+
+SocialProfile5 = TypeAliasType(
+    "SocialProfile5", Union[SocialProfile1, str, float, bool]
+)
+
+
+SocialProfileMappedTypedDict = TypeAliasType(
+    "SocialProfileMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[SocialProfile5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+SocialProfileMapped = TypeAliasType(
+    "SocialProfileMapped", Union[Dict[str, Any], str, float, bool, List[SocialProfile5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class SocialProfilePlatform(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -66,6 +97,8 @@ class SocialProfileTypedDict(TypedDict):
     r"""Whether the profile is verified"""
     location: NotRequired[str]
     r"""Free-text location/locale string"""
+    mapped: NotRequired[SocialProfileMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[SocialMetadataTypedDict]]
     metrics: NotRequired[PropertySocialProfileMetricsTypedDict]
     r"""Audience metrics for the profile"""
@@ -116,6 +149,9 @@ class SocialProfile(BaseModel):
 
     location: Optional[str] = None
     r"""Free-text location/locale string"""
+
+    mapped: Optional[SocialProfileMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[SocialMetadata]] = None
 
@@ -174,6 +210,7 @@ class SocialProfile(BaseModel):
                 "is_private",
                 "is_verified",
                 "location",
+                "mapped",
                 "metadata",
                 "metrics",
                 "name",

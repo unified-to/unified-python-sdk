@@ -27,3 +27,4 @@ value = PatchPlmBomlineQueryParamFields.ID
 | `EXPIRES_AT`            | expires_at              |
 | `NOTES`                 | notes                   |
 | `RAW`                   | raw                     |
+| `MAPPED`                | mapped                  |

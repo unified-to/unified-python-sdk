@@ -6,8 +6,8 @@ from .dmspartline import DmsPartline, DmsPartlineTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -17,6 +17,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class DmsOpcode1TypedDict(TypedDict):
+    pass
+
+
+class DmsOpcode1(BaseModel):
+    pass
+
+
+DmsOpcode5TypedDict = TypeAliasType(
+    "DmsOpcode5TypedDict", Union[DmsOpcode1TypedDict, str, float, bool]
+)
+
+
+DmsOpcode5 = TypeAliasType("DmsOpcode5", Union[DmsOpcode1, str, float, bool])
+
+
+DmsOpcodeMappedTypedDict = TypeAliasType(
+    "DmsOpcodeMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[DmsOpcode5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+DmsOpcodeMapped = TypeAliasType(
+    "DmsOpcodeMapped", Union[Dict[str, Any], str, float, bool, List[DmsOpcode5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class DmsOpcodePayType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -58,6 +87,8 @@ class DmsOpcodeTypedDict(TypedDict):
     r"""Default hourly labor rate"""
     make: NotRequired[str]
     r"""Vehicle make the operation applies to"""
+    mapped: NotRequired[DmsOpcodeMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[DmsMetadataTypedDict]]
     oem_code: NotRequired[str]
     r"""Manufacturer labor operation code"""
@@ -108,6 +139,9 @@ class DmsOpcode(BaseModel):
 
     make: Optional[str] = None
     r"""Vehicle make the operation applies to"""
+
+    mapped: Optional[DmsOpcodeMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[DmsMetadata]] = None
 
@@ -170,6 +204,7 @@ class DmsOpcode(BaseModel):
                 "is_active",
                 "labor_rate_amount",
                 "make",
+                "mapped",
                 "metadata",
                 "oem_code",
                 "parts",

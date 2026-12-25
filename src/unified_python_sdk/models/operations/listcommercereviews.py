@@ -47,6 +47,7 @@ class ListCommerceReviewsQueryParamFields(str, Enum):
     METADATA = "metadata"
     URL = "url"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListCommerceReviewsRequestTypedDict(TypedDict):

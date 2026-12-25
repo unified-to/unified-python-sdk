@@ -6,8 +6,8 @@ from .propertymetadata import PropertyMetadata, PropertyMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -17,6 +17,39 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PropertyReservation1TypedDict(TypedDict):
+    pass
+
+
+class PropertyReservation1(BaseModel):
+    pass
+
+
+PropertyReservation5TypedDict = TypeAliasType(
+    "PropertyReservation5TypedDict",
+    Union[PropertyReservation1TypedDict, str, float, bool],
+)
+
+
+PropertyReservation5 = TypeAliasType(
+    "PropertyReservation5", Union[PropertyReservation1, str, float, bool]
+)
+
+
+PropertyReservationMappedTypedDict = TypeAliasType(
+    "PropertyReservationMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PropertyReservation5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PropertyReservationMapped = TypeAliasType(
+    "PropertyReservationMapped",
+    Union[Dict[str, Any], str, float, bool, List[PropertyReservation5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PropertyReservationStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -71,6 +104,8 @@ class PropertyReservationTypedDict(TypedDict):
     r"""price breakdown (base price, fees, taxes, discounts)"""
     listing_id: NotRequired[str]
     r"""pointer to the Property Listing that is booked"""
+    mapped: NotRequired[PropertyReservationMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[PropertyMetadataTypedDict]]
     r"""custom field values"""
     nights: NotRequired[float]
@@ -159,6 +194,9 @@ class PropertyReservation(BaseModel):
     listing_id: Optional[str] = None
     r"""pointer to the Property Listing that is booked"""
 
+    mapped: Optional[PropertyReservationMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     metadata: Optional[List[PropertyMetadata]] = None
     r"""custom field values"""
 
@@ -236,6 +274,7 @@ class PropertyReservation(BaseModel):
                 "infants",
                 "line_items",
                 "listing_id",
+                "mapped",
                 "metadata",
                 "nights",
                 "notes",

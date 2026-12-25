@@ -5,8 +5,8 @@ from .accountingagedperiod import AccountingAgedPeriod, AccountingAgedPeriodType
 from .accountingmetadata import AccountingMetadata, AccountingMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -14,6 +14,39 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AccountingAgedpayable1TypedDict(TypedDict):
+    pass
+
+
+class AccountingAgedpayable1(BaseModel):
+    pass
+
+
+AccountingAgedpayable5TypedDict = TypeAliasType(
+    "AccountingAgedpayable5TypedDict",
+    Union[AccountingAgedpayable1TypedDict, str, float, bool],
+)
+
+
+AccountingAgedpayable5 = TypeAliasType(
+    "AccountingAgedpayable5", Union[AccountingAgedpayable1, str, float, bool]
+)
+
+
+AccountingAgedpayableMappedTypedDict = TypeAliasType(
+    "AccountingAgedpayableMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AccountingAgedpayable5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AccountingAgedpayableMapped = TypeAliasType(
+    "AccountingAgedpayableMapped",
+    Union[Dict[str, Any], str, float, bool, List[AccountingAgedpayable5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AccountingAgedpayableTypedDict(TypedDict):
@@ -25,6 +58,8 @@ class AccountingAgedpayableTypedDict(TypedDict):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     id: NotRequired[str]
     r"""synthetic, one row per currency / date window"""
+    mapped: NotRequired[AccountingAgedpayableMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AccountingMetadataTypedDict]]
     organization_id: NotRequired[str]
     periods: NotRequired[List[AccountingAgedPeriodTypedDict]]
@@ -52,6 +87,9 @@ class AccountingAgedpayable(BaseModel):
 
     id: Optional[str] = None
     r"""synthetic, one row per currency / date window"""
+
+    mapped: Optional[AccountingAgedpayableMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AccountingMetadata]] = None
 
@@ -86,6 +124,7 @@ class AccountingAgedpayable(BaseModel):
                 "currency",
                 "end_at",
                 "id",
+                "mapped",
                 "metadata",
                 "organization_id",
                 "periods",

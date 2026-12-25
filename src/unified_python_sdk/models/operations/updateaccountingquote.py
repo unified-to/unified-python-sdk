@@ -57,6 +57,7 @@ class UpdateAccountingQuoteQueryParamFields(str, Enum):
     ORGANIZATION_ID = "organization_id"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class UpdateAccountingQuoteRequestTypedDict(TypedDict):

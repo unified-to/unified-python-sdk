@@ -31,7 +31,7 @@ generation:
   baseServerURL: ""
   flattenGlobalSecurity: true
 python:
-  version: 0.61.51
+  version: 0.61.52
   additionalDependencies:
     dev: {}
     main: {}

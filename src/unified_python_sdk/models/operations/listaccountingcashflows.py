@@ -41,6 +41,7 @@ class ListAccountingCashflowsQueryParamFields(str, Enum):
     FINANCING_SECTIONS = "financing_sections"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListAccountingCashflowsRequestTypedDict(TypedDict):

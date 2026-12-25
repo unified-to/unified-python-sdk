@@ -4,8 +4,8 @@ from __future__ import annotations
 from .repometadata import RepoMetadata, RepoMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -13,6 +13,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class RepoCommit1TypedDict(TypedDict):
+    pass
+
+
+class RepoCommit1(BaseModel):
+    pass
+
+
+RepoCommit5TypedDict = TypeAliasType(
+    "RepoCommit5TypedDict", Union[RepoCommit1TypedDict, str, float, bool]
+)
+
+
+RepoCommit5 = TypeAliasType("RepoCommit5", Union[RepoCommit1, str, float, bool])
+
+
+RepoCommitMappedTypedDict = TypeAliasType(
+    "RepoCommitMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[RepoCommit5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+RepoCommitMapped = TypeAliasType(
+    "RepoCommitMapped", Union[Dict[str, Any], str, float, bool, List[RepoCommit5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class RepoCommitTypedDict(TypedDict):
@@ -26,6 +55,8 @@ class RepoCommitTypedDict(TypedDict):
     lines_added: NotRequired[float]
     lines_changed: NotRequired[float]
     lines_deleted: NotRequired[float]
+    mapped: NotRequired[RepoCommitMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     message: NotRequired[str]
     metadata: NotRequired[List[RepoMetadataTypedDict]]
     pullrequest_ids: NotRequired[List[str]]
@@ -54,6 +85,9 @@ class RepoCommit(BaseModel):
 
     lines_deleted: Optional[float] = None
 
+    mapped: Optional[RepoCommitMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     message: Optional[str] = None
 
     metadata: Optional[List[RepoMetadata]] = None
@@ -81,6 +115,7 @@ class RepoCommit(BaseModel):
                 "lines_added",
                 "lines_changed",
                 "lines_deleted",
+                "mapped",
                 "message",
                 "metadata",
                 "pullrequest_ids",

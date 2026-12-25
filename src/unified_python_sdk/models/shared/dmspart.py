@@ -4,8 +4,8 @@ from __future__ import annotations
 from .dmsmetadata import DmsMetadata, DmsMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -13,6 +13,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class DmsPart1TypedDict(TypedDict):
+    pass
+
+
+class DmsPart1(BaseModel):
+    pass
+
+
+DmsPart5TypedDict = TypeAliasType(
+    "DmsPart5TypedDict", Union[DmsPart1TypedDict, str, float, bool]
+)
+
+
+DmsPart5 = TypeAliasType("DmsPart5", Union[DmsPart1, str, float, bool])
+
+
+DmsPartMappedTypedDict = TypeAliasType(
+    "DmsPartMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[DmsPart5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+DmsPartMapped = TypeAliasType(
+    "DmsPartMapped", Union[Dict[str, Any], str, float, bool, List[DmsPart5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class DmsPartTypedDict(TypedDict):
@@ -39,6 +68,8 @@ class DmsPartTypedDict(TypedDict):
     r"""List or retail unit price"""
     manufacturer_code: NotRequired[str]
     r"""Make, brand or line code the part number belongs to"""
+    mapped: NotRequired[DmsPartMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     max_stock_quantity: NotRequired[float]
     r"""Maximum stocking level"""
     metadata: NotRequired[List[DmsMetadataTypedDict]]
@@ -102,6 +133,9 @@ class DmsPart(BaseModel):
     manufacturer_code: Optional[str] = None
     r"""Make, brand or line code the part number belongs to"""
 
+    mapped: Optional[DmsPartMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     max_stock_quantity: Optional[float] = None
     r"""Maximum stocking level"""
 
@@ -160,6 +194,7 @@ class DmsPart(BaseModel):
                 "last_sold_at",
                 "list_price_amount",
                 "manufacturer_code",
+                "mapped",
                 "max_stock_quantity",
                 "metadata",
                 "min_stock_quantity",

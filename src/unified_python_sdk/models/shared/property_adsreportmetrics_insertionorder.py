@@ -25,8 +25,8 @@ from .property_adsreportmetrics_insertionorder_pacing import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -44,6 +44,48 @@ class PropertyAdsReportMetricsInsertionorderBudgetUnit(
     UNSPECIFIED = "UNSPECIFIED"
     CURRENCY = "CURRENCY"
     IMPRESSIONS = "IMPRESSIONS"
+
+
+class PropertyAdsReportMetricsInsertionorder1TypedDict(TypedDict):
+    pass
+
+
+class PropertyAdsReportMetricsInsertionorder1(BaseModel):
+    pass
+
+
+PropertyAdsReportMetricsInsertionorder5TypedDict = TypeAliasType(
+    "PropertyAdsReportMetricsInsertionorder5TypedDict",
+    Union[PropertyAdsReportMetricsInsertionorder1TypedDict, str, float, bool],
+)
+
+
+PropertyAdsReportMetricsInsertionorder5 = TypeAliasType(
+    "PropertyAdsReportMetricsInsertionorder5",
+    Union[PropertyAdsReportMetricsInsertionorder1, str, float, bool],
+)
+
+
+PropertyAdsReportMetricsInsertionorderMappedTypedDict = TypeAliasType(
+    "PropertyAdsReportMetricsInsertionorderMappedTypedDict",
+    Union[
+        Dict[str, Any],
+        str,
+        float,
+        bool,
+        List[PropertyAdsReportMetricsInsertionorder5TypedDict],
+    ],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PropertyAdsReportMetricsInsertionorderMapped = TypeAliasType(
+    "PropertyAdsReportMetricsInsertionorderMapped",
+    Union[
+        Dict[str, Any], str, float, bool, List[PropertyAdsReportMetricsInsertionorder5]
+    ],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PropertyAdsReportMetricsInsertionorderStatus(
@@ -74,6 +116,8 @@ class PropertyAdsReportMetricsInsertionorderTypedDict(TypedDict):
     ]
     id: NotRequired[str]
     kpi: NotRequired[PropertyAdsReportMetricsInsertionorderKpiTypedDict]
+    mapped: NotRequired[PropertyAdsReportMetricsInsertionorderMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AdsMetadataTypedDict]]
     name: NotRequired[str]
     organization_id: NotRequired[str]
@@ -104,6 +148,9 @@ class PropertyAdsReportMetricsInsertionorder(BaseModel):
     id: Optional[str] = None
 
     kpi: Optional[PropertyAdsReportMetricsInsertionorderKpi] = None
+
+    mapped: Optional[PropertyAdsReportMetricsInsertionorderMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AdsMetadata]] = None
 
@@ -156,6 +203,7 @@ class PropertyAdsReportMetricsInsertionorder(BaseModel):
                 "frequency_cap",
                 "id",
                 "kpi",
+                "mapped",
                 "metadata",
                 "name",
                 "organization_id",

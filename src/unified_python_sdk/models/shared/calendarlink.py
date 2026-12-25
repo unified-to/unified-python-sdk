@@ -3,8 +3,8 @@
 from __future__ import annotations
 from .calendarmetadata import CalendarMetadata, CalendarMetadataTypedDict
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -12,6 +12,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class CalendarLink1TypedDict(TypedDict):
+    pass
+
+
+class CalendarLink1(BaseModel):
+    pass
+
+
+CalendarLink5TypedDict = TypeAliasType(
+    "CalendarLink5TypedDict", Union[CalendarLink1TypedDict, str, float, bool]
+)
+
+
+CalendarLink5 = TypeAliasType("CalendarLink5", Union[CalendarLink1, str, float, bool])
+
+
+CalendarLinkMappedTypedDict = TypeAliasType(
+    "CalendarLinkMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[CalendarLink5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+CalendarLinkMapped = TypeAliasType(
+    "CalendarLinkMapped", Union[Dict[str, Any], str, float, bool, List[CalendarLink5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class CalendarLinkTypedDict(TypedDict):
@@ -23,6 +52,8 @@ class CalendarLinkTypedDict(TypedDict):
     r"""minutes"""
     id: NotRequired[str]
     is_active: NotRequired[bool]
+    mapped: NotRequired[CalendarLinkMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[CalendarMetadataTypedDict]]
     name: NotRequired[str]
     price_amount: NotRequired[float]
@@ -46,6 +77,9 @@ class CalendarLink(BaseModel):
     id: Optional[str] = None
 
     is_active: Optional[bool] = None
+
+    mapped: Optional[CalendarLinkMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[CalendarMetadata]] = None
 
@@ -72,6 +106,7 @@ class CalendarLink(BaseModel):
                 "duration",
                 "id",
                 "is_active",
+                "mapped",
                 "metadata",
                 "name",
                 "price_amount",

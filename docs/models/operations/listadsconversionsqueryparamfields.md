@@ -29,5 +29,6 @@ value = ListAdsConversionsQueryParamFields.ID
 | `IS_PRIMARY`             | is_primary               |
 | `METADATA`               | metadata                 |
 | `RAW`                    | raw                      |
+| `MAPPED`                 | mapped                   |
 | `PROMOTED_ID`            | promoted_id              |
 | `URL_RULES`              | url_rules                |

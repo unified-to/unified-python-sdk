@@ -26,3 +26,4 @@ value = ListAccountingBalancesheetsQueryParamFields.ID
 | `EQUITY`            | equity              |
 | `METADATA`          | metadata            |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

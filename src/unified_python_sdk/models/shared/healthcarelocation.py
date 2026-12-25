@@ -11,8 +11,8 @@ from .property_healthcarelocation_address import (
 )
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -20,6 +20,39 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class HealthcareLocation1TypedDict(TypedDict):
+    pass
+
+
+class HealthcareLocation1(BaseModel):
+    pass
+
+
+HealthcareLocation5TypedDict = TypeAliasType(
+    "HealthcareLocation5TypedDict",
+    Union[HealthcareLocation1TypedDict, str, float, bool],
+)
+
+
+HealthcareLocation5 = TypeAliasType(
+    "HealthcareLocation5", Union[HealthcareLocation1, str, float, bool]
+)
+
+
+HealthcareLocationMappedTypedDict = TypeAliasType(
+    "HealthcareLocationMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HealthcareLocation5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HealthcareLocationMapped = TypeAliasType(
+    "HealthcareLocationMapped",
+    Union[Dict[str, Any], str, float, bool, List[HealthcareLocation5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class HealthcareLocationTypedDict(TypedDict):
@@ -41,6 +74,8 @@ class HealthcareLocationTypedDict(TypedDict):
     r"""Latitude of the location"""
     longitude: NotRequired[float]
     r"""Longitude of the location"""
+    mapped: NotRequired[HealthcareLocationMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[HealthcareMetadataTypedDict]]
     r"""Custom field values"""
     name: NotRequired[str]
@@ -85,6 +120,9 @@ class HealthcareLocation(BaseModel):
     longitude: Optional[float] = None
     r"""Longitude of the location"""
 
+    mapped: Optional[HealthcareLocationMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     metadata: Optional[List[HealthcareMetadata]] = None
     r"""Custom field values"""
 
@@ -122,6 +160,7 @@ class HealthcareLocation(BaseModel):
                 "is_active",
                 "latitude",
                 "longitude",
+                "mapped",
                 "metadata",
                 "name",
                 "organization_name",

@@ -39,6 +39,7 @@ class ListPrintingProductsQueryParamFields(str, Enum):
     VARIANTS = "variants"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListPrintingProductsRequestTypedDict(TypedDict):

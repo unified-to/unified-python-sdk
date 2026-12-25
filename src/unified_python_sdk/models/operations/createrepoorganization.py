@@ -33,6 +33,7 @@ class CreateRepoOrganizationQueryParamFields(str, Enum):
     USER_IDS = "user_ids"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateRepoOrganizationRequestTypedDict(TypedDict):

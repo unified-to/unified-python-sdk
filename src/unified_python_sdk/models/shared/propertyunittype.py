@@ -4,8 +4,8 @@ from __future__ import annotations
 from .propertymetadata import PropertyMetadata, PropertyMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -13,6 +13,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PropertyUnittype1TypedDict(TypedDict):
+    pass
+
+
+class PropertyUnittype1(BaseModel):
+    pass
+
+
+PropertyUnittype5TypedDict = TypeAliasType(
+    "PropertyUnittype5TypedDict", Union[PropertyUnittype1TypedDict, str, float, bool]
+)
+
+
+PropertyUnittype5 = TypeAliasType(
+    "PropertyUnittype5", Union[PropertyUnittype1, str, float, bool]
+)
+
+
+PropertyUnittypeMappedTypedDict = TypeAliasType(
+    "PropertyUnittypeMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PropertyUnittype5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PropertyUnittypeMapped = TypeAliasType(
+    "PropertyUnittypeMapped",
+    Union[Dict[str, Any], str, float, bool, List[PropertyUnittype5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PropertyUnittypeTypedDict(TypedDict):
@@ -40,6 +72,8 @@ class PropertyUnittypeTypedDict(TypedDict):
     r"""URLs of the unit type pictures"""
     listing_id: NotRequired[str]
     r"""pointer to the Property Listing this unit type belongs to"""
+    mapped: NotRequired[PropertyUnittypeMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     max_nights: NotRequired[float]
     r"""maximum length of stay, in nights"""
     max_occupancy: NotRequired[float]
@@ -97,6 +131,9 @@ class PropertyUnittype(BaseModel):
     listing_id: Optional[str] = None
     r"""pointer to the Property Listing this unit type belongs to"""
 
+    mapped: Optional[PropertyUnittypeMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     max_nights: Optional[float] = None
     r"""maximum length of stay, in nights"""
 
@@ -143,6 +180,7 @@ class PropertyUnittype(BaseModel):
                 "id",
                 "image_urls",
                 "listing_id",
+                "mapped",
                 "max_nights",
                 "max_occupancy",
                 "metadata",

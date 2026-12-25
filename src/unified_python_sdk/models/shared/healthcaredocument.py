@@ -6,8 +6,8 @@ from .healthcaremetadata import HealthcareMetadata, HealthcareMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -17,6 +17,39 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class HealthcareDocument1TypedDict(TypedDict):
+    pass
+
+
+class HealthcareDocument1(BaseModel):
+    pass
+
+
+HealthcareDocument5TypedDict = TypeAliasType(
+    "HealthcareDocument5TypedDict",
+    Union[HealthcareDocument1TypedDict, str, float, bool],
+)
+
+
+HealthcareDocument5 = TypeAliasType(
+    "HealthcareDocument5", Union[HealthcareDocument1, str, float, bool]
+)
+
+
+HealthcareDocumentMappedTypedDict = TypeAliasType(
+    "HealthcareDocumentMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HealthcareDocument5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HealthcareDocumentMapped = TypeAliasType(
+    "HealthcareDocumentMapped",
+    Union[Dict[str, Any], str, float, bool, List[HealthcareDocument5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class HealthcareDocumentStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -65,6 +98,8 @@ class HealthcareDocumentTypedDict(TypedDict):
     r"""Whether the document was written by an AI or automated system rather than a person"""
     is_draft: NotRequired[bool]
     r"""Whether the document is an unsigned draft awaiting clinician review and sign-off (e.g. FHIR docStatus preliminary)"""
+    mapped: NotRequired[HealthcareDocumentMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[HealthcareMetadataTypedDict]]
     r"""Custom field values"""
     mime_type: NotRequired[str]
@@ -117,6 +152,9 @@ class HealthcareDocument(BaseModel):
 
     is_draft: Optional[bool] = None
     r"""Whether the document is an unsigned draft awaiting clinician review and sign-off (e.g. FHIR docStatus preliminary)"""
+
+    mapped: Optional[HealthcareDocumentMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[HealthcareMetadata]] = None
     r"""Custom field values"""
@@ -183,6 +221,7 @@ class HealthcareDocument(BaseModel):
                 "id",
                 "is_ai_generated",
                 "is_draft",
+                "mapped",
                 "metadata",
                 "mime_type",
                 "name",

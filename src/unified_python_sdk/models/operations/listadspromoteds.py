@@ -27,6 +27,7 @@ class ListAdsPromotedsQueryParamFields(str, Enum):
     TYPE = "type"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListAdsPromotedsRequestTypedDict(TypedDict):

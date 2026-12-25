@@ -32,6 +32,7 @@ class ListCommerceAvailabilitiesQueryParamFields(str, Enum):
     STAFF_USER_ID = "staff_user_id"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListCommerceAvailabilitiesRequestTypedDict(TypedDict):

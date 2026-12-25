@@ -6,8 +6,8 @@ from .qmsmetadata import QmsMetadata, QmsMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -17,6 +17,37 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class QmsInspection1TypedDict(TypedDict):
+    pass
+
+
+class QmsInspection1(BaseModel):
+    pass
+
+
+QmsInspection5TypedDict = TypeAliasType(
+    "QmsInspection5TypedDict", Union[QmsInspection1TypedDict, str, float, bool]
+)
+
+
+QmsInspection5 = TypeAliasType(
+    "QmsInspection5", Union[QmsInspection1, str, float, bool]
+)
+
+
+QmsInspectionMappedTypedDict = TypeAliasType(
+    "QmsInspectionMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[QmsInspection5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+QmsInspectionMapped = TypeAliasType(
+    "QmsInspectionMapped", Union[Dict[str, Any], str, float, bool, List[QmsInspection5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class QmsInspectionResult(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -58,6 +89,8 @@ class QmsInspectionTypedDict(TypedDict):
     lifecycle_state: NotRequired[str]
     r"""Vendor's own state or workflow step name"""
     lot_number: NotRequired[str]
+    mapped: NotRequired[QmsInspectionMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[QmsMetadataTypedDict]]
     name: NotRequired[str]
     number: NotRequired[str]
@@ -110,6 +143,9 @@ class QmsInspection(BaseModel):
     r"""Vendor's own state or workflow step name"""
 
     lot_number: Optional[str] = None
+
+    mapped: Optional[QmsInspectionMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[QmsMetadata]] = None
 
@@ -200,6 +236,7 @@ class QmsInspection(BaseModel):
                 "issue_ids",
                 "lifecycle_state",
                 "lot_number",
+                "mapped",
                 "metadata",
                 "name",
                 "number",

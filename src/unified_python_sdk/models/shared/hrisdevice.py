@@ -4,8 +4,8 @@ from __future__ import annotations
 from .hrismetadata import HrisMetadata, HrisMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -13,6 +13,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class HrisDevice1TypedDict(TypedDict):
+    pass
+
+
+class HrisDevice1(BaseModel):
+    pass
+
+
+HrisDevice5TypedDict = TypeAliasType(
+    "HrisDevice5TypedDict", Union[HrisDevice1TypedDict, str, float, bool]
+)
+
+
+HrisDevice5 = TypeAliasType("HrisDevice5", Union[HrisDevice1, str, float, bool])
+
+
+HrisDeviceMappedTypedDict = TypeAliasType(
+    "HrisDeviceMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HrisDevice5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HrisDeviceMapped = TypeAliasType(
+    "HrisDeviceMapped", Union[Dict[str, Any], str, float, bool, List[HrisDevice5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class HrisDeviceTypedDict(TypedDict):
@@ -31,6 +60,8 @@ class HrisDeviceTypedDict(TypedDict):
     r"""pointer to HR Location object (reference to HrisLocation)"""
     manufacturer: NotRequired[str]
     r"""device manufacturer"""
+    mapped: NotRequired[HrisDeviceMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[HrisMetadataTypedDict]]
     model: NotRequired[str]
     r"""device model"""
@@ -75,6 +106,9 @@ class HrisDevice(BaseModel):
     manufacturer: Optional[str] = None
     r"""device manufacturer"""
 
+    mapped: Optional[HrisDeviceMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     metadata: Optional[List[HrisMetadata]] = None
 
     model: Optional[str] = None
@@ -117,6 +151,7 @@ class HrisDevice(BaseModel):
                 "is_missing",
                 "location_id",
                 "manufacturer",
+                "mapped",
                 "metadata",
                 "model",
                 "name",

@@ -41,6 +41,7 @@ class PatchPropertyChargeQueryParamFields(str, Enum):
     IS_RECURRING = "is_recurring"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchPropertyChargeRequestTypedDict(TypedDict):

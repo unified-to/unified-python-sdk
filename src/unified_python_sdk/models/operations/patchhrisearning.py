@@ -42,6 +42,7 @@ class PatchHrisEarningQueryParamFields(str, Enum):
     NOTES = "notes"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchHrisEarningRequestTypedDict(TypedDict):

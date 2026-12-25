@@ -31,3 +31,4 @@ value = ListHealthcareProceduresQueryParamFields.ID
 | `NOTES`            | notes              |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

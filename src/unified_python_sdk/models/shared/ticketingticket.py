@@ -5,8 +5,8 @@ from .ticketingmetadata import TicketingMetadata, TicketingMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class TicketingTicket1TypedDict(TypedDict):
+    pass
+
+
+class TicketingTicket1(BaseModel):
+    pass
+
+
+TicketingTicket5TypedDict = TypeAliasType(
+    "TicketingTicket5TypedDict", Union[TicketingTicket1TypedDict, str, float, bool]
+)
+
+
+TicketingTicket5 = TypeAliasType(
+    "TicketingTicket5", Union[TicketingTicket1, str, float, bool]
+)
+
+
+TicketingTicketMappedTypedDict = TypeAliasType(
+    "TicketingTicketMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[TicketingTicket5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+TicketingTicketMapped = TypeAliasType(
+    "TicketingTicketMapped",
+    Union[Dict[str, Any], str, float, bool, List[TicketingTicket5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class TicketingTicketStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -38,6 +70,8 @@ class TicketingTicketTypedDict(TypedDict):
     due_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     id: NotRequired[str]
+    mapped: NotRequired[TicketingTicketMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[TicketingMetadataTypedDict]]
     original_status: NotRequired[str]
     r"""The integration's original status, e.g. a custom workflow status"""
@@ -80,6 +114,9 @@ class TicketingTicket(BaseModel):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     id: Optional[str] = None
+
+    mapped: Optional[TicketingTicketMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[TicketingMetadata]] = None
 
@@ -135,6 +172,7 @@ class TicketingTicket(BaseModel):
                 "description",
                 "due_at",
                 "id",
+                "mapped",
                 "metadata",
                 "original_status",
                 "priority",

@@ -9,8 +9,8 @@ from .hrismetadata import HrisMetadata, HrisMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -35,6 +35,35 @@ class HrisJobEmploymentType(str, Enum, metaclass=utils.OpenEnumMeta):
     OTHER = "OTHER"
 
 
+class HrisJob1TypedDict(TypedDict):
+    pass
+
+
+class HrisJob1(BaseModel):
+    pass
+
+
+HrisJob5TypedDict = TypeAliasType(
+    "HrisJob5TypedDict", Union[HrisJob1TypedDict, str, float, bool]
+)
+
+
+HrisJob5 = TypeAliasType("HrisJob5", Union[HrisJob1, str, float, bool])
+
+
+HrisJobMappedTypedDict = TypeAliasType(
+    "HrisJobMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HrisJob5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HrisJobMapped = TypeAliasType(
+    "HrisJobMapped", Union[Dict[str, Any], str, float, bool, List[HrisJob5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class HrisJobTypedDict(TypedDict):
     code: NotRequired[str]
     r"""the integration's job code or position number, when it differs from id"""
@@ -54,6 +83,8 @@ class HrisJobTypedDict(TypedDict):
     r"""the job level or seniority, as the integration names it (eg. Junior, Senior, L3)"""
     locations: NotRequired[List[HrisLocationTypedDict]]
     r"""where this job is worked. May not have all of the Location fields present, but should have id and name"""
+    mapped: NotRequired[HrisJobMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[HrisMetadataTypedDict]]
     name: NotRequired[str]
     r"""the job or position title"""
@@ -95,6 +126,9 @@ class HrisJob(BaseModel):
 
     locations: Optional[List[HrisLocation]] = None
     r"""where this job is worked. May not have all of the Location fields present, but should have id and name"""
+
+    mapped: Optional[HrisJobMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[HrisMetadata]] = None
 
@@ -139,6 +173,7 @@ class HrisJob(BaseModel):
                 "is_active",
                 "job_level",
                 "locations",
+                "mapped",
                 "metadata",
                 "name",
                 "parent_id",

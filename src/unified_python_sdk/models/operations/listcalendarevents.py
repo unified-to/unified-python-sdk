@@ -49,6 +49,7 @@ class ListCalendarEventsQueryParamFields(str, Enum):
     METADATA = "metadata"
     ROOMS = "rooms"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListCalendarEventsRequestTypedDict(TypedDict):

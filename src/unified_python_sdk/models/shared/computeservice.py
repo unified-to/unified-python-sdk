@@ -6,8 +6,8 @@ from .computemetadata import ComputeMetadata, ComputeMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -17,6 +17,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class ComputeService1TypedDict(TypedDict):
+    pass
+
+
+class ComputeService1(BaseModel):
+    pass
+
+
+ComputeService5TypedDict = TypeAliasType(
+    "ComputeService5TypedDict", Union[ComputeService1TypedDict, str, float, bool]
+)
+
+
+ComputeService5 = TypeAliasType(
+    "ComputeService5", Union[ComputeService1, str, float, bool]
+)
+
+
+ComputeServiceMappedTypedDict = TypeAliasType(
+    "ComputeServiceMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[ComputeService5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+ComputeServiceMapped = TypeAliasType(
+    "ComputeServiceMapped",
+    Union[Dict[str, Any], str, float, bool, List[ComputeService5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class ComputeServiceStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -58,6 +90,8 @@ class ComputeServiceTypedDict(TypedDict):
     r"""Container image, for image-based services"""
     instance_count: NotRequired[float]
     r"""Current number of running instances"""
+    mapped: NotRequired[ComputeServiceMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     max_instance_count: NotRequired[float]
     r"""Autoscaling maximum"""
     metadata: NotRequired[List[ComputeMetadataTypedDict]]
@@ -114,6 +148,9 @@ class ComputeService(BaseModel):
 
     instance_count: Optional[float] = None
     r"""Current number of running instances"""
+
+    mapped: Optional[ComputeServiceMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     max_instance_count: Optional[float] = None
     r"""Autoscaling maximum"""
@@ -193,6 +230,7 @@ class ComputeService(BaseModel):
                 "id",
                 "image",
                 "instance_count",
+                "mapped",
                 "max_instance_count",
                 "metadata",
                 "min_instance_count",

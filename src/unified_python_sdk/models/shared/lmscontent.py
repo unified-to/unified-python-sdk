@@ -11,8 +11,8 @@ from .lmsreference import LmsReference, LmsReferenceTypedDict
 from .lmssubject import LmsSubject, LmsSubjectTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -20,6 +20,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class LmsContent1TypedDict(TypedDict):
+    pass
+
+
+class LmsContent1(BaseModel):
+    pass
+
+
+LmsContent5TypedDict = TypeAliasType(
+    "LmsContent5TypedDict", Union[LmsContent1TypedDict, str, float, bool]
+)
+
+
+LmsContent5 = TypeAliasType("LmsContent5", Union[LmsContent1, str, float, bool])
+
+
+LmsContentMappedTypedDict = TypeAliasType(
+    "LmsContentMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[LmsContent5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+LmsContentMapped = TypeAliasType(
+    "LmsContentMapped", Union[Dict[str, Any], str, float, bool, List[LmsContent5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class LmsContentTypedDict(TypedDict):
@@ -38,6 +67,8 @@ class LmsContentTypedDict(TypedDict):
     is_active: NotRequired[bool]
     languages: NotRequired[List[str]]
     localizations: NotRequired[List[LmsContentLocalizationTypedDict]]
+    mapped: NotRequired[LmsContentMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     media: NotRequired[List[LmsMediaTypedDict]]
     metadata: NotRequired[List[LmsMetadataTypedDict]]
     name: NotRequired[str]
@@ -83,6 +114,9 @@ class LmsContent(BaseModel):
     languages: Optional[List[str]] = None
 
     localizations: Optional[List[LmsContentLocalization]] = None
+
+    mapped: Optional[LmsContentMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     media: Optional[List[LmsMedia]] = None
 
@@ -131,6 +165,7 @@ class LmsContent(BaseModel):
                 "is_active",
                 "languages",
                 "localizations",
+                "mapped",
                 "media",
                 "metadata",
                 "name",

@@ -35,6 +35,7 @@ class ListDatastoreDatabasesQueryParamFields(str, Enum):
     REGION = "region"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListDatastoreDatabasesRequestTypedDict(TypedDict):

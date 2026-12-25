@@ -9,8 +9,8 @@ from .adsmetadata import AdsMetadata, AdsMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -64,6 +64,39 @@ class ClickIdentifierType(str, Enum, metaclass=utils.OpenEnumMeta):
     TTCLID = "TTCLID"
     LI_FAT_ID = "LI_FAT_ID"
     OTHER = "OTHER"
+
+
+class AdsConversionevent1TypedDict(TypedDict):
+    pass
+
+
+class AdsConversionevent1(BaseModel):
+    pass
+
+
+AdsConversionevent5TypedDict = TypeAliasType(
+    "AdsConversionevent5TypedDict",
+    Union[AdsConversionevent1TypedDict, str, float, bool],
+)
+
+
+AdsConversionevent5 = TypeAliasType(
+    "AdsConversionevent5", Union[AdsConversionevent1, str, float, bool]
+)
+
+
+AdsConversioneventMappedTypedDict = TypeAliasType(
+    "AdsConversioneventMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AdsConversionevent5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AdsConversioneventMapped = TypeAliasType(
+    "AdsConversioneventMapped",
+    Union[Dict[str, Any], str, float, bool, List[AdsConversionevent5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class Source(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -129,6 +162,8 @@ class AdsConversioneventTypedDict(TypedDict):
     r"""Plain value; integrations normalize and hash it as the platform requires"""
     lead_identifier: NotRequired[str]
     r"""Platform lead-form response the conversion came from (LinkedIn leadGenFormResponse, Meta lead_id) (reference to CrmLead)"""
+    mapped: NotRequired[AdsConversioneventMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AdsMetadataTypedDict]]
     name: NotRequired[str]
     r"""Platform event name, for custom events or when no category fits (e.g. Meta custom event name); overrides category"""
@@ -218,6 +253,9 @@ class AdsConversionevent(BaseModel):
 
     lead_identifier: Optional[str] = None
     r"""Platform lead-form response the conversion came from (LinkedIn leadGenFormResponse, Meta lead_id) (reference to CrmLead)"""
+
+    mapped: Optional[AdsConversioneventMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AdsMetadata]] = None
 
@@ -339,6 +377,7 @@ class AdsConversionevent(BaseModel):
                 "job_title",
                 "last_name",
                 "lead_identifier",
+                "mapped",
                 "metadata",
                 "name",
                 "occurred_at",

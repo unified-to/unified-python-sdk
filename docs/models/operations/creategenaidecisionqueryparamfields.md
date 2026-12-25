@@ -19,3 +19,4 @@ value = CreateGenaiDecisionQueryParamFields.MODEL_ID
 | `ANSWERS`     | answers       |
 | `TOKENS_USED` | tokens_used   |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

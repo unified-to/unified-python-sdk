@@ -32,3 +32,4 @@ value = PatchAtsApplicationQueryParamFields.ID
 | `ORIGINAL_SUBSTATUS` | original_substatus   |
 | `SUMMARY`            | summary              |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |

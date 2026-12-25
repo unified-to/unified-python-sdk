@@ -41,6 +41,7 @@ class GetComputeDeploymentQueryParamFields(str, Enum):
     ERROR = "error"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetComputeDeploymentRequestTypedDict(TypedDict):

@@ -21,3 +21,4 @@ value = ListCommerceAvailabilitiesQueryParamFields.LOCATION_ID
 | `STAFF_USER_ID` | staff_user_id   |
 | `METADATA`      | metadata        |
 | `RAW`           | raw             |
+| `MAPPED`        | mapped          |

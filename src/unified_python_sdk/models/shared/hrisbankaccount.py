@@ -5,8 +5,8 @@ from .hrismetadata import HrisMetadata, HrisMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -21,6 +21,38 @@ from unified_python_sdk.types.basemodel import current_filtered_dump
 class HrisBankaccountAccountType(str, Enum, metaclass=utils.OpenEnumMeta):
     CHECKING = "CHECKING"
     SAVINGS = "SAVINGS"
+
+
+class HrisBankaccount1TypedDict(TypedDict):
+    pass
+
+
+class HrisBankaccount1(BaseModel):
+    pass
+
+
+HrisBankaccount5TypedDict = TypeAliasType(
+    "HrisBankaccount5TypedDict", Union[HrisBankaccount1TypedDict, str, float, bool]
+)
+
+
+HrisBankaccount5 = TypeAliasType(
+    "HrisBankaccount5", Union[HrisBankaccount1, str, float, bool]
+)
+
+
+HrisBankaccountMappedTypedDict = TypeAliasType(
+    "HrisBankaccountMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HrisBankaccount5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HrisBankaccountMapped = TypeAliasType(
+    "HrisBankaccountMapped",
+    Union[Dict[str, Any], str, float, bool, List[HrisBankaccount5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class SplitType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -53,6 +85,8 @@ class HrisBankaccountTypedDict(TypedDict):
     id: NotRequired[str]
     is_primary: NotRequired[bool]
     r"""primary for direct deposit"""
+    mapped: NotRequired[HrisBankaccountMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[HrisMetadataTypedDict]]
     name: NotRequired[str]
     r"""account nickname (e.g. \"BoA Checking\")"""
@@ -105,6 +139,9 @@ class HrisBankaccount(BaseModel):
 
     is_primary: Optional[bool] = None
     r"""primary for direct deposit"""
+
+    mapped: Optional[HrisBankaccountMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[HrisMetadata]] = None
 
@@ -169,6 +206,7 @@ class HrisBankaccount(BaseModel):
                 "iban",
                 "id",
                 "is_primary",
+                "mapped",
                 "metadata",
                 "name",
                 "priority",

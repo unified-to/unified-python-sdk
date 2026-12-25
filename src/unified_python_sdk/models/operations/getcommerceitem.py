@@ -52,6 +52,7 @@ class GetCommerceItemQueryParamFields(str, Enum):
     LOCATION_ID = "location_id"
     DURATION = "duration"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetCommerceItemRequestTypedDict(TypedDict):

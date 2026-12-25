@@ -43,6 +43,7 @@ class GetHrisDeviceQueryParamFields(str, Enum):
     IS_MISSING = "is_missing"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetHrisDeviceRequestTypedDict(TypedDict):

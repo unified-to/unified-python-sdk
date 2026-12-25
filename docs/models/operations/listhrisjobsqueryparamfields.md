@@ -30,3 +30,4 @@ value = ListHrisJobsQueryParamFields.ID
 | `METADATA`        | metadata          |
 | `JOB_LEVEL`       | job_level         |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

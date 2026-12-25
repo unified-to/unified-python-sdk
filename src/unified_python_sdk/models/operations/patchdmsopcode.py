@@ -43,6 +43,7 @@ class PatchDmsOpcodeQueryParamFields(str, Enum):
     PARTS = "parts"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchDmsOpcodeRequestTypedDict(TypedDict):

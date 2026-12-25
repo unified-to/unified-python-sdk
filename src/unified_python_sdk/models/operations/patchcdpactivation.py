@@ -36,6 +36,7 @@ class PatchCdpActivationQueryParamFields(str, Enum):
     IS_ENABLED = "is_enabled"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchCdpActivationRequestTypedDict(TypedDict):

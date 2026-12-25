@@ -5,8 +5,8 @@ from .accountingmetadata import AccountingMetadata, AccountingMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -26,6 +26,39 @@ class AccountType(str, Enum, metaclass=utils.OpenEnumMeta):
     CREDIT_CARD = "CREDIT_CARD"
     LOAN = "LOAN"
     OTHER = "OTHER"
+
+
+class AccountingBankfeedaccount1TypedDict(TypedDict):
+    pass
+
+
+class AccountingBankfeedaccount1(BaseModel):
+    pass
+
+
+AccountingBankfeedaccount5TypedDict = TypeAliasType(
+    "AccountingBankfeedaccount5TypedDict",
+    Union[AccountingBankfeedaccount1TypedDict, str, float, bool],
+)
+
+
+AccountingBankfeedaccount5 = TypeAliasType(
+    "AccountingBankfeedaccount5", Union[AccountingBankfeedaccount1, str, float, bool]
+)
+
+
+AccountingBankfeedaccountMappedTypedDict = TypeAliasType(
+    "AccountingBankfeedaccountMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AccountingBankfeedaccount5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AccountingBankfeedaccountMapped = TypeAliasType(
+    "AccountingBankfeedaccountMapped",
+    Union[Dict[str, Any], str, float, bool, List[AccountingBankfeedaccount5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AccountingBankfeedaccountStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -55,6 +88,8 @@ class AccountingBankfeedaccountTypedDict(TypedDict):
     feed_start_at: NotRequired[datetime]
     r"""date the feed begins delivering transactions (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     id: NotRequired[str]
+    mapped: NotRequired[AccountingBankfeedaccountMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AccountingMetadataTypedDict]]
     name: NotRequired[str]
     r"""account nickname / source name"""
@@ -99,6 +134,9 @@ class AccountingBankfeedaccount(BaseModel):
     r"""date the feed begins delivering transactions (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     id: Optional[str] = None
+
+    mapped: Optional[AccountingBankfeedaccountMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AccountingMetadata]] = None
 
@@ -155,6 +193,7 @@ class AccountingBankfeedaccount(BaseModel):
                 "currency",
                 "feed_start_at",
                 "id",
+                "mapped",
                 "metadata",
                 "name",
                 "organization_id",

@@ -37,3 +37,4 @@ value = ListAnalyticsSessionsQueryParamFields.ID
 | `IS_CONVERSION`    | is_conversion      |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

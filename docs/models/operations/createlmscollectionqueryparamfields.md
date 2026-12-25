@@ -23,3 +23,4 @@ value = CreateLmsCollectionQueryParamFields.ID
 | `PARENT_ID`   | parent_id     |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

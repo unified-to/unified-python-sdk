@@ -8,8 +8,8 @@ from .adspromoted import AdsPromoted, AdsPromotedTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -46,6 +46,46 @@ class PropertyAdsReportMetricsCreativeHostingSource(
     HOSTED = "HOSTED"
     RICH_MEDIA = "RICH_MEDIA"
     PUBLISHER_HOSTED = "PUBLISHER_HOSTED"
+
+
+class PropertyAdsReportMetricsCreative1TypedDict(TypedDict):
+    pass
+
+
+class PropertyAdsReportMetricsCreative1(BaseModel):
+    pass
+
+
+PropertyAdsReportMetricsCreative5TypedDict = TypeAliasType(
+    "PropertyAdsReportMetricsCreative5TypedDict",
+    Union[PropertyAdsReportMetricsCreative1TypedDict, str, float, bool],
+)
+
+
+PropertyAdsReportMetricsCreative5 = TypeAliasType(
+    "PropertyAdsReportMetricsCreative5",
+    Union[PropertyAdsReportMetricsCreative1, str, float, bool],
+)
+
+
+PropertyAdsReportMetricsCreativeMappedTypedDict = TypeAliasType(
+    "PropertyAdsReportMetricsCreativeMappedTypedDict",
+    Union[
+        Dict[str, Any],
+        str,
+        float,
+        bool,
+        List[PropertyAdsReportMetricsCreative5TypedDict],
+    ],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PropertyAdsReportMetricsCreativeMapped = TypeAliasType(
+    "PropertyAdsReportMetricsCreativeMapped",
+    Union[Dict[str, Any], str, float, bool, List[PropertyAdsReportMetricsCreative5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PropertyAdsReportMetricsCreativeStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -92,6 +132,8 @@ class PropertyAdsReportMetricsCreativeTypedDict(TypedDict):
     labels: NotRequired[List[str]]
     link_url: NotRequired[str]
     r"""Destination URL for creatives with links"""
+    mapped: NotRequired[PropertyAdsReportMetricsCreativeMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AdsMetadataTypedDict]]
     name: NotRequired[str]
     r"""The creative's name"""
@@ -167,6 +209,9 @@ class PropertyAdsReportMetricsCreative(BaseModel):
 
     link_url: Optional[str] = None
     r"""Destination URL for creatives with links"""
+
+    mapped: Optional[PropertyAdsReportMetricsCreativeMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AdsMetadata]] = None
 
@@ -257,6 +302,7 @@ class PropertyAdsReportMetricsCreative(BaseModel):
                 "item_id",
                 "labels",
                 "link_url",
+                "mapped",
                 "metadata",
                 "name",
                 "organization_id",

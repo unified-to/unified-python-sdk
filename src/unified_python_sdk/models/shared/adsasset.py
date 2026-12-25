@@ -6,8 +6,8 @@ from .adsmetadata import AdsMetadata, AdsMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -17,6 +17,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AdsAsset1TypedDict(TypedDict):
+    pass
+
+
+class AdsAsset1(BaseModel):
+    pass
+
+
+AdsAsset5TypedDict = TypeAliasType(
+    "AdsAsset5TypedDict", Union[AdsAsset1TypedDict, str, float, bool]
+)
+
+
+AdsAsset5 = TypeAliasType("AdsAsset5", Union[AdsAsset1, str, float, bool])
+
+
+AdsAssetMappedTypedDict = TypeAliasType(
+    "AdsAssetMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AdsAsset5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AdsAssetMapped = TypeAliasType(
+    "AdsAssetMapped", Union[Dict[str, Any], str, float, bool, List[AdsAsset5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PriceQualifier(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -82,6 +111,8 @@ class AdsAssetTypedDict(TypedDict):
     r"""The discount is \"up to\" the percent or amount"""
     language: NotRequired[str]
     r"""PRICE, PROMOTION: BCP 47 language tag"""
+    mapped: NotRequired[AdsAssetMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AdsMetadataTypedDict]]
     mime_type: NotRequired[str]
     name: NotRequired[str]
@@ -162,6 +193,9 @@ class AdsAsset(BaseModel):
 
     language: Optional[str] = None
     r"""PRICE, PROMOTION: BCP 47 language tag"""
+
+    mapped: Optional[AdsAssetMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AdsMetadata]] = None
 
@@ -270,6 +304,7 @@ class AdsAsset(BaseModel):
                 "is_organization_level",
                 "is_promotion_up_to",
                 "language",
+                "mapped",
                 "metadata",
                 "mime_type",
                 "name",

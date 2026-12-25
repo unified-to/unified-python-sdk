@@ -7,8 +7,8 @@ from .lmstelephone import LmsTelephone, LmsTelephoneTypedDict
 from datetime import datetime
 import pydantic
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import Annotated, NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import Annotated, NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -16,6 +16,37 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class LmsInstructor1TypedDict(TypedDict):
+    pass
+
+
+class LmsInstructor1(BaseModel):
+    pass
+
+
+LmsInstructor5TypedDict = TypeAliasType(
+    "LmsInstructor5TypedDict", Union[LmsInstructor1TypedDict, str, float, bool]
+)
+
+
+LmsInstructor5 = TypeAliasType(
+    "LmsInstructor5", Union[LmsInstructor1, str, float, bool]
+)
+
+
+LmsInstructorMappedTypedDict = TypeAliasType(
+    "LmsInstructorMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[LmsInstructor5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+LmsInstructorMapped = TypeAliasType(
+    "LmsInstructorMapped", Union[Dict[str, Any], str, float, bool, List[LmsInstructor5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class LmsInstructorTypedDict(TypedDict):
@@ -28,6 +59,8 @@ class LmsInstructorTypedDict(TypedDict):
     id: NotRequired[str]
     image_url: NotRequired[str]
     last_name: NotRequired[str]
+    mapped: NotRequired[LmsInstructorMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[LmsMetadataTypedDict]]
     name: NotRequired[str]
     raw: NotRequired[Dict[str, Any]]
@@ -56,6 +89,9 @@ class LmsInstructor(BaseModel):
 
     last_name: Optional[str] = None
 
+    mapped: Optional[LmsInstructorMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     metadata: Optional[List[LmsMetadata]] = None
 
     name: Optional[str] = None
@@ -83,6 +119,7 @@ class LmsInstructor(BaseModel):
                 "id",
                 "image_url",
                 "last_name",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

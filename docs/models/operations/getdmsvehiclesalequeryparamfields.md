@@ -46,3 +46,4 @@ value = GetDmsVehiclesaleQueryParamFields.ID
 | `NOTES`                    | notes                      |
 | `METADATA`                 | metadata                   |
 | `RAW`                      | raw                        |
+| `MAPPED`                   | mapped                     |

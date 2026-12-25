@@ -45,6 +45,7 @@ class ListSocialPostsQueryParamFields(str, Enum):
     IS_AI_GENERATED = "is_ai_generated"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListSocialPostsRequestTypedDict(TypedDict):

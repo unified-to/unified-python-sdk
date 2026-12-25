@@ -5,8 +5,8 @@ from .accountingmetadata import AccountingMetadata, AccountingMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -23,6 +23,38 @@ class BillingType(str, Enum, metaclass=utils.OpenEnumMeta):
     TIME_AND_MATERIALS = "TIME_AND_MATERIALS"
     MILESTONE = "MILESTONE"
     NON_BILLABLE = "NON_BILLABLE"
+
+
+class AccountingProject1TypedDict(TypedDict):
+    pass
+
+
+class AccountingProject1(BaseModel):
+    pass
+
+
+AccountingProject5TypedDict = TypeAliasType(
+    "AccountingProject5TypedDict", Union[AccountingProject1TypedDict, str, float, bool]
+)
+
+
+AccountingProject5 = TypeAliasType(
+    "AccountingProject5", Union[AccountingProject1, str, float, bool]
+)
+
+
+AccountingProjectMappedTypedDict = TypeAliasType(
+    "AccountingProjectMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AccountingProject5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AccountingProjectMapped = TypeAliasType(
+    "AccountingProjectMapped",
+    Union[Dict[str, Any], str, float, bool, List[AccountingProject5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AccountingProjectStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -63,6 +95,8 @@ class AccountingProjectTypedDict(TypedDict):
     location_id: NotRequired[str]
     manager_user_id: NotRequired[str]
     r"""references a HRIS employee/user (reference to HrisEmployee)"""
+    mapped: NotRequired[AccountingProjectMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AccountingMetadataTypedDict]]
     minutes_logged: NotRequired[float]
     r"""integer minutes, not hours"""
@@ -133,6 +167,9 @@ class AccountingProject(BaseModel):
 
     manager_user_id: Optional[str] = None
     r"""references a HRIS employee/user (reference to HrisEmployee)"""
+
+    mapped: Optional[AccountingProjectMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AccountingMetadata]] = None
 
@@ -211,6 +248,7 @@ class AccountingProject(BaseModel):
                 "is_billable",
                 "location_id",
                 "manager_user_id",
+                "mapped",
                 "metadata",
                 "minutes_logged",
                 "minutes_to_be_invoiced",

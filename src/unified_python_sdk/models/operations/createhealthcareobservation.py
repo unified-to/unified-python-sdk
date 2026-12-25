@@ -46,6 +46,7 @@ class CreateHealthcareObservationQueryParamFields(str, Enum):
     NOTES = "notes"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateHealthcareObservationRequestTypedDict(TypedDict):

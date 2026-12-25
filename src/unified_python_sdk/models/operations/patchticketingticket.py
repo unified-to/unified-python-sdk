@@ -43,6 +43,7 @@ class PatchTicketingTicketQueryParamFields(str, Enum):
     METADATA = "metadata"
     ORIGINAL_STATUS = "original_status"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchTicketingTicketRequestTypedDict(TypedDict):

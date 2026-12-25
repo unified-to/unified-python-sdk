@@ -37,6 +37,7 @@ class CreatePrintingFileQueryParamFields(str, Enum):
     STATUS = "status"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreatePrintingFileRequestTypedDict(TypedDict):

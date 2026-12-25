@@ -44,6 +44,7 @@ class PatchPropertyProspectQueryParamFields(str, Enum):
     NOTES = "notes"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchPropertyProspectRequestTypedDict(TypedDict):

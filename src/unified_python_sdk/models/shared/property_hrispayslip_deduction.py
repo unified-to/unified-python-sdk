@@ -5,8 +5,8 @@ from .hrismetadata import HrisMetadata, HrisMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -64,6 +64,42 @@ class PropertyHrisPayslipDeductionGarnishmentType(
     OTHER = "OTHER"
 
 
+class PropertyHrisPayslipDeduction1TypedDict(TypedDict):
+    pass
+
+
+class PropertyHrisPayslipDeduction1(BaseModel):
+    pass
+
+
+PropertyHrisPayslipDeduction5TypedDict = TypeAliasType(
+    "PropertyHrisPayslipDeduction5TypedDict",
+    Union[PropertyHrisPayslipDeduction1TypedDict, str, float, bool],
+)
+
+
+PropertyHrisPayslipDeduction5 = TypeAliasType(
+    "PropertyHrisPayslipDeduction5",
+    Union[PropertyHrisPayslipDeduction1, str, float, bool],
+)
+
+
+PropertyHrisPayslipDeductionMappedTypedDict = TypeAliasType(
+    "PropertyHrisPayslipDeductionMappedTypedDict",
+    Union[
+        Dict[str, Any], str, float, bool, List[PropertyHrisPayslipDeduction5TypedDict]
+    ],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PropertyHrisPayslipDeductionMapped = TypeAliasType(
+    "PropertyHrisPayslipDeductionMapped",
+    Union[Dict[str, Any], str, float, bool, List[PropertyHrisPayslipDeduction5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class PropertyHrisPayslipDeductionType(str, Enum, metaclass=utils.OpenEnumMeta):
     FIXED = "FIXED"
     PERCENTAGE = "PERCENTAGE"
@@ -94,6 +130,8 @@ class PropertyHrisPayslipDeductionTypedDict(TypedDict):
     is_active: NotRequired[bool]
     loan_identifier: NotRequired[str]
     r"""the payroll system's identifier for the retirement-plan loan this deduction repays"""
+    mapped: NotRequired[PropertyHrisPayslipDeductionMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     max_amount: NotRequired[float]
     r"""annual maximum employee amount (always money)"""
     metadata: NotRequired[List[HrisMetadataTypedDict]]
@@ -147,6 +185,9 @@ class PropertyHrisPayslipDeduction(BaseModel):
 
     loan_identifier: Optional[str] = None
     r"""the payroll system's identifier for the retirement-plan loan this deduction repays"""
+
+    mapped: Optional[PropertyHrisPayslipDeductionMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     max_amount: Optional[float] = None
     r"""annual maximum employee amount (always money)"""
@@ -236,6 +277,7 @@ class PropertyHrisPayslipDeduction(BaseModel):
                 "id",
                 "is_active",
                 "loan_identifier",
+                "mapped",
                 "max_amount",
                 "metadata",
                 "notes",

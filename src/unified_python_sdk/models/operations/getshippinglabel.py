@@ -37,6 +37,7 @@ class GetShippingLabelQueryParamFields(str, Enum):
     SERVICE_CODE = "service_code"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetShippingLabelRequestTypedDict(TypedDict):

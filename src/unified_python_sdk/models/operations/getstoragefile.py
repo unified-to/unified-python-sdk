@@ -42,6 +42,7 @@ class GetStorageFileQueryParamFields(str, Enum):
     TAGS = "tags"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetStorageFileRequestTypedDict(TypedDict):

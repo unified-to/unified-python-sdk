@@ -38,6 +38,7 @@ class GetHealthcareReportQueryParamFields(str, Enum):
     ISSUED_AT = "issued_at"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetHealthcareReportRequestTypedDict(TypedDict):

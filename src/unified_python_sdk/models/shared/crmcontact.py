@@ -11,8 +11,8 @@ from .property_crmcontact_address import (
 from datetime import datetime
 import pydantic
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import Annotated, NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import Annotated, NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -20,6 +20,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class CrmContact1TypedDict(TypedDict):
+    pass
+
+
+class CrmContact1(BaseModel):
+    pass
+
+
+CrmContact5TypedDict = TypeAliasType(
+    "CrmContact5TypedDict", Union[CrmContact1TypedDict, str, float, bool]
+)
+
+
+CrmContact5 = TypeAliasType("CrmContact5", Union[CrmContact1, str, float, bool])
+
+
+CrmContactMappedTypedDict = TypeAliasType(
+    "CrmContactMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[CrmContact5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+CrmContactMapped = TypeAliasType(
+    "CrmContactMapped", Union[Dict[str, Any], str, float, bool, List[CrmContact5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class CrmContactTypedDict(TypedDict):
@@ -48,6 +77,8 @@ class CrmContactTypedDict(TypedDict):
     r"""The contact's last (family) name"""
     link_urls: NotRequired[List[str]]
     r"""Additional URLs associated with the contact e.g., LinkedIn, website, etc"""
+    mapped: NotRequired[CrmContactMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[CrmMetadataTypedDict]]
     name: NotRequired[str]
     r"""The name of the contact"""
@@ -104,6 +135,9 @@ class CrmContact(BaseModel):
     link_urls: Optional[List[str]] = None
     r"""Additional URLs associated with the contact e.g., LinkedIn, website, etc"""
 
+    mapped: Optional[CrmContactMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     metadata: Optional[List[CrmMetadata]] = None
 
     name: Optional[str] = None
@@ -144,6 +178,7 @@ class CrmContact(BaseModel):
                 "image_url",
                 "last_name",
                 "link_urls",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

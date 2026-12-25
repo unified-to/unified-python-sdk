@@ -3,8 +3,8 @@
 from __future__ import annotations
 from .genaicontent import GenaiContent, GenaiContentTypedDict
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -14,11 +14,42 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class GenaiPrompt1TypedDict(TypedDict):
+    pass
+
+
+class GenaiPrompt1(BaseModel):
+    pass
+
+
+GenaiPrompt5TypedDict = TypeAliasType(
+    "GenaiPrompt5TypedDict", Union[GenaiPrompt1TypedDict, str, float, bool]
+)
+
+
+GenaiPrompt5 = TypeAliasType("GenaiPrompt5", Union[GenaiPrompt1, str, float, bool])
+
+
+GenaiPromptMappedTypedDict = TypeAliasType(
+    "GenaiPromptMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[GenaiPrompt5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+GenaiPromptMapped = TypeAliasType(
+    "GenaiPromptMapped", Union[Dict[str, Any], str, float, bool, List[GenaiPrompt5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class GenaiPromptTypedDict(TypedDict):
     has_thread: NotRequired[bool]
     r"""Ask the LLM API to keep this conversation so that a later prompt can continue it with parent_id (eg. Anthropic message threads, which are kept for about 5 minutes)."""
     id: NotRequired[str]
     r"""The id of this prompt, returned by the LLM API. Send it as parent_id on the next prompt to continue the conversation."""
+    mapped: NotRequired[GenaiPromptMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     max_tokens: NotRequired[float]
     r"""a float between 0-1"""
     mcp_authorization_token: NotRequired[str]
@@ -47,6 +78,9 @@ class GenaiPrompt(BaseModel):
 
     id: Optional[str] = None
     r"""The id of this prompt, returned by the LLM API. Send it as parent_id on the next prompt to continue the conversation."""
+
+    mapped: Optional[GenaiPromptMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     max_tokens: Optional[float] = None
     r"""a float between 0-1"""
@@ -89,6 +123,7 @@ class GenaiPrompt(BaseModel):
             [
                 "has_thread",
                 "id",
+                "mapped",
                 "max_tokens",
                 "mcp_authorization_token",
                 "mcp_deferred_tools",

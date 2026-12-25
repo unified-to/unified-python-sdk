@@ -34,3 +34,4 @@ value = ListPropertyUnittypesQueryParamFields.ID
 | `AMENITIES`               | amenities                 |
 | `METADATA`                | metadata                  |
 | `RAW`                     | raw                       |
+| `MAPPED`                  | mapped                    |

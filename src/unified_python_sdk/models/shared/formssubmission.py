@@ -5,8 +5,8 @@ from .formanswer import FormAnswer, FormAnswerTypedDict
 from .formsmetadata import FormsMetadata, FormsMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -16,12 +16,46 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class FormsSubmission1TypedDict(TypedDict):
+    pass
+
+
+class FormsSubmission1(BaseModel):
+    pass
+
+
+FormsSubmission5TypedDict = TypeAliasType(
+    "FormsSubmission5TypedDict", Union[FormsSubmission1TypedDict, str, float, bool]
+)
+
+
+FormsSubmission5 = TypeAliasType(
+    "FormsSubmission5", Union[FormsSubmission1, str, float, bool]
+)
+
+
+FormsSubmissionMappedTypedDict = TypeAliasType(
+    "FormsSubmissionMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[FormsSubmission5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+FormsSubmissionMapped = TypeAliasType(
+    "FormsSubmissionMapped",
+    Union[Dict[str, Any], str, float, bool, List[FormsSubmission5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class FormsSubmissionTypedDict(TypedDict):
     answers: List[FormAnswerTypedDict]
     form_id: str
     created_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     id: NotRequired[str]
+    mapped: NotRequired[FormsSubmissionMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[FormsMetadataTypedDict]]
     raw: NotRequired[Dict[str, Any]]
     respondent_email: NotRequired[str]
@@ -39,6 +73,9 @@ class FormsSubmission(BaseModel):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     id: Optional[str] = None
+
+    mapped: Optional[FormsSubmissionMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[FormsMetadata]] = None
 
@@ -60,6 +97,7 @@ class FormsSubmission(BaseModel):
             [
                 "created_at",
                 "id",
+                "mapped",
                 "metadata",
                 "raw",
                 "respondent_email",

@@ -49,3 +49,4 @@ value = CreateAccountingSalesorderQueryParamFields.ID
 | `PAID_AMOUNT`           | paid_amount             |
 | `BALANCE_AMOUNT`        | balance_amount          |
 | `RAW`                   | raw                     |
+| `MAPPED`                | mapped                  |

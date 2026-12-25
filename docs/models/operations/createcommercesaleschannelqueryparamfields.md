@@ -22,3 +22,4 @@ value = CreateCommerceSaleschannelQueryParamFields.ID
 | `COLLECTIONS` | collections   |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

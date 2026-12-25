@@ -8,8 +8,8 @@ from .property_analyticsevent_metadata import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -40,6 +40,38 @@ class EventType(str, Enum, metaclass=utils.OpenEnumMeta):
     CUSTOM = "CUSTOM"
 
 
+class AnalyticsEvent1TypedDict(TypedDict):
+    pass
+
+
+class AnalyticsEvent1(BaseModel):
+    pass
+
+
+AnalyticsEvent5TypedDict = TypeAliasType(
+    "AnalyticsEvent5TypedDict", Union[AnalyticsEvent1TypedDict, str, float, bool]
+)
+
+
+AnalyticsEvent5 = TypeAliasType(
+    "AnalyticsEvent5", Union[AnalyticsEvent1, str, float, bool]
+)
+
+
+AnalyticsEventMappedTypedDict = TypeAliasType(
+    "AnalyticsEventMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AnalyticsEvent5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AnalyticsEventMapped = TypeAliasType(
+    "AnalyticsEventMapped",
+    Union[Dict[str, Any], str, float, bool, List[AnalyticsEvent5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class AnalyticsEventTypedDict(TypedDict):
     browser: NotRequired[str]
     city: NotRequired[str]
@@ -51,6 +83,8 @@ class AnalyticsEventTypedDict(TypedDict):
     device: NotRequired[str]
     event_type: NotRequired[EventType]
     id: NotRequired[str]
+    mapped: NotRequired[AnalyticsEventMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[Dict[str, PropertyAnalyticsEventMetadataTypedDict]]
     name: NotRequired[str]
     os: NotRequired[str]
@@ -94,6 +128,9 @@ class AnalyticsEvent(BaseModel):
     event_type: Optional[EventType] = None
 
     id: Optional[str] = None
+
+    mapped: Optional[AnalyticsEventMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[Dict[str, PropertyAnalyticsEventMetadata]] = None
 
@@ -160,6 +197,7 @@ class AnalyticsEvent(BaseModel):
                 "device",
                 "event_type",
                 "id",
+                "mapped",
                 "metadata",
                 "name",
                 "os",

@@ -15,8 +15,8 @@ from .property_accountingsalesreceipt_shipping_address import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -26,6 +26,39 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AccountingSalesreceipt1TypedDict(TypedDict):
+    pass
+
+
+class AccountingSalesreceipt1(BaseModel):
+    pass
+
+
+AccountingSalesreceipt5TypedDict = TypeAliasType(
+    "AccountingSalesreceipt5TypedDict",
+    Union[AccountingSalesreceipt1TypedDict, str, float, bool],
+)
+
+
+AccountingSalesreceipt5 = TypeAliasType(
+    "AccountingSalesreceipt5", Union[AccountingSalesreceipt1, str, float, bool]
+)
+
+
+AccountingSalesreceiptMappedTypedDict = TypeAliasType(
+    "AccountingSalesreceiptMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AccountingSalesreceipt5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AccountingSalesreceiptMapped = TypeAliasType(
+    "AccountingSalesreceiptMapped",
+    Union[Dict[str, Any], str, float, bool, List[AccountingSalesreceipt5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AccountingSalesreceiptStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -52,6 +85,8 @@ class AccountingSalesreceiptTypedDict(TypedDict):
     id: NotRequired[str]
     is_inclusive_of_tax: NotRequired[bool]
     lineitems: NotRequired[List[AccountingLineitemTypedDict]]
+    mapped: NotRequired[AccountingSalesreceiptMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AccountingMetadataTypedDict]]
     notes: NotRequired[str]
     organization_id: NotRequired[str]
@@ -102,6 +137,9 @@ class AccountingSalesreceipt(BaseModel):
     is_inclusive_of_tax: Optional[bool] = None
 
     lineitems: Optional[List[AccountingLineitem]] = None
+
+    mapped: Optional[AccountingSalesreceiptMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AccountingMetadata]] = None
 
@@ -164,6 +202,7 @@ class AccountingSalesreceipt(BaseModel):
                 "id",
                 "is_inclusive_of_tax",
                 "lineitems",
+                "mapped",
                 "metadata",
                 "notes",
                 "organization_id",

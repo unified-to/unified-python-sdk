@@ -42,6 +42,7 @@ class UpdateAccountingTaxrateQueryParamFields(str, Enum):
     COUNTRY = "country"
     REGION = "region"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class UpdateAccountingTaxrateRequestTypedDict(TypedDict):

@@ -21,3 +21,4 @@ value = UpdateUcCommentQueryParamFields.ID
 | `CALL_ID`    | call_id      |
 | `METADATA`   | metadata     |
 | `RAW`        | raw          |
+| `MAPPED`     | mapped       |

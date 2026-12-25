@@ -24,3 +24,4 @@ value = ListPrintingTemplatesQueryParamFields.ID
 | `PLACEMENTS`          | placements            |
 | `METADATA`            | metadata              |
 | `RAW`                 | raw                   |
+| `MAPPED`              | mapped                |

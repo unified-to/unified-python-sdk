@@ -46,6 +46,7 @@ class PatchQmsAuditQueryParamFields(str, Enum):
     URL = "url"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchQmsAuditRequestTypedDict(TypedDict):

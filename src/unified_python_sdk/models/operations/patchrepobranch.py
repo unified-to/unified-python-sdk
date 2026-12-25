@@ -30,6 +30,7 @@ class PatchRepoBranchQueryParamFields(str, Enum):
     REPO_ID = "repo_id"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchRepoBranchRequestTypedDict(TypedDict):

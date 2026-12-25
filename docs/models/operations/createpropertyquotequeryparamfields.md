@@ -29,3 +29,4 @@ value = CreatePropertyQuoteQueryParamFields.ID
 | `LINE_ITEMS`     | line_items       |
 | `RATEPLAN_ID`    | rateplan_id      |
 | `RAW`            | raw              |
+| `MAPPED`         | mapped           |

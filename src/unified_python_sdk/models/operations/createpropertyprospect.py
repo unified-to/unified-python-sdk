@@ -44,6 +44,7 @@ class CreatePropertyProspectQueryParamFields(str, Enum):
     NOTES = "notes"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreatePropertyProspectRequestTypedDict(TypedDict):

@@ -6,8 +6,8 @@ from .healthcaremetadata import HealthcareMetadata, HealthcareMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -17,6 +17,39 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class HealthcareImmunization1TypedDict(TypedDict):
+    pass
+
+
+class HealthcareImmunization1(BaseModel):
+    pass
+
+
+HealthcareImmunization5TypedDict = TypeAliasType(
+    "HealthcareImmunization5TypedDict",
+    Union[HealthcareImmunization1TypedDict, str, float, bool],
+)
+
+
+HealthcareImmunization5 = TypeAliasType(
+    "HealthcareImmunization5", Union[HealthcareImmunization1, str, float, bool]
+)
+
+
+HealthcareImmunizationMappedTypedDict = TypeAliasType(
+    "HealthcareImmunizationMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HealthcareImmunization5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HealthcareImmunizationMapped = TypeAliasType(
+    "HealthcareImmunizationMapped",
+    Union[Dict[str, Any], str, float, bool, List[HealthcareImmunization5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class HealthcareImmunizationStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -45,6 +78,8 @@ class HealthcareImmunizationTypedDict(TypedDict):
     r"""Where the vaccine was administered"""
     lot_number: NotRequired[str]
     r"""Vaccine lot number"""
+    mapped: NotRequired[HealthcareImmunizationMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[HealthcareMetadataTypedDict]]
     r"""Custom field values"""
     name: NotRequired[str]
@@ -87,6 +122,9 @@ class HealthcareImmunization(BaseModel):
 
     lot_number: Optional[str] = None
     r"""Vaccine lot number"""
+
+    mapped: Optional[HealthcareImmunizationMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[HealthcareMetadata]] = None
     r"""Custom field values"""
@@ -136,6 +174,7 @@ class HealthcareImmunization(BaseModel):
                 "id",
                 "location_id",
                 "lot_number",
+                "mapped",
                 "metadata",
                 "name",
                 "notes",

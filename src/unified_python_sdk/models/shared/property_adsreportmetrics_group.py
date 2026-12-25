@@ -28,8 +28,8 @@ from .property_adsreportmetrics_group_targeting import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -157,6 +157,42 @@ class PropertyAdsReportMetricsGroupEffectiveStatus(
     REMOVED = "REMOVED"
 
 
+class PropertyAdsReportMetricsGroup1TypedDict(TypedDict):
+    pass
+
+
+class PropertyAdsReportMetricsGroup1(BaseModel):
+    pass
+
+
+PropertyAdsReportMetricsGroup5TypedDict = TypeAliasType(
+    "PropertyAdsReportMetricsGroup5TypedDict",
+    Union[PropertyAdsReportMetricsGroup1TypedDict, str, float, bool],
+)
+
+
+PropertyAdsReportMetricsGroup5 = TypeAliasType(
+    "PropertyAdsReportMetricsGroup5",
+    Union[PropertyAdsReportMetricsGroup1, str, float, bool],
+)
+
+
+PropertyAdsReportMetricsGroupMappedTypedDict = TypeAliasType(
+    "PropertyAdsReportMetricsGroupMappedTypedDict",
+    Union[
+        Dict[str, Any], str, float, bool, List[PropertyAdsReportMetricsGroup5TypedDict]
+    ],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PropertyAdsReportMetricsGroupMapped = TypeAliasType(
+    "PropertyAdsReportMetricsGroupMapped",
+    Union[Dict[str, Any], str, float, bool, List[PropertyAdsReportMetricsGroup5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class PropertyAdsReportMetricsGroupOptimizationGoal(
     str, Enum, metaclass=utils.OpenEnumMeta
 ):
@@ -253,6 +289,8 @@ class PropertyAdsReportMetricsGroupTypedDict(TypedDict):
     insertionorder_id: NotRequired[str]
     language_locale: NotRequired[str]
     r"""Language + region, ISO 639-1 with region (e.g. en-US); LinkedIn locale"""
+    mapped: NotRequired[PropertyAdsReportMetricsGroupMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AdsMetadataTypedDict]]
     name: NotRequired[str]
     r"""The ad group's name"""
@@ -349,6 +387,9 @@ class PropertyAdsReportMetricsGroup(BaseModel):
 
     language_locale: Optional[str] = None
     r"""Language + region, ISO 639-1 with region (e.g. en-US); LinkedIn locale"""
+
+    mapped: Optional[PropertyAdsReportMetricsGroupMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AdsMetadata]] = None
 
@@ -529,6 +570,7 @@ class PropertyAdsReportMetricsGroup(BaseModel):
                 "id",
                 "insertionorder_id",
                 "language_locale",
+                "mapped",
                 "metadata",
                 "name",
                 "optimization_goal",

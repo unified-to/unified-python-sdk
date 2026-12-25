@@ -5,8 +5,8 @@ from .computemetadata import ComputeMetadata, ComputeMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class ComputeKey1TypedDict(TypedDict):
+    pass
+
+
+class ComputeKey1(BaseModel):
+    pass
+
+
+ComputeKey5TypedDict = TypeAliasType(
+    "ComputeKey5TypedDict", Union[ComputeKey1TypedDict, str, float, bool]
+)
+
+
+ComputeKey5 = TypeAliasType("ComputeKey5", Union[ComputeKey1, str, float, bool])
+
+
+ComputeKeyMappedTypedDict = TypeAliasType(
+    "ComputeKeyMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[ComputeKey5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+ComputeKeyMapped = TypeAliasType(
+    "ComputeKeyMapped", Union[Dict[str, Any], str, float, bool, List[ComputeKey5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class ComputeKeyType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -38,6 +67,8 @@ class ComputeKeyTypedDict(TypedDict):
     r"""Unique identifier for the key"""
     instance_id: NotRequired[str]
     r"""The instance this key is scoped to, for per-instance keys"""
+    mapped: NotRequired[ComputeKeyMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[ComputeMetadataTypedDict]]
     name: NotRequired[str]
     r"""Display name of the key"""
@@ -74,6 +105,9 @@ class ComputeKey(BaseModel):
 
     instance_id: Optional[str] = None
     r"""The instance this key is scoped to, for per-instance keys"""
+
+    mapped: Optional[ComputeKeyMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[ComputeMetadata]] = None
 
@@ -125,6 +159,7 @@ class ComputeKey(BaseModel):
                 "fingerprint",
                 "id",
                 "instance_id",
+                "mapped",
                 "metadata",
                 "name",
                 "private_key",

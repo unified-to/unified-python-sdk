@@ -29,3 +29,4 @@ value = CreateAdsInsertionorderQueryParamFields.ID
 | `REFERENCE`       | reference         |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

@@ -5,8 +5,8 @@ from .marketingmetadata import MarketingMetadata, MarketingMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class MarketingCampaign1TypedDict(TypedDict):
+    pass
+
+
+class MarketingCampaign1(BaseModel):
+    pass
+
+
+MarketingCampaign5TypedDict = TypeAliasType(
+    "MarketingCampaign5TypedDict", Union[MarketingCampaign1TypedDict, str, float, bool]
+)
+
+
+MarketingCampaign5 = TypeAliasType(
+    "MarketingCampaign5", Union[MarketingCampaign1, str, float, bool]
+)
+
+
+MarketingCampaignMappedTypedDict = TypeAliasType(
+    "MarketingCampaignMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[MarketingCampaign5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+MarketingCampaignMapped = TypeAliasType(
+    "MarketingCampaignMapped",
+    Union[Dict[str, Any], str, float, bool, List[MarketingCampaign5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class MarketingCampaignStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -42,6 +74,8 @@ class MarketingCampaignTypedDict(TypedDict):
     r"""Unique identifier for the campaign"""
     list_ids: NotRequired[List[str]]
     r"""Associated listaudience IDs"""
+    mapped: NotRequired[MarketingCampaignMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[MarketingMetadataTypedDict]]
     name: NotRequired[str]
     r"""Campaign nametitle"""
@@ -78,6 +112,9 @@ class MarketingCampaign(BaseModel):
 
     list_ids: Optional[List[str]] = None
     r"""Associated listaudience IDs"""
+
+    mapped: Optional[MarketingCampaignMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[MarketingMetadata]] = None
 
@@ -129,6 +166,7 @@ class MarketingCampaign(BaseModel):
                 "from_name",
                 "id",
                 "list_ids",
+                "mapped",
                 "metadata",
                 "name",
                 "preview_text",

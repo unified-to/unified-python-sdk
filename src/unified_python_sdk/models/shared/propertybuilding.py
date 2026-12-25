@@ -11,8 +11,8 @@ from .propertytelephone import PropertyTelephone, PropertyTelephoneTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -22,6 +22,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PropertyBuilding1TypedDict(TypedDict):
+    pass
+
+
+class PropertyBuilding1(BaseModel):
+    pass
+
+
+PropertyBuilding5TypedDict = TypeAliasType(
+    "PropertyBuilding5TypedDict", Union[PropertyBuilding1TypedDict, str, float, bool]
+)
+
+
+PropertyBuilding5 = TypeAliasType(
+    "PropertyBuilding5", Union[PropertyBuilding1, str, float, bool]
+)
+
+
+PropertyBuildingMappedTypedDict = TypeAliasType(
+    "PropertyBuildingMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PropertyBuilding5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PropertyBuildingMapped = TypeAliasType(
+    "PropertyBuildingMapped",
+    Union[Dict[str, Any], str, float, bool, List[PropertyBuilding5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PropertyBuildingType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -58,6 +90,8 @@ class PropertyBuildingTypedDict(TypedDict):
     r"""latitude of the building"""
     longitude: NotRequired[float]
     r"""longitude of the building"""
+    mapped: NotRequired[PropertyBuildingMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[PropertyMetadataTypedDict]]
     r"""custom field values"""
     name: NotRequired[str]
@@ -107,6 +141,9 @@ class PropertyBuilding(BaseModel):
 
     longitude: Optional[float] = None
     r"""longitude of the building"""
+
+    mapped: Optional[PropertyBuildingMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[PropertyMetadata]] = None
     r"""custom field values"""
@@ -163,6 +200,7 @@ class PropertyBuilding(BaseModel):
                 "is_active",
                 "latitude",
                 "longitude",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

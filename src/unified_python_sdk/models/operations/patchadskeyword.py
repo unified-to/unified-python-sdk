@@ -43,6 +43,7 @@ class PatchAdsKeywordQueryParamFields(str, Enum):
     FINAL_URL = "final_url"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchAdsKeywordRequestTypedDict(TypedDict):

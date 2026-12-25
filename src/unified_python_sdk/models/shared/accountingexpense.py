@@ -8,8 +8,8 @@ from .accountingreference import AccountingReference, AccountingReferenceTypedDi
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -19,6 +19,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AccountingExpense1TypedDict(TypedDict):
+    pass
+
+
+class AccountingExpense1(BaseModel):
+    pass
+
+
+AccountingExpense5TypedDict = TypeAliasType(
+    "AccountingExpense5TypedDict", Union[AccountingExpense1TypedDict, str, float, bool]
+)
+
+
+AccountingExpense5 = TypeAliasType(
+    "AccountingExpense5", Union[AccountingExpense1, str, float, bool]
+)
+
+
+AccountingExpenseMappedTypedDict = TypeAliasType(
+    "AccountingExpenseMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AccountingExpense5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AccountingExpenseMapped = TypeAliasType(
+    "AccountingExpenseMapped",
+    Union[Dict[str, Any], str, float, bool, List[AccountingExpense5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AccountingExpenseStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -58,6 +90,8 @@ class AccountingExpenseTypedDict(TypedDict):
     external_number: NotRequired[str]
     id: NotRequired[str]
     lineitems: NotRequired[List[AccountingLineitemTypedDict]]
+    mapped: NotRequired[AccountingExpenseMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AccountingMetadataTypedDict]]
     name: NotRequired[str]
     organization_id: NotRequired[str]
@@ -117,6 +151,9 @@ class AccountingExpense(BaseModel):
     id: Optional[str] = None
 
     lineitems: Optional[List[AccountingLineitem]] = None
+
+    mapped: Optional[AccountingExpenseMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AccountingMetadata]] = None
 
@@ -197,6 +234,7 @@ class AccountingExpense(BaseModel):
                 "external_number",
                 "id",
                 "lineitems",
+                "mapped",
                 "metadata",
                 "name",
                 "organization_id",

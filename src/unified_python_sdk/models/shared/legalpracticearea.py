@@ -5,8 +5,8 @@ from .legalmetadata import LegalMetadata, LegalMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class LegalPracticearea1TypedDict(TypedDict):
+    pass
+
+
+class LegalPracticearea1(BaseModel):
+    pass
+
+
+LegalPracticearea5TypedDict = TypeAliasType(
+    "LegalPracticearea5TypedDict", Union[LegalPracticearea1TypedDict, str, float, bool]
+)
+
+
+LegalPracticearea5 = TypeAliasType(
+    "LegalPracticearea5", Union[LegalPracticearea1, str, float, bool]
+)
+
+
+LegalPracticeareaMappedTypedDict = TypeAliasType(
+    "LegalPracticeareaMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[LegalPracticearea5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+LegalPracticeareaMapped = TypeAliasType(
+    "LegalPracticeareaMapped",
+    Union[Dict[str, Any], str, float, bool, List[LegalPracticearea5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class LegalPracticeareaType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -90,6 +122,8 @@ class LegalPracticeareaTypedDict(TypedDict):
     r"""unique identifier for the practice area"""
     is_active: NotRequired[bool]
     r"""whether the practice area is active"""
+    mapped: NotRequired[LegalPracticeareaMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[LegalMetadataTypedDict]]
     r"""custom field values"""
     name: NotRequired[str]
@@ -114,6 +148,9 @@ class LegalPracticearea(BaseModel):
 
     is_active: Optional[bool] = None
     r"""whether the practice area is active"""
+
+    mapped: Optional[LegalPracticeareaMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[LegalMetadata]] = None
     r"""custom field values"""
@@ -150,6 +187,7 @@ class LegalPracticearea(BaseModel):
                 "created_at",
                 "id",
                 "is_active",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

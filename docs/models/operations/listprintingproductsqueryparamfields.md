@@ -30,3 +30,4 @@ value = ListPrintingProductsQueryParamFields.ID
 | `VARIANTS`        | variants          |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

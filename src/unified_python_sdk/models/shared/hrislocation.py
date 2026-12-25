@@ -9,8 +9,8 @@ from .property_hrislocation_address import (
 )
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -18,6 +18,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class HrisLocation1TypedDict(TypedDict):
+    pass
+
+
+class HrisLocation1(BaseModel):
+    pass
+
+
+HrisLocation5TypedDict = TypeAliasType(
+    "HrisLocation5TypedDict", Union[HrisLocation1TypedDict, str, float, bool]
+)
+
+
+HrisLocation5 = TypeAliasType("HrisLocation5", Union[HrisLocation1, str, float, bool])
+
+
+HrisLocationMappedTypedDict = TypeAliasType(
+    "HrisLocationMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HrisLocation5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HrisLocationMapped = TypeAliasType(
+    "HrisLocationMapped", Union[Dict[str, Any], str, float, bool, List[HrisLocation5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class HrisLocationTypedDict(TypedDict):
@@ -34,6 +63,8 @@ class HrisLocationTypedDict(TypedDict):
     is_hq: NotRequired[bool]
     r"""if this location is the headquarters of the company"""
     language_locale: NotRequired[str]
+    mapped: NotRequired[HrisLocationMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[HrisMetadataTypedDict]]
     name: NotRequired[str]
     r"""The name of the location"""
@@ -69,6 +100,9 @@ class HrisLocation(BaseModel):
 
     language_locale: Optional[str] = None
 
+    mapped: Optional[HrisLocationMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     metadata: Optional[List[HrisMetadata]] = None
 
     name: Optional[str] = None
@@ -102,6 +136,7 @@ class HrisLocation(BaseModel):
                 "is_active",
                 "is_hq",
                 "language_locale",
+                "mapped",
                 "metadata",
                 "name",
                 "parent_id",

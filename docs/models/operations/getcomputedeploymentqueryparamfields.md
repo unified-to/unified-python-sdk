@@ -30,3 +30,4 @@ value = GetComputeDeploymentQueryParamFields.ID
 | `ERROR`             | error               |
 | `METADATA`          | metadata            |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

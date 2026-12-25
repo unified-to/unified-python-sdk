@@ -13,8 +13,8 @@ from .property_printingquote_shipping_address import (
 )
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -22,6 +22,37 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PrintingQuote1TypedDict(TypedDict):
+    pass
+
+
+class PrintingQuote1(BaseModel):
+    pass
+
+
+PrintingQuote5TypedDict = TypeAliasType(
+    "PrintingQuote5TypedDict", Union[PrintingQuote1TypedDict, str, float, bool]
+)
+
+
+PrintingQuote5 = TypeAliasType(
+    "PrintingQuote5", Union[PrintingQuote1, str, float, bool]
+)
+
+
+PrintingQuoteMappedTypedDict = TypeAliasType(
+    "PrintingQuoteMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PrintingQuote5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PrintingQuoteMapped = TypeAliasType(
+    "PrintingQuoteMapped", Union[Dict[str, Any], str, float, bool, List[PrintingQuote5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PrintingQuoteTypedDict(TypedDict):
@@ -34,6 +65,8 @@ class PrintingQuoteTypedDict(TypedDict):
     discount_amount: NotRequired[float]
     id: NotRequired[str]
     lineitems: NotRequired[List[PrintingLineitemTypedDict]]
+    mapped: NotRequired[PrintingQuoteMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[PrintingMetadataTypedDict]]
     raw: NotRequired[Dict[str, Any]]
     r"""Raw data from integration"""
@@ -69,6 +102,9 @@ class PrintingQuote(BaseModel):
     id: Optional[str] = None
 
     lineitems: Optional[List[PrintingLineitem]] = None
+
+    mapped: Optional[PrintingQuoteMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[PrintingMetadata]] = None
 
@@ -111,6 +147,7 @@ class PrintingQuote(BaseModel):
                 "discount_amount",
                 "id",
                 "lineitems",
+                "mapped",
                 "metadata",
                 "raw",
                 "shipping_address",

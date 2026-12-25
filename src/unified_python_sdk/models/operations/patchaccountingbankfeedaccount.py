@@ -42,6 +42,7 @@ class PatchAccountingBankfeedaccountQueryParamFields(str, Enum):
     STATUS = "status"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchAccountingBankfeedaccountRequestTypedDict(TypedDict):

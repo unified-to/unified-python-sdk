@@ -33,6 +33,7 @@ class ListTaskCommentsQueryParamFields(str, Enum):
     HAS_CHILDREN = "has_children"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListTaskCommentsRequestTypedDict(TypedDict):

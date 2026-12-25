@@ -49,6 +49,7 @@ class GetQmsIssueQueryParamFields(str, Enum):
     URL = "url"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetQmsIssueRequestTypedDict(TypedDict):

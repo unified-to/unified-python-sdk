@@ -33,6 +33,7 @@ class GetRepoRepositoryQueryParamFields(str, Enum):
     ORG_ID = "org_id"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetRepoRepositoryRequestTypedDict(TypedDict):

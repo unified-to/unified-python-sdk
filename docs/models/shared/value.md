@@ -29,9 +29,9 @@ value: float = /* values here */
 value: bool = /* values here */
 ```
 
-### `List[shared.AccountingMetadata5]`
+### `List[shared.AccountingMetadataSchemas5]`
 
 ```python
-value: List[shared.AccountingMetadata5] = /* values here */
+value: List[shared.AccountingMetadataSchemas5] = /* values here */
 ```
 

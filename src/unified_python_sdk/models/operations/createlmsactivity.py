@@ -37,6 +37,7 @@ class CreateLmsActivityQueryParamFields(str, Enum):
     COMPLETED_AT = "completed_at"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateLmsActivityRequestTypedDict(TypedDict):

@@ -50,6 +50,7 @@ class GetHrisPayslipQueryParamFields(str, Enum):
     YTD_HOURS = "ytd_hours"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetHrisPayslipRequestTypedDict(TypedDict):

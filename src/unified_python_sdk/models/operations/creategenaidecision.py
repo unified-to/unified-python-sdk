@@ -29,6 +29,7 @@ class CreateGenaiDecisionQueryParamFields(str, Enum):
     ANSWERS = "answers"
     TOKENS_USED = "tokens_used"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateGenaiDecisionRequestTypedDict(TypedDict):

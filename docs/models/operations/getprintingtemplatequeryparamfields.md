@@ -24,3 +24,4 @@ value = GetPrintingTemplateQueryParamFields.ID
 | `PLACEMENTS`          | placements            |
 | `METADATA`            | metadata              |
 | `RAW`                 | raw                   |
+| `MAPPED`              | mapped                |

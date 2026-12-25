@@ -5,8 +5,8 @@ from .hrismetadata import HrisMetadata, HrisMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -73,6 +73,35 @@ class DetailType(str, Enum, metaclass=utils.OpenEnumMeta):
     EARNING_TAXABLE_BENEFIT = "EARNING_TAXABLE_BENEFIT"
 
 
+class HrisPaycode1TypedDict(TypedDict):
+    pass
+
+
+class HrisPaycode1(BaseModel):
+    pass
+
+
+HrisPaycode5TypedDict = TypeAliasType(
+    "HrisPaycode5TypedDict", Union[HrisPaycode1TypedDict, str, float, bool]
+)
+
+
+HrisPaycode5 = TypeAliasType("HrisPaycode5", Union[HrisPaycode1, str, float, bool])
+
+
+HrisPaycodeMappedTypedDict = TypeAliasType(
+    "HrisPaycodeMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HrisPaycode5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HrisPaycodeMapped = TypeAliasType(
+    "HrisPaycodeMapped", Union[Dict[str, Any], str, float, bool, List[HrisPaycode5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class HrisPaycodeType(str, Enum, metaclass=utils.OpenEnumMeta):
     EARNING = "EARNING"
     DEDUCTION = "DEDUCTION"
@@ -97,6 +126,8 @@ class HrisPaycodeTypedDict(TypedDict):
     is_pre_tax: NotRequired[bool]
     is_retirement_eligible: NotRequired[bool]
     r"""true when earnings under this code count as retirement-plan compensation"""
+    mapped: NotRequired[HrisPaycodeMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[HrisMetadataTypedDict]]
     name: NotRequired[str]
     raw: NotRequired[Dict[str, Any]]
@@ -130,6 +161,9 @@ class HrisPaycode(BaseModel):
 
     is_retirement_eligible: Optional[bool] = None
     r"""true when earnings under this code count as retirement-plan compensation"""
+
+    mapped: Optional[HrisPaycodeMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[HrisMetadata]] = None
 
@@ -177,6 +211,7 @@ class HrisPaycode(BaseModel):
                 "is_employer",
                 "is_pre_tax",
                 "is_retirement_eligible",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

@@ -22,4 +22,5 @@ value = CreateGenaiEmbeddingQueryParamFields.MODEL_ID
 | `EMBEDDINGS`      | embeddings        |
 | `TOKENS_USED`     | tokens_used       |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |
 | `ID`              | id                |

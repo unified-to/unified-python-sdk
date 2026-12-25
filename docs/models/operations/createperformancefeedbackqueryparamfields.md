@@ -24,3 +24,4 @@ value = CreatePerformanceFeedbackQueryParamFields.ID
 | `IS_VISIBLE`     | is_visible       |
 | `METADATA`       | metadata         |
 | `RAW`            | raw              |
+| `MAPPED`         | mapped           |

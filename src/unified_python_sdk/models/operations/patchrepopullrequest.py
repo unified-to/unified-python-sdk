@@ -38,6 +38,7 @@ class PatchRepoPullrequestQueryParamFields(str, Enum):
     COMMIT_IDS = "commit_ids"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchRepoPullrequestRequestTypedDict(TypedDict):

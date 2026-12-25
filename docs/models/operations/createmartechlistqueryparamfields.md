@@ -31,3 +31,4 @@ value = CreateMartechListQueryParamFields.ID
 | `SENDER_PHONE`   | sender_phone     |
 | `METADATA`       | metadata         |
 | `RAW`            | raw              |
+| `MAPPED`         | mapped           |

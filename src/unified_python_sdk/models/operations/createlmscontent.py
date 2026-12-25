@@ -48,6 +48,7 @@ class CreateLmsContentQueryParamFields(str, Enum):
     PUBLISHED_AT = "published_at"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateLmsContentRequestTypedDict(TypedDict):

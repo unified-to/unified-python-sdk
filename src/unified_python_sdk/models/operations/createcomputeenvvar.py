@@ -33,6 +33,7 @@ class CreateComputeEnvvarQueryParamFields(str, Enum):
     IS_SECRET = "is_secret"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateComputeEnvvarRequestTypedDict(TypedDict):

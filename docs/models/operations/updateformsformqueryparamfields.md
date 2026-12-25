@@ -29,3 +29,4 @@ value = UpdateFormsFormQueryParamFields.ID
 | `CONFIRMATION_REDIRECT_URL` | confirmation_redirect_url   |
 | `METADATA`                  | metadata                    |
 | `RAW`                       | raw                         |
+| `MAPPED`                    | mapped                      |

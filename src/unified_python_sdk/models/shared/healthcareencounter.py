@@ -6,8 +6,8 @@ from .healthcaremetadata import HealthcareMetadata, HealthcareMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -17,6 +17,39 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class HealthcareEncounter1TypedDict(TypedDict):
+    pass
+
+
+class HealthcareEncounter1(BaseModel):
+    pass
+
+
+HealthcareEncounter5TypedDict = TypeAliasType(
+    "HealthcareEncounter5TypedDict",
+    Union[HealthcareEncounter1TypedDict, str, float, bool],
+)
+
+
+HealthcareEncounter5 = TypeAliasType(
+    "HealthcareEncounter5", Union[HealthcareEncounter1, str, float, bool]
+)
+
+
+HealthcareEncounterMappedTypedDict = TypeAliasType(
+    "HealthcareEncounterMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HealthcareEncounter5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HealthcareEncounterMapped = TypeAliasType(
+    "HealthcareEncounterMapped",
+    Union[Dict[str, Any], str, float, bool, List[HealthcareEncounter5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class HealthcareEncounterStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -59,6 +92,8 @@ class HealthcareEncounterTypedDict(TypedDict):
     r"""Unique identifier for the encounter"""
     location_id: NotRequired[str]
     r"""Where the encounter took place"""
+    mapped: NotRequired[HealthcareEncounterMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[HealthcareMetadataTypedDict]]
     r"""Custom field values"""
     patient_id: NotRequired[str]
@@ -97,6 +132,9 @@ class HealthcareEncounter(BaseModel):
 
     location_id: Optional[str] = None
     r"""Where the encounter took place"""
+
+    mapped: Optional[HealthcareEncounterMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[HealthcareMetadata]] = None
     r"""Custom field values"""
@@ -156,6 +194,7 @@ class HealthcareEncounter(BaseModel):
                 "end_at",
                 "id",
                 "location_id",
+                "mapped",
                 "metadata",
                 "patient_id",
                 "practitioner_ids",

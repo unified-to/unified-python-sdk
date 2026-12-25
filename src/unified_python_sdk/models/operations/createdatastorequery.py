@@ -29,6 +29,7 @@ class CreateDatastoreQueryQueryParamFields(str, Enum):
     RESPONSE = "response"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateDatastoreQueryRequestTypedDict(TypedDict):

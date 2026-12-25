@@ -5,8 +5,8 @@ from .affiliatemetadata import AffiliateMetadata, AffiliateMetadataTypedDict
 from .affiliatemetric import AffiliateMetric, AffiliateMetricTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -14,6 +14,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AffiliatePartner1TypedDict(TypedDict):
+    pass
+
+
+class AffiliatePartner1(BaseModel):
+    pass
+
+
+AffiliatePartner5TypedDict = TypeAliasType(
+    "AffiliatePartner5TypedDict", Union[AffiliatePartner1TypedDict, str, float, bool]
+)
+
+
+AffiliatePartner5 = TypeAliasType(
+    "AffiliatePartner5", Union[AffiliatePartner1, str, float, bool]
+)
+
+
+AffiliatePartnerMappedTypedDict = TypeAliasType(
+    "AffiliatePartnerMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AffiliatePartner5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AffiliatePartnerMapped = TypeAliasType(
+    "AffiliatePartnerMapped",
+    Union[Dict[str, Any], str, float, bool, List[AffiliatePartner5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AffiliatePartnerTypedDict(TypedDict):
@@ -27,6 +59,8 @@ class AffiliatePartnerTypedDict(TypedDict):
     has_collaborated: NotRequired[bool]
     r"""Whether the partner has collaborated with this account before"""
     id: NotRequired[str]
+    mapped: NotRequired[AffiliatePartnerMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AffiliateMetadataTypedDict]]
     metrics: NotRequired[List[AffiliateMetricTypedDict]]
     r"""Performance metrics, e.g. followers, revenue (GMV), units sold"""
@@ -57,6 +91,9 @@ class AffiliatePartner(BaseModel):
     r"""Whether the partner has collaborated with this account before"""
 
     id: Optional[str] = None
+
+    mapped: Optional[AffiliatePartnerMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AffiliateMetadata]] = None
 
@@ -90,6 +127,7 @@ class AffiliatePartner(BaseModel):
                 "description",
                 "has_collaborated",
                 "id",
+                "mapped",
                 "metadata",
                 "metrics",
                 "name",

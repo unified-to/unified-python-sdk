@@ -22,3 +22,4 @@ value = ListCommerceInventoriesQueryParamFields.ID
 | `AVAILABLE`       | available         |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

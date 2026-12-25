@@ -9,8 +9,8 @@ from .property_adsaudience_targeting import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -20,6 +20,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AdsAudience1TypedDict(TypedDict):
+    pass
+
+
+class AdsAudience1(BaseModel):
+    pass
+
+
+AdsAudience5TypedDict = TypeAliasType(
+    "AdsAudience5TypedDict", Union[AdsAudience1TypedDict, str, float, bool]
+)
+
+
+AdsAudience5 = TypeAliasType("AdsAudience5", Union[AdsAudience1, str, float, bool])
+
+
+AdsAudienceMappedTypedDict = TypeAliasType(
+    "AdsAudienceMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AdsAudience5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AdsAudienceMapped = TypeAliasType(
+    "AdsAudienceMapped", Union[Dict[str, Any], str, float, bool, List[AdsAudience5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AdsAudienceStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -51,6 +80,8 @@ class AdsAudienceTypedDict(TypedDict):
     id: NotRequired[str]
     is_read_only: NotRequired[bool]
     r"""Shared or platform-managed audiences that cannot be edited"""
+    mapped: NotRequired[AdsAudienceMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     match_rate_percent: NotRequired[float]
     r"""Customer lists: share of uploaded people the platform matched (0-100)"""
     membership_duration_days: NotRequired[float]
@@ -85,6 +116,9 @@ class AdsAudience(BaseModel):
 
     is_read_only: Optional[bool] = None
     r"""Shared or platform-managed audiences that cannot be edited"""
+
+    mapped: Optional[AdsAudienceMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     match_rate_percent: Optional[float] = None
     r"""Customer lists: share of uploaded people the platform matched (0-100)"""
@@ -151,6 +185,7 @@ class AdsAudience(BaseModel):
                 "description",
                 "id",
                 "is_read_only",
+                "mapped",
                 "match_rate_percent",
                 "membership_duration_days",
                 "metadata",

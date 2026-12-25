@@ -45,6 +45,7 @@ class PatchPlmPartQueryParamFields(str, Enum):
     URL = "url"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchPlmPartRequestTypedDict(TypedDict):

@@ -25,3 +25,4 @@ value = PatchAdsOrganizationQueryParamFields.ID
 | `MANAGERS`       | managers         |
 | `METADATA`       | metadata         |
 | `RAW`            | raw              |
+| `MAPPED`         | mapped           |

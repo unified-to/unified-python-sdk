@@ -36,3 +36,4 @@ value = GetComputeServiceQueryParamFields.ID
 | `ENV`                | env                  |
 | `METADATA`           | metadata             |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |

@@ -40,6 +40,7 @@ class GetAdsAudienceQueryParamFields(str, Enum):
     TARGETING = "targeting"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetAdsAudienceRequestTypedDict(TypedDict):

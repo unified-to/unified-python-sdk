@@ -4,8 +4,8 @@ from __future__ import annotations
 from .adsmetadata import AdsMetadata, AdsMetadataTypedDict
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -15,6 +15,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AdsTarget1TypedDict(TypedDict):
+    pass
+
+
+class AdsTarget1(BaseModel):
+    pass
+
+
+AdsTarget5TypedDict = TypeAliasType(
+    "AdsTarget5TypedDict", Union[AdsTarget1TypedDict, str, float, bool]
+)
+
+
+AdsTarget5 = TypeAliasType("AdsTarget5", Union[AdsTarget1, str, float, bool])
+
+
+AdsTargetMappedTypedDict = TypeAliasType(
+    "AdsTargetMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AdsTarget5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AdsTargetMapped = TypeAliasType(
+    "AdsTargetMapped", Union[Dict[str, Any], str, float, bool, List[AdsTarget5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AdsTargetType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -50,6 +79,8 @@ class AdsTargetTypedDict(TypedDict):
     audience_count_max: NotRequired[float]
     audience_count_min: NotRequired[float]
     is_active: NotRequired[bool]
+    mapped: NotRequired[AdsTargetMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AdsMetadataTypedDict]]
     name: NotRequired[str]
     parent_id: NotRequired[str]
@@ -68,6 +99,9 @@ class AdsTarget(BaseModel):
     audience_count_min: Optional[float] = None
 
     is_active: Optional[bool] = None
+
+    mapped: Optional[AdsTargetMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AdsMetadata]] = None
 
@@ -99,6 +133,7 @@ class AdsTarget(BaseModel):
                 "audience_count_max",
                 "audience_count_min",
                 "is_active",
+                "mapped",
                 "metadata",
                 "name",
                 "parent_id",

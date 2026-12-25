@@ -30,3 +30,4 @@ value = ListAdsKeywordsQueryParamFields.TEXT
 | `FINAL_URL`        | final_url          |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

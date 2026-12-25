@@ -5,8 +5,8 @@ from .paymentmetadata import PaymentMetadata, PaymentMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,37 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PaymentRefund1TypedDict(TypedDict):
+    pass
+
+
+class PaymentRefund1(BaseModel):
+    pass
+
+
+PaymentRefund5TypedDict = TypeAliasType(
+    "PaymentRefund5TypedDict", Union[PaymentRefund1TypedDict, str, float, bool]
+)
+
+
+PaymentRefund5 = TypeAliasType(
+    "PaymentRefund5", Union[PaymentRefund1, str, float, bool]
+)
+
+
+PaymentRefundMappedTypedDict = TypeAliasType(
+    "PaymentRefundMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PaymentRefund5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PaymentRefundMapped = TypeAliasType(
+    "PaymentRefundMapped", Union[Dict[str, Any], str, float, bool, List[PaymentRefund5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class Reason(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -54,6 +85,8 @@ class PaymentRefundTypedDict(TypedDict):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     currency: NotRequired[str]
     id: NotRequired[str]
+    mapped: NotRequired[PaymentRefundMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[PaymentMetadataTypedDict]]
     notes: NotRequired[str]
     payment_id: NotRequired[str]
@@ -79,6 +112,9 @@ class PaymentRefund(BaseModel):
     currency: Optional[str] = None
 
     id: Optional[str] = None
+
+    mapped: Optional[PaymentRefundMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[PaymentMetadata]] = None
 
@@ -144,6 +180,7 @@ class PaymentRefund(BaseModel):
                 "created_at",
                 "currency",
                 "id",
+                "mapped",
                 "metadata",
                 "notes",
                 "payment_id",

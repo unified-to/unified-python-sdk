@@ -19,3 +19,4 @@ value = ListCrmTaxonomiesQueryParamFields.ID
 | `TYPE`     | type       |
 | `METADATA` | metadata   |
 | `RAW`      | raw        |
+| `MAPPED`   | mapped     |

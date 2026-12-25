@@ -42,6 +42,7 @@ class ListSocialProfilesQueryParamFields(str, Enum):
     PLATFORM = "platform"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListSocialProfilesRequestTypedDict(TypedDict):

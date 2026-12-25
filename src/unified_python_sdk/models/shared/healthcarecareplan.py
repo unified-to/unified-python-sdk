@@ -6,8 +6,8 @@ from .healthcaremetadata import HealthcareMetadata, HealthcareMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -17,6 +17,39 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class HealthcareCareplan1TypedDict(TypedDict):
+    pass
+
+
+class HealthcareCareplan1(BaseModel):
+    pass
+
+
+HealthcareCareplan5TypedDict = TypeAliasType(
+    "HealthcareCareplan5TypedDict",
+    Union[HealthcareCareplan1TypedDict, str, float, bool],
+)
+
+
+HealthcareCareplan5 = TypeAliasType(
+    "HealthcareCareplan5", Union[HealthcareCareplan1, str, float, bool]
+)
+
+
+HealthcareCareplanMappedTypedDict = TypeAliasType(
+    "HealthcareCareplanMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HealthcareCareplan5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HealthcareCareplanMapped = TypeAliasType(
+    "HealthcareCareplanMapped",
+    Union[Dict[str, Any], str, float, bool, List[HealthcareCareplan5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class HealthcareCareplanStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -49,6 +82,8 @@ class HealthcareCareplanTypedDict(TypedDict):
     r"""Goals the care plan is working towards"""
     id: NotRequired[str]
     r"""Unique identifier for the care plan"""
+    mapped: NotRequired[HealthcareCareplanMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[HealthcareMetadataTypedDict]]
     r"""Custom field values"""
     name: NotRequired[str]
@@ -93,6 +128,9 @@ class HealthcareCareplan(BaseModel):
 
     id: Optional[str] = None
     r"""Unique identifier for the care plan"""
+
+    mapped: Optional[HealthcareCareplanMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[HealthcareMetadata]] = None
     r"""Custom field values"""
@@ -145,6 +183,7 @@ class HealthcareCareplan(BaseModel):
                 "end_at",
                 "goal_ids",
                 "id",
+                "mapped",
                 "metadata",
                 "name",
                 "notes",

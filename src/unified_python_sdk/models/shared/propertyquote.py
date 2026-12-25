@@ -4,8 +4,8 @@ from __future__ import annotations
 from .propertylineitem import PropertyLineitem, PropertyLineitemTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -13,6 +13,37 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PropertyQuote1TypedDict(TypedDict):
+    pass
+
+
+class PropertyQuote1(BaseModel):
+    pass
+
+
+PropertyQuote5TypedDict = TypeAliasType(
+    "PropertyQuote5TypedDict", Union[PropertyQuote1TypedDict, str, float, bool]
+)
+
+
+PropertyQuote5 = TypeAliasType(
+    "PropertyQuote5", Union[PropertyQuote1, str, float, bool]
+)
+
+
+PropertyQuoteMappedTypedDict = TypeAliasType(
+    "PropertyQuoteMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PropertyQuote5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PropertyQuoteMapped = TypeAliasType(
+    "PropertyQuoteMapped", Union[Dict[str, Any], str, float, bool, List[PropertyQuote5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PropertyQuoteTypedDict(TypedDict):
@@ -36,6 +67,8 @@ class PropertyQuoteTypedDict(TypedDict):
     r"""price breakdown (base price, fees, taxes, discounts)"""
     listing_id: NotRequired[str]
     r"""pointer to the Property Listing to price"""
+    mapped: NotRequired[PropertyQuoteMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     promotion_code: NotRequired[str]
     r"""promotion or coupon code to apply"""
     rateplan_id: NotRequired[str]
@@ -81,6 +114,9 @@ class PropertyQuote(BaseModel):
     listing_id: Optional[str] = None
     r"""pointer to the Property Listing to price"""
 
+    mapped: Optional[PropertyQuoteMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     promotion_code: Optional[str] = None
     r"""promotion or coupon code to apply"""
 
@@ -116,6 +152,7 @@ class PropertyQuote(BaseModel):
                 "id",
                 "line_items",
                 "listing_id",
+                "mapped",
                 "promotion_code",
                 "rateplan_id",
                 "raw",

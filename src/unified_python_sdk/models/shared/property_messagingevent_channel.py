@@ -5,8 +5,8 @@ from .messagingmember import MessagingMember, MessagingMemberTypedDict
 from .messagingmetadata import MessagingMetadata, MessagingMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -14,6 +14,42 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PropertyMessagingEventChannel1TypedDict(TypedDict):
+    pass
+
+
+class PropertyMessagingEventChannel1(BaseModel):
+    pass
+
+
+PropertyMessagingEventChannel5TypedDict = TypeAliasType(
+    "PropertyMessagingEventChannel5TypedDict",
+    Union[PropertyMessagingEventChannel1TypedDict, str, float, bool],
+)
+
+
+PropertyMessagingEventChannel5 = TypeAliasType(
+    "PropertyMessagingEventChannel5",
+    Union[PropertyMessagingEventChannel1, str, float, bool],
+)
+
+
+PropertyMessagingEventChannelMappedTypedDict = TypeAliasType(
+    "PropertyMessagingEventChannelMappedTypedDict",
+    Union[
+        Dict[str, Any], str, float, bool, List[PropertyMessagingEventChannel5TypedDict]
+    ],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PropertyMessagingEventChannelMapped = TypeAliasType(
+    "PropertyMessagingEventChannelMapped",
+    Union[Dict[str, Any], str, float, bool, List[PropertyMessagingEventChannel5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PropertyMessagingEventChannelTypedDict(TypedDict):
@@ -24,6 +60,8 @@ class PropertyMessagingEventChannelTypedDict(TypedDict):
     id: NotRequired[str]
     is_active: NotRequired[bool]
     is_private: NotRequired[bool]
+    mapped: NotRequired[PropertyMessagingEventChannelMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     members: NotRequired[List[MessagingMemberTypedDict]]
     metadata: NotRequired[List[MessagingMetadataTypedDict]]
     name: NotRequired[str]
@@ -47,6 +85,9 @@ class PropertyMessagingEventChannel(BaseModel):
     is_active: Optional[bool] = None
 
     is_private: Optional[bool] = None
+
+    mapped: Optional[PropertyMessagingEventChannelMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     members: Optional[List[MessagingMember]] = None
 
@@ -76,6 +117,7 @@ class PropertyMessagingEventChannel(BaseModel):
                 "id",
                 "is_active",
                 "is_private",
+                "mapped",
                 "members",
                 "metadata",
                 "name",

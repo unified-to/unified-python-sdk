@@ -37,6 +37,7 @@ class GetUcFaxQueryParamFields(str, Enum):
     ERROR_MESSAGE = "error_message"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetUcFaxRequestTypedDict(TypedDict):

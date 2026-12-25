@@ -7,8 +7,8 @@ from .adspromoted import AdsPromoted, AdsPromotedTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -77,6 +77,39 @@ class PropertyAdsReportMetricsAdEffectiveStatus(
     REMOVED = "REMOVED"
 
 
+class PropertyAdsReportMetricsAd1TypedDict(TypedDict):
+    pass
+
+
+class PropertyAdsReportMetricsAd1(BaseModel):
+    pass
+
+
+PropertyAdsReportMetricsAd5TypedDict = TypeAliasType(
+    "PropertyAdsReportMetricsAd5TypedDict",
+    Union[PropertyAdsReportMetricsAd1TypedDict, str, float, bool],
+)
+
+
+PropertyAdsReportMetricsAd5 = TypeAliasType(
+    "PropertyAdsReportMetricsAd5", Union[PropertyAdsReportMetricsAd1, str, float, bool]
+)
+
+
+PropertyAdsReportMetricsAdMappedTypedDict = TypeAliasType(
+    "PropertyAdsReportMetricsAdMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PropertyAdsReportMetricsAd5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PropertyAdsReportMetricsAdMapped = TypeAliasType(
+    "PropertyAdsReportMetricsAdMapped",
+    Union[Dict[str, Any], str, float, bool, List[PropertyAdsReportMetricsAd5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class PropertyAdsReportMetricsAdStatus(str, Enum, metaclass=utils.OpenEnumMeta):
     UNSPECIFIED = "UNSPECIFIED"
     ACTIVE = "ACTIVE"
@@ -120,6 +153,8 @@ class PropertyAdsReportMetricsAdTypedDict(TypedDict):
     id: NotRequired[str]
     logo_creative_id: NotRequired[str]
     long_headline: NotRequired[str]
+    mapped: NotRequired[PropertyAdsReportMetricsAdMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AdsMetadataTypedDict]]
     name: NotRequired[str]
     r"""The ad's name"""
@@ -189,6 +224,9 @@ class PropertyAdsReportMetricsAd(BaseModel):
     logo_creative_id: Optional[str] = None
 
     long_headline: Optional[str] = None
+
+    mapped: Optional[PropertyAdsReportMetricsAdMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AdsMetadata]] = None
 
@@ -288,6 +326,7 @@ class PropertyAdsReportMetricsAd(BaseModel):
                 "id",
                 "logo_creative_id",
                 "long_headline",
+                "mapped",
                 "metadata",
                 "name",
                 "organization_id",

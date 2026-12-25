@@ -5,8 +5,8 @@ from .computemetadata import ComputeMetadata, ComputeMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -27,6 +27,35 @@ class ComputeUsageCategory(str, Enum, metaclass=utils.OpenEnumMeta):
     STORAGE = "STORAGE"
     NETWORK = "NETWORK"
     OTHER = "OTHER"
+
+
+class ComputeUsage1TypedDict(TypedDict):
+    pass
+
+
+class ComputeUsage1(BaseModel):
+    pass
+
+
+ComputeUsage5TypedDict = TypeAliasType(
+    "ComputeUsage5TypedDict", Union[ComputeUsage1TypedDict, str, float, bool]
+)
+
+
+ComputeUsage5 = TypeAliasType("ComputeUsage5", Union[ComputeUsage1, str, float, bool])
+
+
+ComputeUsageMappedTypedDict = TypeAliasType(
+    "ComputeUsageMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[ComputeUsage5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+ComputeUsageMapped = TypeAliasType(
+    "ComputeUsageMapped", Union[Dict[str, Any], str, float, bool, List[ComputeUsage5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class ComputeUsageUnit(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -56,6 +85,8 @@ class ComputeUsageTypedDict(TypedDict):
     r"""Unique identifier for the usage record"""
     instance_id: NotRequired[str]
     r"""The instance the usage belongs to, when per-instance"""
+    mapped: NotRequired[ComputeUsageMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[ComputeMetadataTypedDict]]
     quantity: NotRequired[float]
     r"""Amount consumed, in unit"""
@@ -90,6 +121,9 @@ class ComputeUsage(BaseModel):
 
     instance_id: Optional[str] = None
     r"""The instance the usage belongs to, when per-instance"""
+
+    mapped: Optional[ComputeUsageMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[ComputeMetadata]] = None
 
@@ -140,6 +174,7 @@ class ComputeUsage(BaseModel):
                 "end_at",
                 "id",
                 "instance_id",
+                "mapped",
                 "metadata",
                 "quantity",
                 "raw",

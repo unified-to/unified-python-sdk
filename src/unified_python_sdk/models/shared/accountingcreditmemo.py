@@ -11,8 +11,8 @@ from .accountingmetadata import AccountingMetadata, AccountingMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -22,6 +22,39 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AccountingCreditmemo1TypedDict(TypedDict):
+    pass
+
+
+class AccountingCreditmemo1(BaseModel):
+    pass
+
+
+AccountingCreditmemo5TypedDict = TypeAliasType(
+    "AccountingCreditmemo5TypedDict",
+    Union[AccountingCreditmemo1TypedDict, str, float, bool],
+)
+
+
+AccountingCreditmemo5 = TypeAliasType(
+    "AccountingCreditmemo5", Union[AccountingCreditmemo1, str, float, bool]
+)
+
+
+AccountingCreditmemoMappedTypedDict = TypeAliasType(
+    "AccountingCreditmemoMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AccountingCreditmemo5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AccountingCreditmemoMapped = TypeAliasType(
+    "AccountingCreditmemoMapped",
+    Union[Dict[str, Any], str, float, bool, List[AccountingCreditmemo5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AccountingCreditmemoPaymentCollectionMethod(
@@ -72,6 +105,8 @@ class AccountingCreditmemoTypedDict(TypedDict):
     issued_at: NotRequired[datetime]
     r"""Date printed on the document (the invoice date); posted_at is the bookkeeping entry date (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     lineitems: NotRequired[List[AccountingLineitemTypedDict]]
+    mapped: NotRequired[AccountingCreditmemoMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AccountingMetadataTypedDict]]
     notes: NotRequired[str]
     organization_id: NotRequired[str]
@@ -142,6 +177,9 @@ class AccountingCreditmemo(BaseModel):
     r"""Date printed on the document (the invoice date); posted_at is the bookkeeping entry date (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     lineitems: Optional[List[AccountingLineitem]] = None
+
+    mapped: Optional[AccountingCreditmemoMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AccountingMetadata]] = None
 
@@ -232,6 +270,7 @@ class AccountingCreditmemo(BaseModel):
                 "invoice_id",
                 "issued_at",
                 "lineitems",
+                "mapped",
                 "metadata",
                 "notes",
                 "organization_id",

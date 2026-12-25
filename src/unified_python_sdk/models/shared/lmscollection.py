@@ -5,8 +5,8 @@ from .lmsmedia import LmsMedia, LmsMediaTypedDict
 from .lmsmetadata import LmsMetadata, LmsMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -16,12 +16,45 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class LmsCollection1TypedDict(TypedDict):
+    pass
+
+
+class LmsCollection1(BaseModel):
+    pass
+
+
+LmsCollection5TypedDict = TypeAliasType(
+    "LmsCollection5TypedDict", Union[LmsCollection1TypedDict, str, float, bool]
+)
+
+
+LmsCollection5 = TypeAliasType(
+    "LmsCollection5", Union[LmsCollection1, str, float, bool]
+)
+
+
+LmsCollectionMappedTypedDict = TypeAliasType(
+    "LmsCollectionMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[LmsCollection5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+LmsCollectionMapped = TypeAliasType(
+    "LmsCollectionMapped", Union[Dict[str, Any], str, float, bool, List[LmsCollection5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class LmsCollectionTypedDict(TypedDict):
     created_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     description: NotRequired[str]
     id: NotRequired[str]
     is_active: NotRequired[bool]
+    mapped: NotRequired[LmsCollectionMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     media: NotRequired[List[LmsMediaTypedDict]]
     metadata: NotRequired[List[LmsMetadataTypedDict]]
     name: NotRequired[str]
@@ -40,6 +73,9 @@ class LmsCollection(BaseModel):
     id: Optional[str] = None
 
     is_active: Optional[bool] = None
+
+    mapped: Optional[LmsCollectionMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     media: Optional[List[LmsMedia]] = None
 
@@ -65,6 +101,7 @@ class LmsCollection(BaseModel):
                 "description",
                 "id",
                 "is_active",
+                "mapped",
                 "media",
                 "metadata",
                 "name",

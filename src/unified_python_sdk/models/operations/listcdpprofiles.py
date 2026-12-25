@@ -42,6 +42,7 @@ class ListCdpProfilesQueryParamFields(str, Enum):
     CONSENT = "consent"
     SOURCE_ID = "source_id"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListCdpProfilesRequestTypedDict(TypedDict):

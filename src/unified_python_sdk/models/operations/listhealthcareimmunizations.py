@@ -40,6 +40,7 @@ class ListHealthcareImmunizationsQueryParamFields(str, Enum):
     NOTES = "notes"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListHealthcareImmunizationsRequestTypedDict(TypedDict):

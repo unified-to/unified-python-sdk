@@ -11,8 +11,8 @@ from .ucmetadata import UcMetadata, UcMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -22,6 +22,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class UcCall1TypedDict(TypedDict):
+    pass
+
+
+class UcCall1(BaseModel):
+    pass
+
+
+UcCall5TypedDict = TypeAliasType(
+    "UcCall5TypedDict", Union[UcCall1TypedDict, str, float, bool]
+)
+
+
+UcCall5 = TypeAliasType("UcCall5", Union[UcCall1, str, float, bool])
+
+
+UcCallMappedTypedDict = TypeAliasType(
+    "UcCallMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[UcCall5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+UcCallMapped = TypeAliasType(
+    "UcCallMapped", Union[Dict[str, Any], str, float, bool, List[UcCall5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class UcCallStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -68,6 +97,8 @@ class UcCallTypedDict(TypedDict):
     instructions: NotRequired[List[UcCallInstructionTypedDict]]
     r"""Write-only: what the call does once answered (create/update only; never returned)"""
     is_private: NotRequired[bool]
+    mapped: NotRequired[UcCallMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[UcMetadataTypedDict]]
     notes: NotRequired[str]
     r"""Agent notes on the call (wrap-up or disposition notes)"""
@@ -131,6 +162,9 @@ class UcCall(BaseModel):
     r"""Write-only: what the call does once answered (create/update only; never returned)"""
 
     is_private: Optional[bool] = None
+
+    mapped: Optional[UcCallMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[UcMetadata]] = None
 
@@ -208,6 +242,7 @@ class UcCall(BaseModel):
                 "id",
                 "instructions",
                 "is_private",
+                "mapped",
                 "metadata",
                 "notes",
                 "parent_id",

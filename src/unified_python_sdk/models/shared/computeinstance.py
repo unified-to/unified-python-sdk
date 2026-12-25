@@ -14,8 +14,8 @@ from .property_computeinstance_ssh import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -70,6 +70,38 @@ class ComputeInstanceGpuModel(str, Enum, metaclass=utils.OpenEnumMeta):
     AMD_MI300_X = "AMD_MI300X"
     AMD_MI250 = "AMD_MI250"
     OTHER = "OTHER"
+
+
+class ComputeInstance1TypedDict(TypedDict):
+    pass
+
+
+class ComputeInstance1(BaseModel):
+    pass
+
+
+ComputeInstance5TypedDict = TypeAliasType(
+    "ComputeInstance5TypedDict", Union[ComputeInstance1TypedDict, str, float, bool]
+)
+
+
+ComputeInstance5 = TypeAliasType(
+    "ComputeInstance5", Union[ComputeInstance1, str, float, bool]
+)
+
+
+ComputeInstanceMappedTypedDict = TypeAliasType(
+    "ComputeInstanceMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[ComputeInstance5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+ComputeInstanceMapped = TypeAliasType(
+    "ComputeInstanceMapped",
+    Union[Dict[str, Any], str, float, bool, List[ComputeInstance5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class Market(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -170,6 +202,8 @@ class ComputeInstanceTypedDict(TypedDict):
     r"""Seconds of inactivity before on_idle applies"""
     image: NotRequired[str]
     r"""Container or OS image, when not created from a template"""
+    mapped: NotRequired[ComputeInstanceMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     market: NotRequired[Market]
     r"""Pricing market the instance runs in"""
     memory_mb: NotRequired[float]
@@ -270,6 +304,9 @@ class ComputeInstance(BaseModel):
 
     image: Optional[str] = None
     r"""Container or OS image, when not created from a template"""
+
+    mapped: Optional[ComputeInstanceMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     market: Optional[Market] = None
     r"""Pricing market the instance runs in"""
@@ -441,6 +478,7 @@ class ComputeInstance(BaseModel):
                 "id",
                 "idle_timeout_seconds",
                 "image",
+                "mapped",
                 "market",
                 "memory_mb",
                 "metadata",

@@ -54,6 +54,7 @@ class PatchAtsJobQueryParamFields(str, Enum):
     SUMMARY = "summary"
     FEES = "fees"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchAtsJobRequestTypedDict(TypedDict):

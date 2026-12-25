@@ -9,8 +9,8 @@ from .commercereference import CommerceReference, CommerceReferenceTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -20,6 +20,39 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class CommerceItemvariant1TypedDict(TypedDict):
+    pass
+
+
+class CommerceItemvariant1(BaseModel):
+    pass
+
+
+CommerceItemvariant5TypedDict = TypeAliasType(
+    "CommerceItemvariant5TypedDict",
+    Union[CommerceItemvariant1TypedDict, str, float, bool],
+)
+
+
+CommerceItemvariant5 = TypeAliasType(
+    "CommerceItemvariant5", Union[CommerceItemvariant1, str, float, bool]
+)
+
+
+CommerceItemvariantMappedTypedDict = TypeAliasType(
+    "CommerceItemvariantMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[CommerceItemvariant5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+CommerceItemvariantMapped = TypeAliasType(
+    "CommerceItemvariantMapped",
+    Union[Dict[str, Any], str, float, bool, List[CommerceItemvariant5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class SizeUnit(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -49,6 +82,8 @@ class CommerceItemvariantTypedDict(TypedDict):
     items: NotRequired[List[CommerceReferenceTypedDict]]
     r"""references CommerceItem"""
     length: NotRequired[float]
+    mapped: NotRequired[CommerceItemvariantMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     media: NotRequired[List[CommerceItemMediaTypedDict]]
     metadata: NotRequired[List[CommerceMetadataTypedDict]]
     name: NotRequired[str]
@@ -95,6 +130,9 @@ class CommerceItemvariant(BaseModel):
     r"""references CommerceItem"""
 
     length: Optional[float] = None
+
+    mapped: Optional[CommerceItemvariantMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     media: Optional[List[CommerceItemMedia]] = None
 
@@ -168,6 +206,7 @@ class CommerceItemvariant(BaseModel):
                 "is_visible",
                 "items",
                 "length",
+                "mapped",
                 "media",
                 "metadata",
                 "name",

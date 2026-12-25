@@ -34,6 +34,7 @@ class ListCalendarLinksQueryParamFields(str, Enum):
     PRICE_CURRENCY = "price_currency"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListCalendarLinksRequestTypedDict(TypedDict):

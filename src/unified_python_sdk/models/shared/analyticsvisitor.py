@@ -8,8 +8,8 @@ from .property_analyticsvisitor_metadata import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -29,6 +29,38 @@ class Gender(str, Enum, metaclass=utils.OpenEnumMeta):
     NON_BINARY = "NON_BINARY"
 
 
+class AnalyticsVisitor1TypedDict(TypedDict):
+    pass
+
+
+class AnalyticsVisitor1(BaseModel):
+    pass
+
+
+AnalyticsVisitor5TypedDict = TypeAliasType(
+    "AnalyticsVisitor5TypedDict", Union[AnalyticsVisitor1TypedDict, str, float, bool]
+)
+
+
+AnalyticsVisitor5 = TypeAliasType(
+    "AnalyticsVisitor5", Union[AnalyticsVisitor1, str, float, bool]
+)
+
+
+AnalyticsVisitorMappedTypedDict = TypeAliasType(
+    "AnalyticsVisitorMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AnalyticsVisitor5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AnalyticsVisitorMapped = TypeAliasType(
+    "AnalyticsVisitorMapped",
+    Union[Dict[str, Any], str, float, bool, List[AnalyticsVisitor5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class AnalyticsVisitorTypedDict(TypedDict):
     age: NotRequired[float]
     city: NotRequired[str]
@@ -46,6 +78,8 @@ class AnalyticsVisitorTypedDict(TypedDict):
     last_name: NotRequired[str]
     last_seen_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+    mapped: NotRequired[AnalyticsVisitorMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[Dict[str, PropertyAnalyticsVisitorMetadataTypedDict]]
     name: NotRequired[str]
     property_id: NotRequired[str]
@@ -88,6 +122,9 @@ class AnalyticsVisitor(BaseModel):
 
     last_seen_at: Optional[datetime] = None
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+
+    mapped: Optional[AnalyticsVisitorMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[Dict[str, PropertyAnalyticsVisitorMetadata]] = None
 
@@ -138,6 +175,7 @@ class AnalyticsVisitor(BaseModel):
                 "language",
                 "last_name",
                 "last_seen_at",
+                "mapped",
                 "metadata",
                 "name",
                 "property_id",

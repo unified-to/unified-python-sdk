@@ -30,3 +30,4 @@ value = ListPropertyPaymentsQueryParamFields.ID
 | `NOTES`        | notes          |
 | `METADATA`     | metadata       |
 | `RAW`          | raw            |
+| `MAPPED`       | mapped         |

@@ -37,6 +37,7 @@ class GetAccountingBalancesheetQueryParamFields(str, Enum):
     EQUITY = "equity"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetAccountingBalancesheetRequestTypedDict(TypedDict):

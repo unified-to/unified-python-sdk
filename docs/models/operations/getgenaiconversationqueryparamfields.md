@@ -23,3 +23,4 @@ value = GetGenaiConversationQueryParamFields.ID
 | `TOKENS_USED` | tokens_used   |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

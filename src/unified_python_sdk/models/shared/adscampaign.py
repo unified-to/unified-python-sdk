@@ -23,8 +23,8 @@ from .property_adscampaign_targeting import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -96,6 +96,35 @@ class Goal(str, Enum, metaclass=utils.OpenEnumMeta):
     APP_PROMOTION = "APP_PROMOTION"
 
 
+class AdsCampaign1TypedDict(TypedDict):
+    pass
+
+
+class AdsCampaign1(BaseModel):
+    pass
+
+
+AdsCampaign5TypedDict = TypeAliasType(
+    "AdsCampaign5TypedDict", Union[AdsCampaign1TypedDict, str, float, bool]
+)
+
+
+AdsCampaign5 = TypeAliasType("AdsCampaign5", Union[AdsCampaign1, str, float, bool])
+
+
+AdsCampaignMappedTypedDict = TypeAliasType(
+    "AdsCampaignMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AdsCampaign5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AdsCampaignMapped = TypeAliasType(
+    "AdsCampaignMapped", Union[Dict[str, Any], str, float, bool, List[AdsCampaign5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class AdsCampaignStatus(str, Enum, metaclass=utils.OpenEnumMeta):
     UNSPECIFIED = "UNSPECIFIED"
     ACTIVE = "ACTIVE"
@@ -132,6 +161,8 @@ class AdsCampaignTypedDict(TypedDict):
     id: NotRequired[str]
     kpi: NotRequired[PropertyAdsCampaignKpiTypedDict]
     labels: NotRequired[List[str]]
+    mapped: NotRequired[AdsCampaignMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AdsMetadataTypedDict]]
     name: NotRequired[str]
     r"""The campaign's name"""
@@ -195,6 +226,9 @@ class AdsCampaign(BaseModel):
     kpi: Optional[PropertyAdsCampaignKpi] = None
 
     labels: Optional[List[str]] = None
+
+    mapped: Optional[AdsCampaignMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AdsMetadata]] = None
 
@@ -308,6 +342,7 @@ class AdsCampaign(BaseModel):
                 "id",
                 "kpi",
                 "labels",
+                "mapped",
                 "metadata",
                 "name",
                 "networks",

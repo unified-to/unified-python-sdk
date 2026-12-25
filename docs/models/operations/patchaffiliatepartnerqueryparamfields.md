@@ -25,3 +25,4 @@ value = PatchAffiliatePartnerQueryParamFields.ID
 | `METRICS`          | metrics            |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

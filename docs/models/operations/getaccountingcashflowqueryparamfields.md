@@ -30,3 +30,4 @@ value = GetAccountingCashflowQueryParamFields.ID
 | `FINANCING_SECTIONS`        | financing_sections          |
 | `METADATA`                  | metadata                    |
 | `RAW`                       | raw                         |
+| `MAPPED`                    | mapped                      |

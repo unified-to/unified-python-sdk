@@ -6,8 +6,8 @@ from .commercemetadata import CommerceMetadata, CommerceMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -17,6 +17,39 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class CommerceCollection1TypedDict(TypedDict):
+    pass
+
+
+class CommerceCollection1(BaseModel):
+    pass
+
+
+CommerceCollection5TypedDict = TypeAliasType(
+    "CommerceCollection5TypedDict",
+    Union[CommerceCollection1TypedDict, str, float, bool],
+)
+
+
+CommerceCollection5 = TypeAliasType(
+    "CommerceCollection5", Union[CommerceCollection1, str, float, bool]
+)
+
+
+CommerceCollectionMappedTypedDict = TypeAliasType(
+    "CommerceCollectionMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[CommerceCollection5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+CommerceCollectionMapped = TypeAliasType(
+    "CommerceCollectionMapped",
+    Union[Dict[str, Any], str, float, bool, List[CommerceCollection5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class CommerceCollectionType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -38,6 +71,8 @@ class CommerceCollectionTypedDict(TypedDict):
     is_featured: NotRequired[bool]
     is_visible: NotRequired[bool]
     item_metadata: NotRequired[List[CommerceMetadataTypedDict]]
+    mapped: NotRequired[CommerceCollectionMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     media: NotRequired[List[CommerceItemMediaTypedDict]]
     metadata: NotRequired[List[CommerceMetadataTypedDict]]
     parent_id: NotRequired[str]
@@ -70,6 +105,9 @@ class CommerceCollection(BaseModel):
     is_visible: Optional[bool] = None
 
     item_metadata: Optional[List[CommerceMetadata]] = None
+
+    mapped: Optional[CommerceCollectionMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     media: Optional[List[CommerceItemMedia]] = None
 
@@ -113,6 +151,7 @@ class CommerceCollection(BaseModel):
                 "is_featured",
                 "is_visible",
                 "item_metadata",
+                "mapped",
                 "media",
                 "metadata",
                 "parent_id",

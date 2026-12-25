@@ -46,6 +46,7 @@ class PatchQmsActionQueryParamFields(str, Enum):
     URL = "url"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchQmsActionRequestTypedDict(TypedDict):

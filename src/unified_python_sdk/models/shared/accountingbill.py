@@ -15,8 +15,8 @@ from .accountingpaymentreference import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -26,6 +26,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AccountingBill1TypedDict(TypedDict):
+    pass
+
+
+class AccountingBill1(BaseModel):
+    pass
+
+
+AccountingBill5TypedDict = TypeAliasType(
+    "AccountingBill5TypedDict", Union[AccountingBill1TypedDict, str, float, bool]
+)
+
+
+AccountingBill5 = TypeAliasType(
+    "AccountingBill5", Union[AccountingBill1, str, float, bool]
+)
+
+
+AccountingBillMappedTypedDict = TypeAliasType(
+    "AccountingBillMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AccountingBill5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AccountingBillMapped = TypeAliasType(
+    "AccountingBillMapped",
+    Union[Dict[str, Any], str, float, bool, List[AccountingBill5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PaymentCollectionMethod(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -104,6 +136,8 @@ class AccountingBillTypedDict(TypedDict):
     r"""Date printed on the document (the invoice date); posted_at is the bookkeeping entry date (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     lineitems: NotRequired[List[AccountingLineitemTypedDict]]
     r"""The bill's line items: what is billed, with the quantity, price and amount of each"""
+    mapped: NotRequired[AccountingBillMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AccountingMetadataTypedDict]]
     notes: NotRequired[str]
     organization_id: NotRequired[str]
@@ -186,6 +220,9 @@ class AccountingBill(BaseModel):
 
     lineitems: Optional[List[AccountingLineitem]] = None
     r"""The bill's line items: what is billed, with the quantity, price and amount of each"""
+
+    mapped: Optional[AccountingBillMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AccountingMetadata]] = None
 
@@ -311,6 +348,7 @@ class AccountingBill(BaseModel):
                 "id",
                 "issued_at",
                 "lineitems",
+                "mapped",
                 "metadata",
                 "notes",
                 "organization_id",

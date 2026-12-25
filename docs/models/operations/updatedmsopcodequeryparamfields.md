@@ -33,3 +33,4 @@ value = UpdateDmsOpcodeQueryParamFields.ID
 | `PARTS`             | parts               |
 | `METADATA`          | metadata            |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

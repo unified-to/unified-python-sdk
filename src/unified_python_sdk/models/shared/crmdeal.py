@@ -5,8 +5,8 @@ from .crmmetadata import CrmMetadata, CrmMetadataTypedDict
 from .crmreference import CrmReference, CrmReferenceTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -14,6 +14,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class CrmDeal1TypedDict(TypedDict):
+    pass
+
+
+class CrmDeal1(BaseModel):
+    pass
+
+
+CrmDeal5TypedDict = TypeAliasType(
+    "CrmDeal5TypedDict", Union[CrmDeal1TypedDict, str, float, bool]
+)
+
+
+CrmDeal5 = TypeAliasType("CrmDeal5", Union[CrmDeal1, str, float, bool])
+
+
+CrmDealMappedTypedDict = TypeAliasType(
+    "CrmDealMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[CrmDeal5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+CrmDealMapped = TypeAliasType(
+    "CrmDealMapped", Union[Dict[str, Any], str, float, bool, List[CrmDeal5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class CrmDealTypedDict(TypedDict):
@@ -39,6 +68,8 @@ class CrmDealTypedDict(TypedDict):
     r"""Unique identifier for this deal object"""
     lost_reason: NotRequired[str]
     r"""Why the deal was lost"""
+    mapped: NotRequired[CrmDealMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[CrmMetadataTypedDict]]
     name: NotRequired[str]
     r"""The name of this deal"""
@@ -97,6 +128,9 @@ class CrmDeal(BaseModel):
     lost_reason: Optional[str] = None
     r"""Why the deal was lost"""
 
+    mapped: Optional[CrmDealMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     metadata: Optional[List[CrmMetadata]] = None
 
     name: Optional[str] = None
@@ -149,6 +183,7 @@ class CrmDeal(BaseModel):
                 "description",
                 "id",
                 "lost_reason",
+                "mapped",
                 "metadata",
                 "name",
                 "pipelines",

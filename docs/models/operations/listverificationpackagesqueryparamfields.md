@@ -33,3 +33,4 @@ value = ListVerificationPackagesQueryParamFields.ID
 | `VALID_REGIONS`            | valid_regions              |
 | `METADATA`                 | metadata                   |
 | `RAW`                      | raw                        |
+| `MAPPED`                   | mapped                     |

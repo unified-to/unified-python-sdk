@@ -58,3 +58,4 @@ value = PatchDmsVehicleQueryParamFields.ID
 | `METADATA`              | metadata                |
 | `VIN_DECODED`           | vin_decoded             |
 | `RAW`                   | raw                     |
+| `MAPPED`                | mapped                  |

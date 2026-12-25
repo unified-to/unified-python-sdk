@@ -4,8 +4,8 @@ from __future__ import annotations
 from .adsmetadata import AdsMetadata, AdsMetadataTypedDict
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -15,6 +15,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AdsPromoted1TypedDict(TypedDict):
+    pass
+
+
+class AdsPromoted1(BaseModel):
+    pass
+
+
+AdsPromoted5TypedDict = TypeAliasType(
+    "AdsPromoted5TypedDict", Union[AdsPromoted1TypedDict, str, float, bool]
+)
+
+
+AdsPromoted5 = TypeAliasType("AdsPromoted5", Union[AdsPromoted1, str, float, bool])
+
+
+AdsPromotedMappedTypedDict = TypeAliasType(
+    "AdsPromotedMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AdsPromoted5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AdsPromotedMapped = TypeAliasType(
+    "AdsPromotedMapped", Union[Dict[str, Any], str, float, bool, List[AdsPromoted5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AdsPromotedType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -45,6 +74,8 @@ class AdsPromotedTypedDict(TypedDict):
     id: str
     type: AdsPromotedType
     r"""Promoted entity types for ads_promoted list endpoint"""
+    mapped: NotRequired[AdsPromotedMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AdsMetadataTypedDict]]
     name: NotRequired[str]
     raw: NotRequired[Dict[str, Any]]
@@ -57,6 +88,9 @@ class AdsPromoted(BaseModel):
 
     type: AdsPromotedType
     r"""Promoted entity types for ads_promoted list endpoint"""
+
+    mapped: Optional[AdsPromotedMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AdsMetadata]] = None
 
@@ -78,7 +112,7 @@ class AdsPromoted(BaseModel):
         return serialize_with_info(self.serialize_model, handler, info)
 
     def serialize_model(self, handler):
-        optional_fields = set(["metadata", "name", "raw"])
+        optional_fields = set(["mapped", "metadata", "name", "raw"])
         exclude_none = current_exclude_none()
         skip_filtered = exclude_none is False or current_filtered_dump()
         serialized = handler(self)

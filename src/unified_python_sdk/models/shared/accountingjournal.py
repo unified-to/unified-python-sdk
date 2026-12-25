@@ -10,8 +10,8 @@ from .accountingmetadata import AccountingMetadata, AccountingMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -21,6 +21,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AccountingJournal1TypedDict(TypedDict):
+    pass
+
+
+class AccountingJournal1(BaseModel):
+    pass
+
+
+AccountingJournal5TypedDict = TypeAliasType(
+    "AccountingJournal5TypedDict", Union[AccountingJournal1TypedDict, str, float, bool]
+)
+
+
+AccountingJournal5 = TypeAliasType(
+    "AccountingJournal5", Union[AccountingJournal1, str, float, bool]
+)
+
+
+AccountingJournalMappedTypedDict = TypeAliasType(
+    "AccountingJournalMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AccountingJournal5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AccountingJournalMapped = TypeAliasType(
+    "AccountingJournalMapped",
+    Union[Dict[str, Any], str, float, bool, List[AccountingJournal5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AccountingJournalStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -46,6 +78,8 @@ class AccountingJournalTypedDict(TypedDict):
     r"""True when the line amounts already include tax"""
     lineitems: NotRequired[List[AccountingJournalLineitemTypedDict]]
     r"""new field name"""
+    mapped: NotRequired[AccountingJournalMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AccountingMetadataTypedDict]]
     organization_id: NotRequired[str]
     posted_at: NotRequired[datetime]
@@ -87,6 +121,9 @@ class AccountingJournal(BaseModel):
 
     lineitems: Optional[List[AccountingJournalLineitem]] = None
     r"""new field name"""
+
+    mapped: Optional[AccountingJournalMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AccountingMetadata]] = None
 
@@ -142,6 +179,7 @@ class AccountingJournal(BaseModel):
                 "id",
                 "is_inclusive_of_tax",
                 "lineitems",
+                "mapped",
                 "metadata",
                 "organization_id",
                 "posted_at",

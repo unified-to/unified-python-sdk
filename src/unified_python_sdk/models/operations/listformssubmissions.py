@@ -31,6 +31,7 @@ class ListFormsSubmissionsQueryParamFields(str, Enum):
     ANSWERS = "answers"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListFormsSubmissionsRequestTypedDict(TypedDict):

@@ -31,3 +31,4 @@ value = GetPropertyRateplanQueryParamFields.ID
 | `MAX_NIGHTS`          | max_nights            |
 | `METADATA`            | metadata              |
 | `RAW`                 | raw                   |
+| `MAPPED`              | mapped                |

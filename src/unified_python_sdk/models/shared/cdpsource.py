@@ -5,8 +5,8 @@ from .cdpmetadata import CdpMetadata, CdpMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -26,6 +26,35 @@ class CdpSourceDirection(str, Enum, metaclass=utils.OpenEnumMeta):
     BIDIRECTIONAL = "BIDIRECTIONAL"
 
 
+class CdpSource1TypedDict(TypedDict):
+    pass
+
+
+class CdpSource1(BaseModel):
+    pass
+
+
+CdpSource5TypedDict = TypeAliasType(
+    "CdpSource5TypedDict", Union[CdpSource1TypedDict, str, float, bool]
+)
+
+
+CdpSource5 = TypeAliasType("CdpSource5", Union[CdpSource1, str, float, bool])
+
+
+CdpSourceMappedTypedDict = TypeAliasType(
+    "CdpSourceMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[CdpSource5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+CdpSourceMapped = TypeAliasType(
+    "CdpSourceMapped", Union[Dict[str, Any], str, float, bool, List[CdpSource5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class CdpSourceTypedDict(TypedDict):
     created_at: NotRequired[datetime]
     r"""The date that this source object was created (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
@@ -35,6 +64,8 @@ class CdpSourceTypedDict(TypedDict):
     r"""Unique identifier for this source object"""
     is_enabled: NotRequired[bool]
     r"""Whether the source is active/enabled"""
+    mapped: NotRequired[CdpSourceMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[CdpMetadataTypedDict]]
     name: NotRequired[str]
     r"""The name of the inbound data source"""
@@ -60,6 +91,9 @@ class CdpSource(BaseModel):
 
     is_enabled: Optional[bool] = None
     r"""Whether the source is active/enabled"""
+
+    mapped: Optional[CdpSourceMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[CdpMetadata]] = None
 
@@ -98,6 +132,7 @@ class CdpSource(BaseModel):
                 "direction",
                 "id",
                 "is_enabled",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

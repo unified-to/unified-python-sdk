@@ -42,3 +42,4 @@ value = ListMartechReportsQueryParamFields.ID
 | `HUMAN_OPEN_RATE`          | human_open_rate            |
 | `METADATA`                 | metadata                   |
 | `RAW`                      | raw                        |
+| `MAPPED`                   | mapped                     |

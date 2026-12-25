@@ -56,6 +56,7 @@ class PatchDmsVehiclesaleQueryParamFields(str, Enum):
     NOTES = "notes"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchDmsVehiclesaleRequestTypedDict(TypedDict):

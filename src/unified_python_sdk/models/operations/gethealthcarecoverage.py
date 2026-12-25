@@ -43,6 +43,7 @@ class GetHealthcareCoverageQueryParamFields(str, Enum):
     IDENTIFIERS = "identifiers"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetHealthcareCoverageRequestTypedDict(TypedDict):

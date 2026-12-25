@@ -5,8 +5,8 @@ from .signingmetadata import SigningMetadata, SigningMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class SigningSignatory1TypedDict(TypedDict):
+    pass
+
+
+class SigningSignatory1(BaseModel):
+    pass
+
+
+SigningSignatory5TypedDict = TypeAliasType(
+    "SigningSignatory5TypedDict", Union[SigningSignatory1TypedDict, str, float, bool]
+)
+
+
+SigningSignatory5 = TypeAliasType(
+    "SigningSignatory5", Union[SigningSignatory1, str, float, bool]
+)
+
+
+SigningSignatoryMappedTypedDict = TypeAliasType(
+    "SigningSignatoryMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[SigningSignatory5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+SigningSignatoryMapped = TypeAliasType(
+    "SigningSignatoryMapped",
+    Union[Dict[str, Any], str, float, bool, List[SigningSignatory5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class SigningSignatoryRole(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -50,6 +82,8 @@ class SigningSignatoryTypedDict(TypedDict):
     r"""Email address of the signatory"""
     id: NotRequired[str]
     r"""Unique identifier for this signatory"""
+    mapped: NotRequired[SigningSignatoryMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[SigningMetadataTypedDict]]
     name: NotRequired[str]
     r"""Full name of the signatory"""
@@ -82,6 +116,9 @@ class SigningSignatory(BaseModel):
 
     id: Optional[str] = None
     r"""Unique identifier for this signatory"""
+
+    mapped: Optional[SigningSignatoryMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[SigningMetadata]] = None
 
@@ -136,6 +173,7 @@ class SigningSignatory(BaseModel):
                 "document_id",
                 "email",
                 "id",
+                "mapped",
                 "metadata",
                 "name",
                 "order",

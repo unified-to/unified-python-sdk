@@ -7,8 +7,8 @@ from .uctelephone import UcTelephone, UcTelephoneTypedDict
 from datetime import datetime
 import pydantic
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import Annotated, NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import Annotated, NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -16,6 +16,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class UcContact1TypedDict(TypedDict):
+    pass
+
+
+class UcContact1(BaseModel):
+    pass
+
+
+UcContact5TypedDict = TypeAliasType(
+    "UcContact5TypedDict", Union[UcContact1TypedDict, str, float, bool]
+)
+
+
+UcContact5 = TypeAliasType("UcContact5", Union[UcContact1, str, float, bool])
+
+
+UcContactMappedTypedDict = TypeAliasType(
+    "UcContactMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[UcContact5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+UcContactMapped = TypeAliasType(
+    "UcContactMapped", Union[Dict[str, Any], str, float, bool, List[UcContact5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class UcContactTypedDict(TypedDict):
@@ -33,6 +62,8 @@ class UcContactTypedDict(TypedDict):
     id: NotRequired[str]
     r"""Unique identifier for this contact object"""
     last_name: NotRequired[str]
+    mapped: NotRequired[UcContactMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[UcMetadataTypedDict]]
     name: NotRequired[str]
     r"""The name of the contact"""
@@ -70,6 +101,9 @@ class UcContact(BaseModel):
 
     last_name: Optional[str] = None
 
+    mapped: Optional[UcContactMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     metadata: Optional[List[UcMetadata]] = None
 
     name: Optional[str] = None
@@ -101,6 +135,7 @@ class UcContact(BaseModel):
                 "first_name",
                 "id",
                 "last_name",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

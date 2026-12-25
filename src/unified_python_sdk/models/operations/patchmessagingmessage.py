@@ -46,6 +46,7 @@ class PatchMessagingMessageQueryParamFields(str, Enum):
     BUTTONS = "buttons"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchMessagingMessageRequestTypedDict(TypedDict):

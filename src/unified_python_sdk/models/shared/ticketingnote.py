@@ -4,8 +4,8 @@ from __future__ import annotations
 from .ticketingmetadata import TicketingMetadata, TicketingMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -13,6 +13,37 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class TicketingNote1TypedDict(TypedDict):
+    pass
+
+
+class TicketingNote1(BaseModel):
+    pass
+
+
+TicketingNote5TypedDict = TypeAliasType(
+    "TicketingNote5TypedDict", Union[TicketingNote1TypedDict, str, float, bool]
+)
+
+
+TicketingNote5 = TypeAliasType(
+    "TicketingNote5", Union[TicketingNote1, str, float, bool]
+)
+
+
+TicketingNoteMappedTypedDict = TypeAliasType(
+    "TicketingNoteMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[TicketingNote5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+TicketingNoteMapped = TypeAliasType(
+    "TicketingNoteMapped", Union[Dict[str, Any], str, float, bool, List[TicketingNote5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class TicketingNoteTypedDict(TypedDict):
@@ -24,6 +55,8 @@ class TicketingNoteTypedDict(TypedDict):
     id: NotRequired[str]
     is_private: NotRequired[bool]
     r"""Whether the note is internal (visible to agents only) rather than a reply the customer can see. Defaults to true (internal) on create"""
+    mapped: NotRequired[TicketingNoteMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[TicketingMetadataTypedDict]]
     raw: NotRequired[Dict[str, Any]]
     ticket_id: NotRequired[str]
@@ -47,6 +80,9 @@ class TicketingNote(BaseModel):
 
     is_private: Optional[bool] = None
     r"""Whether the note is internal (visible to agents only) rather than a reply the customer can see. Defaults to true (internal) on create"""
+
+    mapped: Optional[TicketingNoteMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[TicketingMetadata]] = None
 
@@ -73,6 +109,7 @@ class TicketingNote(BaseModel):
                 "description",
                 "id",
                 "is_private",
+                "mapped",
                 "metadata",
                 "raw",
                 "ticket_id",

@@ -44,6 +44,7 @@ class UpdatePropertyProspectQueryParamFields(str, Enum):
     NOTES = "notes"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class UpdatePropertyProspectRequestTypedDict(TypedDict):

@@ -35,6 +35,7 @@ class UpdateLmsClassQueryParamFields(str, Enum):
     STUDENTS = "students"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class UpdateLmsClassRequestTypedDict(TypedDict):

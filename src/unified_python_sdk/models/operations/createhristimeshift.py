@@ -39,6 +39,7 @@ class CreateHrisTimeshiftQueryParamFields(str, Enum):
     IS_APPROVED = "is_approved"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateHrisTimeshiftRequestTypedDict(TypedDict):

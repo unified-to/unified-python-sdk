@@ -35,6 +35,7 @@ class CreateLmsClassQueryParamFields(str, Enum):
     STUDENTS = "students"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateLmsClassRequestTypedDict(TypedDict):

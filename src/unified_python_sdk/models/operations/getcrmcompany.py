@@ -44,6 +44,7 @@ class GetCrmCompanyQueryParamFields(str, Enum):
     DOMAINS = "domains"
     LOGO_URL = "logo_url"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetCrmCompanyRequestTypedDict(TypedDict):

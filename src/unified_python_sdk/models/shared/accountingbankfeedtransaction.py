@@ -5,8 +5,8 @@ from .accountingmetadata import AccountingMetadata, AccountingMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,42 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AccountingBankfeedtransaction1TypedDict(TypedDict):
+    pass
+
+
+class AccountingBankfeedtransaction1(BaseModel):
+    pass
+
+
+AccountingBankfeedtransaction5TypedDict = TypeAliasType(
+    "AccountingBankfeedtransaction5TypedDict",
+    Union[AccountingBankfeedtransaction1TypedDict, str, float, bool],
+)
+
+
+AccountingBankfeedtransaction5 = TypeAliasType(
+    "AccountingBankfeedtransaction5",
+    Union[AccountingBankfeedtransaction1, str, float, bool],
+)
+
+
+AccountingBankfeedtransactionMappedTypedDict = TypeAliasType(
+    "AccountingBankfeedtransactionMappedTypedDict",
+    Union[
+        Dict[str, Any], str, float, bool, List[AccountingBankfeedtransaction5TypedDict]
+    ],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AccountingBankfeedtransactionMapped = TypeAliasType(
+    "AccountingBankfeedtransactionMapped",
+    Union[Dict[str, Any], str, float, bool, List[AccountingBankfeedtransaction5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AccountingBankfeedtransactionType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -47,6 +83,8 @@ class AccountingBankfeedtransactionTypedDict(TypedDict):
     id: NotRequired[str]
     is_pending: NotRequired[bool]
     r"""true if not yet cleared"""
+    mapped: NotRequired[AccountingBankfeedtransactionMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     merchant_name: NotRequired[str]
     r"""counterparty as reported by the bank"""
     metadata: NotRequired[List[AccountingMetadataTypedDict]]
@@ -98,6 +136,9 @@ class AccountingBankfeedtransaction(BaseModel):
 
     is_pending: Optional[bool] = None
     r"""true if not yet cleared"""
+
+    mapped: Optional[AccountingBankfeedtransactionMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     merchant_name: Optional[str] = None
     r"""counterparty as reported by the bank"""
@@ -152,6 +193,7 @@ class AccountingBankfeedtransaction(BaseModel):
                 "description",
                 "id",
                 "is_pending",
+                "mapped",
                 "merchant_name",
                 "metadata",
                 "organization_id",

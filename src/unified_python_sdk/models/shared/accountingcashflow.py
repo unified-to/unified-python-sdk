@@ -8,8 +8,8 @@ from .accountingcashflowsection import (
 from .accountingmetadata import AccountingMetadata, AccountingMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -17,6 +17,39 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AccountingCashflow1TypedDict(TypedDict):
+    pass
+
+
+class AccountingCashflow1(BaseModel):
+    pass
+
+
+AccountingCashflow5TypedDict = TypeAliasType(
+    "AccountingCashflow5TypedDict",
+    Union[AccountingCashflow1TypedDict, str, float, bool],
+)
+
+
+AccountingCashflow5 = TypeAliasType(
+    "AccountingCashflow5", Union[AccountingCashflow1, str, float, bool]
+)
+
+
+AccountingCashflowMappedTypedDict = TypeAliasType(
+    "AccountingCashflowMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AccountingCashflow5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AccountingCashflowMapped = TypeAliasType(
+    "AccountingCashflowMapped",
+    Union[Dict[str, Any], str, float, bool, List[AccountingCashflow5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AccountingCashflowTypedDict(TypedDict):
@@ -38,6 +71,8 @@ class AccountingCashflowTypedDict(TypedDict):
     financing_sections: NotRequired[List[AccountingCashflowSectionTypedDict]]
     id: NotRequired[str]
     investing_sections: NotRequired[List[AccountingCashflowSectionTypedDict]]
+    mapped: NotRequired[AccountingCashflowMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AccountingMetadataTypedDict]]
     name: NotRequired[str]
     r"""e.g. \"Cash Flow Statement Q1 2020\" """
@@ -81,6 +116,9 @@ class AccountingCashflow(BaseModel):
 
     investing_sections: Optional[List[AccountingCashflowSection]] = None
 
+    mapped: Optional[AccountingCashflowMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     metadata: Optional[List[AccountingMetadata]] = None
 
     name: Optional[str] = None
@@ -117,6 +155,7 @@ class AccountingCashflow(BaseModel):
                 "financing_sections",
                 "id",
                 "investing_sections",
+                "mapped",
                 "metadata",
                 "name",
                 "net_change_in_cash_amount",

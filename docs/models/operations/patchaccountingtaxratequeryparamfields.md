@@ -30,3 +30,4 @@ value = PatchAccountingTaxrateQueryParamFields.ID
 | `COUNTRY`         | country           |
 | `REGION`          | region            |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

@@ -6,8 +6,8 @@ from .healthcaremetadata import HealthcareMetadata, HealthcareMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -17,6 +17,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class HealthcareReport1TypedDict(TypedDict):
+    pass
+
+
+class HealthcareReport1(BaseModel):
+    pass
+
+
+HealthcareReport5TypedDict = TypeAliasType(
+    "HealthcareReport5TypedDict", Union[HealthcareReport1TypedDict, str, float, bool]
+)
+
+
+HealthcareReport5 = TypeAliasType(
+    "HealthcareReport5", Union[HealthcareReport1, str, float, bool]
+)
+
+
+HealthcareReportMappedTypedDict = TypeAliasType(
+    "HealthcareReportMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HealthcareReport5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HealthcareReportMapped = TypeAliasType(
+    "HealthcareReportMapped",
+    Union[Dict[str, Any], str, float, bool, List[HealthcareReport5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class HealthcareReportStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -58,6 +90,8 @@ class HealthcareReportTypedDict(TypedDict):
     r"""Unique identifier for the report"""
     issued_at: NotRequired[datetime]
     r"""When the report was released (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+    mapped: NotRequired[HealthcareReportMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[HealthcareMetadataTypedDict]]
     r"""Custom field values"""
     name: NotRequired[str]
@@ -98,6 +132,9 @@ class HealthcareReport(BaseModel):
 
     issued_at: Optional[datetime] = None
     r"""When the report was released (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+
+    mapped: Optional[HealthcareReportMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[HealthcareMetadata]] = None
     r"""Custom field values"""
@@ -160,6 +197,7 @@ class HealthcareReport(BaseModel):
                 "encounter_id",
                 "id",
                 "issued_at",
+                "mapped",
                 "metadata",
                 "name",
                 "observation_ids",

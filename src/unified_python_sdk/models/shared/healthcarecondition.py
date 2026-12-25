@@ -6,8 +6,8 @@ from .healthcaremetadata import HealthcareMetadata, HealthcareMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -17,6 +17,39 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class HealthcareCondition1TypedDict(TypedDict):
+    pass
+
+
+class HealthcareCondition1(BaseModel):
+    pass
+
+
+HealthcareCondition5TypedDict = TypeAliasType(
+    "HealthcareCondition5TypedDict",
+    Union[HealthcareCondition1TypedDict, str, float, bool],
+)
+
+
+HealthcareCondition5 = TypeAliasType(
+    "HealthcareCondition5", Union[HealthcareCondition1, str, float, bool]
+)
+
+
+HealthcareConditionMappedTypedDict = TypeAliasType(
+    "HealthcareConditionMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HealthcareCondition5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HealthcareConditionMapped = TypeAliasType(
+    "HealthcareConditionMapped",
+    Union[Dict[str, Any], str, float, bool, List[HealthcareCondition5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class HealthcareConditionStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -49,6 +82,8 @@ class HealthcareConditionTypedDict(TypedDict):
     r"""The encounter in which the condition was recorded"""
     id: NotRequired[str]
     r"""Unique identifier for the condition"""
+    mapped: NotRequired[HealthcareConditionMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[HealthcareMetadataTypedDict]]
     r"""Custom field values"""
     name: NotRequired[str]
@@ -87,6 +122,9 @@ class HealthcareCondition(BaseModel):
 
     id: Optional[str] = None
     r"""Unique identifier for the condition"""
+
+    mapped: Optional[HealthcareConditionMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[HealthcareMetadata]] = None
     r"""Custom field values"""
@@ -153,6 +191,7 @@ class HealthcareCondition(BaseModel):
                 "created_at",
                 "encounter_id",
                 "id",
+                "mapped",
                 "metadata",
                 "name",
                 "notes",

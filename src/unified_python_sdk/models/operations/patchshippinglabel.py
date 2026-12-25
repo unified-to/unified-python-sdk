@@ -38,6 +38,7 @@ class PatchShippingLabelQueryParamFields(str, Enum):
     SERVICE_CODE = "service_code"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchShippingLabelRequestTypedDict(TypedDict):

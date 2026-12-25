@@ -11,8 +11,8 @@ from datetime import datetime
 from enum import Enum
 import pydantic
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import Annotated, NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import Annotated, NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -22,6 +22,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AtsActivity1TypedDict(TypedDict):
+    pass
+
+
+class AtsActivity1(BaseModel):
+    pass
+
+
+AtsActivity5TypedDict = TypeAliasType(
+    "AtsActivity5TypedDict", Union[AtsActivity1TypedDict, str, float, bool]
+)
+
+
+AtsActivity5 = TypeAliasType("AtsActivity5", Union[AtsActivity1, str, float, bool])
+
+
+AtsActivityMappedTypedDict = TypeAliasType(
+    "AtsActivityMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AtsActivity5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AtsActivityMapped = TypeAliasType(
+    "AtsActivityMapped", Union[Dict[str, Any], str, float, bool, List[AtsActivity5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AtsActivityType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -49,6 +78,8 @@ class AtsActivityTypedDict(TypedDict):
     interview_id: NotRequired[str]
     is_private: NotRequired[bool]
     job_id: NotRequired[str]
+    mapped: NotRequired[AtsActivityMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AtsMetadataTypedDict]]
     raw: NotRequired[Dict[str, Any]]
     sub_type: NotRequired[str]
@@ -94,6 +125,9 @@ class AtsActivity(BaseModel):
     is_private: Optional[bool] = None
 
     job_id: Optional[str] = None
+
+    mapped: Optional[AtsActivityMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AtsMetadata]] = None
 
@@ -142,6 +176,7 @@ class AtsActivity(BaseModel):
                 "interview_id",
                 "is_private",
                 "job_id",
+                "mapped",
                 "metadata",
                 "raw",
                 "sub_type",

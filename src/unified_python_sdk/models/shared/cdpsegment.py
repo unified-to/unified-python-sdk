@@ -5,8 +5,8 @@ from .cdpmetadata import CdpMetadata, CdpMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -23,6 +23,35 @@ class ComputeMode(str, Enum, metaclass=utils.OpenEnumMeta):
 
     REALTIME = "REALTIME"
     BATCH = "BATCH"
+
+
+class CdpSegment1TypedDict(TypedDict):
+    pass
+
+
+class CdpSegment1(BaseModel):
+    pass
+
+
+CdpSegment5TypedDict = TypeAliasType(
+    "CdpSegment5TypedDict", Union[CdpSegment1TypedDict, str, float, bool]
+)
+
+
+CdpSegment5 = TypeAliasType("CdpSegment5", Union[CdpSegment1, str, float, bool])
+
+
+CdpSegmentMappedTypedDict = TypeAliasType(
+    "CdpSegmentMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[CdpSegment5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+CdpSegmentMapped = TypeAliasType(
+    "CdpSegmentMapped", Union[Dict[str, Any], str, float, bool, List[CdpSegment5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class CdpSegmentType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -46,6 +75,8 @@ class CdpSegmentTypedDict(TypedDict):
     r"""Unique identifier for this segment object"""
     is_active: NotRequired[bool]
     r"""Whether the segment is active/enabled"""
+    mapped: NotRequired[CdpSegmentMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[CdpMetadataTypedDict]]
     name: NotRequired[str]
     r"""The name of the segment/audience"""
@@ -81,6 +112,9 @@ class CdpSegment(BaseModel):
 
     is_active: Optional[bool] = None
     r"""Whether the segment is active/enabled"""
+
+    mapped: Optional[CdpSegmentMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[CdpMetadata]] = None
 
@@ -136,6 +170,7 @@ class CdpSegment(BaseModel):
                 "description",
                 "id",
                 "is_active",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

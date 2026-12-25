@@ -39,6 +39,7 @@ class CreatePropertyGuestQueryParamFields(str, Enum):
     NOTES = "notes"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreatePropertyGuestRequestTypedDict(TypedDict):

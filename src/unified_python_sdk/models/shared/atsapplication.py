@@ -7,8 +7,8 @@ from .atsoffer import AtsOffer, AtsOfferTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -18,6 +18,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AtsApplication1TypedDict(TypedDict):
+    pass
+
+
+class AtsApplication1(BaseModel):
+    pass
+
+
+AtsApplication5TypedDict = TypeAliasType(
+    "AtsApplication5TypedDict", Union[AtsApplication1TypedDict, str, float, bool]
+)
+
+
+AtsApplication5 = TypeAliasType(
+    "AtsApplication5", Union[AtsApplication1, str, float, bool]
+)
+
+
+AtsApplicationMappedTypedDict = TypeAliasType(
+    "AtsApplicationMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AtsApplication5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AtsApplicationMapped = TypeAliasType(
+    "AtsApplicationMapped",
+    Union[Dict[str, Any], str, float, bool, List[AtsApplication5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AtsApplicationStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -50,6 +82,8 @@ class AtsApplicationTypedDict(TypedDict):
     id: NotRequired[str]
     job_id: NotRequired[str]
     r"""The ID of the job being applied to (an AtsJob ID)"""
+    mapped: NotRequired[AtsApplicationMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AtsMetadataTypedDict]]
     offers: NotRequired[List[AtsOfferTypedDict]]
     original_status: NotRequired[str]
@@ -89,6 +123,9 @@ class AtsApplication(BaseModel):
 
     job_id: Optional[str] = None
     r"""The ID of the job being applied to (an AtsJob ID)"""
+
+    mapped: Optional[AtsApplicationMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AtsMetadata]] = None
 
@@ -143,6 +180,7 @@ class AtsApplication(BaseModel):
                 "hired_at",
                 "id",
                 "job_id",
+                "mapped",
                 "metadata",
                 "offers",
                 "original_status",

@@ -8,8 +8,8 @@ from .property_clubslocation_address import (
 )
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -17,6 +17,37 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class ClubsLocation1TypedDict(TypedDict):
+    pass
+
+
+class ClubsLocation1(BaseModel):
+    pass
+
+
+ClubsLocation5TypedDict = TypeAliasType(
+    "ClubsLocation5TypedDict", Union[ClubsLocation1TypedDict, str, float, bool]
+)
+
+
+ClubsLocation5 = TypeAliasType(
+    "ClubsLocation5", Union[ClubsLocation1, str, float, bool]
+)
+
+
+ClubsLocationMappedTypedDict = TypeAliasType(
+    "ClubsLocationMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[ClubsLocation5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+ClubsLocationMapped = TypeAliasType(
+    "ClubsLocationMapped", Union[Dict[str, Any], str, float, bool, List[ClubsLocation5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class ClubsLocationTypedDict(TypedDict):
@@ -33,6 +64,8 @@ class ClubsLocationTypedDict(TypedDict):
     r"""The latitude"""
     longitude: NotRequired[float]
     r"""The longitude"""
+    mapped: NotRequired[ClubsLocationMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[ClubsMetadataTypedDict]]
     name: NotRequired[str]
     r"""The location name"""
@@ -66,6 +99,9 @@ class ClubsLocation(BaseModel):
     longitude: Optional[float] = None
     r"""The longitude"""
 
+    mapped: Optional[ClubsLocationMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     metadata: Optional[List[ClubsMetadata]] = None
 
     name: Optional[str] = None
@@ -96,6 +132,7 @@ class ClubsLocation(BaseModel):
                 "id",
                 "latitude",
                 "longitude",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

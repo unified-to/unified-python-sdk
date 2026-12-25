@@ -5,8 +5,8 @@ from .propertymetadata import PropertyMetadata, PropertyMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PropertyPayment1TypedDict(TypedDict):
+    pass
+
+
+class PropertyPayment1(BaseModel):
+    pass
+
+
+PropertyPayment5TypedDict = TypeAliasType(
+    "PropertyPayment5TypedDict", Union[PropertyPayment1TypedDict, str, float, bool]
+)
+
+
+PropertyPayment5 = TypeAliasType(
+    "PropertyPayment5", Union[PropertyPayment1, str, float, bool]
+)
+
+
+PropertyPaymentMappedTypedDict = TypeAliasType(
+    "PropertyPaymentMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PropertyPayment5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PropertyPaymentMapped = TypeAliasType(
+    "PropertyPaymentMapped",
+    Union[Dict[str, Any], str, float, bool, List[PropertyPayment5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class Method(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -53,6 +85,8 @@ class PropertyPaymentTypedDict(TypedDict):
     r"""unique identifier for the payment"""
     lease_id: NotRequired[str]
     r"""pointer to the Property Lease"""
+    mapped: NotRequired[PropertyPaymentMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[PropertyMetadataTypedDict]]
     r"""custom field values"""
     method: NotRequired[Method]
@@ -95,6 +129,9 @@ class PropertyPayment(BaseModel):
 
     lease_id: Optional[str] = None
     r"""pointer to the Property Lease"""
+
+    mapped: Optional[PropertyPaymentMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[PropertyMetadata]] = None
     r"""custom field values"""
@@ -160,6 +197,7 @@ class PropertyPayment(BaseModel):
                 "currency",
                 "id",
                 "lease_id",
+                "mapped",
                 "metadata",
                 "method",
                 "notes",

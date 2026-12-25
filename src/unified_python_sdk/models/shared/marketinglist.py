@@ -8,8 +8,8 @@ from .property_marketinglist_address import (
 )
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -17,6 +17,37 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class MarketingList1TypedDict(TypedDict):
+    pass
+
+
+class MarketingList1(BaseModel):
+    pass
+
+
+MarketingList5TypedDict = TypeAliasType(
+    "MarketingList5TypedDict", Union[MarketingList1TypedDict, str, float, bool]
+)
+
+
+MarketingList5 = TypeAliasType(
+    "MarketingList5", Union[MarketingList1, str, float, bool]
+)
+
+
+MarketingListMappedTypedDict = TypeAliasType(
+    "MarketingListMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[MarketingList5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+MarketingListMapped = TypeAliasType(
+    "MarketingListMapped", Union[Dict[str, Any], str, float, bool, List[MarketingList5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class MarketingListTypedDict(TypedDict):
@@ -32,6 +63,8 @@ class MarketingListTypedDict(TypedDict):
     r"""Identifier for this list"""
     is_active: NotRequired[bool]
     language: NotRequired[str]
+    mapped: NotRequired[MarketingListMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[MarketingMetadataTypedDict]]
     name: NotRequired[str]
     r"""The list's name"""
@@ -69,6 +102,9 @@ class MarketingList(BaseModel):
     is_active: Optional[bool] = None
 
     language: Optional[str] = None
+
+    mapped: Optional[MarketingListMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[MarketingMetadata]] = None
 
@@ -111,6 +147,7 @@ class MarketingList(BaseModel):
                 "id",
                 "is_active",
                 "language",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

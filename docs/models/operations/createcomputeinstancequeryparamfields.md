@@ -54,3 +54,4 @@ value = CreateComputeInstanceQueryParamFields.ID
 | `TERMINATED_AT`        | terminated_at          |
 | `METADATA`             | metadata               |
 | `RAW`                  | raw                    |
+| `MAPPED`               | mapped                 |

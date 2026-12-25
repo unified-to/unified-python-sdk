@@ -31,3 +31,4 @@ value = PatchAdsAudienceQueryParamFields.ID
 | `TARGETING`                | targeting                  |
 | `METADATA`                 | metadata                   |
 | `RAW`                      | raw                        |
+| `MAPPED`                   | mapped                     |

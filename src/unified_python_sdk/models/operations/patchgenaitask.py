@@ -48,6 +48,7 @@ class PatchGenaiTaskQueryParamFields(str, Enum):
     AGENT_ID = "agent_id"
     ORGANIZATION_ID = "organization_id"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchGenaiTaskRequestTypedDict(TypedDict):

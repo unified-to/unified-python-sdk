@@ -36,6 +36,7 @@ class CreateRepoCommitQueryParamFields(str, Enum):
     LINES_CHANGED = "lines_changed"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateRepoCommitRequestTypedDict(TypedDict):

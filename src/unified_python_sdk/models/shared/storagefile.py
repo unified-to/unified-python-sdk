@@ -7,8 +7,8 @@ from .storagereference import StorageReference, StorageReferenceTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -18,6 +18,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class StorageFile1TypedDict(TypedDict):
+    pass
+
+
+class StorageFile1(BaseModel):
+    pass
+
+
+StorageFile5TypedDict = TypeAliasType(
+    "StorageFile5TypedDict", Union[StorageFile1TypedDict, str, float, bool]
+)
+
+
+StorageFile5 = TypeAliasType("StorageFile5", Union[StorageFile1, str, float, bool])
+
+
+StorageFileMappedTypedDict = TypeAliasType(
+    "StorageFileMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[StorageFile5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+StorageFileMapped = TypeAliasType(
+    "StorageFileMapped", Union[Dict[str, Any], str, float, bool, List[StorageFile5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class StorageFileType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -37,6 +66,8 @@ class StorageFileTypedDict(TypedDict):
     r"""This link expires after 1 hour. When you need to retrieve the contents of a file, call the \"Retrieve a file\" endpoint again to get a new download_url."""
     hash: NotRequired[str]
     id: NotRequired[str]
+    mapped: NotRequired[StorageFileMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[StorageMetadataTypedDict]]
     mime_type: NotRequired[str]
     name: NotRequired[str]
@@ -74,6 +105,9 @@ class StorageFile(BaseModel):
     hash: Optional[str] = None
 
     id: Optional[str] = None
+
+    mapped: Optional[StorageFileMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[StorageMetadata]] = None
 
@@ -131,6 +165,7 @@ class StorageFile(BaseModel):
                 "download_url",
                 "hash",
                 "id",
+                "mapped",
                 "metadata",
                 "mime_type",
                 "name",

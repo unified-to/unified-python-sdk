@@ -4,8 +4,8 @@ from __future__ import annotations
 from .genaiembeddingcontent import GenaiEmbeddingContent, GenaiEmbeddingContentTypedDict
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -26,6 +26,38 @@ class EncodingFormat(str, Enum, metaclass=utils.OpenEnumMeta):
     BASE64 = "BASE64"
 
 
+class GenaiEmbedding1TypedDict(TypedDict):
+    pass
+
+
+class GenaiEmbedding1(BaseModel):
+    pass
+
+
+GenaiEmbedding5TypedDict = TypeAliasType(
+    "GenaiEmbedding5TypedDict", Union[GenaiEmbedding1TypedDict, str, float, bool]
+)
+
+
+GenaiEmbedding5 = TypeAliasType(
+    "GenaiEmbedding5", Union[GenaiEmbedding1, str, float, bool]
+)
+
+
+GenaiEmbeddingMappedTypedDict = TypeAliasType(
+    "GenaiEmbeddingMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[GenaiEmbedding5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+GenaiEmbeddingMapped = TypeAliasType(
+    "GenaiEmbeddingMapped",
+    Union[Dict[str, Any], str, float, bool, List[GenaiEmbedding5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class GenaiEmbeddingTypedDict(TypedDict):
     content: NotRequired[List[GenaiEmbeddingContentTypedDict]]
     r"""The texts to create embeddings for"""
@@ -35,6 +67,8 @@ class GenaiEmbeddingTypedDict(TypedDict):
     r"""JSON string based off of the format"""
     encoding_format: NotRequired[EncodingFormat]
     id: NotRequired[str]
+    mapped: NotRequired[GenaiEmbeddingMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     max_tokens: NotRequired[float]
     model_id: NotRequired[str]
     raw: NotRequired[Dict[str, Any]]
@@ -56,6 +90,9 @@ class GenaiEmbedding(BaseModel):
     encoding_format: Optional[EncodingFormat] = None
 
     id: Optional[str] = None
+
+    mapped: Optional[GenaiEmbeddingMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     max_tokens: Optional[float] = None
 
@@ -89,6 +126,7 @@ class GenaiEmbedding(BaseModel):
                 "embeddings",
                 "encoding_format",
                 "id",
+                "mapped",
                 "max_tokens",
                 "model_id",
                 "raw",

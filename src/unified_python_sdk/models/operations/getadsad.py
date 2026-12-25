@@ -54,6 +54,7 @@ class GetAdsAdQueryParamFields(str, Enum):
     AD_STRENGTH = "ad_strength"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
     EFFECTIVE_STATUS = "effective_status"
 
 

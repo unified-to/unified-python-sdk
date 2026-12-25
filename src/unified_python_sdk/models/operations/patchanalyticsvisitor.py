@@ -45,6 +45,7 @@ class PatchAnalyticsVisitorQueryParamFields(str, Enum):
     TOTAL_EVENTS = "total_events"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchAnalyticsVisitorRequestTypedDict(TypedDict):

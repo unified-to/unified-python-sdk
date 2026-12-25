@@ -27,3 +27,4 @@ value = GetPrintingFileQueryParamFields.ID
 | `STATUS`      | status        |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

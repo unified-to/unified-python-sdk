@@ -5,8 +5,8 @@ from .hrismetadata import HrisMetadata, HrisMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class HrisGroup1TypedDict(TypedDict):
+    pass
+
+
+class HrisGroup1(BaseModel):
+    pass
+
+
+HrisGroup5TypedDict = TypeAliasType(
+    "HrisGroup5TypedDict", Union[HrisGroup1TypedDict, str, float, bool]
+)
+
+
+HrisGroup5 = TypeAliasType("HrisGroup5", Union[HrisGroup1, str, float, bool])
+
+
+HrisGroupMappedTypedDict = TypeAliasType(
+    "HrisGroupMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HrisGroup5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HrisGroupMapped = TypeAliasType(
+    "HrisGroupMapped", Union[Dict[str, Any], str, float, bool, List[HrisGroup5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class HrisGroupPayFrequency(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -53,6 +82,8 @@ class HrisGroupTypedDict(TypedDict):
     id: NotRequired[str]
     is_active: NotRequired[bool]
     manager_ids: NotRequired[List[str]]
+    mapped: NotRequired[HrisGroupMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[HrisMetadataTypedDict]]
     name: NotRequired[str]
     r"""The name of the group (e.g. a team or department)"""
@@ -82,6 +113,9 @@ class HrisGroup(BaseModel):
     is_active: Optional[bool] = None
 
     manager_ids: Optional[List[str]] = None
+
+    mapped: Optional[HrisGroupMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[HrisMetadata]] = None
 
@@ -136,6 +170,7 @@ class HrisGroup(BaseModel):
                 "id",
                 "is_active",
                 "manager_ids",
+                "mapped",
                 "metadata",
                 "name",
                 "next_paid_at",

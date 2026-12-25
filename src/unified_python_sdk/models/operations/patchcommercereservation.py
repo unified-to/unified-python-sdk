@@ -44,6 +44,7 @@ class PatchCommerceReservationQueryParamFields(str, Enum):
     URL = "url"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchCommerceReservationRequestTypedDict(TypedDict):

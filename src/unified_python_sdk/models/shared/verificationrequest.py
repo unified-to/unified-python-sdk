@@ -14,8 +14,8 @@ from .verificationresponsedetail import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -25,6 +25,39 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class VerificationRequest1TypedDict(TypedDict):
+    pass
+
+
+class VerificationRequest1(BaseModel):
+    pass
+
+
+VerificationRequest5TypedDict = TypeAliasType(
+    "VerificationRequest5TypedDict",
+    Union[VerificationRequest1TypedDict, str, float, bool],
+)
+
+
+VerificationRequest5 = TypeAliasType(
+    "VerificationRequest5", Union[VerificationRequest1, str, float, bool]
+)
+
+
+VerificationRequestMappedTypedDict = TypeAliasType(
+    "VerificationRequestMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[VerificationRequest5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+VerificationRequestMapped = TypeAliasType(
+    "VerificationRequestMapped",
+    Union[Dict[str, Any], str, float, bool, List[VerificationRequest5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class VerificationRequestProfileGender(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -50,6 +83,8 @@ class VerificationRequestTypedDict(TypedDict):
     created_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     id: NotRequired[str]
+    mapped: NotRequired[VerificationRequestMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[VerificationMetadataTypedDict]]
     package_id: NotRequired[str]
     r"""The ID of the verification package (the check) to run (a VerificationPackage ID)"""
@@ -96,6 +131,9 @@ class VerificationRequest(BaseModel):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     id: Optional[str] = None
+
+    mapped: Optional[VerificationRequestMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[VerificationMetadata]] = None
 
@@ -184,6 +222,7 @@ class VerificationRequest(BaseModel):
                 "candidate_id",
                 "created_at",
                 "id",
+                "mapped",
                 "metadata",
                 "package_id",
                 "parameters",

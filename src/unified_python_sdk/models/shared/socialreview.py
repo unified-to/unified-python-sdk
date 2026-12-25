@@ -8,8 +8,8 @@ from .property_socialreview_reply import (
 from .socialmetadata import SocialMetadata, SocialMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -17,6 +17,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class SocialReview1TypedDict(TypedDict):
+    pass
+
+
+class SocialReview1(BaseModel):
+    pass
+
+
+SocialReview5TypedDict = TypeAliasType(
+    "SocialReview5TypedDict", Union[SocialReview1TypedDict, str, float, bool]
+)
+
+
+SocialReview5 = TypeAliasType("SocialReview5", Union[SocialReview1, str, float, bool])
+
+
+SocialReviewMappedTypedDict = TypeAliasType(
+    "SocialReviewMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[SocialReview5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+SocialReviewMapped = TypeAliasType(
+    "SocialReviewMapped", Union[Dict[str, Any], str, float, bool, List[SocialReview5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class SocialReviewTypedDict(TypedDict):
@@ -32,6 +61,8 @@ class SocialReviewTypedDict(TypedDict):
     r"""When the review was created (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     id: NotRequired[str]
     r"""Unique identifier for the review"""
+    mapped: NotRequired[SocialReviewMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[SocialMetadataTypedDict]]
     profile_id: NotRequired[str]
     r"""The social profile (page/handle/listing) being reviewed"""
@@ -67,6 +98,9 @@ class SocialReview(BaseModel):
 
     id: Optional[str] = None
     r"""Unique identifier for the review"""
+
+    mapped: Optional[SocialReviewMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[SocialMetadata]] = None
 
@@ -104,6 +138,7 @@ class SocialReview(BaseModel):
                 "content",
                 "created_at",
                 "id",
+                "mapped",
                 "metadata",
                 "profile_id",
                 "rating",

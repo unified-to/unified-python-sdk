@@ -32,6 +32,7 @@ class ListSocialInsightsQueryParamFields(str, Enum):
     VALUE = "value"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListSocialInsightsRequestTypedDict(TypedDict):

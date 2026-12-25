@@ -61,6 +61,7 @@ class PatchAdsAssetQueryParamFields(str, Enum):
     IS_ORGANIZATION_LEVEL = "is_organization_level"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchAdsAssetRequestTypedDict(TypedDict):

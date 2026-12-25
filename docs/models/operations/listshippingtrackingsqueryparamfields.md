@@ -28,3 +28,4 @@ value = ListShippingTrackingsQueryParamFields.ID
 | `CARRIER_STATUS_DESCRIPTION` | carrier_status_description   |
 | `METADATA`                   | metadata                     |
 | `RAW`                        | raw                          |
+| `MAPPED`                     | mapped                       |

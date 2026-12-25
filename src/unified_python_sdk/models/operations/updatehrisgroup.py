@@ -38,6 +38,7 @@ class UpdateHrisGroupQueryParamFields(str, Enum):
     NEXT_PAID_AT = "next_paid_at"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class UpdateHrisGroupRequestTypedDict(TypedDict):

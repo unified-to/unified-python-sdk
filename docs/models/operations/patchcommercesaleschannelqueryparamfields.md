@@ -22,3 +22,4 @@ value = PatchCommerceSaleschannelQueryParamFields.ID
 | `COLLECTIONS` | collections   |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

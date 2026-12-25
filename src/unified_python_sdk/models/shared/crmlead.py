@@ -11,8 +11,8 @@ from .property_crmlead_address import (
 from datetime import datetime
 import pydantic
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import Annotated, NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import Annotated, NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -20,6 +20,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class CrmLead1TypedDict(TypedDict):
+    pass
+
+
+class CrmLead1(BaseModel):
+    pass
+
+
+CrmLead5TypedDict = TypeAliasType(
+    "CrmLead5TypedDict", Union[CrmLead1TypedDict, str, float, bool]
+)
+
+
+CrmLead5 = TypeAliasType("CrmLead5", Union[CrmLead1, str, float, bool])
+
+
+CrmLeadMappedTypedDict = TypeAliasType(
+    "CrmLeadMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[CrmLead5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+CrmLeadMapped = TypeAliasType(
+    "CrmLeadMapped", Union[Dict[str, Any], str, float, bool, List[CrmLead5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class CrmLeadTypedDict(TypedDict):
@@ -42,6 +71,8 @@ class CrmLeadTypedDict(TypedDict):
     is_active: NotRequired[bool]
     last_name: NotRequired[str]
     link_urls: NotRequired[List[str]]
+    mapped: NotRequired[CrmLeadMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[CrmMetadataTypedDict]]
     r"""Custom field values. Include only existing custom fields and only the ones being set; omit to leave them unchanged."""
     name: NotRequired[str]
@@ -95,6 +126,9 @@ class CrmLead(BaseModel):
 
     link_urls: Optional[List[str]] = None
 
+    mapped: Optional[CrmLeadMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     metadata: Optional[List[CrmMetadata]] = None
     r"""Custom field values. Include only existing custom fields and only the ones being set; omit to leave them unchanged."""
 
@@ -141,6 +175,7 @@ class CrmLead(BaseModel):
                 "is_active",
                 "last_name",
                 "link_urls",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

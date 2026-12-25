@@ -38,3 +38,4 @@ value = PatchDmsPartsaleQueryParamFields.ID
 | `LINES`                 | lines                   |
 | `METADATA`              | metadata                |
 | `RAW`                   | raw                     |
+| `MAPPED`                | mapped                  |

@@ -37,6 +37,7 @@ class ListShippingTrackingsQueryParamFields(str, Enum):
     CARRIER_STATUS_DESCRIPTION = "carrier_status_description"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListShippingTrackingsRequestTypedDict(TypedDict):

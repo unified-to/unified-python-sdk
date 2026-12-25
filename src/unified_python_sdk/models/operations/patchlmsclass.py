@@ -35,6 +35,7 @@ class PatchLmsClassQueryParamFields(str, Enum):
     STUDENTS = "students"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchLmsClassRequestTypedDict(TypedDict):

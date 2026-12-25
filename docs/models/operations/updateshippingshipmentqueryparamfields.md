@@ -54,3 +54,4 @@ value = UpdateShippingShipmentQueryParamFields.ID
 | `LINEITEMS`                   | lineitems                     |
 | `METADATA`                    | metadata                      |
 | `RAW`                         | raw                           |
+| `MAPPED`                      | mapped                        |

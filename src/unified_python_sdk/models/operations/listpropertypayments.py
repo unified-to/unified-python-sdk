@@ -39,6 +39,7 @@ class ListPropertyPaymentsQueryParamFields(str, Enum):
     NOTES = "notes"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListPropertyPaymentsRequestTypedDict(TypedDict):

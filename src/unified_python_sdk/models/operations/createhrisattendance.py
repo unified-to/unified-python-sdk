@@ -47,6 +47,7 @@ class CreateHrisAttendanceQueryParamFields(str, Enum):
     APPROVED_AT = "approved_at"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateHrisAttendanceRequestTypedDict(TypedDict):

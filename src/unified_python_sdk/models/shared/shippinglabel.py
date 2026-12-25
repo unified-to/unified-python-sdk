@@ -5,8 +5,8 @@ from .shippingmetadata import ShippingMetadata, ShippingMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -29,6 +29,37 @@ class LabelFormat(str, Enum, metaclass=utils.OpenEnumMeta):
     PDF_4_X8 = "PDF_4X8"
     PNG_4_X6 = "PNG_4X6"
     PNG_4_X8 = "PNG_4X8"
+
+
+class ShippingLabel1TypedDict(TypedDict):
+    pass
+
+
+class ShippingLabel1(BaseModel):
+    pass
+
+
+ShippingLabel5TypedDict = TypeAliasType(
+    "ShippingLabel5TypedDict", Union[ShippingLabel1TypedDict, str, float, bool]
+)
+
+
+ShippingLabel5 = TypeAliasType(
+    "ShippingLabel5", Union[ShippingLabel1, str, float, bool]
+)
+
+
+ShippingLabelMappedTypedDict = TypeAliasType(
+    "ShippingLabelMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[ShippingLabel5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+ShippingLabelMapped = TypeAliasType(
+    "ShippingLabelMapped", Union[Dict[str, Any], str, float, bool, List[ShippingLabel5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class ShippingLabelStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -64,6 +95,8 @@ class ShippingLabelTypedDict(TypedDict):
     r"""Format of the label (PDF, PNG, ZPL, EPL2)"""
     label_url: NotRequired[str]
     r"""URL to download the label"""
+    mapped: NotRequired[ShippingLabelMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[ShippingMetadataTypedDict]]
     rate_id: NotRequired[str]
     r"""Rate used for this label; points to ShippingRate"""
@@ -101,6 +134,9 @@ class ShippingLabel(BaseModel):
 
     label_url: Optional[str] = None
     r"""URL to download the label"""
+
+    mapped: Optional[ShippingLabelMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[ShippingMetadata]] = None
 
@@ -157,6 +193,7 @@ class ShippingLabel(BaseModel):
                 "label_cost_currency",
                 "label_format",
                 "label_url",
+                "mapped",
                 "metadata",
                 "rate_id",
                 "raw",

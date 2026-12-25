@@ -34,3 +34,4 @@ value = UpdatePropertyResidentQueryParamFields.ID
 | `NOTES`          | notes            |
 | `METADATA`       | metadata         |
 | `RAW`            | raw              |
+| `MAPPED`         | mapped           |

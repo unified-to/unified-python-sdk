@@ -38,6 +38,7 @@ class PatchAtsInterviewQueryParamFields(str, Enum):
     EXTERNAL_EVENT_XREF = "external_event_xref"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchAtsInterviewRequestTypedDict(TypedDict):

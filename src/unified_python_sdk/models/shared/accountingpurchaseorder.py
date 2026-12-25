@@ -15,8 +15,8 @@ from .property_accountingpurchaseorder_shipping_address import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -26,6 +26,39 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AccountingPurchaseorder1TypedDict(TypedDict):
+    pass
+
+
+class AccountingPurchaseorder1(BaseModel):
+    pass
+
+
+AccountingPurchaseorder5TypedDict = TypeAliasType(
+    "AccountingPurchaseorder5TypedDict",
+    Union[AccountingPurchaseorder1TypedDict, str, float, bool],
+)
+
+
+AccountingPurchaseorder5 = TypeAliasType(
+    "AccountingPurchaseorder5", Union[AccountingPurchaseorder1, str, float, bool]
+)
+
+
+AccountingPurchaseorderMappedTypedDict = TypeAliasType(
+    "AccountingPurchaseorderMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AccountingPurchaseorder5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AccountingPurchaseorderMapped = TypeAliasType(
+    "AccountingPurchaseorderMapped",
+    Union[Dict[str, Any], str, float, bool, List[AccountingPurchaseorder5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AccountingPurchaseorderStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -56,6 +89,8 @@ class AccountingPurchaseorderTypedDict(TypedDict):
     currency: NotRequired[str]
     id: NotRequired[str]
     lineitems: NotRequired[List[AccountingLineitemTypedDict]]
+    mapped: NotRequired[AccountingPurchaseorderMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AccountingMetadataTypedDict]]
     organization_id: NotRequired[str]
     posted_at: NotRequired[datetime]
@@ -91,6 +126,9 @@ class AccountingPurchaseorder(BaseModel):
     id: Optional[str] = None
 
     lineitems: Optional[List[AccountingLineitem]] = None
+
+    mapped: Optional[AccountingPurchaseorderMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AccountingMetadata]] = None
 
@@ -135,6 +173,7 @@ class AccountingPurchaseorder(BaseModel):
                 "currency",
                 "id",
                 "lineitems",
+                "mapped",
                 "metadata",
                 "organization_id",
                 "posted_at",

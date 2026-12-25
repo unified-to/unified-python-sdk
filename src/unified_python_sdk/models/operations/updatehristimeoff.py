@@ -43,6 +43,7 @@ class UpdateHrisTimeoffQueryParamFields(str, Enum):
     ATTACHMENTS = "attachments"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class UpdateHrisTimeoffRequestTypedDict(TypedDict):

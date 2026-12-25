@@ -11,8 +11,8 @@ from .property_clubsmember_address import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -32,6 +32,35 @@ class ClubsMemberGender(str, Enum, metaclass=utils.OpenEnumMeta):
     INTERSEX = "INTERSEX"
     TRANS = "TRANS"
     NON_BINARY = "NON_BINARY"
+
+
+class ClubsMember1TypedDict(TypedDict):
+    pass
+
+
+class ClubsMember1(BaseModel):
+    pass
+
+
+ClubsMember5TypedDict = TypeAliasType(
+    "ClubsMember5TypedDict", Union[ClubsMember1TypedDict, str, float, bool]
+)
+
+
+ClubsMember5 = TypeAliasType("ClubsMember5", Union[ClubsMember1, str, float, bool])
+
+
+ClubsMemberMappedTypedDict = TypeAliasType(
+    "ClubsMemberMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[ClubsMember5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+ClubsMemberMapped = TypeAliasType(
+    "ClubsMemberMapped", Union[Dict[str, Any], str, float, bool, List[ClubsMember5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class ClubsMemberMembershipStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -67,6 +96,8 @@ class ClubsMemberTypedDict(TypedDict):
     r"""Whether the member is the owner of the group"""
     last_name: NotRequired[str]
     r"""The member's last name (a single initial for Strava)"""
+    mapped: NotRequired[ClubsMemberMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     membership_status: NotRequired[ClubsMemberMembershipStatus]
     r"""The member's membership status"""
     metadata: NotRequired[List[ClubsMetadataTypedDict]]
@@ -115,6 +146,9 @@ class ClubsMember(BaseModel):
 
     last_name: Optional[str] = None
     r"""The member's last name (a single initial for Strava)"""
+
+    mapped: Optional[ClubsMemberMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     membership_status: Optional[ClubsMemberMembershipStatus] = None
     r"""The member's membership status"""
@@ -169,6 +203,7 @@ class ClubsMember(BaseModel):
                 "is_admin",
                 "is_owner",
                 "last_name",
+                "mapped",
                 "membership_status",
                 "metadata",
                 "name",

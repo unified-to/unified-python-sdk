@@ -32,6 +32,7 @@ class ListCalendarLocationsQueryParamFields(str, Enum):
     TIMEZONE = "timezone"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListCalendarLocationsRequestTypedDict(TypedDict):

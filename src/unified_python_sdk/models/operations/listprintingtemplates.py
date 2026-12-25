@@ -33,6 +33,7 @@ class ListPrintingTemplatesQueryParamFields(str, Enum):
     PLACEMENTS = "placements"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListPrintingTemplatesRequestTypedDict(TypedDict):

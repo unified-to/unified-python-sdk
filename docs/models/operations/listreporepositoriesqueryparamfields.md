@@ -24,3 +24,4 @@ value = ListRepoRepositoriesQueryParamFields.ID
 | `ORG_ID`      | org_id        |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

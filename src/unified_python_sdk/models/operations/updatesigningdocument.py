@@ -36,6 +36,7 @@ class UpdateSigningDocumentQueryParamFields(str, Enum):
     DOWNLOAD_URL = "download_url"
     CREATOR_ID = "creator_id"
     RAW = "raw"
+    MAPPED = "mapped"
     METADATA = "metadata"
 
 

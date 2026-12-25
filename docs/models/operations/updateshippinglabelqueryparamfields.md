@@ -28,3 +28,4 @@ value = UpdateShippingLabelQueryParamFields.ID
 | `SERVICE_CODE`        | service_code          |
 | `METADATA`            | metadata              |
 | `RAW`                 | raw                   |
+| `MAPPED`              | mapped                |

@@ -25,3 +25,4 @@ value = CreateCalendarLinkQueryParamFields.ID
 | `PRICE_CURRENCY` | price_currency   |
 | `METADATA`       | metadata         |
 | `RAW`            | raw              |
+| `MAPPED`         | mapped           |

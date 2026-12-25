@@ -35,3 +35,4 @@ value = UpdateCrmCompanyQueryParamFields.ID
 | `DOMAINS`     | domains       |
 | `LOGO_URL`    | logo_url      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

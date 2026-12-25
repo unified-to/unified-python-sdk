@@ -14,8 +14,8 @@ from .socialmetadata import SocialMetadata, SocialMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -25,6 +25,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class SocialPost1TypedDict(TypedDict):
+    pass
+
+
+class SocialPost1(BaseModel):
+    pass
+
+
+SocialPost5TypedDict = TypeAliasType(
+    "SocialPost5TypedDict", Union[SocialPost1TypedDict, str, float, bool]
+)
+
+
+SocialPost5 = TypeAliasType("SocialPost5", Union[SocialPost1, str, float, bool])
+
+
+SocialPostMappedTypedDict = TypeAliasType(
+    "SocialPostMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[SocialPost5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+SocialPostMapped = TypeAliasType(
+    "SocialPostMapped", Union[Dict[str, Any], str, float, bool, List[SocialPost5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class Platform(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -105,6 +134,8 @@ class SocialPostTypedDict(TypedDict):
     r"""Whether the post is labelled as AI-generated content"""
     language: NotRequired[str]
     r"""Language code of the post content"""
+    mapped: NotRequired[SocialPostMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     media: NotRequired[List[SocialMediaTypedDict]]
     r"""Media assets attached to the post"""
     metadata: NotRequired[List[SocialMetadataTypedDict]]
@@ -160,6 +191,9 @@ class SocialPost(BaseModel):
 
     language: Optional[str] = None
     r"""Language code of the post content"""
+
+    mapped: Optional[SocialPostMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     media: Optional[List[SocialMedia]] = None
     r"""Media assets attached to the post"""
@@ -256,6 +290,7 @@ class SocialPost(BaseModel):
                 "id",
                 "is_ai_generated",
                 "language",
+                "mapped",
                 "media",
                 "metadata",
                 "metrics",

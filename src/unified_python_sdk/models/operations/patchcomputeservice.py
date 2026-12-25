@@ -46,6 +46,7 @@ class PatchComputeServiceQueryParamFields(str, Enum):
     ENV = "env"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchComputeServiceRequestTypedDict(TypedDict):

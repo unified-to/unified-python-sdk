@@ -36,3 +36,4 @@ value = UpdateSocialPostQueryParamFields.ID
 | `IS_AI_GENERATED` | is_ai_generated   |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

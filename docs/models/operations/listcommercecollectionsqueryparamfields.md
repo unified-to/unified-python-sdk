@@ -30,3 +30,4 @@ value = ListCommerceCollectionsQueryParamFields.ID
 | `METADATA`           | metadata             |
 | `ITEM_METADATA`      | item_metadata        |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |

@@ -30,8 +30,8 @@ from .shippingshipmentlineitem import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -41,6 +41,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class ShippingShipment1TypedDict(TypedDict):
+    pass
+
+
+class ShippingShipment1(BaseModel):
+    pass
+
+
+ShippingShipment5TypedDict = TypeAliasType(
+    "ShippingShipment5TypedDict", Union[ShippingShipment1TypedDict, str, float, bool]
+)
+
+
+ShippingShipment5 = TypeAliasType(
+    "ShippingShipment5", Union[ShippingShipment1, str, float, bool]
+)
+
+
+ShippingShipmentMappedTypedDict = TypeAliasType(
+    "ShippingShipmentMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[ShippingShipment5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+ShippingShipmentMapped = TypeAliasType(
+    "ShippingShipmentMapped",
+    Union[Dict[str, Any], str, float, bool, List[ShippingShipment5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class ReturnType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -101,6 +133,8 @@ class ShippingShipmentTypedDict(TypedDict):
     r"""Optional reference to the shipping label"""
     lineitems: NotRequired[List[ShippingShipmentLineitemTypedDict]]
     r"""Item-level fulfillment lines (what shipped); used by commerce-platform fulfillments"""
+    mapped: NotRequired[ShippingShipmentMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[ShippingMetadataTypedDict]]
     order_id: NotRequired[str]
     r"""Reference to commerce_order or accounting_order"""
@@ -198,6 +232,9 @@ class ShippingShipment(BaseModel):
 
     lineitems: Optional[List[ShippingShipmentLineitem]] = None
     r"""Item-level fulfillment lines (what shipped); used by commerce-platform fulfillments"""
+
+    mapped: Optional[ShippingShipmentMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[ShippingMetadata]] = None
 
@@ -318,6 +355,7 @@ class ShippingShipment(BaseModel):
                 "is_signature_required",
                 "label_id",
                 "lineitems",
+                "mapped",
                 "metadata",
                 "order_id",
                 "organization_id",

@@ -41,6 +41,7 @@ class GetAtsApplicationQueryParamFields(str, Enum):
     ORIGINAL_SUBSTATUS = "original_substatus"
     SUMMARY = "summary"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetAtsApplicationRequestTypedDict(TypedDict):

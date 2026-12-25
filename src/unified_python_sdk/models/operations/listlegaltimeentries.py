@@ -41,6 +41,7 @@ class ListLegalTimeentriesQueryParamFields(str, Enum):
     TASK_CODE = "task_code"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListLegalTimeentriesRequestTypedDict(TypedDict):

@@ -40,6 +40,7 @@ class PatchPropertyPaymentQueryParamFields(str, Enum):
     NOTES = "notes"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchPropertyPaymentRequestTypedDict(TypedDict):

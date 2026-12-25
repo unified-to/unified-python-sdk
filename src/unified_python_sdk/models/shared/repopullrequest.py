@@ -5,8 +5,8 @@ from .repometadata import RepoMetadata, RepoMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class RepoPullrequest1TypedDict(TypedDict):
+    pass
+
+
+class RepoPullrequest1(BaseModel):
+    pass
+
+
+RepoPullrequest5TypedDict = TypeAliasType(
+    "RepoPullrequest5TypedDict", Union[RepoPullrequest1TypedDict, str, float, bool]
+)
+
+
+RepoPullrequest5 = TypeAliasType(
+    "RepoPullrequest5", Union[RepoPullrequest1, str, float, bool]
+)
+
+
+RepoPullrequestMappedTypedDict = TypeAliasType(
+    "RepoPullrequestMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[RepoPullrequest5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+RepoPullrequestMapped = TypeAliasType(
+    "RepoPullrequestMapped",
+    Union[Dict[str, Any], str, float, bool, List[RepoPullrequest5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class RepoPullrequestStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -32,6 +64,8 @@ class RepoPullrequestTypedDict(TypedDict):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     id: NotRequired[str]
     labels: NotRequired[List[str]]
+    mapped: NotRequired[RepoPullrequestMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[RepoMetadataTypedDict]]
     notes: NotRequired[str]
     raw: NotRequired[Dict[str, Any]]
@@ -58,6 +92,9 @@ class RepoPullrequest(BaseModel):
     id: Optional[str] = None
 
     labels: Optional[List[str]] = None
+
+    mapped: Optional[RepoPullrequestMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[RepoMetadata]] = None
 
@@ -102,6 +139,7 @@ class RepoPullrequest(BaseModel):
                 "created_at",
                 "id",
                 "labels",
+                "mapped",
                 "metadata",
                 "notes",
                 "raw",

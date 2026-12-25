@@ -6,8 +6,8 @@ from .legalparty import LegalParty, LegalPartyTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -26,6 +26,35 @@ class BillingMethod(str, Enum, metaclass=utils.OpenEnumMeta):
     FLAT_FEE = "FLAT_FEE"
     CONTINGENCY = "CONTINGENCY"
     OTHER = "OTHER"
+
+
+class LegalMatter1TypedDict(TypedDict):
+    pass
+
+
+class LegalMatter1(BaseModel):
+    pass
+
+
+LegalMatter5TypedDict = TypeAliasType(
+    "LegalMatter5TypedDict", Union[LegalMatter1TypedDict, str, float, bool]
+)
+
+
+LegalMatter5 = TypeAliasType("LegalMatter5", Union[LegalMatter1, str, float, bool])
+
+
+LegalMatterMappedTypedDict = TypeAliasType(
+    "LegalMatterMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[LegalMatter5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+LegalMatterMapped = TypeAliasType(
+    "LegalMatterMapped", Union[Dict[str, Any], str, float, bool, List[LegalMatter5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class LegalMatterStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -58,6 +87,8 @@ class LegalMatterTypedDict(TypedDict):
     r"""unique identifier for the matter"""
     is_billable: NotRequired[bool]
     r"""whether the matter is billable"""
+    mapped: NotRequired[LegalMatterMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[LegalMetadataTypedDict]]
     r"""custom field values"""
     name: NotRequired[str]
@@ -120,6 +151,9 @@ class LegalMatter(BaseModel):
 
     is_billable: Optional[bool] = None
     r"""whether the matter is billable"""
+
+    mapped: Optional[LegalMatterMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[LegalMetadata]] = None
     r"""custom field values"""
@@ -201,6 +235,7 @@ class LegalMatter(BaseModel):
                 "description",
                 "id",
                 "is_billable",
+                "mapped",
                 "metadata",
                 "name",
                 "number",

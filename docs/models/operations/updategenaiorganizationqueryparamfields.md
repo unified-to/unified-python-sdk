@@ -20,3 +20,4 @@ value = UpdateGenaiOrganizationQueryParamFields.ID
 | `DESCRIPTION` | description   |
 | `IS_ACTIVE`   | is_active     |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

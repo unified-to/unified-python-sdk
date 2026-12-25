@@ -5,8 +5,8 @@ from .genaicontent import GenaiContent, GenaiContentTypedDict
 from .genaimetadata import GenaiMetadata, GenaiMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -16,12 +16,46 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class GenaiConversation1TypedDict(TypedDict):
+    pass
+
+
+class GenaiConversation1(BaseModel):
+    pass
+
+
+GenaiConversation5TypedDict = TypeAliasType(
+    "GenaiConversation5TypedDict", Union[GenaiConversation1TypedDict, str, float, bool]
+)
+
+
+GenaiConversation5 = TypeAliasType(
+    "GenaiConversation5", Union[GenaiConversation1, str, float, bool]
+)
+
+
+GenaiConversationMappedTypedDict = TypeAliasType(
+    "GenaiConversationMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[GenaiConversation5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+GenaiConversationMapped = TypeAliasType(
+    "GenaiConversationMapped",
+    Union[Dict[str, Any], str, float, bool, List[GenaiConversation5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class GenaiConversationTypedDict(TypedDict):
     agent_id: NotRequired[str]
     r"""id of the genai_agent that the conversation was held with."""
     created_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     id: NotRequired[str]
+    mapped: NotRequired[GenaiConversationMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     messages: NotRequired[List[GenaiContentTypedDict]]
     r"""The prompts and responses, oldest first. Tool calls and their results are left out."""
     metadata: NotRequired[List[GenaiMetadataTypedDict]]
@@ -44,6 +78,9 @@ class GenaiConversation(BaseModel):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     id: Optional[str] = None
+
+    mapped: Optional[GenaiConversationMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     messages: Optional[List[GenaiContent]] = None
     r"""The prompts and responses, oldest first. Tool calls and their results are left out."""
@@ -74,6 +111,7 @@ class GenaiConversation(BaseModel):
                 "agent_id",
                 "created_at",
                 "id",
+                "mapped",
                 "messages",
                 "metadata",
                 "model_id",

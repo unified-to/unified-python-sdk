@@ -31,6 +31,7 @@ class GetComputeRegionQueryParamFields(str, Enum):
     GPU_MODELS = "gpu_models"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetComputeRegionRequestTypedDict(TypedDict):

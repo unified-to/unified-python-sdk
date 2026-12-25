@@ -40,6 +40,7 @@ class UpdateHrisJobQueryParamFields(str, Enum):
     METADATA = "metadata"
     JOB_LEVEL = "job_level"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class UpdateHrisJobRequestTypedDict(TypedDict):

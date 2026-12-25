@@ -43,6 +43,7 @@ class ListPropertyUnittypesQueryParamFields(str, Enum):
     AMENITIES = "amenities"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListPropertyUnittypesRequestTypedDict(TypedDict):

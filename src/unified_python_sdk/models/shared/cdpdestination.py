@@ -5,8 +5,8 @@ from .cdpmetadata import CdpMetadata, CdpMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -26,6 +26,38 @@ class Direction(str, Enum, metaclass=utils.OpenEnumMeta):
     BIDIRECTIONAL = "BIDIRECTIONAL"
 
 
+class CdpDestination1TypedDict(TypedDict):
+    pass
+
+
+class CdpDestination1(BaseModel):
+    pass
+
+
+CdpDestination5TypedDict = TypeAliasType(
+    "CdpDestination5TypedDict", Union[CdpDestination1TypedDict, str, float, bool]
+)
+
+
+CdpDestination5 = TypeAliasType(
+    "CdpDestination5", Union[CdpDestination1, str, float, bool]
+)
+
+
+CdpDestinationMappedTypedDict = TypeAliasType(
+    "CdpDestinationMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[CdpDestination5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+CdpDestinationMapped = TypeAliasType(
+    "CdpDestinationMapped",
+    Union[Dict[str, Any], str, float, bool, List[CdpDestination5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class CdpDestinationTypedDict(TypedDict):
     created_at: NotRequired[datetime]
     r"""The date that this destination object was created (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
@@ -35,6 +67,8 @@ class CdpDestinationTypedDict(TypedDict):
     r"""Unique identifier for this destination object"""
     is_enabled: NotRequired[bool]
     r"""Whether the destination is active/enabled"""
+    mapped: NotRequired[CdpDestinationMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[CdpMetadataTypedDict]]
     name: NotRequired[str]
     r"""The name of the outbound activation destination"""
@@ -60,6 +94,9 @@ class CdpDestination(BaseModel):
 
     is_enabled: Optional[bool] = None
     r"""Whether the destination is active/enabled"""
+
+    mapped: Optional[CdpDestinationMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[CdpMetadata]] = None
 
@@ -98,6 +135,7 @@ class CdpDestination(BaseModel):
                 "direction",
                 "id",
                 "is_enabled",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

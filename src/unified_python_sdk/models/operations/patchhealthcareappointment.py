@@ -44,6 +44,7 @@ class PatchHealthcareAppointmentQueryParamFields(str, Enum):
     MEETING_URL = "meeting_url"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchHealthcareAppointmentRequestTypedDict(TypedDict):

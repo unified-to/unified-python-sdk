@@ -25,8 +25,8 @@ from .property_adsreportmetrics_campaign_targeting import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -106,6 +106,46 @@ class PropertyAdsReportMetricsCampaignGoal(str, Enum, metaclass=utils.OpenEnumMe
     APP_PROMOTION = "APP_PROMOTION"
 
 
+class PropertyAdsReportMetricsCampaign1TypedDict(TypedDict):
+    pass
+
+
+class PropertyAdsReportMetricsCampaign1(BaseModel):
+    pass
+
+
+PropertyAdsReportMetricsCampaign5TypedDict = TypeAliasType(
+    "PropertyAdsReportMetricsCampaign5TypedDict",
+    Union[PropertyAdsReportMetricsCampaign1TypedDict, str, float, bool],
+)
+
+
+PropertyAdsReportMetricsCampaign5 = TypeAliasType(
+    "PropertyAdsReportMetricsCampaign5",
+    Union[PropertyAdsReportMetricsCampaign1, str, float, bool],
+)
+
+
+PropertyAdsReportMetricsCampaignMappedTypedDict = TypeAliasType(
+    "PropertyAdsReportMetricsCampaignMappedTypedDict",
+    Union[
+        Dict[str, Any],
+        str,
+        float,
+        bool,
+        List[PropertyAdsReportMetricsCampaign5TypedDict],
+    ],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PropertyAdsReportMetricsCampaignMapped = TypeAliasType(
+    "PropertyAdsReportMetricsCampaignMapped",
+    Union[Dict[str, Any], str, float, bool, List[PropertyAdsReportMetricsCampaign5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class PropertyAdsReportMetricsCampaignStatus(str, Enum, metaclass=utils.OpenEnumMeta):
     UNSPECIFIED = "UNSPECIFIED"
     ACTIVE = "ACTIVE"
@@ -144,6 +184,8 @@ class PropertyAdsReportMetricsCampaignTypedDict(TypedDict):
     id: NotRequired[str]
     kpi: NotRequired[PropertyAdsReportMetricsCampaignKpiTypedDict]
     labels: NotRequired[List[str]]
+    mapped: NotRequired[PropertyAdsReportMetricsCampaignMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AdsMetadataTypedDict]]
     name: NotRequired[str]
     r"""The campaign's name"""
@@ -209,6 +251,9 @@ class PropertyAdsReportMetricsCampaign(BaseModel):
     kpi: Optional[PropertyAdsReportMetricsCampaignKpi] = None
 
     labels: Optional[List[str]] = None
+
+    mapped: Optional[PropertyAdsReportMetricsCampaignMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AdsMetadata]] = None
 
@@ -324,6 +369,7 @@ class PropertyAdsReportMetricsCampaign(BaseModel):
                 "id",
                 "kpi",
                 "labels",
+                "mapped",
                 "metadata",
                 "name",
                 "networks",

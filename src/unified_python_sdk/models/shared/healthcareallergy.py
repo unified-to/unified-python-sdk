@@ -6,8 +6,8 @@ from .healthcaremetadata import HealthcareMetadata, HealthcareMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -26,6 +26,38 @@ class HealthcareAllergyCriticality(str, Enum, metaclass=utils.OpenEnumMeta):
     HIGH = "HIGH"
     UNABLE_TO_ASSESS = "UNABLE_TO_ASSESS"
     OTHER = "OTHER"
+
+
+class HealthcareAllergy1TypedDict(TypedDict):
+    pass
+
+
+class HealthcareAllergy1(BaseModel):
+    pass
+
+
+HealthcareAllergy5TypedDict = TypeAliasType(
+    "HealthcareAllergy5TypedDict", Union[HealthcareAllergy1TypedDict, str, float, bool]
+)
+
+
+HealthcareAllergy5 = TypeAliasType(
+    "HealthcareAllergy5", Union[HealthcareAllergy1, str, float, bool]
+)
+
+
+HealthcareAllergyMappedTypedDict = TypeAliasType(
+    "HealthcareAllergyMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HealthcareAllergy5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HealthcareAllergyMapped = TypeAliasType(
+    "HealthcareAllergyMapped",
+    Union[Dict[str, Any], str, float, bool, List[HealthcareAllergy5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class HealthcareAllergyStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -58,6 +90,8 @@ class HealthcareAllergyTypedDict(TypedDict):
     r"""The encounter in which the allergy was recorded"""
     id: NotRequired[str]
     r"""Unique identifier for the allergy/intolerance"""
+    mapped: NotRequired[HealthcareAllergyMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[HealthcareMetadataTypedDict]]
     r"""Custom field values"""
     name: NotRequired[str]
@@ -99,6 +133,9 @@ class HealthcareAllergy(BaseModel):
 
     id: Optional[str] = None
     r"""Unique identifier for the allergy/intolerance"""
+
+    mapped: Optional[HealthcareAllergyMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[HealthcareMetadata]] = None
     r"""Custom field values"""
@@ -175,6 +212,7 @@ class HealthcareAllergy(BaseModel):
                 "criticality",
                 "encounter_id",
                 "id",
+                "mapped",
                 "metadata",
                 "name",
                 "notes",

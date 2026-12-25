@@ -17,8 +17,8 @@ from datetime import datetime
 from enum import Enum
 import pydantic
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import Annotated, NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import Annotated, NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -28,6 +28,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AtsCandidate1TypedDict(TypedDict):
+    pass
+
+
+class AtsCandidate1(BaseModel):
+    pass
+
+
+AtsCandidate5TypedDict = TypeAliasType(
+    "AtsCandidate5TypedDict", Union[AtsCandidate1TypedDict, str, float, bool]
+)
+
+
+AtsCandidate5 = TypeAliasType("AtsCandidate5", Union[AtsCandidate1, str, float, bool])
+
+
+AtsCandidateMappedTypedDict = TypeAliasType(
+    "AtsCandidateMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AtsCandidate5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AtsCandidateMapped = TypeAliasType(
+    "AtsCandidateMapped", Union[Dict[str, Any], str, float, bool, List[AtsCandidate5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class Origin(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -66,6 +95,8 @@ class AtsCandidateTypedDict(TypedDict):
     last_name: NotRequired[str]
     link_urls: NotRequired[List[str]]
     r"""URLs for web pages containing additional material about the candidate (LinkedIn, other social media, articles, etc.)"""
+    mapped: NotRequired[AtsCandidateMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AtsMetadataTypedDict]]
     name: NotRequired[str]
     r"""The candidate's full name"""
@@ -135,6 +166,9 @@ class AtsCandidate(BaseModel):
     link_urls: Optional[List[str]] = None
     r"""URLs for web pages containing additional material about the candidate (LinkedIn, other social media, articles, etc.)"""
 
+    mapped: Optional[AtsCandidateMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     metadata: Optional[List[AtsMetadata]] = None
 
     name: Optional[str] = None
@@ -203,6 +237,7 @@ class AtsCandidate(BaseModel):
                 "job_ids",
                 "last_name",
                 "link_urls",
+                "mapped",
                 "metadata",
                 "name",
                 "origin",

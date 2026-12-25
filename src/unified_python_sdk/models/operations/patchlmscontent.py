@@ -48,6 +48,7 @@ class PatchLmsContentQueryParamFields(str, Enum):
     PUBLISHED_AT = "published_at"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchLmsContentRequestTypedDict(TypedDict):

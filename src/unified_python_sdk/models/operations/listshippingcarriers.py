@@ -32,6 +32,7 @@ class ListShippingCarriersQueryParamFields(str, Enum):
     WEBSITE_URL = "website_url"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListShippingCarriersRequestTypedDict(TypedDict):

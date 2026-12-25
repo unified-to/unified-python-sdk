@@ -5,8 +5,8 @@ from .plmmetadata import PlmMetadata, PlmMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PlmCategory1TypedDict(TypedDict):
+    pass
+
+
+class PlmCategory1(BaseModel):
+    pass
+
+
+PlmCategory5TypedDict = TypeAliasType(
+    "PlmCategory5TypedDict", Union[PlmCategory1TypedDict, str, float, bool]
+)
+
+
+PlmCategory5 = TypeAliasType("PlmCategory5", Union[PlmCategory1, str, float, bool])
+
+
+PlmCategoryMappedTypedDict = TypeAliasType(
+    "PlmCategoryMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PlmCategory5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PlmCategoryMapped = TypeAliasType(
+    "PlmCategoryMapped", Union[Dict[str, Any], str, float, bool, List[PlmCategory5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PlmCategoryType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -34,6 +63,8 @@ class PlmCategoryTypedDict(TypedDict):
     description: NotRequired[str]
     id: NotRequired[str]
     is_active: NotRequired[bool]
+    mapped: NotRequired[PlmCategoryMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[PlmMetadataTypedDict]]
     name: NotRequired[str]
     parent_id: NotRequired[str]
@@ -57,6 +88,9 @@ class PlmCategory(BaseModel):
     id: Optional[str] = None
 
     is_active: Optional[bool] = None
+
+    mapped: Optional[PlmCategoryMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[PlmMetadata]] = None
 
@@ -94,6 +128,7 @@ class PlmCategory(BaseModel):
                 "description",
                 "id",
                 "is_active",
+                "mapped",
                 "metadata",
                 "name",
                 "parent_id",

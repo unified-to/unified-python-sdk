@@ -44,6 +44,7 @@ class GetAnalyticsVisitorQueryParamFields(str, Enum):
     TOTAL_EVENTS = "total_events"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetAnalyticsVisitorRequestTypedDict(TypedDict):

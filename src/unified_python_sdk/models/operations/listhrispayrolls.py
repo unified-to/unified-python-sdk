@@ -45,6 +45,7 @@ class ListHrisPayrollsQueryParamFields(str, Enum):
     PAYSLIP_IDS = "payslip_ids"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListHrisPayrollsRequestTypedDict(TypedDict):

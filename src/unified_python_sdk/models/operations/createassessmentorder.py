@@ -65,6 +65,7 @@ class CreateAssessmentOrderQueryParamFields(str, Enum):
     RESPONSE_ATTRIBUTES = "response_attributes"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateAssessmentOrderRequestTypedDict(TypedDict):

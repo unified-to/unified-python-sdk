@@ -19,8 +19,8 @@ from .property_accountingsalesorder_shipping_address import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -41,6 +41,39 @@ class FulfillmentType(str, Enum, metaclass=utils.OpenEnumMeta):
     SHIPPING = "SHIPPING"
     DIGITAL = "DIGITAL"
     OTHER = "OTHER"
+
+
+class AccountingSalesorder1TypedDict(TypedDict):
+    pass
+
+
+class AccountingSalesorder1(BaseModel):
+    pass
+
+
+AccountingSalesorder5TypedDict = TypeAliasType(
+    "AccountingSalesorder5TypedDict",
+    Union[AccountingSalesorder1TypedDict, str, float, bool],
+)
+
+
+AccountingSalesorder5 = TypeAliasType(
+    "AccountingSalesorder5", Union[AccountingSalesorder1, str, float, bool]
+)
+
+
+AccountingSalesorderMappedTypedDict = TypeAliasType(
+    "AccountingSalesorderMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AccountingSalesorder5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AccountingSalesorderMapped = TypeAliasType(
+    "AccountingSalesorderMapped",
+    Union[Dict[str, Any], str, float, bool, List[AccountingSalesorder5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AccountingSalesorderStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -84,6 +117,8 @@ class AccountingSalesorderTypedDict(TypedDict):
     lineitems: NotRequired[List[AccountingLineitemTypedDict]]
     location_id: NotRequired[str]
     r"""store/site; reference to a commerce_location or hris_location"""
+    mapped: NotRequired[AccountingSalesorderMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AccountingMetadataTypedDict]]
     order_number: NotRequired[str]
     r"""human-facing receipt/ticket/check number, distinct from id"""
@@ -155,6 +190,9 @@ class AccountingSalesorder(BaseModel):
 
     location_id: Optional[str] = None
     r"""store/site; reference to a commerce_location or hris_location"""
+
+    mapped: Optional[AccountingSalesorderMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AccountingMetadata]] = None
 
@@ -244,6 +282,7 @@ class AccountingSalesorder(BaseModel):
                 "id",
                 "lineitems",
                 "location_id",
+                "mapped",
                 "metadata",
                 "order_number",
                 "organization_id",

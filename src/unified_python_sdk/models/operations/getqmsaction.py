@@ -45,6 +45,7 @@ class GetQmsActionQueryParamFields(str, Enum):
     URL = "url"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetQmsActionRequestTypedDict(TypedDict):

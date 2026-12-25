@@ -46,6 +46,7 @@ class CreateMessagingMessageQueryParamFields(str, Enum):
     BUTTONS = "buttons"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateMessagingMessageRequestTypedDict(TypedDict):

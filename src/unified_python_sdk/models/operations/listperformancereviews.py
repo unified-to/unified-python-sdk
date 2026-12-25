@@ -43,6 +43,7 @@ class ListPerformanceReviewsQueryParamFields(str, Enum):
     COMPLETED_AT = "completed_at"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListPerformanceReviewsRequestTypedDict(TypedDict):

@@ -28,3 +28,4 @@ value = ListHrisGroupsQueryParamFields.ID
 | `NEXT_PAID_AT`  | next_paid_at    |
 | `METADATA`      | metadata        |
 | `RAW`           | raw             |
+| `MAPPED`        | mapped          |

@@ -5,8 +5,8 @@ from .hrismetadata import HrisMetadata, HrisMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class HrisDocument1TypedDict(TypedDict):
+    pass
+
+
+class HrisDocument1(BaseModel):
+    pass
+
+
+HrisDocument5TypedDict = TypeAliasType(
+    "HrisDocument5TypedDict", Union[HrisDocument1TypedDict, str, float, bool]
+)
+
+
+HrisDocument5 = TypeAliasType("HrisDocument5", Union[HrisDocument1, str, float, bool])
+
+
+HrisDocumentMappedTypedDict = TypeAliasType(
+    "HrisDocumentMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HrisDocument5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HrisDocumentMapped = TypeAliasType(
+    "HrisDocumentMapped", Union[Dict[str, Any], str, float, bool, List[HrisDocument5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class HrisDocumentType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -48,6 +77,8 @@ class HrisDocumentTypedDict(TypedDict):
     r"""download link, expires after 1 hour"""
     filename: NotRequired[str]
     id: NotRequired[str]
+    mapped: NotRequired[HrisDocumentMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[HrisMetadataTypedDict]]
     raw: NotRequired[Dict[str, Any]]
     type: NotRequired[HrisDocumentType]
@@ -74,6 +105,9 @@ class HrisDocument(BaseModel):
     filename: Optional[str] = None
 
     id: Optional[str] = None
+
+    mapped: Optional[HrisDocumentMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[HrisMetadata]] = None
 
@@ -110,6 +144,7 @@ class HrisDocument(BaseModel):
                 "document_url",
                 "filename",
                 "id",
+                "mapped",
                 "metadata",
                 "raw",
                 "type",

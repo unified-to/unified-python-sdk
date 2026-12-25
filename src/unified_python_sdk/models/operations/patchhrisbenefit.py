@@ -43,6 +43,7 @@ class PatchHrisBenefitQueryParamFields(str, Enum):
     EMPLOYER_CONTRIBUTION_CATEGORY = "employer_contribution_category"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchHrisBenefitRequestTypedDict(TypedDict):

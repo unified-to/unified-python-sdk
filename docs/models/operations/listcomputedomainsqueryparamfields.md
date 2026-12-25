@@ -23,3 +23,4 @@ value = ListComputeDomainsQueryParamFields.ID
 | `REDIRECT_URL` | redirect_url   |
 | `METADATA`     | metadata       |
 | `RAW`          | raw            |
+| `MAPPED`       | mapped         |

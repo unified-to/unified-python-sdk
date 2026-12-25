@@ -35,6 +35,7 @@ class GetCalendarRecordingQueryParamFields(str, Enum):
     MEDIA = "media"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetCalendarRecordingRequestTypedDict(TypedDict):

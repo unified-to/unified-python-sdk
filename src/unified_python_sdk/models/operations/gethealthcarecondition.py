@@ -40,6 +40,7 @@ class GetHealthcareConditionQueryParamFields(str, Enum):
     NOTES = "notes"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetHealthcareConditionRequestTypedDict(TypedDict):

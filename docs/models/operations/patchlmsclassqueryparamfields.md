@@ -25,3 +25,4 @@ value = PatchLmsClassQueryParamFields.ID
 | `STUDENTS`    | students      |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

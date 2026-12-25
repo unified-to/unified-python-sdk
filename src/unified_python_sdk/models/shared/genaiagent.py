@@ -3,8 +3,8 @@
 from __future__ import annotations
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -12,6 +12,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class GenaiAgent1TypedDict(TypedDict):
+    pass
+
+
+class GenaiAgent1(BaseModel):
+    pass
+
+
+GenaiAgent5TypedDict = TypeAliasType(
+    "GenaiAgent5TypedDict", Union[GenaiAgent1TypedDict, str, float, bool]
+)
+
+
+GenaiAgent5 = TypeAliasType("GenaiAgent5", Union[GenaiAgent1, str, float, bool])
+
+
+GenaiAgentMappedTypedDict = TypeAliasType(
+    "GenaiAgentMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[GenaiAgent5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+GenaiAgentMapped = TypeAliasType(
+    "GenaiAgentMapped", Union[Dict[str, Any], str, float, bool, List[GenaiAgent5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class GenaiAgentTypedDict(TypedDict):
@@ -22,6 +51,8 @@ class GenaiAgentTypedDict(TypedDict):
     instructions: NotRequired[str]
     r"""The system prompt or stored procedure that the agent follows."""
     is_active: NotRequired[bool]
+    mapped: NotRequired[GenaiAgentMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     model_id: NotRequired[str]
     r"""The model that the agent runs on."""
     name: NotRequired[str]
@@ -42,6 +73,9 @@ class GenaiAgent(BaseModel):
     r"""The system prompt or stored procedure that the agent follows."""
 
     is_active: Optional[bool] = None
+
+    mapped: Optional[GenaiAgentMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     model_id: Optional[str] = None
     r"""The model that the agent runs on."""
@@ -65,6 +99,7 @@ class GenaiAgent(BaseModel):
                 "id",
                 "instructions",
                 "is_active",
+                "mapped",
                 "model_id",
                 "name",
                 "raw",

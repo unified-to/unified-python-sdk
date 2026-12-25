@@ -3,8 +3,8 @@
 from __future__ import annotations
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -14,12 +14,46 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class GenaiOrganization1TypedDict(TypedDict):
+    pass
+
+
+class GenaiOrganization1(BaseModel):
+    pass
+
+
+GenaiOrganization5TypedDict = TypeAliasType(
+    "GenaiOrganization5TypedDict", Union[GenaiOrganization1TypedDict, str, float, bool]
+)
+
+
+GenaiOrganization5 = TypeAliasType(
+    "GenaiOrganization5", Union[GenaiOrganization1, str, float, bool]
+)
+
+
+GenaiOrganizationMappedTypedDict = TypeAliasType(
+    "GenaiOrganizationMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[GenaiOrganization5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+GenaiOrganizationMapped = TypeAliasType(
+    "GenaiOrganizationMapped",
+    Union[Dict[str, Any], str, float, bool, List[GenaiOrganization5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class GenaiOrganizationTypedDict(TypedDict):
     created_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     description: NotRequired[str]
     id: NotRequired[str]
     is_active: NotRequired[bool]
+    mapped: NotRequired[GenaiOrganizationMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     name: NotRequired[str]
     raw: NotRequired[Dict[str, Any]]
     updated_at: NotRequired[datetime]
@@ -35,6 +69,9 @@ class GenaiOrganization(BaseModel):
     id: Optional[str] = None
 
     is_active: Optional[bool] = None
+
+    mapped: Optional[GenaiOrganizationMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     name: Optional[str] = None
 
@@ -54,6 +91,7 @@ class GenaiOrganization(BaseModel):
                 "description",
                 "id",
                 "is_active",
+                "mapped",
                 "name",
                 "raw",
                 "updated_at",

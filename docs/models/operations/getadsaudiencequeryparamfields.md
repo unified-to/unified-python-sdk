@@ -31,3 +31,4 @@ value = GetAdsAudienceQueryParamFields.ID
 | `TARGETING`                | targeting                  |
 | `METADATA`                 | metadata                   |
 | `RAW`                      | raw                        |
+| `MAPPED`                   | mapped                     |

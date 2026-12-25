@@ -14,8 +14,8 @@ from .property_dmsvehiclesale_finance import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -33,6 +33,38 @@ class FinanceType(str, Enum, metaclass=utils.OpenEnumMeta):
     LEASE = "LEASE"
     BALLOON = "BALLOON"
     OTHER = "OTHER"
+
+
+class DmsVehiclesale1TypedDict(TypedDict):
+    pass
+
+
+class DmsVehiclesale1(BaseModel):
+    pass
+
+
+DmsVehiclesale5TypedDict = TypeAliasType(
+    "DmsVehiclesale5TypedDict", Union[DmsVehiclesale1TypedDict, str, float, bool]
+)
+
+
+DmsVehiclesale5 = TypeAliasType(
+    "DmsVehiclesale5", Union[DmsVehiclesale1, str, float, bool]
+)
+
+
+DmsVehiclesaleMappedTypedDict = TypeAliasType(
+    "DmsVehiclesaleMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[DmsVehiclesale5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+DmsVehiclesaleMapped = TypeAliasType(
+    "DmsVehiclesaleMapped",
+    Union[Dict[str, Any], str, float, bool, List[DmsVehiclesale5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class DmsVehiclesaleStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -83,6 +115,8 @@ class DmsVehiclesaleTypedDict(TypedDict):
     id: NotRequired[str]
     lead_id: NotRequired[str]
     r"""The CRM Lead this sale came from (reference to CrmLead)"""
+    mapped: NotRequired[DmsVehiclesaleMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[DmsMetadataTypedDict]]
     notes: NotRequired[str]
     number: NotRequired[str]
@@ -159,6 +193,9 @@ class DmsVehiclesale(BaseModel):
 
     lead_id: Optional[str] = None
     r"""The CRM Lead this sale came from (reference to CrmLead)"""
+
+    mapped: Optional[DmsVehiclesaleMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[DmsMetadata]] = None
 
@@ -260,6 +297,7 @@ class DmsVehiclesale(BaseModel):
                 "front_gross_amount",
                 "id",
                 "lead_id",
+                "mapped",
                 "metadata",
                 "notes",
                 "number",

@@ -43,6 +43,7 @@ class UpdateComputeTemplateQueryParamFields(str, Enum):
     LAST_USED_AT = "last_used_at"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class UpdateComputeTemplateRequestTypedDict(TypedDict):

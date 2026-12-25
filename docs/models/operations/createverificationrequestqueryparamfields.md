@@ -39,3 +39,4 @@ value = CreateVerificationRequestQueryParamFields.ID
 | `RESPONSE_SOURCE`             | response_source               |
 | `METADATA`                    | metadata                      |
 | `RAW`                         | raw                           |
+| `MAPPED`                      | mapped                        |

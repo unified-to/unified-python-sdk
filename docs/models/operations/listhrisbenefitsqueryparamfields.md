@@ -33,3 +33,4 @@ value = ListHrisBenefitsQueryParamFields.ID
 | `EMPLOYER_CONTRIBUTION_CATEGORY`   | employer_contribution_category     |
 | `METADATA`                         | metadata                           |
 | `RAW`                              | raw                                |
+| `MAPPED`                           | mapped                             |

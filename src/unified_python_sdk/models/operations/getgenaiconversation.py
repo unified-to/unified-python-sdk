@@ -34,6 +34,7 @@ class GetGenaiConversationQueryParamFields(str, Enum):
     TOKENS_USED = "tokens_used"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetGenaiConversationRequestTypedDict(TypedDict):

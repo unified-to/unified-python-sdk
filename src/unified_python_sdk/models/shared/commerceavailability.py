@@ -4,8 +4,8 @@ from __future__ import annotations
 from .commercemetadata import CommerceMetadata, CommerceMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -15,6 +15,39 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class CommerceAvailability1TypedDict(TypedDict):
+    pass
+
+
+class CommerceAvailability1(BaseModel):
+    pass
+
+
+CommerceAvailability5TypedDict = TypeAliasType(
+    "CommerceAvailability5TypedDict",
+    Union[CommerceAvailability1TypedDict, str, float, bool],
+)
+
+
+CommerceAvailability5 = TypeAliasType(
+    "CommerceAvailability5", Union[CommerceAvailability1, str, float, bool]
+)
+
+
+CommerceAvailabilityMappedTypedDict = TypeAliasType(
+    "CommerceAvailabilityMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[CommerceAvailability5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+CommerceAvailabilityMapped = TypeAliasType(
+    "CommerceAvailabilityMapped",
+    Union[Dict[str, Any], str, float, bool, List[CommerceAvailability5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class CommerceAvailabilityTypedDict(TypedDict):
     end_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
@@ -22,6 +55,8 @@ class CommerceAvailabilityTypedDict(TypedDict):
     r"""(reference to CommerceItem)"""
     location_id: NotRequired[str]
     r"""(reference to CommerceLocation)"""
+    mapped: NotRequired[CommerceAvailabilityMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[CommerceMetadataTypedDict]]
     raw: NotRequired[Dict[str, Any]]
     size: NotRequired[float]
@@ -40,6 +75,9 @@ class CommerceAvailability(BaseModel):
 
     location_id: Optional[str] = None
     r"""(reference to CommerceLocation)"""
+
+    mapped: Optional[CommerceAvailabilityMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[CommerceMetadata]] = None
 
@@ -63,6 +101,7 @@ class CommerceAvailability(BaseModel):
                 "end_at",
                 "item_id",
                 "location_id",
+                "mapped",
                 "metadata",
                 "raw",
                 "size",

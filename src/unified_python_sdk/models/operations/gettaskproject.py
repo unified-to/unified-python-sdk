@@ -34,6 +34,7 @@ class GetTaskProjectQueryParamFields(str, Enum):
     HAS_CHILDREN = "has_children"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetTaskProjectRequestTypedDict(TypedDict):

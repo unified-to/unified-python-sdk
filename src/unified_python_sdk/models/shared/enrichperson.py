@@ -15,8 +15,8 @@ from datetime import datetime
 from enum import Enum
 import pydantic
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import Annotated, NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import Annotated, NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -33,6 +33,35 @@ class EnrichPersonGender(str, Enum, metaclass=utils.OpenEnumMeta):
 
     MALE = "MALE"
     FEMALE = "FEMALE"
+
+
+class EnrichPerson1TypedDict(TypedDict):
+    pass
+
+
+class EnrichPerson1(BaseModel):
+    pass
+
+
+EnrichPerson5TypedDict = TypeAliasType(
+    "EnrichPerson5TypedDict", Union[EnrichPerson1TypedDict, str, float, bool]
+)
+
+
+EnrichPerson5 = TypeAliasType("EnrichPerson5", Union[EnrichPerson1, str, float, bool])
+
+
+EnrichPersonMappedTypedDict = TypeAliasType(
+    "EnrichPersonMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[EnrichPerson5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+EnrichPersonMapped = TypeAliasType(
+    "EnrichPersonMapped", Union[Dict[str, Any], str, float, bool, List[EnrichPerson5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class EnrichPersonTypedDict(TypedDict):
@@ -70,6 +99,8 @@ class EnrichPersonTypedDict(TypedDict):
     last_name: NotRequired[str]
     linkedin_url: NotRequired[str]
     r"""The LinkedIn URL of the person"""
+    mapped: NotRequired[EnrichPersonMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     name: NotRequired[str]
     r"""The name of the person"""
     raw: NotRequired[Dict[str, Any]]
@@ -145,6 +176,9 @@ class EnrichPerson(BaseModel):
     linkedin_url: Optional[str] = None
     r"""The LinkedIn URL of the person"""
 
+    mapped: Optional[EnrichPersonMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     name: Optional[str] = None
     r"""The name of the person"""
 
@@ -207,6 +241,7 @@ class EnrichPerson(BaseModel):
                 "image_url",
                 "last_name",
                 "linkedin_url",
+                "mapped",
                 "name",
                 "raw",
                 "telephones",

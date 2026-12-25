@@ -25,3 +25,4 @@ value = CreateTaskProjectQueryParamFields.ID
 | `HAS_CHILDREN` | has_children   |
 | `METADATA`     | metadata       |
 | `RAW`          | raw            |
+| `MAPPED`       | mapped         |

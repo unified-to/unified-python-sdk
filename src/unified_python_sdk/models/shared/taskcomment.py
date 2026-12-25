@@ -4,8 +4,8 @@ from __future__ import annotations
 from .taskmetadata import TaskMetadata, TaskMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -15,11 +15,42 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class TaskComment1TypedDict(TypedDict):
+    pass
+
+
+class TaskComment1(BaseModel):
+    pass
+
+
+TaskComment5TypedDict = TypeAliasType(
+    "TaskComment5TypedDict", Union[TaskComment1TypedDict, str, float, bool]
+)
+
+
+TaskComment5 = TypeAliasType("TaskComment5", Union[TaskComment1, str, float, bool])
+
+
+TaskCommentMappedTypedDict = TypeAliasType(
+    "TaskCommentMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[TaskComment5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+TaskCommentMapped = TypeAliasType(
+    "TaskCommentMapped", Union[Dict[str, Any], str, float, bool, List[TaskComment5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class TaskCommentTypedDict(TypedDict):
     created_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     has_children: NotRequired[bool]
     id: NotRequired[str]
+    mapped: NotRequired[TaskCommentMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[TaskMetadataTypedDict]]
     parent_id: NotRequired[str]
     raw: NotRequired[Dict[str, Any]]
@@ -41,6 +72,9 @@ class TaskComment(BaseModel):
     has_children: Optional[bool] = None
 
     id: Optional[str] = None
+
+    mapped: Optional[TaskCommentMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[TaskMetadata]] = None
 
@@ -72,6 +106,7 @@ class TaskComment(BaseModel):
                 "created_at",
                 "has_children",
                 "id",
+                "mapped",
                 "metadata",
                 "parent_id",
                 "raw",

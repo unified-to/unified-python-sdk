@@ -24,3 +24,4 @@ value = GetGenaiMemoryQueryParamFields.ID
 | `DESCRIPTION`     | description       |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

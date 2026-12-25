@@ -18,8 +18,8 @@ from datetime import datetime
 from enum import Enum
 import pydantic
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import Annotated, NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import Annotated, NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -40,6 +40,48 @@ class PropertyHealthcarePatientRecordPatientGender(
     FEMALE = "FEMALE"
     OTHER = "OTHER"
     UNKNOWN = "UNKNOWN"
+
+
+class PropertyHealthcarePatientRecordPatient1TypedDict(TypedDict):
+    pass
+
+
+class PropertyHealthcarePatientRecordPatient1(BaseModel):
+    pass
+
+
+PropertyHealthcarePatientRecordPatient5TypedDict = TypeAliasType(
+    "PropertyHealthcarePatientRecordPatient5TypedDict",
+    Union[PropertyHealthcarePatientRecordPatient1TypedDict, str, float, bool],
+)
+
+
+PropertyHealthcarePatientRecordPatient5 = TypeAliasType(
+    "PropertyHealthcarePatientRecordPatient5",
+    Union[PropertyHealthcarePatientRecordPatient1, str, float, bool],
+)
+
+
+PropertyHealthcarePatientRecordPatientMappedTypedDict = TypeAliasType(
+    "PropertyHealthcarePatientRecordPatientMappedTypedDict",
+    Union[
+        Dict[str, Any],
+        str,
+        float,
+        bool,
+        List[PropertyHealthcarePatientRecordPatient5TypedDict],
+    ],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PropertyHealthcarePatientRecordPatientMapped = TypeAliasType(
+    "PropertyHealthcarePatientRecordPatientMapped",
+    Union[
+        Dict[str, Any], str, float, bool, List[PropertyHealthcarePatientRecordPatient5]
+    ],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PropertyHealthcarePatientRecordPatientMaritalStatus(
@@ -93,6 +135,8 @@ class PropertyHealthcarePatientRecordPatientTypedDict(TypedDict):
     r"""Preferred language code of the patient"""
     last_name: NotRequired[str]
     r"""Family name of the patient"""
+    mapped: NotRequired[PropertyHealthcarePatientRecordPatientMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     marital_status: NotRequired[PropertyHealthcarePatientRecordPatientMaritalStatus]
     r"""Marital status of the patient"""
     metadata: NotRequired[List[HealthcareMetadataTypedDict]]
@@ -164,6 +208,9 @@ class PropertyHealthcarePatientRecordPatient(BaseModel):
     last_name: Optional[str] = None
     r"""Family name of the patient"""
 
+    mapped: Optional[PropertyHealthcarePatientRecordPatientMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     marital_status: Optional[PropertyHealthcarePatientRecordPatientMaritalStatus] = None
     r"""Marital status of the patient"""
 
@@ -229,6 +276,7 @@ class PropertyHealthcarePatientRecordPatient(BaseModel):
                 "is_deceased",
                 "language",
                 "last_name",
+                "mapped",
                 "marital_status",
                 "metadata",
                 "name",

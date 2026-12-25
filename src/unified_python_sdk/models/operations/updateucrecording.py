@@ -40,6 +40,7 @@ class UpdateUcRecordingQueryParamFields(str, Enum):
     CONVERSATION_IDENTIFIER = "conversation_identifier"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class UpdateUcRecordingRequestTypedDict(TypedDict):

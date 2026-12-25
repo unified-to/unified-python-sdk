@@ -8,8 +8,8 @@ from .accountingprofitlosssection import (
 )
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -17,6 +17,39 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AccountingProfitloss1TypedDict(TypedDict):
+    pass
+
+
+class AccountingProfitloss1(BaseModel):
+    pass
+
+
+AccountingProfitloss5TypedDict = TypeAliasType(
+    "AccountingProfitloss5TypedDict",
+    Union[AccountingProfitloss1TypedDict, str, float, bool],
+)
+
+
+AccountingProfitloss5 = TypeAliasType(
+    "AccountingProfitloss5", Union[AccountingProfitloss1, str, float, bool]
+)
+
+
+AccountingProfitlossMappedTypedDict = TypeAliasType(
+    "AccountingProfitlossMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AccountingProfitloss5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AccountingProfitlossMapped = TypeAliasType(
+    "AccountingProfitlossMapped",
+    Union[Dict[str, Any], str, float, bool, List[AccountingProfitloss5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AccountingProfitlossTypedDict(TypedDict):
@@ -33,6 +66,8 @@ class AccountingProfitlossTypedDict(TypedDict):
     id: NotRequired[str]
     income_sections: NotRequired[List[AccountingProfitlossSectionTypedDict]]
     income_total_amount: NotRequired[float]
+    mapped: NotRequired[AccountingProfitlossMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AccountingMetadataTypedDict]]
     name: NotRequired[str]
     net_income_amount: NotRequired[float]
@@ -68,6 +103,9 @@ class AccountingProfitloss(BaseModel):
 
     income_total_amount: Optional[float] = None
 
+    mapped: Optional[AccountingProfitlossMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     metadata: Optional[List[AccountingMetadata]] = None
 
     name: Optional[str] = None
@@ -100,6 +138,7 @@ class AccountingProfitloss(BaseModel):
                 "id",
                 "income_sections",
                 "income_total_amount",
+                "mapped",
                 "metadata",
                 "name",
                 "net_income_amount",

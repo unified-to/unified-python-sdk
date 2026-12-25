@@ -37,6 +37,7 @@ class CreateCdpSegmentQueryParamFields(str, Enum):
     SOURCE_ID = "source_id"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateCdpSegmentRequestTypedDict(TypedDict):

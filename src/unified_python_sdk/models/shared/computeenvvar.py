@@ -5,8 +5,8 @@ from .computemetadata import ComputeMetadata, ComputeMetadataTypedDict
 from .property_computeenvvar_environments import PropertyComputeEnvvarEnvironments
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -14,6 +14,37 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class ComputeEnvvar1TypedDict(TypedDict):
+    pass
+
+
+class ComputeEnvvar1(BaseModel):
+    pass
+
+
+ComputeEnvvar5TypedDict = TypeAliasType(
+    "ComputeEnvvar5TypedDict", Union[ComputeEnvvar1TypedDict, str, float, bool]
+)
+
+
+ComputeEnvvar5 = TypeAliasType(
+    "ComputeEnvvar5", Union[ComputeEnvvar1, str, float, bool]
+)
+
+
+ComputeEnvvarMappedTypedDict = TypeAliasType(
+    "ComputeEnvvarMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[ComputeEnvvar5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+ComputeEnvvarMapped = TypeAliasType(
+    "ComputeEnvvarMapped", Union[Dict[str, Any], str, float, bool, List[ComputeEnvvar5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class ComputeEnvvarTypedDict(TypedDict):
@@ -25,6 +56,8 @@ class ComputeEnvvarTypedDict(TypedDict):
     r"""Unique identifier for the environment variable"""
     is_secret: NotRequired[bool]
     r"""Whether the vendor stores the value as a secret"""
+    mapped: NotRequired[ComputeEnvvarMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[ComputeMetadataTypedDict]]
     name: NotRequired[str]
     r"""Variable name"""
@@ -50,6 +83,9 @@ class ComputeEnvvar(BaseModel):
 
     is_secret: Optional[bool] = None
     r"""Whether the vendor stores the value as a secret"""
+
+    mapped: Optional[ComputeEnvvarMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[ComputeMetadata]] = None
 
@@ -79,6 +115,7 @@ class ComputeEnvvar(BaseModel):
                 "environments",
                 "id",
                 "is_secret",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

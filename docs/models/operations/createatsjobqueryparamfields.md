@@ -44,3 +44,4 @@ value = CreateAtsJobQueryParamFields.ID
 | `SUMMARY`                  | summary                    |
 | `FEES`                     | fees                       |
 | `RAW`                      | raw                        |
+| `MAPPED`                   | mapped                     |

@@ -41,3 +41,4 @@ value = ListQmsInspectionsQueryParamFields.ID
 | `URL`                | url                  |
 | `METADATA`           | metadata             |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |

@@ -8,8 +8,8 @@ from .property_hriscompany_address import (
 )
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -19,12 +19,43 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class HrisCompany1TypedDict(TypedDict):
+    pass
+
+
+class HrisCompany1(BaseModel):
+    pass
+
+
+HrisCompany5TypedDict = TypeAliasType(
+    "HrisCompany5TypedDict", Union[HrisCompany1TypedDict, str, float, bool]
+)
+
+
+HrisCompany5 = TypeAliasType("HrisCompany5", Union[HrisCompany1, str, float, bool])
+
+
+HrisCompanyMappedTypedDict = TypeAliasType(
+    "HrisCompanyMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HrisCompany5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HrisCompanyMapped = TypeAliasType(
+    "HrisCompanyMapped", Union[Dict[str, Any], str, float, bool, List[HrisCompany5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class HrisCompanyTypedDict(TypedDict):
     address: NotRequired[PropertyHrisCompanyAddressTypedDict]
     created_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     id: NotRequired[str]
     legal_name: NotRequired[str]
+    mapped: NotRequired[HrisCompanyMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[HrisMetadataTypedDict]]
     name: NotRequired[str]
     raw: NotRequired[Dict[str, Any]]
@@ -41,6 +72,9 @@ class HrisCompany(BaseModel):
     id: Optional[str] = None
 
     legal_name: Optional[str] = None
+
+    mapped: Optional[HrisCompanyMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[HrisMetadata]] = None
 
@@ -62,6 +96,7 @@ class HrisCompany(BaseModel):
                 "created_at",
                 "id",
                 "legal_name",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

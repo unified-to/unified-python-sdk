@@ -10,8 +10,8 @@ from .property_dmspartsale_shipping_address import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -21,6 +21,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class DmsPartsale1TypedDict(TypedDict):
+    pass
+
+
+class DmsPartsale1(BaseModel):
+    pass
+
+
+DmsPartsale5TypedDict = TypeAliasType(
+    "DmsPartsale5TypedDict", Union[DmsPartsale1TypedDict, str, float, bool]
+)
+
+
+DmsPartsale5 = TypeAliasType("DmsPartsale5", Union[DmsPartsale1, str, float, bool])
+
+
+DmsPartsaleMappedTypedDict = TypeAliasType(
+    "DmsPartsaleMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[DmsPartsale5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+DmsPartsaleMapped = TypeAliasType(
+    "DmsPartsaleMapped", Union[Dict[str, Any], str, float, bool, List[DmsPartsale5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class DmsPartsalePayType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -66,6 +95,8 @@ class DmsPartsaleTypedDict(TypedDict):
     r"""Freight, shipping or handling charge"""
     id: NotRequired[str]
     lines: NotRequired[List[DmsPartlineTypedDict]]
+    mapped: NotRequired[DmsPartsaleMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[DmsMetadataTypedDict]]
     notes: NotRequired[str]
     number: NotRequired[str]
@@ -118,6 +149,9 @@ class DmsPartsale(BaseModel):
     id: Optional[str] = None
 
     lines: Optional[List[DmsPartline]] = None
+
+    mapped: Optional[DmsPartsaleMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[DmsMetadata]] = None
 
@@ -202,6 +236,7 @@ class DmsPartsale(BaseModel):
                 "freight_amount",
                 "id",
                 "lines",
+                "mapped",
                 "metadata",
                 "notes",
                 "number",

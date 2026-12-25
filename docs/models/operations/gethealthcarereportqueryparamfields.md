@@ -29,3 +29,4 @@ value = GetHealthcareReportQueryParamFields.ID
 | `ISSUED_AT`        | issued_at          |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

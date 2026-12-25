@@ -5,8 +5,8 @@ from .ucmetadata import UcMetadata, UcMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class UcFax1TypedDict(TypedDict):
+    pass
+
+
+class UcFax1(BaseModel):
+    pass
+
+
+UcFax5TypedDict = TypeAliasType(
+    "UcFax5TypedDict", Union[UcFax1TypedDict, str, float, bool]
+)
+
+
+UcFax5 = TypeAliasType("UcFax5", Union[UcFax1, str, float, bool])
+
+
+UcFaxMappedTypedDict = TypeAliasType(
+    "UcFaxMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[UcFax5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+UcFaxMapped = TypeAliasType(
+    "UcFaxMapped", Union[Dict[str, Any], str, float, bool, List[UcFax5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class UcFaxStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -53,6 +82,8 @@ class UcFaxTypedDict(TypedDict):
     r"""The E.164 phone number the fax was sent from"""
     id: NotRequired[str]
     r"""Unique identifier for this fax object"""
+    mapped: NotRequired[UcFaxMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     media_url: NotRequired[str]
     r"""URL of the fax document (PDF); on create, a public URL of the document to send"""
     metadata: NotRequired[List[UcMetadataTypedDict]]
@@ -92,6 +123,9 @@ class UcFax(BaseModel):
 
     id: Optional[str] = None
     r"""Unique identifier for this fax object"""
+
+    mapped: Optional[UcFaxMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     media_url: Optional[str] = None
     r"""URL of the fax document (PDF); on create, a public URL of the document to send"""
@@ -150,6 +184,7 @@ class UcFax(BaseModel):
                 "error_message",
                 "from_telephone",
                 "id",
+                "mapped",
                 "media_url",
                 "metadata",
                 "pages",

@@ -35,6 +35,7 @@ class PatchAdsOrganizationQueryParamFields(str, Enum):
     MANAGERS = "managers"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchAdsOrganizationRequestTypedDict(TypedDict):

@@ -23,3 +23,4 @@ value = PatchComputeEnvvarQueryParamFields.ID
 | `IS_SECRET`    | is_secret      |
 | `METADATA`     | metadata       |
 | `RAW`          | raw            |
+| `MAPPED`       | mapped         |

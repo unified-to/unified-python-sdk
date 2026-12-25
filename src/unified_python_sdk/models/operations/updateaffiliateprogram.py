@@ -39,6 +39,7 @@ class UpdateAffiliateProgramQueryParamFields(str, Enum):
     METRICS = "metrics"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class UpdateAffiliateProgramRequestTypedDict(TypedDict):

@@ -9,8 +9,8 @@ from .property_enrichcompany_address import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -36,6 +36,37 @@ class LastFundingType(str, Enum, metaclass=utils.OpenEnumMeta):
     GRANT = "GRANT"
     PRIVATE_EQUITY = "PRIVATE_EQUITY"
     OTHER = "OTHER"
+
+
+class EnrichCompany1TypedDict(TypedDict):
+    pass
+
+
+class EnrichCompany1(BaseModel):
+    pass
+
+
+EnrichCompany5TypedDict = TypeAliasType(
+    "EnrichCompany5TypedDict", Union[EnrichCompany1TypedDict, str, float, bool]
+)
+
+
+EnrichCompany5 = TypeAliasType(
+    "EnrichCompany5", Union[EnrichCompany1, str, float, bool]
+)
+
+
+EnrichCompanyMappedTypedDict = TypeAliasType(
+    "EnrichCompanyMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[EnrichCompany5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+EnrichCompanyMapped = TypeAliasType(
+    "EnrichCompanyMapped", Union[Dict[str, Any], str, float, bool, List[EnrichCompany5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class EnrichCompanyTypedDict(TypedDict):
@@ -75,6 +106,8 @@ class EnrichCompanyTypedDict(TypedDict):
     r"""The LinkedIn URL of the company"""
     logo_url: NotRequired[str]
     r"""The URL of the logo of the company"""
+    mapped: NotRequired[EnrichCompanyMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     naics_code: NotRequired[float]
     r"""The NAICS code of the company"""
     name: NotRequired[str]
@@ -161,6 +194,9 @@ class EnrichCompany(BaseModel):
     logo_url: Optional[str] = None
     r"""The URL of the logo of the company"""
 
+    mapped: Optional[EnrichCompanyMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     naics_code: Optional[float] = None
     r"""The NAICS code of the company"""
 
@@ -239,6 +275,7 @@ class EnrichCompany(BaseModel):
                 "last_funding_type",
                 "linkedin_url",
                 "logo_url",
+                "mapped",
                 "naics_code",
                 "name",
                 "raw",

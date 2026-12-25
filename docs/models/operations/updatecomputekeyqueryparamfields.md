@@ -28,3 +28,4 @@ value = UpdateComputeKeyQueryParamFields.ID
 | `EXPIRES_AT`   | expires_at     |
 | `METADATA`     | metadata       |
 | `RAW`          | raw            |
+| `MAPPED`       | mapped         |

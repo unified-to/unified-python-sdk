@@ -6,8 +6,8 @@ from .paymentmetadata import PaymentMetadata, PaymentMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -17,6 +17,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PaymentPayment1TypedDict(TypedDict):
+    pass
+
+
+class PaymentPayment1(BaseModel):
+    pass
+
+
+PaymentPayment5TypedDict = TypeAliasType(
+    "PaymentPayment5TypedDict", Union[PaymentPayment1TypedDict, str, float, bool]
+)
+
+
+PaymentPayment5 = TypeAliasType(
+    "PaymentPayment5", Union[PaymentPayment1, str, float, bool]
+)
+
+
+PaymentPaymentMappedTypedDict = TypeAliasType(
+    "PaymentPaymentMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PaymentPayment5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PaymentPaymentMapped = TypeAliasType(
+    "PaymentPaymentMapped",
+    Union[Dict[str, Any], str, float, bool, List[PaymentPayment5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PaymentPaymentStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -75,6 +107,8 @@ class PaymentPaymentTypedDict(TypedDict):
     link_id: NotRequired[str]
     location_id: NotRequired[str]
     r"""store/site where the payment was taken (commerce_location)"""
+    mapped: NotRequired[PaymentPaymentMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[PaymentMetadataTypedDict]]
     net_amount: NotRequired[float]
     r"""total_amount minus fee_amount"""
@@ -142,6 +176,9 @@ class PaymentPayment(BaseModel):
 
     location_id: Optional[str] = None
     r"""store/site where the payment was taken (commerce_location)"""
+
+    mapped: Optional[PaymentPaymentMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[PaymentMetadata]] = None
 
@@ -230,6 +267,7 @@ class PaymentPayment(BaseModel):
                 "invoice_id",
                 "link_id",
                 "location_id",
+                "mapped",
                 "metadata",
                 "net_amount",
                 "notes",

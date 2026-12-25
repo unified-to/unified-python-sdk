@@ -34,6 +34,7 @@ class CreateKmsSpaceQueryParamFields(str, Enum):
     PARENT_PAGE_ID = "parent_page_id"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateKmsSpaceRequestTypedDict(TypedDict):

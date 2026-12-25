@@ -42,6 +42,7 @@ class GetHrisTimeoffQueryParamFields(str, Enum):
     ATTACHMENTS = "attachments"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetHrisTimeoffRequestTypedDict(TypedDict):

@@ -27,3 +27,4 @@ value = GetCdpSegmentQueryParamFields.ID
 | `SOURCE_ID`    | source_id      |
 | `METADATA`     | metadata       |
 | `RAW`          | raw            |
+| `MAPPED`       | mapped         |

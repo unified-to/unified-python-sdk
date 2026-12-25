@@ -33,3 +33,4 @@ value = CreateDmsOpcodeQueryParamFields.ID
 | `PARTS`             | parts               |
 | `METADATA`          | metadata            |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

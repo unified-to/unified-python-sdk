@@ -44,6 +44,7 @@ class GetVerificationPackageQueryParamFields(str, Enum):
     VALID_REGIONS = "valid_regions"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetVerificationPackageRequestTypedDict(TypedDict):

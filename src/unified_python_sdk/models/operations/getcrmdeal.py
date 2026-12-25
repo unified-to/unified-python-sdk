@@ -44,6 +44,7 @@ class GetCrmDealQueryParamFields(str, Enum):
     METADATA = "metadata"
     VEHICLE_IDS = "vehicle_ids"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetCrmDealRequestTypedDict(TypedDict):

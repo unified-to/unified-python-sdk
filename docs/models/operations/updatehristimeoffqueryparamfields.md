@@ -33,3 +33,4 @@ value = UpdateHrisTimeoffQueryParamFields.ID
 | `ATTACHMENTS`      | attachments        |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

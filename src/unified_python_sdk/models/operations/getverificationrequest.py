@@ -50,6 +50,7 @@ class GetVerificationRequestQueryParamFields(str, Enum):
     RESPONSE_SOURCE = "response_source"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetVerificationRequestRequestTypedDict(TypedDict):

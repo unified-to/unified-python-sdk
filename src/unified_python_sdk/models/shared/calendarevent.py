@@ -16,8 +16,8 @@ from .property_calendarevent_organizer import (
 )
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -27,6 +27,37 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class CalendarEvent1TypedDict(TypedDict):
+    pass
+
+
+class CalendarEvent1(BaseModel):
+    pass
+
+
+CalendarEvent5TypedDict = TypeAliasType(
+    "CalendarEvent5TypedDict", Union[CalendarEvent1TypedDict, str, float, bool]
+)
+
+
+CalendarEvent5 = TypeAliasType(
+    "CalendarEvent5", Union[CalendarEvent1, str, float, bool]
+)
+
+
+CalendarEventMappedTypedDict = TypeAliasType(
+    "CalendarEventMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[CalendarEvent5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+CalendarEventMapped = TypeAliasType(
+    "CalendarEventMapped", Union[Dict[str, Any], str, float, bool, List[CalendarEvent5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class CalendarEventStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -51,6 +82,8 @@ class CalendarEventTypedDict(TypedDict):
     is_free: NotRequired[bool]
     is_private: NotRequired[bool]
     location: NotRequired[str]
+    mapped: NotRequired[CalendarEventMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     matter_id: NotRequired[str]
     r"""pointer to Legal Matter"""
     metadata: NotRequired[List[CalendarMetadataTypedDict]]
@@ -100,6 +133,9 @@ class CalendarEvent(BaseModel):
     is_private: Optional[bool] = None
 
     location: Optional[str] = None
+
+    mapped: Optional[CalendarEventMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     matter_id: Optional[str] = None
     r"""pointer to Legal Matter"""
@@ -164,6 +200,7 @@ class CalendarEvent(BaseModel):
                 "is_free",
                 "is_private",
                 "location",
+                "mapped",
                 "matter_id",
                 "metadata",
                 "notes",

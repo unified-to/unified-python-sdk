@@ -55,6 +55,7 @@ class CreateAdsCampaignQueryParamFields(str, Enum):
     OPTIMIZATION_SCORE = "optimization_score"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateAdsCampaignRequestTypedDict(TypedDict):

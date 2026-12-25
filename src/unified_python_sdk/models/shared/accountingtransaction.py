@@ -13,8 +13,8 @@ from .accountingtransactionlineitem import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -24,6 +24,39 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AccountingTransaction1TypedDict(TypedDict):
+    pass
+
+
+class AccountingTransaction1(BaseModel):
+    pass
+
+
+AccountingTransaction5TypedDict = TypeAliasType(
+    "AccountingTransaction5TypedDict",
+    Union[AccountingTransaction1TypedDict, str, float, bool],
+)
+
+
+AccountingTransaction5 = TypeAliasType(
+    "AccountingTransaction5", Union[AccountingTransaction1, str, float, bool]
+)
+
+
+AccountingTransactionMappedTypedDict = TypeAliasType(
+    "AccountingTransactionMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AccountingTransaction5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AccountingTransactionMapped = TypeAliasType(
+    "AccountingTransactionMapped",
+    Union[Dict[str, Any], str, float, bool, List[AccountingTransaction5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class ReconcileStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -56,6 +89,8 @@ class AccountingTransactionTypedDict(TypedDict):
     r"""Exchange rate to the base/home currency at the transaction date; base/home-currency units per 1 unit of the record currency (e.g. 0.92 for USD when the base currency is EUR)"""
     id: NotRequired[str]
     lineitems: NotRequired[List[AccountingTransactionLineItemTypedDict]]
+    mapped: NotRequired[AccountingTransactionMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     memo: NotRequired[str]
     metadata: NotRequired[List[AccountingMetadataTypedDict]]
     organization_id: NotRequired[str]
@@ -104,6 +139,9 @@ class AccountingTransaction(BaseModel):
     id: Optional[str] = None
 
     lineitems: Optional[List[AccountingTransactionLineItem]] = None
+
+    mapped: Optional[AccountingTransactionMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     memo: Optional[str] = None
 
@@ -181,6 +219,7 @@ class AccountingTransaction(BaseModel):
                 "exchange_rate",
                 "id",
                 "lineitems",
+                "mapped",
                 "memo",
                 "metadata",
                 "organization_id",

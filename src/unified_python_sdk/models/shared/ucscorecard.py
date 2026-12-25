@@ -5,8 +5,8 @@ from .ucmetadata import UcMetadata, UcMetadataTypedDict
 from .ucscorecardquestion import UcScorecardQuestion, UcScorecardQuestionTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -16,11 +16,42 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class UcScorecard1TypedDict(TypedDict):
+    pass
+
+
+class UcScorecard1(BaseModel):
+    pass
+
+
+UcScorecard5TypedDict = TypeAliasType(
+    "UcScorecard5TypedDict", Union[UcScorecard1TypedDict, str, float, bool]
+)
+
+
+UcScorecard5 = TypeAliasType("UcScorecard5", Union[UcScorecard1, str, float, bool])
+
+
+UcScorecardMappedTypedDict = TypeAliasType(
+    "UcScorecardMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[UcScorecard5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+UcScorecardMapped = TypeAliasType(
+    "UcScorecardMapped", Union[Dict[str, Any], str, float, bool, List[UcScorecard5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class UcScorecardTypedDict(TypedDict):
     call_id: NotRequired[str]
     created_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     id: NotRequired[str]
+    mapped: NotRequired[UcScorecardMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[UcMetadataTypedDict]]
     name: NotRequired[str]
     r"""name of the scorecard template that was filled in"""
@@ -46,6 +77,9 @@ class UcScorecard(BaseModel):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     id: Optional[str] = None
+
+    mapped: Optional[UcScorecardMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[UcMetadata]] = None
 
@@ -83,6 +117,7 @@ class UcScorecard(BaseModel):
                 "call_id",
                 "created_at",
                 "id",
+                "mapped",
                 "metadata",
                 "name",
                 "questions",

@@ -28,3 +28,4 @@ value = UpdateAtsInterviewQueryParamFields.ID
 | `EXTERNAL_EVENT_XREF` | external_event_xref   |
 | `METADATA`            | metadata              |
 | `RAW`                 | raw                   |
+| `MAPPED`              | mapped                |

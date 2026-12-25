@@ -35,6 +35,7 @@ class PatchSigningSignatoryQueryParamFields(str, Enum):
     SIGNED_AT = "signed_at"
     DECLINE_REASON = "decline_reason"
     RAW = "raw"
+    MAPPED = "mapped"
     METADATA = "metadata"
 
 

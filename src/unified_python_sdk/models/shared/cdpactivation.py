@@ -5,8 +5,8 @@ from .cdpmetadata import CdpMetadata, CdpMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,37 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class CdpActivation1TypedDict(TypedDict):
+    pass
+
+
+class CdpActivation1(BaseModel):
+    pass
+
+
+CdpActivation5TypedDict = TypeAliasType(
+    "CdpActivation5TypedDict", Union[CdpActivation1TypedDict, str, float, bool]
+)
+
+
+CdpActivation5 = TypeAliasType(
+    "CdpActivation5", Union[CdpActivation1, str, float, bool]
+)
+
+
+CdpActivationMappedTypedDict = TypeAliasType(
+    "CdpActivationMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[CdpActivation5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+CdpActivationMapped = TypeAliasType(
+    "CdpActivationMapped", Union[Dict[str, Any], str, float, bool, List[CdpActivation5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class CdpActivationStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -38,6 +69,8 @@ class CdpActivationTypedDict(TypedDict):
     r"""Whether the activation is active/enabled"""
     last_run_at: NotRequired[datetime]
     r"""When the activation last ran (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+    mapped: NotRequired[CdpActivationMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[CdpMetadataTypedDict]]
     name: NotRequired[str]
     r"""The name of the activation/sync job"""
@@ -70,6 +103,9 @@ class CdpActivation(BaseModel):
 
     last_run_at: Optional[datetime] = None
     r"""When the activation last ran (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+
+    mapped: Optional[CdpActivationMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[CdpMetadata]] = None
 
@@ -115,6 +151,7 @@ class CdpActivation(BaseModel):
                 "id",
                 "is_enabled",
                 "last_run_at",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

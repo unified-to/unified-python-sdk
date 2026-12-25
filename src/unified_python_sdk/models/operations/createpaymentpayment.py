@@ -54,6 +54,7 @@ class CreatePaymentPaymentQueryParamFields(str, Enum):
     NET_AMOUNT = "net_amount"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreatePaymentPaymentRequestTypedDict(TypedDict):

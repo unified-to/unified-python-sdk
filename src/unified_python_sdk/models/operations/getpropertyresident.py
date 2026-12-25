@@ -43,6 +43,7 @@ class GetPropertyResidentQueryParamFields(str, Enum):
     NOTES = "notes"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetPropertyResidentRequestTypedDict(TypedDict):

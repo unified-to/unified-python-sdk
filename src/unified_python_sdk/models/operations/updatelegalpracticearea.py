@@ -34,6 +34,7 @@ class UpdateLegalPracticeareaQueryParamFields(str, Enum):
     IS_ACTIVE = "is_active"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class UpdateLegalPracticeareaRequestTypedDict(TypedDict):

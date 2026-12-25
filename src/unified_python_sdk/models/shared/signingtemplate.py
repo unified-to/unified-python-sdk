@@ -4,8 +4,8 @@ from __future__ import annotations
 from .signingmetadata import SigningMetadata, SigningMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -13,6 +13,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class SigningTemplate1TypedDict(TypedDict):
+    pass
+
+
+class SigningTemplate1(BaseModel):
+    pass
+
+
+SigningTemplate5TypedDict = TypeAliasType(
+    "SigningTemplate5TypedDict", Union[SigningTemplate1TypedDict, str, float, bool]
+)
+
+
+SigningTemplate5 = TypeAliasType(
+    "SigningTemplate5", Union[SigningTemplate1, str, float, bool]
+)
+
+
+SigningTemplateMappedTypedDict = TypeAliasType(
+    "SigningTemplateMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[SigningTemplate5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+SigningTemplateMapped = TypeAliasType(
+    "SigningTemplateMapped",
+    Union[Dict[str, Any], str, float, bool, List[SigningTemplate5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class SigningTemplateTypedDict(TypedDict):
@@ -26,6 +58,8 @@ class SigningTemplateTypedDict(TypedDict):
     r"""Unique identifier for this template"""
     is_active: NotRequired[bool]
     r"""Whether the template is active/available"""
+    mapped: NotRequired[SigningTemplateMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[SigningMetadataTypedDict]]
     name: NotRequired[str]
     r"""Template name"""
@@ -51,6 +85,9 @@ class SigningTemplate(BaseModel):
     is_active: Optional[bool] = None
     r"""Whether the template is active/available"""
 
+    mapped: Optional[SigningTemplateMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     metadata: Optional[List[SigningMetadata]] = None
 
     name: Optional[str] = None
@@ -74,6 +111,7 @@ class SigningTemplate(BaseModel):
                 "description",
                 "id",
                 "is_active",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

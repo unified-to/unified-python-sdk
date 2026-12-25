@@ -5,8 +5,8 @@ from .genaimetadata import GenaiMetadata, GenaiMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class GenaiMemory1TypedDict(TypedDict):
+    pass
+
+
+class GenaiMemory1(BaseModel):
+    pass
+
+
+GenaiMemory5TypedDict = TypeAliasType(
+    "GenaiMemory5TypedDict", Union[GenaiMemory1TypedDict, str, float, bool]
+)
+
+
+GenaiMemory5 = TypeAliasType("GenaiMemory5", Union[GenaiMemory1, str, float, bool])
+
+
+GenaiMemoryMappedTypedDict = TypeAliasType(
+    "GenaiMemoryMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[GenaiMemory5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+GenaiMemoryMapped = TypeAliasType(
+    "GenaiMemoryMapped", Union[Dict[str, Any], str, float, bool, List[GenaiMemory5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class GenaiMemoryType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -33,6 +62,8 @@ class GenaiMemoryTypedDict(TypedDict):
     description: NotRequired[str]
     r"""The memory store's description. Store-level folders only."""
     id: NotRequired[str]
+    mapped: NotRequired[GenaiMemoryMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[GenaiMetadataTypedDict]]
     name: NotRequired[str]
     r"""The folder name, or the memory's file name where the integration organizes memories by path."""
@@ -58,6 +89,9 @@ class GenaiMemory(BaseModel):
     r"""The memory store's description. Store-level folders only."""
 
     id: Optional[str] = None
+
+    mapped: Optional[GenaiMemoryMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[GenaiMetadata]] = None
 
@@ -98,6 +132,7 @@ class GenaiMemory(BaseModel):
                 "created_at",
                 "description",
                 "id",
+                "mapped",
                 "metadata",
                 "name",
                 "parent_id",

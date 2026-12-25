@@ -48,6 +48,7 @@ class ListClubsEventsQueryParamFields(str, Enum):
     URL = "url"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListClubsEventsRequestTypedDict(TypedDict):

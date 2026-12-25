@@ -24,3 +24,4 @@ value = CreateCdpEventQueryParamFields.ID
 | `SOURCE`      | source        |
 | `SOURCE_ID`   | source_id     |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

@@ -22,8 +22,8 @@ from .property_calendarwebinar_organizer import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -33,6 +33,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class CalendarWebinar1TypedDict(TypedDict):
+    pass
+
+
+class CalendarWebinar1(BaseModel):
+    pass
+
+
+CalendarWebinar5TypedDict = TypeAliasType(
+    "CalendarWebinar5TypedDict", Union[CalendarWebinar1TypedDict, str, float, bool]
+)
+
+
+CalendarWebinar5 = TypeAliasType(
+    "CalendarWebinar5", Union[CalendarWebinar1, str, float, bool]
+)
+
+
+CalendarWebinarMappedTypedDict = TypeAliasType(
+    "CalendarWebinarMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[CalendarWebinar5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+CalendarWebinarMapped = TypeAliasType(
+    "CalendarWebinarMapped",
+    Union[Dict[str, Any], str, float, bool, List[CalendarWebinar5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class CalendarWebinarStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -58,6 +90,8 @@ class CalendarWebinarTypedDict(TypedDict):
     is_enabled: NotRequired[bool]
     is_webcast: NotRequired[bool]
     join_url: NotRequired[str]
+    mapped: NotRequired[CalendarWebinarMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[CalendarMetadataTypedDict]]
     notes: NotRequired[str]
     organizer: NotRequired[PropertyCalendarWebinarOrganizerTypedDict]
@@ -114,6 +148,9 @@ class CalendarWebinar(BaseModel):
     is_webcast: Optional[bool] = None
 
     join_url: Optional[str] = None
+
+    mapped: Optional[CalendarWebinarMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[CalendarMetadata]] = None
 
@@ -191,6 +228,7 @@ class CalendarWebinar(BaseModel):
                 "is_enabled",
                 "is_webcast",
                 "join_url",
+                "mapped",
                 "metadata",
                 "notes",
                 "organizer",

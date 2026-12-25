@@ -7,8 +7,8 @@ from .property_socialcomment_metrics import (
 )
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -16,6 +16,37 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class SocialComment1TypedDict(TypedDict):
+    pass
+
+
+class SocialComment1(BaseModel):
+    pass
+
+
+SocialComment5TypedDict = TypeAliasType(
+    "SocialComment5TypedDict", Union[SocialComment1TypedDict, str, float, bool]
+)
+
+
+SocialComment5 = TypeAliasType(
+    "SocialComment5", Union[SocialComment1, str, float, bool]
+)
+
+
+SocialCommentMappedTypedDict = TypeAliasType(
+    "SocialCommentMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[SocialComment5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+SocialCommentMapped = TypeAliasType(
+    "SocialCommentMapped", Union[Dict[str, Any], str, float, bool, List[SocialComment5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class SocialCommentTypedDict(TypedDict):
@@ -39,6 +70,8 @@ class SocialCommentTypedDict(TypedDict):
     r"""True if the connected social profile wrote the comment"""
     is_hidden: NotRequired[bool]
     r"""True if the comment is hidden or held for moderation"""
+    mapped: NotRequired[SocialCommentMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metrics: NotRequired[PropertySocialCommentMetricsTypedDict]
     parent_id: NotRequired[str]
     r"""Set when this comment is a reply; the id of the comment being replied to"""
@@ -83,6 +116,9 @@ class SocialComment(BaseModel):
     is_hidden: Optional[bool] = None
     r"""True if the comment is hidden or held for moderation"""
 
+    mapped: Optional[SocialCommentMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     metrics: Optional[PropertySocialCommentMetrics] = None
 
     parent_id: Optional[str] = None
@@ -117,6 +153,7 @@ class SocialComment(BaseModel):
                 "is_deleted",
                 "is_from_profile",
                 "is_hidden",
+                "mapped",
                 "metrics",
                 "parent_id",
                 "post_id",

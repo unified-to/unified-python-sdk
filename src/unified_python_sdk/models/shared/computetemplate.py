@@ -6,8 +6,8 @@ from .computemetadata import ComputeMetadata, ComputeMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -56,6 +56,38 @@ class ComputeTemplateGpuModel(str, Enum, metaclass=utils.OpenEnumMeta):
     OTHER = "OTHER"
 
 
+class ComputeTemplate1TypedDict(TypedDict):
+    pass
+
+
+class ComputeTemplate1(BaseModel):
+    pass
+
+
+ComputeTemplate5TypedDict = TypeAliasType(
+    "ComputeTemplate5TypedDict", Union[ComputeTemplate1TypedDict, str, float, bool]
+)
+
+
+ComputeTemplate5 = TypeAliasType(
+    "ComputeTemplate5", Union[ComputeTemplate1, str, float, bool]
+)
+
+
+ComputeTemplateMappedTypedDict = TypeAliasType(
+    "ComputeTemplateMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[ComputeTemplate5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+ComputeTemplateMapped = TypeAliasType(
+    "ComputeTemplateMapped",
+    Union[Dict[str, Any], str, float, bool, List[ComputeTemplate5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class ComputeTemplateStatus(str, Enum, metaclass=utils.OpenEnumMeta):
     r"""Normalized build status"""
 
@@ -91,6 +123,8 @@ class ComputeTemplateTypedDict(TypedDict):
     r"""Whether the template is publicly shared"""
     last_used_at: NotRequired[datetime]
     r"""When an instance was last started from this template (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+    mapped: NotRequired[ComputeTemplateMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     memory_mb: NotRequired[float]
     r"""Default memory in MiB"""
     metadata: NotRequired[List[ComputeMetadataTypedDict]]
@@ -145,6 +179,9 @@ class ComputeTemplate(BaseModel):
 
     last_used_at: Optional[datetime] = None
     r"""When an instance was last started from this template (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+
+    mapped: Optional[ComputeTemplateMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     memory_mb: Optional[float] = None
     r"""Default memory in MiB"""
@@ -207,6 +244,7 @@ class ComputeTemplate(BaseModel):
                 "image",
                 "is_public",
                 "last_used_at",
+                "mapped",
                 "memory_mb",
                 "metadata",
                 "name",

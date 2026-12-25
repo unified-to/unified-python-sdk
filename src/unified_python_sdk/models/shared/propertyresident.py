@@ -11,8 +11,8 @@ from .propertytelephone import PropertyTelephone, PropertyTelephoneTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -22,6 +22,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PropertyResident1TypedDict(TypedDict):
+    pass
+
+
+class PropertyResident1(BaseModel):
+    pass
+
+
+PropertyResident5TypedDict = TypeAliasType(
+    "PropertyResident5TypedDict", Union[PropertyResident1TypedDict, str, float, bool]
+)
+
+
+PropertyResident5 = TypeAliasType(
+    "PropertyResident5", Union[PropertyResident1, str, float, bool]
+)
+
+
+PropertyResidentMappedTypedDict = TypeAliasType(
+    "PropertyResidentMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PropertyResident5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PropertyResidentMapped = TypeAliasType(
+    "PropertyResidentMapped",
+    Union[Dict[str, Any], str, float, bool, List[PropertyResident5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PropertyResidentStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -66,6 +98,8 @@ class PropertyResidentTypedDict(TypedDict):
     r"""the resident last name"""
     lease_ids: NotRequired[List[str]]
     r"""Property Leases this resident is on"""
+    mapped: NotRequired[PropertyResidentMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[PropertyMetadataTypedDict]]
     r"""custom field values"""
     move_in_at: NotRequired[datetime]
@@ -120,6 +154,9 @@ class PropertyResident(BaseModel):
 
     lease_ids: Optional[List[str]] = None
     r"""Property Leases this resident is on"""
+
+    mapped: Optional[PropertyResidentMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[PropertyMetadata]] = None
     r"""custom field values"""
@@ -189,6 +226,7 @@ class PropertyResident(BaseModel):
                 "id",
                 "last_name",
                 "lease_ids",
+                "mapped",
                 "metadata",
                 "move_in_at",
                 "move_out_at",

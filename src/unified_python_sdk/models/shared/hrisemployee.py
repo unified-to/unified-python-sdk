@@ -23,8 +23,8 @@ from datetime import datetime
 from enum import Enum
 import pydantic
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import Annotated, NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import Annotated, NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -80,6 +80,35 @@ class HrisEmployeeGender(str, Enum, metaclass=utils.OpenEnumMeta):
     INTERSEX = "INTERSEX"
     TRANS = "TRANS"
     NON_BINARY = "NON_BINARY"
+
+
+class HrisEmployee1TypedDict(TypedDict):
+    pass
+
+
+class HrisEmployee1(BaseModel):
+    pass
+
+
+HrisEmployee5TypedDict = TypeAliasType(
+    "HrisEmployee5TypedDict", Union[HrisEmployee1TypedDict, str, float, bool]
+)
+
+
+HrisEmployee5 = TypeAliasType("HrisEmployee5", Union[HrisEmployee1, str, float, bool])
+
+
+HrisEmployeeMappedTypedDict = TypeAliasType(
+    "HrisEmployeeMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HrisEmployee5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HrisEmployeeMapped = TypeAliasType(
+    "HrisEmployeeMapped", Union[Dict[str, Any], str, float, bool, List[HrisEmployee5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class HrisEmployeeMaritalStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -158,6 +187,8 @@ class HrisEmployeeTypedDict(TypedDict):
     r"""start of the current leave of absence (YYYY-MM-DD) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     locations: NotRequired[List[HrisLocationTypedDict]]
     manager_id: NotRequired[str]
+    mapped: NotRequired[HrisEmployeeMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     marital_status: NotRequired[HrisEmployeeMaritalStatus]
     metadata: NotRequired[List[HrisMetadataTypedDict]]
     name: NotRequired[str]
@@ -290,6 +321,9 @@ class HrisEmployee(BaseModel):
     locations: Optional[List[HrisLocation]] = None
 
     manager_id: Optional[str] = None
+
+    mapped: Optional[HrisEmployeeMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     marital_status: Optional[HrisEmployeeMaritalStatus] = None
 
@@ -458,6 +492,7 @@ class HrisEmployee(BaseModel):
                 "leave_start_at",
                 "locations",
                 "manager_id",
+                "mapped",
                 "marital_status",
                 "metadata",
                 "name",

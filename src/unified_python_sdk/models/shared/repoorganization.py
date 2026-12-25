@@ -4,8 +4,8 @@ from __future__ import annotations
 from .repometadata import RepoMetadata, RepoMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -15,12 +15,46 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class RepoOrganization1TypedDict(TypedDict):
+    pass
+
+
+class RepoOrganization1(BaseModel):
+    pass
+
+
+RepoOrganization5TypedDict = TypeAliasType(
+    "RepoOrganization5TypedDict", Union[RepoOrganization1TypedDict, str, float, bool]
+)
+
+
+RepoOrganization5 = TypeAliasType(
+    "RepoOrganization5", Union[RepoOrganization1, str, float, bool]
+)
+
+
+RepoOrganizationMappedTypedDict = TypeAliasType(
+    "RepoOrganizationMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[RepoOrganization5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+RepoOrganizationMapped = TypeAliasType(
+    "RepoOrganizationMapped",
+    Union[Dict[str, Any], str, float, bool, List[RepoOrganization5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class RepoOrganizationTypedDict(TypedDict):
     avatar_url: NotRequired[str]
     created_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     description: NotRequired[str]
     id: NotRequired[str]
+    mapped: NotRequired[RepoOrganizationMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[RepoMetadataTypedDict]]
     name: NotRequired[str]
     raw: NotRequired[Dict[str, Any]]
@@ -40,6 +74,9 @@ class RepoOrganization(BaseModel):
     description: Optional[str] = None
 
     id: Optional[str] = None
+
+    mapped: Optional[RepoOrganizationMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[RepoMetadata]] = None
 
@@ -66,6 +103,7 @@ class RepoOrganization(BaseModel):
                 "created_at",
                 "description",
                 "id",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

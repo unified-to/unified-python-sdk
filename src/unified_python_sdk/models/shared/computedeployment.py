@@ -5,8 +5,8 @@ from .computemetadata import ComputeMetadata, ComputeMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -25,6 +25,38 @@ class Environment(str, Enum, metaclass=utils.OpenEnumMeta):
     PREVIEW = "PREVIEW"
     DEVELOPMENT = "DEVELOPMENT"
     OTHER = "OTHER"
+
+
+class ComputeDeployment1TypedDict(TypedDict):
+    pass
+
+
+class ComputeDeployment1(BaseModel):
+    pass
+
+
+ComputeDeployment5TypedDict = TypeAliasType(
+    "ComputeDeployment5TypedDict", Union[ComputeDeployment1TypedDict, str, float, bool]
+)
+
+
+ComputeDeployment5 = TypeAliasType(
+    "ComputeDeployment5", Union[ComputeDeployment1, str, float, bool]
+)
+
+
+ComputeDeploymentMappedTypedDict = TypeAliasType(
+    "ComputeDeploymentMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[ComputeDeployment5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+ComputeDeploymentMapped = TypeAliasType(
+    "ComputeDeploymentMapped",
+    Union[Dict[str, Any], str, float, bool, List[ComputeDeployment5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class ComputeDeploymentStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -69,6 +101,8 @@ class ComputeDeploymentTypedDict(TypedDict):
     r"""Unique identifier for the deployment"""
     image: NotRequired[str]
     r"""Container image deployed, for image-based services"""
+    mapped: NotRequired[ComputeDeploymentMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[ComputeMetadataTypedDict]]
     r"""Vendor labels, tags and metadata"""
     raw: NotRequired[Dict[str, Any]]
@@ -114,6 +148,9 @@ class ComputeDeployment(BaseModel):
 
     image: Optional[str] = None
     r"""Container image deployed, for image-based services"""
+
+    mapped: Optional[ComputeDeploymentMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[ComputeMetadata]] = None
     r"""Vendor labels, tags and metadata"""
@@ -182,6 +219,7 @@ class ComputeDeployment(BaseModel):
                 "finished_at",
                 "id",
                 "image",
+                "mapped",
                 "metadata",
                 "raw",
                 "service_id",

@@ -68,6 +68,7 @@ class CreateDmsVehicleQueryParamFields(str, Enum):
     METADATA = "metadata"
     VIN_DECODED = "vin_decoded"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateDmsVehicleRequestTypedDict(TypedDict):

@@ -34,6 +34,7 @@ class UpdateTicketingCategoryQueryParamFields(str, Enum):
     PARENT_ID = "parent_id"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class UpdateTicketingCategoryRequestTypedDict(TypedDict):

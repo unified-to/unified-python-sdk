@@ -10,8 +10,8 @@ from .printingproductvariant import (
 from .printingtechnique import PrintingTechnique, PrintingTechniqueTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -19,6 +19,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PrintingProduct1TypedDict(TypedDict):
+    pass
+
+
+class PrintingProduct1(BaseModel):
+    pass
+
+
+PrintingProduct5TypedDict = TypeAliasType(
+    "PrintingProduct5TypedDict", Union[PrintingProduct1TypedDict, str, float, bool]
+)
+
+
+PrintingProduct5 = TypeAliasType(
+    "PrintingProduct5", Union[PrintingProduct1, str, float, bool]
+)
+
+
+PrintingProductMappedTypedDict = TypeAliasType(
+    "PrintingProductMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PrintingProduct5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PrintingProductMapped = TypeAliasType(
+    "PrintingProductMapped",
+    Union[Dict[str, Any], str, float, bool, List[PrintingProduct5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PrintingProductTypedDict(TypedDict):
@@ -37,6 +69,8 @@ class PrintingProductTypedDict(TypedDict):
     r"""Sample image URLs"""
     is_active: NotRequired[bool]
     r"""False when the product is discontinued"""
+    mapped: NotRequired[PrintingProductMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[PrintingMetadataTypedDict]]
     model: NotRequired[str]
     r"""Manufacturer model name or number"""
@@ -78,6 +112,9 @@ class PrintingProduct(BaseModel):
     is_active: Optional[bool] = None
     r"""False when the product is discontinued"""
 
+    mapped: Optional[PrintingProductMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     metadata: Optional[List[PrintingMetadata]] = None
 
     model: Optional[str] = None
@@ -117,6 +154,7 @@ class PrintingProduct(BaseModel):
                 "id",
                 "image_urls",
                 "is_active",
+                "mapped",
                 "metadata",
                 "model",
                 "name",

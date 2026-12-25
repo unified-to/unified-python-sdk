@@ -40,6 +40,7 @@ class UpdateHrisLocationQueryParamFields(str, Enum):
     COMPANY_ID = "company_id"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class UpdateHrisLocationRequestTypedDict(TypedDict):

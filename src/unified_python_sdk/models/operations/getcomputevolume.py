@@ -35,6 +35,7 @@ class GetComputeVolumeQueryParamFields(str, Enum):
     INSTANCE_IDS = "instance_ids"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetComputeVolumeRequestTypedDict(TypedDict):

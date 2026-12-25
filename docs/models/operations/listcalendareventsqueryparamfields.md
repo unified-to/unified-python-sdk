@@ -40,3 +40,4 @@ value = ListCalendarEventsQueryParamFields.ID
 | `METADATA`           | metadata             |
 | `ROOMS`              | rooms                |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |

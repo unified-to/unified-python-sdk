@@ -23,3 +23,4 @@ value = GetShippingCarrierQueryParamFields.ID
 | `WEBSITE_URL` | website_url   |
 | `METADATA`    | metadata      |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

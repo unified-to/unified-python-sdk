@@ -42,6 +42,7 @@ class PatchCommerceCollectionQueryParamFields(str, Enum):
     METADATA = "metadata"
     ITEM_METADATA = "item_metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchCommerceCollectionRequestTypedDict(TypedDict):

@@ -5,8 +5,8 @@ from .hrismetadata import HrisMetadata, HrisMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -32,6 +32,35 @@ class HrisEarningFrequency(str, Enum, metaclass=utils.OpenEnumMeta):
     SEMIMONTHLY = "SEMIMONTHLY"
 
 
+class HrisEarning1TypedDict(TypedDict):
+    pass
+
+
+class HrisEarning1(BaseModel):
+    pass
+
+
+HrisEarning5TypedDict = TypeAliasType(
+    "HrisEarning5TypedDict", Union[HrisEarning1TypedDict, str, float, bool]
+)
+
+
+HrisEarning5 = TypeAliasType("HrisEarning5", Union[HrisEarning1, str, float, bool])
+
+
+HrisEarningMappedTypedDict = TypeAliasType(
+    "HrisEarningMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HrisEarning5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HrisEarningMapped = TypeAliasType(
+    "HrisEarningMapped", Union[Dict[str, Any], str, float, bool, List[HrisEarning5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class HrisEarningStatus(str, Enum, metaclass=utils.OpenEnumMeta):
     PENDING = "PENDING"
     ACTIVE = "ACTIVE"
@@ -55,6 +84,8 @@ class HrisEarningTypedDict(TypedDict):
     r"""ONE_TIME for a single addition to the next unprocessed pay run, otherwise recurring"""
     hours: NotRequired[float]
     id: NotRequired[str]
+    mapped: NotRequired[HrisEarningMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[HrisMetadataTypedDict]]
     notes: NotRequired[str]
     paycode_id: NotRequired[str]
@@ -96,6 +127,9 @@ class HrisEarning(BaseModel):
     hours: Optional[float] = None
 
     id: Optional[str] = None
+
+    mapped: Optional[HrisEarningMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[HrisMetadata]] = None
 
@@ -159,6 +193,7 @@ class HrisEarning(BaseModel):
                 "frequency",
                 "hours",
                 "id",
+                "mapped",
                 "metadata",
                 "notes",
                 "paycode_id",

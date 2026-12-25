@@ -43,6 +43,7 @@ class PatchDmsAppointmentQueryParamFields(str, Enum):
     SERVICES = "services"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchDmsAppointmentRequestTypedDict(TypedDict):

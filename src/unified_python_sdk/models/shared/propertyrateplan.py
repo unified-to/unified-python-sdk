@@ -5,8 +5,8 @@ from .propertymetadata import PropertyMetadata, PropertyMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PropertyRateplan1TypedDict(TypedDict):
+    pass
+
+
+class PropertyRateplan1(BaseModel):
+    pass
+
+
+PropertyRateplan5TypedDict = TypeAliasType(
+    "PropertyRateplan5TypedDict", Union[PropertyRateplan1TypedDict, str, float, bool]
+)
+
+
+PropertyRateplan5 = TypeAliasType(
+    "PropertyRateplan5", Union[PropertyRateplan1, str, float, bool]
+)
+
+
+PropertyRateplanMappedTypedDict = TypeAliasType(
+    "PropertyRateplanMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PropertyRateplan5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PropertyRateplanMapped = TypeAliasType(
+    "PropertyRateplanMapped",
+    Union[Dict[str, Any], str, float, bool, List[PropertyRateplan5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class MealPlan(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -46,6 +78,8 @@ class PropertyRateplanTypedDict(TypedDict):
     r"""whether the rate plan can be booked"""
     listing_id: NotRequired[str]
     r"""pointer to the Property Listing this rate plan belongs to"""
+    mapped: NotRequired[PropertyRateplanMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     max_nights: NotRequired[float]
     r"""maximum length of stay, in nights"""
     meal_plan: NotRequired[MealPlan]
@@ -92,6 +126,9 @@ class PropertyRateplan(BaseModel):
 
     listing_id: Optional[str] = None
     r"""pointer to the Property Listing this rate plan belongs to"""
+
+    mapped: Optional[PropertyRateplanMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     max_nights: Optional[float] = None
     r"""maximum length of stay, in nights"""
@@ -147,6 +184,7 @@ class PropertyRateplan(BaseModel):
                 "id",
                 "is_active",
                 "listing_id",
+                "mapped",
                 "max_nights",
                 "meal_plan",
                 "metadata",

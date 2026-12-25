@@ -14,8 +14,8 @@ from .shippingpackage import ShippingPackage, ShippingPackageTypedDict
 from .shippingraterate import ShippingRateRate, ShippingRateRateTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -23,6 +23,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class ShippingRate1TypedDict(TypedDict):
+    pass
+
+
+class ShippingRate1(BaseModel):
+    pass
+
+
+ShippingRate5TypedDict = TypeAliasType(
+    "ShippingRate5TypedDict", Union[ShippingRate1TypedDict, str, float, bool]
+)
+
+
+ShippingRate5 = TypeAliasType("ShippingRate5", Union[ShippingRate1, str, float, bool])
+
+
+ShippingRateMappedTypedDict = TypeAliasType(
+    "ShippingRateMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[ShippingRate5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+ShippingRateMapped = TypeAliasType(
+    "ShippingRateMapped", Union[Dict[str, Any], str, float, bool, List[ShippingRate5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class ShippingRateTypedDict(TypedDict):
@@ -33,6 +62,8 @@ class ShippingRateTypedDict(TypedDict):
     r"""Origin address"""
     id: NotRequired[str]
     r"""Unique identifier for this rate object"""
+    mapped: NotRequired[ShippingRateMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[ShippingMetadataTypedDict]]
     packages: NotRequired[List[ShippingPackageTypedDict]]
     r"""Multiple packages (alternative to package)"""
@@ -57,6 +88,9 @@ class ShippingRate(BaseModel):
 
     id: Optional[str] = None
     r"""Unique identifier for this rate object"""
+
+    mapped: Optional[ShippingRateMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[ShippingMetadata]] = None
 
@@ -87,6 +121,7 @@ class ShippingRate(BaseModel):
                 "currency",
                 "from_address",
                 "id",
+                "mapped",
                 "metadata",
                 "packages",
                 "rates",

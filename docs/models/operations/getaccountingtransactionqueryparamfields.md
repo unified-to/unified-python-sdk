@@ -39,3 +39,4 @@ value = GetAccountingTransactionQueryParamFields.ID
 | `METADATA`         | metadata           |
 | `RECONCILE_STATUS` | reconcile_status   |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

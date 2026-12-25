@@ -15,8 +15,8 @@ from .assessmentresponsedetail import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -26,6 +26,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AssessmentOrder1TypedDict(TypedDict):
+    pass
+
+
+class AssessmentOrder1(BaseModel):
+    pass
+
+
+AssessmentOrder5TypedDict = TypeAliasType(
+    "AssessmentOrder5TypedDict", Union[AssessmentOrder1TypedDict, str, float, bool]
+)
+
+
+AssessmentOrder5 = TypeAliasType(
+    "AssessmentOrder5", Union[AssessmentOrder1, str, float, bool]
+)
+
+
+AssessmentOrderMappedTypedDict = TypeAliasType(
+    "AssessmentOrderMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AssessmentOrder5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AssessmentOrderMapped = TypeAliasType(
+    "AssessmentOrderMapped",
+    Union[Dict[str, Any], str, float, bool, List[AssessmentOrder5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class ProfileGender(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -72,6 +104,8 @@ class AssessmentOrderTypedDict(TypedDict):
     id: NotRequired[str]
     job_id: NotRequired[str]
     r"""ATS job ID"""
+    mapped: NotRequired[AssessmentOrderMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AssessmentMetadataTypedDict]]
     package_id: NotRequired[str]
     r"""Assessment package ID"""
@@ -151,6 +185,9 @@ class AssessmentOrder(BaseModel):
 
     job_id: Optional[str] = None
     r"""ATS job ID"""
+
+    mapped: Optional[AssessmentOrderMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AssessmentMetadata]] = None
 
@@ -277,6 +314,7 @@ class AssessmentOrder(BaseModel):
                 "employee_id",
                 "id",
                 "job_id",
+                "mapped",
                 "metadata",
                 "package_id",
                 "parameters",

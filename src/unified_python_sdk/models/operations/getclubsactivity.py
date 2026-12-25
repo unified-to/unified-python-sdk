@@ -66,6 +66,7 @@ class GetClubsActivityQueryParamFields(str, Enum):
     PR_COUNT = "pr_count"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetClubsActivityRequestTypedDict(TypedDict):

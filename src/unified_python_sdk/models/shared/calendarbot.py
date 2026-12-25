@@ -24,8 +24,8 @@ from .property_calendarbot_recording_config import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -35,6 +35,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class CalendarBot1TypedDict(TypedDict):
+    pass
+
+
+class CalendarBot1(BaseModel):
+    pass
+
+
+CalendarBot5TypedDict = TypeAliasType(
+    "CalendarBot5TypedDict", Union[CalendarBot1TypedDict, str, float, bool]
+)
+
+
+CalendarBot5 = TypeAliasType("CalendarBot5", Union[CalendarBot1, str, float, bool])
+
+
+CalendarBotMappedTypedDict = TypeAliasType(
+    "CalendarBotMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[CalendarBot5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+CalendarBotMapped = TypeAliasType(
+    "CalendarBotMapped", Union[Dict[str, Any], str, float, bool, List[CalendarBot5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class CalendarBotStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -61,6 +90,8 @@ class CalendarBotTypedDict(TypedDict):
     id: NotRequired[str]
     join_at: NotRequired[datetime]
     r"""When to join the meeting (for scheduled bots) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+    mapped: NotRequired[CalendarBotMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     meeting_metadata: NotRequired[PropertyCalendarBotMeetingMetadataTypedDict]
     meeting_url: NotRequired[str]
     r"""URL of the meeting to join"""
@@ -96,6 +127,9 @@ class CalendarBot(BaseModel):
 
     join_at: Optional[datetime] = None
     r"""When to join the meeting (for scheduled bots) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+
+    mapped: Optional[CalendarBotMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     meeting_metadata: Optional[PropertyCalendarBotMeetingMetadata] = None
 
@@ -147,6 +181,7 @@ class CalendarBot(BaseModel):
                 "event_id",
                 "id",
                 "join_at",
+                "mapped",
                 "meeting_metadata",
                 "meeting_url",
                 "name",

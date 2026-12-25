@@ -51,3 +51,4 @@ value = PatchAdsAssetQueryParamFields.ID
 | `IS_ORGANIZATION_LEVEL`      | is_organization_level        |
 | `METADATA`                   | metadata                     |
 | `RAW`                        | raw                          |
+| `MAPPED`                     | mapped                       |

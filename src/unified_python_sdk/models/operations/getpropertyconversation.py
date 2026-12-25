@@ -38,6 +38,7 @@ class GetPropertyConversationQueryParamFields(str, Enum):
     MESSAGES = "messages"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetPropertyConversationRequestTypedDict(TypedDict):

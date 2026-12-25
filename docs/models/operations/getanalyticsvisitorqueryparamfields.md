@@ -35,3 +35,4 @@ value = GetAnalyticsVisitorQueryParamFields.ID
 | `TOTAL_EVENTS`     | total_events       |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

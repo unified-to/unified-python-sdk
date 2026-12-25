@@ -40,6 +40,7 @@ class ListHealthcareLocationsQueryParamFields(str, Enum):
     IS_ACTIVE = "is_active"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListHealthcareLocationsRequestTypedDict(TypedDict):

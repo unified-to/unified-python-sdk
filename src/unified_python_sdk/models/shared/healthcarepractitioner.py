@@ -14,8 +14,8 @@ from datetime import datetime
 from enum import Enum
 import pydantic
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import Annotated, NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import Annotated, NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -34,6 +34,39 @@ class HealthcarePractitionerGender(str, Enum, metaclass=utils.OpenEnumMeta):
     FEMALE = "FEMALE"
     OTHER = "OTHER"
     UNKNOWN = "UNKNOWN"
+
+
+class HealthcarePractitioner1TypedDict(TypedDict):
+    pass
+
+
+class HealthcarePractitioner1(BaseModel):
+    pass
+
+
+HealthcarePractitioner5TypedDict = TypeAliasType(
+    "HealthcarePractitioner5TypedDict",
+    Union[HealthcarePractitioner1TypedDict, str, float, bool],
+)
+
+
+HealthcarePractitioner5 = TypeAliasType(
+    "HealthcarePractitioner5", Union[HealthcarePractitioner1, str, float, bool]
+)
+
+
+HealthcarePractitionerMappedTypedDict = TypeAliasType(
+    "HealthcarePractitionerMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HealthcarePractitioner5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HealthcarePractitionerMapped = TypeAliasType(
+    "HealthcarePractitionerMapped",
+    Union[Dict[str, Any], str, float, bool, List[HealthcarePractitioner5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class HealthcarePractitionerTypedDict(TypedDict):
@@ -63,6 +96,8 @@ class HealthcarePractitionerTypedDict(TypedDict):
     r"""Family name of the practitioner"""
     location_ids: NotRequired[List[str]]
     r"""Locations where the practitioner provides care"""
+    mapped: NotRequired[HealthcarePractitionerMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[HealthcareMetadataTypedDict]]
     r"""Custom field values"""
     name: NotRequired[str]
@@ -123,6 +158,9 @@ class HealthcarePractitioner(BaseModel):
     location_ids: Optional[List[str]] = None
     r"""Locations where the practitioner provides care"""
 
+    mapped: Optional[HealthcarePractitionerMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     metadata: Optional[List[HealthcareMetadata]] = None
     r"""Custom field values"""
 
@@ -176,6 +214,7 @@ class HealthcarePractitioner(BaseModel):
                 "languages",
                 "last_name",
                 "location_ids",
+                "mapped",
                 "metadata",
                 "name",
                 "qualifications",

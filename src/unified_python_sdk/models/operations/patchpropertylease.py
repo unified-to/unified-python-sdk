@@ -44,6 +44,7 @@ class PatchPropertyLeaseQueryParamFields(str, Enum):
     NOTES = "notes"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchPropertyLeaseRequestTypedDict(TypedDict):

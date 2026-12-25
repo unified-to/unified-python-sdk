@@ -6,8 +6,8 @@ from .healthcaremetadata import HealthcareMetadata, HealthcareMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -17,6 +17,39 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class HealthcareMedication1TypedDict(TypedDict):
+    pass
+
+
+class HealthcareMedication1(BaseModel):
+    pass
+
+
+HealthcareMedication5TypedDict = TypeAliasType(
+    "HealthcareMedication5TypedDict",
+    Union[HealthcareMedication1TypedDict, str, float, bool],
+)
+
+
+HealthcareMedication5 = TypeAliasType(
+    "HealthcareMedication5", Union[HealthcareMedication1, str, float, bool]
+)
+
+
+HealthcareMedicationMappedTypedDict = TypeAliasType(
+    "HealthcareMedicationMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HealthcareMedication5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HealthcareMedicationMapped = TypeAliasType(
+    "HealthcareMedicationMapped",
+    Union[Dict[str, Any], str, float, bool, List[HealthcareMedication5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class HealthcareMedicationStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -52,6 +85,8 @@ class HealthcareMedicationTypedDict(TypedDict):
     r"""When the patient should stop taking the medication (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     id: NotRequired[str]
     r"""Unique identifier for the medication order/prescription"""
+    mapped: NotRequired[HealthcareMedicationMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[HealthcareMetadataTypedDict]]
     r"""Custom field values"""
     name: NotRequired[str]
@@ -103,6 +138,9 @@ class HealthcareMedication(BaseModel):
 
     id: Optional[str] = None
     r"""Unique identifier for the medication order/prescription"""
+
+    mapped: Optional[HealthcareMedicationMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[HealthcareMetadata]] = None
     r"""Custom field values"""
@@ -162,6 +200,7 @@ class HealthcareMedication(BaseModel):
                 "encounter_id",
                 "end_at",
                 "id",
+                "mapped",
                 "metadata",
                 "name",
                 "notes",

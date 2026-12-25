@@ -4,8 +4,8 @@ from __future__ import annotations
 from .analyticsmetadata import AnalyticsMetadata, AnalyticsMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -15,12 +15,46 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class AnalyticsProperty1TypedDict(TypedDict):
+    pass
+
+
+class AnalyticsProperty1(BaseModel):
+    pass
+
+
+AnalyticsProperty5TypedDict = TypeAliasType(
+    "AnalyticsProperty5TypedDict", Union[AnalyticsProperty1TypedDict, str, float, bool]
+)
+
+
+AnalyticsProperty5 = TypeAliasType(
+    "AnalyticsProperty5", Union[AnalyticsProperty1, str, float, bool]
+)
+
+
+AnalyticsPropertyMappedTypedDict = TypeAliasType(
+    "AnalyticsPropertyMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AnalyticsProperty5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AnalyticsPropertyMapped = TypeAliasType(
+    "AnalyticsPropertyMapped",
+    Union[Dict[str, Any], str, float, bool, List[AnalyticsProperty5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class AnalyticsPropertyTypedDict(TypedDict):
     created_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     currency: NotRequired[str]
     id: NotRequired[str]
     industry: NotRequired[str]
+    mapped: NotRequired[AnalyticsPropertyMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AnalyticsMetadataTypedDict]]
     name: NotRequired[str]
     parent_id: NotRequired[str]
@@ -40,6 +74,9 @@ class AnalyticsProperty(BaseModel):
     id: Optional[str] = None
 
     industry: Optional[str] = None
+
+    mapped: Optional[AnalyticsPropertyMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AnalyticsMetadata]] = None
 
@@ -66,6 +103,7 @@ class AnalyticsProperty(BaseModel):
                 "currency",
                 "id",
                 "industry",
+                "mapped",
                 "metadata",
                 "name",
                 "parent_id",

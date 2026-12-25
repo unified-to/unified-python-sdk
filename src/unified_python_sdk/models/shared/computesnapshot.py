@@ -5,8 +5,8 @@ from .computemetadata import ComputeMetadata, ComputeMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class ComputeSnapshot1TypedDict(TypedDict):
+    pass
+
+
+class ComputeSnapshot1(BaseModel):
+    pass
+
+
+ComputeSnapshot5TypedDict = TypeAliasType(
+    "ComputeSnapshot5TypedDict", Union[ComputeSnapshot1TypedDict, str, float, bool]
+)
+
+
+ComputeSnapshot5 = TypeAliasType(
+    "ComputeSnapshot5", Union[ComputeSnapshot1, str, float, bool]
+)
+
+
+ComputeSnapshotMappedTypedDict = TypeAliasType(
+    "ComputeSnapshotMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[ComputeSnapshot5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+ComputeSnapshotMapped = TypeAliasType(
+    "ComputeSnapshotMapped",
+    Union[Dict[str, Any], str, float, bool, List[ComputeSnapshot5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class ComputeSnapshotStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -45,6 +77,8 @@ class ComputeSnapshotTypedDict(TypedDict):
     r"""Unique identifier for the snapshot"""
     instance_id: NotRequired[str]
     r"""The instance the snapshot was taken from"""
+    mapped: NotRequired[ComputeSnapshotMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[ComputeMetadataTypedDict]]
     r"""Vendor labels, tags and metadata"""
     name: NotRequired[str]
@@ -75,6 +109,9 @@ class ComputeSnapshot(BaseModel):
 
     instance_id: Optional[str] = None
     r"""The instance the snapshot was taken from"""
+
+    mapped: Optional[ComputeSnapshotMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[ComputeMetadata]] = None
     r"""Vendor labels, tags and metadata"""
@@ -129,6 +166,7 @@ class ComputeSnapshot(BaseModel):
                 "expires_at",
                 "id",
                 "instance_id",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

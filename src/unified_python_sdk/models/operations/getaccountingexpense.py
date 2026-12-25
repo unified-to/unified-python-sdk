@@ -54,6 +54,7 @@ class GetAccountingExpenseQueryParamFields(str, Enum):
     EXCHANGE_RATE = "exchange_rate"
     TYPE = "type"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetAccountingExpenseRequestTypedDict(TypedDict):

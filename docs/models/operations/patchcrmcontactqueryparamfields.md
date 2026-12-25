@@ -32,4 +32,5 @@ value = PatchCrmContactQueryParamFields.ID
 | `DEPARTMENT`         | department           |
 | `IMAGE_URL`          | image_url            |
 | `RAW`                | raw                  |
+| `MAPPED`             | mapped               |
 | `UNIFIED_PERSON_IDS` | __unified_person_ids |

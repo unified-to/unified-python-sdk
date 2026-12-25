@@ -5,8 +5,8 @@ from .affiliatemetadata import AffiliateMetadata, AffiliateMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -25,6 +25,39 @@ class ContentType(str, Enum, metaclass=utils.OpenEnumMeta):
     LIVE = "LIVE"
     SHOWCASE = "SHOWCASE"
     OTHER = "OTHER"
+
+
+class AffiliateConversion1TypedDict(TypedDict):
+    pass
+
+
+class AffiliateConversion1(BaseModel):
+    pass
+
+
+AffiliateConversion5TypedDict = TypeAliasType(
+    "AffiliateConversion5TypedDict",
+    Union[AffiliateConversion1TypedDict, str, float, bool],
+)
+
+
+AffiliateConversion5 = TypeAliasType(
+    "AffiliateConversion5", Union[AffiliateConversion1, str, float, bool]
+)
+
+
+AffiliateConversionMappedTypedDict = TypeAliasType(
+    "AffiliateConversionMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AffiliateConversion5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AffiliateConversionMapped = TypeAliasType(
+    "AffiliateConversionMapped",
+    Union[Dict[str, Any], str, float, bool, List[AffiliateConversion5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AffiliateConversionStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -58,6 +91,8 @@ class AffiliateConversionTypedDict(TypedDict):
     item_name: NotRequired[str]
     item_variant_id: NotRequired[str]
     r"""(reference to CommerceCommerceItemvariant)"""
+    mapped: NotRequired[AffiliateConversionMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AffiliateMetadataTypedDict]]
     partner_id: NotRequired[str]
     partner_username: NotRequired[str]
@@ -111,6 +146,9 @@ class AffiliateConversion(BaseModel):
 
     item_variant_id: Optional[str] = None
     r"""(reference to CommerceCommerceItemvariant)"""
+
+    mapped: Optional[AffiliateConversionMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AffiliateMetadata]] = None
 
@@ -178,6 +216,7 @@ class AffiliateConversion(BaseModel):
                 "item_id",
                 "item_name",
                 "item_variant_id",
+                "mapped",
                 "metadata",
                 "partner_id",
                 "partner_username",

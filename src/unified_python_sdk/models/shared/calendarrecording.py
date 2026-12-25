@@ -8,8 +8,8 @@ from .calendarrecordingmedia import (
 )
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -17,6 +17,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class CalendarRecording1TypedDict(TypedDict):
+    pass
+
+
+class CalendarRecording1(BaseModel):
+    pass
+
+
+CalendarRecording5TypedDict = TypeAliasType(
+    "CalendarRecording5TypedDict", Union[CalendarRecording1TypedDict, str, float, bool]
+)
+
+
+CalendarRecording5 = TypeAliasType(
+    "CalendarRecording5", Union[CalendarRecording1, str, float, bool]
+)
+
+
+CalendarRecordingMappedTypedDict = TypeAliasType(
+    "CalendarRecordingMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[CalendarRecording5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+CalendarRecordingMapped = TypeAliasType(
+    "CalendarRecordingMapped",
+    Union[Dict[str, Any], str, float, bool, List[CalendarRecording5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class CalendarRecordingTypedDict(TypedDict):
@@ -29,6 +61,8 @@ class CalendarRecordingTypedDict(TypedDict):
     expires_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     id: NotRequired[str]
+    mapped: NotRequired[CalendarRecordingMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     media: NotRequired[List[CalendarRecordingMediaTypedDict]]
     metadata: NotRequired[List[CalendarMetadataTypedDict]]
     raw: NotRequired[Dict[str, Any]]
@@ -53,6 +87,9 @@ class CalendarRecording(BaseModel):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     id: Optional[str] = None
+
+    mapped: Optional[CalendarRecordingMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     media: Optional[List[CalendarRecordingMedia]] = None
 
@@ -80,6 +117,7 @@ class CalendarRecording(BaseModel):
                 "event_id",
                 "expires_at",
                 "id",
+                "mapped",
                 "media",
                 "metadata",
                 "raw",

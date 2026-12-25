@@ -9,8 +9,8 @@ from .performancemetadata import PerformanceMetadata, PerformanceMetadataTypedDi
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -20,6 +20,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PerformanceGoal1TypedDict(TypedDict):
+    pass
+
+
+class PerformanceGoal1(BaseModel):
+    pass
+
+
+PerformanceGoal5TypedDict = TypeAliasType(
+    "PerformanceGoal5TypedDict", Union[PerformanceGoal1TypedDict, str, float, bool]
+)
+
+
+PerformanceGoal5 = TypeAliasType(
+    "PerformanceGoal5", Union[PerformanceGoal1, str, float, bool]
+)
+
+
+PerformanceGoalMappedTypedDict = TypeAliasType(
+    "PerformanceGoalMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PerformanceGoal5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PerformanceGoalMapped = TypeAliasType(
+    "PerformanceGoalMapped",
+    Union[Dict[str, Any], str, float, bool, List[PerformanceGoal5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PerformanceGoalStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -50,6 +82,8 @@ class PerformanceGoalTypedDict(TypedDict):
     due_at: NotRequired[datetime]
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
     id: NotRequired[str]
+    mapped: NotRequired[PerformanceGoalMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[PerformanceMetadataTypedDict]]
     milestones: NotRequired[List[PerformanceGoalMilestoneTypedDict]]
     r"""milestones or key results for this goal"""
@@ -89,6 +123,9 @@ class PerformanceGoal(BaseModel):
     r"""(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
 
     id: Optional[str] = None
+
+    mapped: Optional[PerformanceGoalMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[PerformanceMetadata]] = None
 
@@ -153,6 +190,7 @@ class PerformanceGoal(BaseModel):
                 "description",
                 "due_at",
                 "id",
+                "mapped",
                 "metadata",
                 "milestones",
                 "name",

@@ -5,8 +5,8 @@ from .genaianswer import GenaiAnswer, GenaiAnswerTypedDict
 from .genaicontent import GenaiContent, GenaiContentTypedDict
 from .genaiquestion import GenaiQuestion, GenaiQuestionTypedDict
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -16,9 +16,42 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
+class GenaiDecision1TypedDict(TypedDict):
+    pass
+
+
+class GenaiDecision1(BaseModel):
+    pass
+
+
+GenaiDecision5TypedDict = TypeAliasType(
+    "GenaiDecision5TypedDict", Union[GenaiDecision1TypedDict, str, float, bool]
+)
+
+
+GenaiDecision5 = TypeAliasType(
+    "GenaiDecision5", Union[GenaiDecision1, str, float, bool]
+)
+
+
+GenaiDecisionMappedTypedDict = TypeAliasType(
+    "GenaiDecisionMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[GenaiDecision5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+GenaiDecisionMapped = TypeAliasType(
+    "GenaiDecisionMapped", Union[Dict[str, Any], str, float, bool, List[GenaiDecision5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
 class GenaiDecisionTypedDict(TypedDict):
     answers: NotRequired[List[GenaiAnswerTypedDict]]
     r"""One answer per question, matched by id."""
+    mapped: NotRequired[GenaiDecisionMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     messages: NotRequired[List[GenaiContentTypedDict]]
     r"""The state to evaluate the questions against, in order; each message has a role and its content"""
     model_id: NotRequired[str]
@@ -32,6 +65,9 @@ class GenaiDecisionTypedDict(TypedDict):
 class GenaiDecision(BaseModel):
     answers: Optional[List[GenaiAnswer]] = None
     r"""One answer per question, matched by id."""
+
+    mapped: Optional[GenaiDecisionMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     messages: Optional[List[GenaiContent]] = None
     r"""The state to evaluate the questions against, in order; each message has a role and its content"""
@@ -52,7 +88,15 @@ class GenaiDecision(BaseModel):
 
     def serialize_model(self, handler):
         optional_fields = set(
-            ["answers", "messages", "model_id", "questions", "raw", "tokens_used"]
+            [
+                "answers",
+                "mapped",
+                "messages",
+                "model_id",
+                "questions",
+                "raw",
+                "tokens_used",
+            ]
         )
         exclude_none = current_exclude_none()
         skip_filtered = exclude_none is False or current_filtered_dump()

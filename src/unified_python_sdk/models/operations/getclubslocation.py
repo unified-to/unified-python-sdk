@@ -34,6 +34,7 @@ class GetClubsLocationQueryParamFields(str, Enum):
     URL = "url"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetClubsLocationRequestTypedDict(TypedDict):

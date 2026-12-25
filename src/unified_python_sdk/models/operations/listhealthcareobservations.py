@@ -45,6 +45,7 @@ class ListHealthcareObservationsQueryParamFields(str, Enum):
     NOTES = "notes"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListHealthcareObservationsRequestTypedDict(TypedDict):

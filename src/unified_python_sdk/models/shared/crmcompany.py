@@ -10,8 +10,8 @@ from .property_crmcompany_address import (
 )
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -19,6 +19,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class CrmCompany1TypedDict(TypedDict):
+    pass
+
+
+class CrmCompany1(BaseModel):
+    pass
+
+
+CrmCompany5TypedDict = TypeAliasType(
+    "CrmCompany5TypedDict", Union[CrmCompany1TypedDict, str, float, bool]
+)
+
+
+CrmCompany5 = TypeAliasType("CrmCompany5", Union[CrmCompany1, str, float, bool])
+
+
+CrmCompanyMappedTypedDict = TypeAliasType(
+    "CrmCompanyMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[CrmCompany5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+CrmCompanyMapped = TypeAliasType(
+    "CrmCompanyMapped", Union[Dict[str, Any], str, float, bool, List[CrmCompany5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class CrmCompanyTypedDict(TypedDict):
@@ -43,6 +72,8 @@ class CrmCompanyTypedDict(TypedDict):
     r"""Additional URLs associated with the contact e.g., LinkedIn, website, etc"""
     logo_url: NotRequired[str]
     r"""The URL of the company's logo"""
+    mapped: NotRequired[CrmCompanyMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[CrmMetadataTypedDict]]
     name: NotRequired[str]
     r"""The name of the company"""
@@ -93,6 +124,9 @@ class CrmCompany(BaseModel):
     logo_url: Optional[str] = None
     r"""The URL of the company's logo"""
 
+    mapped: Optional[CrmCompanyMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     metadata: Optional[List[CrmMetadata]] = None
 
     name: Optional[str] = None
@@ -135,6 +169,7 @@ class CrmCompany(BaseModel):
                 "is_active",
                 "link_urls",
                 "logo_url",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

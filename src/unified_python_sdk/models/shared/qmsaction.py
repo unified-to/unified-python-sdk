@@ -6,8 +6,8 @@ from .qmsmetadata import QmsMetadata, QmsMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -17,6 +17,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class QmsAction1TypedDict(TypedDict):
+    pass
+
+
+class QmsAction1(BaseModel):
+    pass
+
+
+QmsAction5TypedDict = TypeAliasType(
+    "QmsAction5TypedDict", Union[QmsAction1TypedDict, str, float, bool]
+)
+
+
+QmsAction5 = TypeAliasType("QmsAction5", Union[QmsAction1, str, float, bool])
+
+
+QmsActionMappedTypedDict = TypeAliasType(
+    "QmsActionMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[QmsAction5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+QmsActionMapped = TypeAliasType(
+    "QmsActionMapped", Union[Dict[str, Any], str, float, bool, List[QmsAction5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class QmsActionStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -52,6 +81,8 @@ class QmsActionTypedDict(TypedDict):
     r"""The QmsIssue IDs this action addresses"""
     lifecycle_state: NotRequired[str]
     r"""Vendor's own state or workflow step name"""
+    mapped: NotRequired[QmsActionMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[QmsMetadataTypedDict]]
     name: NotRequired[str]
     number: NotRequired[str]
@@ -102,6 +133,9 @@ class QmsAction(BaseModel):
 
     lifecycle_state: Optional[str] = None
     r"""Vendor's own state or workflow step name"""
+
+    mapped: Optional[QmsActionMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[QmsMetadata]] = None
 
@@ -173,6 +207,7 @@ class QmsAction(BaseModel):
                 "id",
                 "issue_ids",
                 "lifecycle_state",
+                "mapped",
                 "metadata",
                 "name",
                 "number",

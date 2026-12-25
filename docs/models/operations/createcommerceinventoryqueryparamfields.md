@@ -22,3 +22,4 @@ value = CreateCommerceInventoryQueryParamFields.ID
 | `AVAILABLE`       | available         |
 | `METADATA`        | metadata          |
 | `RAW`             | raw               |
+| `MAPPED`          | mapped            |

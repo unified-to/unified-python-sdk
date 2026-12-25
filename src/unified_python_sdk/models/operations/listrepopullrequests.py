@@ -37,6 +37,7 @@ class ListRepoPullrequestsQueryParamFields(str, Enum):
     COMMIT_IDS = "commit_ids"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListRepoPullrequestsRequestTypedDict(TypedDict):

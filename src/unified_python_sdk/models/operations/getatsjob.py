@@ -53,6 +53,7 @@ class GetAtsJobQueryParamFields(str, Enum):
     SUMMARY = "summary"
     FEES = "fees"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetAtsJobRequestTypedDict(TypedDict):

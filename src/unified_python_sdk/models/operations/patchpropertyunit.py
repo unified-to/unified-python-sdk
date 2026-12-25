@@ -45,6 +45,7 @@ class PatchPropertyUnitQueryParamFields(str, Enum):
     IMAGE_URLS = "image_urls"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchPropertyUnitRequestTypedDict(TypedDict):

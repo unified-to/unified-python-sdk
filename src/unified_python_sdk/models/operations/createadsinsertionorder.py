@@ -41,6 +41,7 @@ class CreateAdsInsertionorderQueryParamFields(str, Enum):
     REFERENCE = "reference"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateAdsInsertionorderRequestTypedDict(TypedDict):

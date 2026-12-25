@@ -14,8 +14,8 @@ from .property_healthcareobservation_reference_range import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -37,6 +37,39 @@ class Interpretation(str, Enum, metaclass=utils.OpenEnumMeta):
     CRITICAL_LOW = "CRITICAL_LOW"
     CRITICAL_HIGH = "CRITICAL_HIGH"
     OTHER = "OTHER"
+
+
+class HealthcareObservation1TypedDict(TypedDict):
+    pass
+
+
+class HealthcareObservation1(BaseModel):
+    pass
+
+
+HealthcareObservation5TypedDict = TypeAliasType(
+    "HealthcareObservation5TypedDict",
+    Union[HealthcareObservation1TypedDict, str, float, bool],
+)
+
+
+HealthcareObservation5 = TypeAliasType(
+    "HealthcareObservation5", Union[HealthcareObservation1, str, float, bool]
+)
+
+
+HealthcareObservationMappedTypedDict = TypeAliasType(
+    "HealthcareObservationMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HealthcareObservation5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HealthcareObservationMapped = TypeAliasType(
+    "HealthcareObservationMapped",
+    Union[Dict[str, Any], str, float, bool, List[HealthcareObservation5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class HealthcareObservationStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -83,6 +116,8 @@ class HealthcareObservationTypedDict(TypedDict):
     r"""Interpretation of the result (e.g. high, low)"""
     issued_at: NotRequired[datetime]
     r"""When the result was released (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+    mapped: NotRequired[HealthcareObservationMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[HealthcareMetadataTypedDict]]
     r"""Custom field values"""
     name: NotRequired[str]
@@ -134,6 +169,9 @@ class HealthcareObservation(BaseModel):
 
     issued_at: Optional[datetime] = None
     r"""When the result was released (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)"""
+
+    mapped: Optional[HealthcareObservationMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[HealthcareMetadata]] = None
     r"""Custom field values"""
@@ -218,6 +256,7 @@ class HealthcareObservation(BaseModel):
                 "id",
                 "interpretation",
                 "issued_at",
+                "mapped",
                 "metadata",
                 "name",
                 "notes",

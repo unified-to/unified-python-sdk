@@ -27,3 +27,4 @@ value = CreateGenaiPromptQueryParamFields.MODEL_ID
 | `PARENT_ID`               | parent_id                 |
 | `HAS_THREAD`              | has_thread                |
 | `RAW`                     | raw                       |
+| `MAPPED`                  | mapped                    |

@@ -45,6 +45,7 @@ class CreateCommerceLocationQueryParamFields(str, Enum):
     MEDIA = "media"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
     CATEGORIES = "categories"
 
 

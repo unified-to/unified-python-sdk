@@ -21,3 +21,4 @@ value = GetHrisCompanyQueryParamFields.ID
 | `ADDRESS`    | address      |
 | `METADATA`   | metadata     |
 | `RAW`        | raw          |
+| `MAPPED`     | mapped       |

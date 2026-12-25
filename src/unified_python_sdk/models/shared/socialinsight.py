@@ -6,8 +6,8 @@ from datetime import datetime
 from enum import Enum
 import pydantic
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import Annotated, NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import Annotated, NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -17,6 +17,37 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class SocialInsight1TypedDict(TypedDict):
+    pass
+
+
+class SocialInsight1(BaseModel):
+    pass
+
+
+SocialInsight5TypedDict = TypeAliasType(
+    "SocialInsight5TypedDict", Union[SocialInsight1TypedDict, str, float, bool]
+)
+
+
+SocialInsight5 = TypeAliasType(
+    "SocialInsight5", Union[SocialInsight1, str, float, bool]
+)
+
+
+SocialInsightMappedTypedDict = TypeAliasType(
+    "SocialInsightMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[SocialInsight5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+SocialInsightMapped = TypeAliasType(
+    "SocialInsightMapped", Union[Dict[str, Any], str, float, bool, List[SocialInsight5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class Metric(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -56,6 +87,8 @@ class SocialInsightTypedDict(TypedDict):
     r"""The day/timestamp of the data point"""
     id: NotRequired[str]
     r"""Unique identifier for the insight data point"""
+    mapped: NotRequired[SocialInsightMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[SocialMetadataTypedDict]]
     metric: NotRequired[Metric]
     r"""The metric being reported"""
@@ -80,6 +113,9 @@ class SocialInsight(BaseModel):
 
     id: Optional[str] = None
     r"""Unique identifier for the insight data point"""
+
+    mapped: Optional[SocialInsightMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[SocialMetadata]] = None
 
@@ -129,6 +165,7 @@ class SocialInsight(BaseModel):
                 "created_at",
                 "date",
                 "id",
+                "mapped",
                 "metadata",
                 "metric",
                 "period",

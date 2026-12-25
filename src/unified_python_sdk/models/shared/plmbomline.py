@@ -3,8 +3,8 @@
 from __future__ import annotations
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -12,6 +12,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PlmBomline1TypedDict(TypedDict):
+    pass
+
+
+class PlmBomline1(BaseModel):
+    pass
+
+
+PlmBomline5TypedDict = TypeAliasType(
+    "PlmBomline5TypedDict", Union[PlmBomline1TypedDict, str, float, bool]
+)
+
+
+PlmBomline5 = TypeAliasType("PlmBomline5", Union[PlmBomline1, str, float, bool])
+
+
+PlmBomlineMappedTypedDict = TypeAliasType(
+    "PlmBomlineMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PlmBomline5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PlmBomlineMapped = TypeAliasType(
+    "PlmBomlineMapped", Union[Dict[str, Any], str, float, bool, List[PlmBomline5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PlmBomlineTypedDict(TypedDict):
@@ -30,6 +59,8 @@ class PlmBomlineTypedDict(TypedDict):
     id: NotRequired[str]
     line_number: NotRequired[str]
     r"""Find or item number on the BOM"""
+    mapped: NotRequired[PlmBomlineMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     notes: NotRequired[str]
     parent_part_id: NotRequired[str]
     r"""The assembly"""
@@ -65,6 +96,9 @@ class PlmBomline(BaseModel):
     line_number: Optional[str] = None
     r"""Find or item number on the BOM"""
 
+    mapped: Optional[PlmBomlineMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     notes: Optional[str] = None
 
     parent_part_id: Optional[str] = None
@@ -96,6 +130,7 @@ class PlmBomline(BaseModel):
                 "expires_at",
                 "id",
                 "line_number",
+                "mapped",
                 "notes",
                 "parent_part_id",
                 "quantity",

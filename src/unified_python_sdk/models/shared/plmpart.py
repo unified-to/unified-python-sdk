@@ -5,8 +5,8 @@ from .plmmetadata import PlmMetadata, PlmMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -16,6 +16,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PlmPart1TypedDict(TypedDict):
+    pass
+
+
+class PlmPart1(BaseModel):
+    pass
+
+
+PlmPart5TypedDict = TypeAliasType(
+    "PlmPart5TypedDict", Union[PlmPart1TypedDict, str, float, bool]
+)
+
+
+PlmPart5 = TypeAliasType("PlmPart5", Union[PlmPart1, str, float, bool])
+
+
+PlmPartMappedTypedDict = TypeAliasType(
+    "PlmPartMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PlmPart5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PlmPartMapped = TypeAliasType(
+    "PlmPartMapped", Union[Dict[str, Any], str, float, bool, List[PlmPart5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PlmPartSource(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -65,6 +94,8 @@ class PlmPartTypedDict(TypedDict):
     r"""Whether the part has BOM children"""
     lifecycle_state: NotRequired[str]
     r"""Vendor's own lifecycle state or phase name"""
+    mapped: NotRequired[PlmPartMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     master_identifier: NotRequired[str]
     r"""Vendor ID shared by every revision of the same part (Windchill WTPartMaster, Aras config_id); not a unified object"""
     metadata: NotRequired[List[PlmMetadataTypedDict]]
@@ -117,6 +148,9 @@ class PlmPart(BaseModel):
 
     lifecycle_state: Optional[str] = None
     r"""Vendor's own lifecycle state or phase name"""
+
+    mapped: Optional[PlmPartMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     master_identifier: Optional[str] = None
     r"""Vendor ID shared by every revision of the same part (Windchill WTPartMaster, Aras config_id); not a unified object"""
@@ -199,6 +233,7 @@ class PlmPart(BaseModel):
                 "id",
                 "is_assembly",
                 "lifecycle_state",
+                "mapped",
                 "master_identifier",
                 "metadata",
                 "name",

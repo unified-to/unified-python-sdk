@@ -6,8 +6,8 @@ from .healthcaremetadata import HealthcareMetadata, HealthcareMetadataTypedDict
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -17,6 +17,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class HealthcareSlot1TypedDict(TypedDict):
+    pass
+
+
+class HealthcareSlot1(BaseModel):
+    pass
+
+
+HealthcareSlot5TypedDict = TypeAliasType(
+    "HealthcareSlot5TypedDict", Union[HealthcareSlot1TypedDict, str, float, bool]
+)
+
+
+HealthcareSlot5 = TypeAliasType(
+    "HealthcareSlot5", Union[HealthcareSlot1, str, float, bool]
+)
+
+
+HealthcareSlotMappedTypedDict = TypeAliasType(
+    "HealthcareSlotMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[HealthcareSlot5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+HealthcareSlotMapped = TypeAliasType(
+    "HealthcareSlotMapped",
+    Union[Dict[str, Any], str, float, bool, List[HealthcareSlot5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class HealthcareSlotStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -41,6 +73,8 @@ class HealthcareSlotTypedDict(TypedDict):
     r"""Whether the slot has been overbooked"""
     location_id: NotRequired[str]
     r"""Where the slot takes place"""
+    mapped: NotRequired[HealthcareSlotMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[HealthcareMetadataTypedDict]]
     r"""Custom field values"""
     notes: NotRequired[str]
@@ -74,6 +108,9 @@ class HealthcareSlot(BaseModel):
 
     location_id: Optional[str] = None
     r"""Where the slot takes place"""
+
+    mapped: Optional[HealthcareSlotMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[HealthcareMetadata]] = None
     r"""Custom field values"""
@@ -120,6 +157,7 @@ class HealthcareSlot(BaseModel):
                 "id",
                 "is_overbooked",
                 "location_id",
+                "mapped",
                 "metadata",
                 "notes",
                 "practitioner_id",

@@ -33,3 +33,4 @@ value = CreateDmsAppointmentQueryParamFields.ID
 | `SERVICES`          | services            |
 | `METADATA`          | metadata            |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

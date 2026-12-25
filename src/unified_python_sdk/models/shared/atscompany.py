@@ -9,8 +9,8 @@ from .property_atscompany_address import (
 )
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -18,6 +18,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AtsCompany1TypedDict(TypedDict):
+    pass
+
+
+class AtsCompany1(BaseModel):
+    pass
+
+
+AtsCompany5TypedDict = TypeAliasType(
+    "AtsCompany5TypedDict", Union[AtsCompany1TypedDict, str, float, bool]
+)
+
+
+AtsCompany5 = TypeAliasType("AtsCompany5", Union[AtsCompany1, str, float, bool])
+
+
+AtsCompanyMappedTypedDict = TypeAliasType(
+    "AtsCompanyMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AtsCompany5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AtsCompanyMapped = TypeAliasType(
+    "AtsCompanyMapped", Union[Dict[str, Any], str, float, bool, List[AtsCompany5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AtsCompanyTypedDict(TypedDict):
@@ -29,6 +58,8 @@ class AtsCompanyTypedDict(TypedDict):
     id: NotRequired[str]
     logo_url: NotRequired[str]
     r"""The URL of the company's logo"""
+    mapped: NotRequired[AtsCompanyMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AtsMetadataTypedDict]]
     name: NotRequired[str]
     r"""The company's name"""
@@ -54,6 +85,9 @@ class AtsCompany(BaseModel):
 
     logo_url: Optional[str] = None
     r"""The URL of the company's logo"""
+
+    mapped: Optional[AtsCompanyMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AtsMetadata]] = None
 
@@ -85,6 +119,7 @@ class AtsCompany(BaseModel):
                 "fees",
                 "id",
                 "logo_url",
+                "mapped",
                 "metadata",
                 "name",
                 "parent_id",

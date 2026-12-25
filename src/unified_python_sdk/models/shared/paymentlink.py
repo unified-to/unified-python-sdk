@@ -5,8 +5,8 @@ from .paymentlineitem import PaymentLineitem, PaymentLineitemTypedDict
 from .paymentmetadata import PaymentMetadata, PaymentMetadataTypedDict
 from datetime import datetime
 from pydantic import model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk.types import (
     BaseModel,
     UNSET_SENTINEL,
@@ -14,6 +14,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class PaymentLink1TypedDict(TypedDict):
+    pass
+
+
+class PaymentLink1(BaseModel):
+    pass
+
+
+PaymentLink5TypedDict = TypeAliasType(
+    "PaymentLink5TypedDict", Union[PaymentLink1TypedDict, str, float, bool]
+)
+
+
+PaymentLink5 = TypeAliasType("PaymentLink5", Union[PaymentLink1, str, float, bool])
+
+
+PaymentLinkMappedTypedDict = TypeAliasType(
+    "PaymentLinkMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[PaymentLink5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+PaymentLinkMapped = TypeAliasType(
+    "PaymentLinkMapped", Union[Dict[str, Any], str, float, bool, List[PaymentLink5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class PaymentLinkTypedDict(TypedDict):
@@ -34,6 +63,8 @@ class PaymentLinkTypedDict(TypedDict):
     is_active: NotRequired[bool]
     is_chargeable_now: NotRequired[bool]
     lineitems: NotRequired[List[PaymentLineitemTypedDict]]
+    mapped: NotRequired[PaymentLinkMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[PaymentMetadataTypedDict]]
     payment_id: NotRequired[str]
     r"""(reference to PaymentPayment)"""
@@ -75,6 +106,9 @@ class PaymentLink(BaseModel):
 
     lineitems: Optional[List[PaymentLineitem]] = None
 
+    mapped: Optional[PaymentLinkMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
     metadata: Optional[List[PaymentMetadata]] = None
 
     payment_id: Optional[str] = None
@@ -109,6 +143,7 @@ class PaymentLink(BaseModel):
                 "is_active",
                 "is_chargeable_now",
                 "lineitems",
+                "mapped",
                 "metadata",
                 "payment_id",
                 "raw",

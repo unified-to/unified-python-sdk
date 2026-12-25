@@ -35,6 +35,7 @@ class ListAtsScorecardsQueryParamFields(str, Enum):
     QUESTIONS = "questions"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListAtsScorecardsRequestTypedDict(TypedDict):

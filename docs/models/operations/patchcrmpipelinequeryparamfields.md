@@ -23,3 +23,4 @@ value = PatchCrmPipelineQueryParamFields.ID
 | `STAGES`           | stages             |
 | `METADATA`         | metadata           |
 | `RAW`              | raw                |
+| `MAPPED`           | mapped             |

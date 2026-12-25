@@ -9,8 +9,8 @@ from .property_accountingorganization_address import (
 from datetime import datetime
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -20,6 +20,39 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AccountingOrganization1TypedDict(TypedDict):
+    pass
+
+
+class AccountingOrganization1(BaseModel):
+    pass
+
+
+AccountingOrganization5TypedDict = TypeAliasType(
+    "AccountingOrganization5TypedDict",
+    Union[AccountingOrganization1TypedDict, str, float, bool],
+)
+
+
+AccountingOrganization5 = TypeAliasType(
+    "AccountingOrganization5", Union[AccountingOrganization1, str, float, bool]
+)
+
+
+AccountingOrganizationMappedTypedDict = TypeAliasType(
+    "AccountingOrganizationMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AccountingOrganization5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AccountingOrganizationMapped = TypeAliasType(
+    "AccountingOrganizationMapped",
+    Union[Dict[str, Any], str, float, bool, List[AccountingOrganization5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AccountingOrganizationType(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -45,6 +78,8 @@ class AccountingOrganizationTypedDict(TypedDict):
     is_elimination: NotRequired[bool]
     r"""True for consolidation/elimination entities"""
     legal_name: NotRequired[str]
+    mapped: NotRequired[AccountingOrganizationMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AccountingMetadataTypedDict]]
     name: NotRequired[str]
     organization_code: NotRequired[str]
@@ -84,6 +119,9 @@ class AccountingOrganization(BaseModel):
     r"""True for consolidation/elimination entities"""
 
     legal_name: Optional[str] = None
+
+    mapped: Optional[AccountingOrganizationMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AccountingMetadata]] = None
 
@@ -136,6 +174,7 @@ class AccountingOrganization(BaseModel):
                 "id",
                 "is_elimination",
                 "legal_name",
+                "mapped",
                 "metadata",
                 "name",
                 "organization_code",

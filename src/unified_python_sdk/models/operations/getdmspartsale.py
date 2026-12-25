@@ -47,6 +47,7 @@ class GetDmsPartsaleQueryParamFields(str, Enum):
     LINES = "lines"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetDmsPartsaleRequestTypedDict(TypedDict):

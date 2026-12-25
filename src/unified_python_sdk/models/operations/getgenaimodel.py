@@ -31,6 +31,7 @@ class GetGenaiModelQueryParamFields(str, Enum):
     HAS_QUESTIONS = "has_questions"
     HAS_VISION = "has_vision"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetGenaiModelRequestTypedDict(TypedDict):

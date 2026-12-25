@@ -36,6 +36,7 @@ class GetPaymentPayoutQueryParamFields(str, Enum):
     LINEITEMS = "lineitems"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetPaymentPayoutRequestTypedDict(TypedDict):

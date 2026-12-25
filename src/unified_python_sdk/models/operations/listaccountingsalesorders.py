@@ -60,6 +60,7 @@ class ListAccountingSalesordersQueryParamFields(str, Enum):
     PAID_AMOUNT = "paid_amount"
     BALANCE_AMOUNT = "balance_amount"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListAccountingSalesordersRequestTypedDict(TypedDict):

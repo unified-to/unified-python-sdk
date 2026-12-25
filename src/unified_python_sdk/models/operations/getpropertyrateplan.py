@@ -40,6 +40,7 @@ class GetPropertyRateplanQueryParamFields(str, Enum):
     MAX_NIGHTS = "max_nights"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetPropertyRateplanRequestTypedDict(TypedDict):

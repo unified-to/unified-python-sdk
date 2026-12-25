@@ -20,3 +20,4 @@ value = GetGenaiSkillQueryParamFields.ID
 | `DESCRIPTION` | description   |
 | `VERSION`     | version       |
 | `RAW`         | raw           |
+| `MAPPED`      | mapped        |

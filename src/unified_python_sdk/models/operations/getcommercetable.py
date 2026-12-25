@@ -40,6 +40,7 @@ class GetCommerceTableQueryParamFields(str, Enum):
     SALESORDER_IDS = "salesorder_ids"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetCommerceTableRequestTypedDict(TypedDict):

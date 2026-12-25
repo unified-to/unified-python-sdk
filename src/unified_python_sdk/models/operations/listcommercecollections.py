@@ -41,6 +41,7 @@ class ListCommerceCollectionsQueryParamFields(str, Enum):
     METADATA = "metadata"
     ITEM_METADATA = "item_metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListCommerceCollectionsRequestTypedDict(TypedDict):

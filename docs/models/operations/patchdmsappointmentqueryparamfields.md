@@ -33,3 +33,4 @@ value = PatchDmsAppointmentQueryParamFields.ID
 | `SERVICES`          | services            |
 | `METADATA`          | metadata            |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

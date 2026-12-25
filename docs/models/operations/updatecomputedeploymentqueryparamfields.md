@@ -30,3 +30,4 @@ value = UpdateComputeDeploymentQueryParamFields.ID
 | `ERROR`             | error               |
 | `METADATA`          | metadata            |
 | `RAW`               | raw                 |
+| `MAPPED`            | mapped              |

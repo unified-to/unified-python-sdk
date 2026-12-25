@@ -46,6 +46,7 @@ class GetAnalyticsSessionQueryParamFields(str, Enum):
     IS_CONVERSION = "is_conversion"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class GetAnalyticsSessionRequestTypedDict(TypedDict):

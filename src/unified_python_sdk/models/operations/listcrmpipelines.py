@@ -32,6 +32,7 @@ class ListCrmPipelinesQueryParamFields(str, Enum):
     STAGES = "stages"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class ListCrmPipelinesRequestTypedDict(TypedDict):

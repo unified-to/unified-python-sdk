@@ -7,8 +7,8 @@ from datetime import datetime
 from enum import Enum
 import pydantic
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import Annotated, NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import Annotated, NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -18,6 +18,38 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class MarketingMember1TypedDict(TypedDict):
+    pass
+
+
+class MarketingMember1(BaseModel):
+    pass
+
+
+MarketingMember5TypedDict = TypeAliasType(
+    "MarketingMember5TypedDict", Union[MarketingMember1TypedDict, str, float, bool]
+)
+
+
+MarketingMember5 = TypeAliasType(
+    "MarketingMember5", Union[MarketingMember1, str, float, bool]
+)
+
+
+MarketingMemberMappedTypedDict = TypeAliasType(
+    "MarketingMemberMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[MarketingMember5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+MarketingMemberMapped = TypeAliasType(
+    "MarketingMemberMapped",
+    Union[Dict[str, Any], str, float, bool, List[MarketingMember5]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class MarketingMemberStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -45,6 +77,8 @@ class MarketingMemberTypedDict(TypedDict):
     last_name: NotRequired[str]
     list_ids: NotRequired[List[str]]
     r"""An array of list IDs associated with this member"""
+    mapped: NotRequired[MarketingMemberMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[MarketingMetadataTypedDict]]
     name: NotRequired[str]
     r"""The name of the member"""
@@ -83,6 +117,9 @@ class MarketingMember(BaseModel):
 
     list_ids: Optional[List[str]] = None
     r"""An array of list IDs associated with this member"""
+
+    mapped: Optional[MarketingMemberMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[MarketingMetadata]] = None
 
@@ -124,6 +161,7 @@ class MarketingMember(BaseModel):
                 "id",
                 "last_name",
                 "list_ids",
+                "mapped",
                 "metadata",
                 "name",
                 "raw",

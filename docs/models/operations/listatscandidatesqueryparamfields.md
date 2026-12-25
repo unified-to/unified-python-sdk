@@ -44,4 +44,5 @@ value = ListAtsCandidatesQueryParamFields.ID
 | `IS_PRIVATE`          | is_private            |
 | `HAS_DO_NOT_CONTACT`  | has_do_not_contact    |
 | `RAW`                 | raw                   |
+| `MAPPED`              | mapped                |
 | `UNIFIED_PERSON_IDS`  | __unified_person_ids  |

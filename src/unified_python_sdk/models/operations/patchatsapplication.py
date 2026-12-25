@@ -42,6 +42,7 @@ class PatchAtsApplicationQueryParamFields(str, Enum):
     ORIGINAL_SUBSTATUS = "original_substatus"
     SUMMARY = "summary"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class PatchAtsApplicationRequestTypedDict(TypedDict):

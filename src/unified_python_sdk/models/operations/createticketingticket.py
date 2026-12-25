@@ -43,6 +43,7 @@ class CreateTicketingTicketQueryParamFields(str, Enum):
     METADATA = "metadata"
     ORIGINAL_STATUS = "original_status"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class CreateTicketingTicketRequestTypedDict(TypedDict):

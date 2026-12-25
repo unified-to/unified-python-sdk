@@ -4,8 +4,8 @@ from __future__ import annotations
 from .atsmetadata import AtsMetadata, AtsMetadataTypedDict
 from enum import Enum
 from pydantic import field_serializer, model_serializer
-from typing import Any, Dict, List, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import Any, Dict, List, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 from unified_python_sdk import utils
 from unified_python_sdk.models import shared
 from unified_python_sdk.types import (
@@ -15,6 +15,35 @@ from unified_python_sdk.types import (
     serialize_with_info,
 )
 from unified_python_sdk.types.basemodel import current_filtered_dump
+
+
+class AtsStatus1TypedDict(TypedDict):
+    pass
+
+
+class AtsStatus1(BaseModel):
+    pass
+
+
+AtsStatus5TypedDict = TypeAliasType(
+    "AtsStatus5TypedDict", Union[AtsStatus1TypedDict, str, float, bool]
+)
+
+
+AtsStatus5 = TypeAliasType("AtsStatus5", Union[AtsStatus1, str, float, bool])
+
+
+AtsStatusMappedTypedDict = TypeAliasType(
+    "AtsStatusMappedTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AtsStatus5TypedDict]],
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
+
+
+AtsStatusMapped = TypeAliasType(
+    "AtsStatusMapped", Union[Dict[str, Any], str, float, bool, List[AtsStatus5]]
+)
+r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
 
 class AtsStatusStatus(str, Enum, metaclass=utils.OpenEnumMeta):
@@ -39,6 +68,8 @@ class AtsStatusTypedDict(TypedDict):
     id: NotRequired[str]
     job_id: NotRequired[str]
     r"""The ID of the job this status/stage belongs to, when the provider scopes statuses per job."""
+    mapped: NotRequired[AtsStatusMappedTypedDict]
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
     metadata: NotRequired[List[AtsMetadataTypedDict]]
     original_status: NotRequired[str]
     raw: NotRequired[Dict[str, Any]]
@@ -52,6 +83,9 @@ class AtsStatus(BaseModel):
 
     job_id: Optional[str] = None
     r"""The ID of the job this status/stage belongs to, when the provider scopes statuses per job."""
+
+    mapped: Optional[AtsStatusMapped] = None
+    r"""Values from this connection's saved field mappings, keyed by the mapping's name"""
 
     metadata: Optional[List[AtsMetadata]] = None
 
@@ -80,6 +114,7 @@ class AtsStatus(BaseModel):
                 "description",
                 "id",
                 "job_id",
+                "mapped",
                 "metadata",
                 "original_status",
                 "raw",

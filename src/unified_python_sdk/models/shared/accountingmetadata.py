@@ -17,27 +17,33 @@ from unified_python_sdk.types import (
 from unified_python_sdk.types.basemodel import current_filtered_dump
 
 
-class OneTypedDict(TypedDict):
+class AccountingMetadata1TypedDict(TypedDict):
     pass
 
 
-class One(BaseModel):
+class AccountingMetadata1(BaseModel):
     pass
 
 
-FiveTypedDict = TypeAliasType("FiveTypedDict", Union[OneTypedDict, str, float, bool])
+AccountingMetadata5TypedDict = TypeAliasType(
+    "AccountingMetadata5TypedDict",
+    Union[AccountingMetadata1TypedDict, str, float, bool],
+)
 
 
-Five = TypeAliasType("Five", Union[One, str, float, bool])
+AccountingMetadata5 = TypeAliasType(
+    "AccountingMetadata5", Union[AccountingMetadata1, str, float, bool]
+)
 
 
 ExtraDataTypedDict = TypeAliasType(
-    "ExtraDataTypedDict", Union[Dict[str, Any], str, float, bool, List[FiveTypedDict]]
+    "ExtraDataTypedDict",
+    Union[Dict[str, Any], str, float, bool, List[AccountingMetadata5TypedDict]],
 )
 
 
 ExtraData = TypeAliasType(
-    "ExtraData", Union[Dict[str, Any], str, float, bool, List[Five]]
+    "ExtraData", Union[Dict[str, Any], str, float, bool, List[AccountingMetadata5]]
 )
 
 
@@ -59,34 +65,34 @@ class Format(str, Enum, metaclass=utils.OpenEnumMeta):
     URL = "URL"
 
 
-class AccountingMetadata1TypedDict(TypedDict):
+class AccountingMetadataSchemas1TypedDict(TypedDict):
     pass
 
 
-class AccountingMetadata1(BaseModel):
+class AccountingMetadataSchemas1(BaseModel):
     pass
 
 
-AccountingMetadata5TypedDict = TypeAliasType(
-    "AccountingMetadata5TypedDict",
-    Union[AccountingMetadata1TypedDict, str, float, bool],
+AccountingMetadataSchemas5TypedDict = TypeAliasType(
+    "AccountingMetadataSchemas5TypedDict",
+    Union[AccountingMetadataSchemas1TypedDict, str, float, bool],
 )
 
 
-AccountingMetadata5 = TypeAliasType(
-    "AccountingMetadata5", Union[AccountingMetadata1, str, float, bool]
+AccountingMetadataSchemas5 = TypeAliasType(
+    "AccountingMetadataSchemas5", Union[AccountingMetadataSchemas1, str, float, bool]
 )
 
 
 ValueTypedDict = TypeAliasType(
     "ValueTypedDict",
-    Union[Dict[str, Any], str, float, bool, List[AccountingMetadata5TypedDict]],
+    Union[Dict[str, Any], str, float, bool, List[AccountingMetadataSchemas5TypedDict]],
 )
 r"""The field's value, typed by `format`: DATE as ISO-8601 (`YYYY-MM-DD`, or `YYYY-MM-DDTHH:MM:SSZ` for date-times); NUMBER, PRICE and CURRENCY as a number; BOOLEAN and YES_NO as true/false; MULTIPLE_SELECT as an array of option values; otherwise a string."""
 
 
 Value = TypeAliasType(
-    "Value", Union[Dict[str, Any], str, float, bool, List[AccountingMetadata5]]
+    "Value", Union[Dict[str, Any], str, float, bool, List[AccountingMetadataSchemas5]]
 )
 r"""The field's value, typed by `format`: DATE as ISO-8601 (`YYYY-MM-DD`, or `YYYY-MM-DDTHH:MM:SSZ` for date-times); NUMBER, PRICE and CURRENCY as a number; BOOLEAN and YES_NO as true/false; MULTIPLE_SELECT as an array of option values; otherwise a string."""
 

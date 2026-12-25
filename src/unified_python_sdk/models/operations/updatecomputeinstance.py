@@ -64,6 +64,7 @@ class UpdateComputeInstanceQueryParamFields(str, Enum):
     TERMINATED_AT = "terminated_at"
     METADATA = "metadata"
     RAW = "raw"
+    MAPPED = "mapped"
 
 
 class UpdateComputeInstanceRequestTypedDict(TypedDict):

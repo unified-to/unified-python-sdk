@@ -36,3 +36,4 @@ value = ListMessagingMessagesQueryParamFields.ID
 | `BUTTONS`                   | buttons                     |
 | `METADATA`                  | metadata                    |
 | `RAW`                       | raw                         |
+| `MAPPED`                    | mapped                      |
