@@ -131,7 +131,7 @@ with UnifiedTo(
             "currency": "CAD",
             "customer_defined_code": "6170",
             "description": "Comedo vilitas harum cupiditate animus quo iste.",
-            "id": "edb0d2e3-0423-41cd-a625-31ad3cf590e1",
+            "id": "9e54d191-652e-4a95-9463-c6c6e23cf30d",
             "is_payable": False,
             "metadata": [],
             "name": "Savings Account",
@@ -144,7 +144,7 @@ with UnifiedTo(
                 },
             ],
             "type": shared.Type.ACCOUNTS_RECEIVABLE,
-            "updated_at": parse_datetime("2023-08-23T09:45:13.028Z"),
+            "updated_at": parse_datetime("2023-08-23T15:36:13.964Z"),
         },
         "connection_id": "<id>",
     })
@@ -181,7 +181,7 @@ async def main():
                 "currency": "CAD",
                 "customer_defined_code": "6170",
                 "description": "Comedo vilitas harum cupiditate animus quo iste.",
-                "id": "edb0d2e3-0423-41cd-a625-31ad3cf590e1",
+                "id": "9e54d191-652e-4a95-9463-c6c6e23cf30d",
                 "is_payable": False,
                 "metadata": [],
                 "name": "Savings Account",
@@ -194,7 +194,7 @@ async def main():
                     },
                 ],
                 "type": shared.Type.ACCOUNTS_RECEIVABLE,
-                "updated_at": parse_datetime("2023-08-23T09:45:13.028Z"),
+                "updated_at": parse_datetime("2023-08-23T15:36:13.964Z"),
             },
             "connection_id": "<id>",
         })
@@ -1653,6 +1653,15 @@ asyncio.run(main())
 * [list_fhir_patients](docs/sdks/fhir/README.md#list_fhir_patients) - Search Patient resources
 * [list_fhir_practitioners](docs/sdks/fhir/README.md#list_fhir_practitioners) - Search Practitioner resources
 * [list_fhir_procedures](docs/sdks/fhir/README.md#list_fhir_procedures) - Search Procedure resources
+
+### [Fieldmapping](docs/sdks/fieldmapping/README.md)
+
+* [create_unified_fieldmapping](docs/sdks/fieldmapping/README.md#create_unified_fieldmapping) - Create field mappings for an integration and object
+* [get_unified_fieldmapping](docs/sdks/fieldmapping/README.md#get_unified_fieldmapping) - Retrieve field mappings
+* [list_unified_fieldmappings](docs/sdks/fieldmapping/README.md#list_unified_fieldmappings) - List field mappings
+* [patch_unified_fieldmapping](docs/sdks/fieldmapping/README.md#patch_unified_fieldmapping) - Update field mappings
+* [remove_unified_fieldmapping](docs/sdks/fieldmapping/README.md#remove_unified_fieldmapping) - Remove field mappings
+* [update_unified_fieldmapping](docs/sdks/fieldmapping/README.md#update_unified_fieldmapping) - Update field mappings
 
 ### [File](docs/sdks/file/README.md)
 
@@ -3493,11 +3502,13 @@ asyncio.run(main())
 * [create_unified_connection](docs/sdks/unified/README.md#create_unified_connection) - Create connection
 * [create_unified_connection_reauth](docs/sdks/unified/README.md#create_unified_connection_reauth) - Create a re-authorization token for a connection
 * [create_unified_environment](docs/sdks/unified/README.md#create_unified_environment) - Create new environments
+* [create_unified_fieldmapping](docs/sdks/unified/README.md#create_unified_fieldmapping) - Create field mappings for an integration and object
 * [create_unified_secretsmanager](docs/sdks/unified/README.md#create_unified_secretsmanager) - Create secrets manager
 * [create_unified_webhook](docs/sdks/unified/README.md#create_unified_webhook) - Create webhook subscription
 * [create_unified_workspaceintegration](docs/sdks/unified/README.md#create_unified_workspaceintegration) - Create workspace integration
 * [get_unified_apicall](docs/sdks/unified/README.md#get_unified_apicall) - Retrieve specific API Call by its ID
 * [get_unified_connection](docs/sdks/unified/README.md#get_unified_connection) - Retrieve connection
+* [get_unified_fieldmapping](docs/sdks/unified/README.md#get_unified_fieldmapping) - Retrieve field mappings
 * [get_unified_integration_auth](docs/sdks/unified/README.md#get_unified_integration_auth) - Authorize or re-authorize a connection
 * [get_unified_issue](docs/sdks/unified/README.md#get_unified_issue) - Retrieve support issue
 * [get_unified_person](docs/sdks/unified/README.md#get_unified_person) - Retrieve a person by ID
@@ -3508,6 +3519,7 @@ asyncio.run(main())
 * [list_unified_apicallusages](docs/sdks/unified/README.md#list_unified_apicallusages) - Returns API call usage
 * [list_unified_connections](docs/sdks/unified/README.md#list_unified_connections) - List all connections
 * [list_unified_environments](docs/sdks/unified/README.md#list_unified_environments) - Returns all environments
+* [list_unified_fieldmappings](docs/sdks/unified/README.md#list_unified_fieldmappings) - List field mappings
 * [list_unified_integration_workspaces](docs/sdks/unified/README.md#list_unified_integration_workspaces) - Returns all activated integrations in a workspace
 * [list_unified_integrations](docs/sdks/unified/README.md#list_unified_integrations) - Returns all integrations
 * [list_unified_issues](docs/sdks/unified/README.md#list_unified_issues) - List support issues
@@ -3519,6 +3531,7 @@ asyncio.run(main())
 * [list_unified_webhooks](docs/sdks/unified/README.md#list_unified_webhooks) - Returns all registered webhooks
 * [list_unified_workspaceintegrations](docs/sdks/unified/README.md#list_unified_workspaceintegrations) - List workspace integrations
 * [patch_unified_connection](docs/sdks/unified/README.md#patch_unified_connection) - Update connection
+* [patch_unified_fieldmapping](docs/sdks/unified/README.md#patch_unified_fieldmapping) - Update field mappings
 * [patch_unified_secretsmanager](docs/sdks/unified/README.md#patch_unified_secretsmanager) - Update secrets manager
 * [patch_unified_webhook](docs/sdks/unified/README.md#patch_unified_webhook) - Update webhook subscription
 * [patch_unified_webhook_resume](docs/sdks/unified/README.md#patch_unified_webhook_resume) - Resume an unhealthy webhook subscription
@@ -3526,11 +3539,13 @@ asyncio.run(main())
 * [patch_unified_workspaceintegration](docs/sdks/unified/README.md#patch_unified_workspaceintegration) - Update workspace integration
 * [remove_unified_connection](docs/sdks/unified/README.md#remove_unified_connection) - Remove connection
 * [remove_unified_environment](docs/sdks/unified/README.md#remove_unified_environment) - Remove an environment
+* [remove_unified_fieldmapping](docs/sdks/unified/README.md#remove_unified_fieldmapping) - Remove field mappings
 * [remove_unified_person](docs/sdks/unified/README.md#remove_unified_person) - Erase email addresses from the unified persons
 * [remove_unified_secretsmanager](docs/sdks/unified/README.md#remove_unified_secretsmanager) - Remove secrets manager
 * [remove_unified_webhook](docs/sdks/unified/README.md#remove_unified_webhook) - Remove webhook subscription
 * [remove_unified_workspaceintegration](docs/sdks/unified/README.md#remove_unified_workspaceintegration) - Remove workspace integration
 * [update_unified_connection](docs/sdks/unified/README.md#update_unified_connection) - Update connection
+* [update_unified_fieldmapping](docs/sdks/unified/README.md#update_unified_fieldmapping) - Update field mappings
 * [update_unified_secretsmanager](docs/sdks/unified/README.md#update_unified_secretsmanager) - Update secrets manager
 * [update_unified_webhook](docs/sdks/unified/README.md#update_unified_webhook) - Update webhook subscription
 * [update_unified_webhook_resume](docs/sdks/unified/README.md#update_unified_webhook_resume) - Resume an unhealthy webhook subscription
@@ -3726,7 +3741,7 @@ with UnifiedTo(
             "currency": "CAD",
             "customer_defined_code": "6170",
             "description": "Comedo vilitas harum cupiditate animus quo iste.",
-            "id": "edb0d2e3-0423-41cd-a625-31ad3cf590e1",
+            "id": "9e54d191-652e-4a95-9463-c6c6e23cf30d",
             "is_payable": False,
             "metadata": [],
             "name": "Savings Account",
@@ -3739,7 +3754,7 @@ with UnifiedTo(
                 },
             ],
             "type": shared.Type.ACCOUNTS_RECEIVABLE,
-            "updated_at": parse_datetime("2023-08-23T09:45:13.028Z"),
+            "updated_at": parse_datetime("2023-08-23T15:36:13.964Z"),
         },
         "connection_id": "<id>",
     },
@@ -3773,7 +3788,7 @@ with UnifiedTo(
             "currency": "CAD",
             "customer_defined_code": "6170",
             "description": "Comedo vilitas harum cupiditate animus quo iste.",
-            "id": "edb0d2e3-0423-41cd-a625-31ad3cf590e1",
+            "id": "9e54d191-652e-4a95-9463-c6c6e23cf30d",
             "is_payable": False,
             "metadata": [],
             "name": "Savings Account",
@@ -3786,7 +3801,7 @@ with UnifiedTo(
                 },
             ],
             "type": shared.Type.ACCOUNTS_RECEIVABLE,
-            "updated_at": parse_datetime("2023-08-23T09:45:13.028Z"),
+            "updated_at": parse_datetime("2023-08-23T15:36:13.964Z"),
         },
         "connection_id": "<id>",
     })
@@ -3834,7 +3849,7 @@ with UnifiedTo(
                 "currency": "CAD",
                 "customer_defined_code": "6170",
                 "description": "Comedo vilitas harum cupiditate animus quo iste.",
-                "id": "edb0d2e3-0423-41cd-a625-31ad3cf590e1",
+                "id": "9e54d191-652e-4a95-9463-c6c6e23cf30d",
                 "is_payable": False,
                 "metadata": [],
                 "name": "Savings Account",
@@ -3847,7 +3862,7 @@ with UnifiedTo(
                     },
                 ],
                 "type": shared.Type.ACCOUNTS_RECEIVABLE,
-                "updated_at": parse_datetime("2023-08-23T09:45:13.028Z"),
+                "updated_at": parse_datetime("2023-08-23T15:36:13.964Z"),
             },
             "connection_id": "<id>",
         })
@@ -3925,7 +3940,7 @@ with UnifiedTo(
             "currency": "CAD",
             "customer_defined_code": "6170",
             "description": "Comedo vilitas harum cupiditate animus quo iste.",
-            "id": "edb0d2e3-0423-41cd-a625-31ad3cf590e1",
+            "id": "9e54d191-652e-4a95-9463-c6c6e23cf30d",
             "is_payable": False,
             "metadata": [],
             "name": "Savings Account",
@@ -3938,7 +3953,7 @@ with UnifiedTo(
                 },
             ],
             "type": shared.Type.ACCOUNTS_RECEIVABLE,
-            "updated_at": parse_datetime("2023-08-23T09:45:13.028Z"),
+            "updated_at": parse_datetime("2023-08-23T15:36:13.964Z"),
         },
         "connection_id": "<id>",
     })
@@ -3973,7 +3988,7 @@ with UnifiedTo(
             "currency": "CAD",
             "customer_defined_code": "6170",
             "description": "Comedo vilitas harum cupiditate animus quo iste.",
-            "id": "edb0d2e3-0423-41cd-a625-31ad3cf590e1",
+            "id": "9e54d191-652e-4a95-9463-c6c6e23cf30d",
             "is_payable": False,
             "metadata": [],
             "name": "Savings Account",
@@ -3986,7 +4001,7 @@ with UnifiedTo(
                 },
             ],
             "type": shared.Type.ACCOUNTS_RECEIVABLE,
-            "updated_at": parse_datetime("2023-08-23T09:45:13.028Z"),
+            "updated_at": parse_datetime("2023-08-23T15:36:13.964Z"),
         },
         "connection_id": "<id>",
     })
@@ -4129,7 +4144,7 @@ with UnifiedTo(
             "currency": "CAD",
             "customer_defined_code": "6170",
             "description": "Comedo vilitas harum cupiditate animus quo iste.",
-            "id": "edb0d2e3-0423-41cd-a625-31ad3cf590e1",
+            "id": "9e54d191-652e-4a95-9463-c6c6e23cf30d",
             "is_payable": False,
             "metadata": [],
             "name": "Savings Account",
@@ -4142,7 +4157,7 @@ with UnifiedTo(
                 },
             ],
             "type": shared.Type.ACCOUNTS_RECEIVABLE,
-            "updated_at": parse_datetime("2023-08-23T09:45:13.028Z"),
+            "updated_at": parse_datetime("2023-08-23T15:36:13.964Z"),
         },
         "connection_id": "<id>",
     })

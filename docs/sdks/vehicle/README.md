@@ -39,7 +39,7 @@ with UnifiedTo(
             "description": "2023 Citroën Silverado",
             "exterior_color": "lavender",
             "fuel_type": shared.FuelType.LPG,
-            "id": "1b5b8872-e143-45a2-9080-a0eafc37a620",
+            "id": "e93c37b1-b854-48c4-aeb0-9a53a94175f5",
             "image_urls": [
                 "https://picsum.photos/seed/ltdtOU/497/577",
             ],
@@ -71,7 +71,7 @@ with UnifiedTo(
             "stock_number": "N12500",
             "transmission": "Automatic",
             "type": shared.DmsVehicleType.TRUCK,
-            "updated_at": parse_datetime("2023-01-21T12:58:10.711Z"),
+            "updated_at": parse_datetime("2023-01-21T20:38:41.242Z"),
             "vin": "C29ZDU474DDR70955",
             "vin_decoded": {
                 "body_style": "Pickup",
@@ -234,7 +234,7 @@ with UnifiedTo(
             "description": "2023 Citroën Silverado",
             "exterior_color": "lavender",
             "fuel_type": shared.FuelType.LPG,
-            "id": "dc2190eb-a535-4ef9-8ca2-9d433cfa57a0",
+            "id": "954f86ea-0fa9-4a60-a96d-dc1fc9198cd1",
             "image_urls": [
                 "https://picsum.photos/seed/ltdtOU/497/577",
             ],
@@ -266,7 +266,7 @@ with UnifiedTo(
             "stock_number": "N12500",
             "transmission": "Automatic",
             "type": shared.DmsVehicleType.TRUCK,
-            "updated_at": parse_datetime("2023-01-21T12:58:10.717Z"),
+            "updated_at": parse_datetime("2023-01-21T20:38:41.248Z"),
             "vin": "C29ZDU474DDR70955",
             "vin_decoded": {
                 "body_style": "Pickup",
@@ -337,7 +337,7 @@ with UnifiedTo(
             "description": "2023 Citroën Silverado",
             "exterior_color": "lavender",
             "fuel_type": shared.FuelType.LPG,
-            "id": "dc2190eb-a535-4ef9-8ca2-9d433cfa57a0",
+            "id": "954f86ea-0fa9-4a60-a96d-dc1fc9198cd1",
             "image_urls": [
                 "https://picsum.photos/seed/ltdtOU/497/577",
             ],
@@ -369,7 +369,7 @@ with UnifiedTo(
             "stock_number": "N12500",
             "transmission": "Automatic",
             "type": shared.DmsVehicleType.TRUCK,
-            "updated_at": parse_datetime("2023-01-21T12:58:10.717Z"),
+            "updated_at": parse_datetime("2023-01-21T20:38:41.248Z"),
             "vin": "C29ZDU474DDR70955",
             "vin_decoded": {
                 "body_style": "Pickup",

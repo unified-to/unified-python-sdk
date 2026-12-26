@@ -2342,6 +2342,12 @@ if TYPE_CHECKING:
     )
     from .fhirreference import FhirReference, FhirReferenceTypedDict
     from .fhirsubextension import FhirSubExtension, FhirSubExtensionTypedDict
+    from .fieldmapping import (
+        Fieldmapping,
+        FieldmappingObjectType,
+        FieldmappingTypedDict,
+    )
+    from .fieldmappingmapping import FieldmappingMapping, FieldmappingMappingTypedDict
     from .formanswer import FormAnswer, FormAnswerTypedDict
     from .formfield import FormField, FormFieldType, FormFieldTypedDict
     from .formsform import (
@@ -8464,6 +8470,11 @@ __all__ = [
     "FhirReferenceTypedDict",
     "FhirSubExtension",
     "FhirSubExtensionTypedDict",
+    "Fieldmapping",
+    "FieldmappingMapping",
+    "FieldmappingMappingTypedDict",
+    "FieldmappingObjectType",
+    "FieldmappingTypedDict",
     "FilingStatus",
     "FinanceType",
     "Five",
@@ -13579,6 +13590,11 @@ _dynamic_imports: dict[str, str] = {
     "FhirReferenceTypedDict": ".fhirreference",
     "FhirSubExtension": ".fhirsubextension",
     "FhirSubExtensionTypedDict": ".fhirsubextension",
+    "Fieldmapping": ".fieldmapping",
+    "FieldmappingObjectType": ".fieldmapping",
+    "FieldmappingTypedDict": ".fieldmapping",
+    "FieldmappingMapping": ".fieldmappingmapping",
+    "FieldmappingMappingTypedDict": ".fieldmappingmapping",
     "FormAnswer": ".formanswer",
     "FormAnswerTypedDict": ".formanswer",
     "FormField": ".formfield",

@@ -35,9 +35,9 @@ with UnifiedTo(
     res = unified_to.inventory.create_commerce_inventory(request={
         "commerce_inventory": {
             "available": 337.0,
-            "id": "bf819378-dd04-4c2b-be56-ad4e04c0ad2b",
+            "id": "74b0499d-91ab-4397-889b-7391c1b5bbc5",
             "metadata": [],
-            "updated_at": parse_datetime("2026-01-11T17:14:23.534Z"),
+            "updated_at": parse_datetime("2026-01-12T11:47:00.343Z"),
         },
         "connection_id": "<id>",
     })
@@ -274,9 +274,9 @@ with UnifiedTo(
     res = unified_to.inventory.patch_commerce_inventory(request={
         "commerce_inventory": {
             "available": 337.0,
-            "id": "780fcc14-9ad9-436d-8d41-fb461de65518",
+            "id": "c4e75f51-5dca-4e0a-b00a-eaa754d41435",
             "metadata": [],
-            "updated_at": parse_datetime("2026-01-11T17:14:23.537Z"),
+            "updated_at": parse_datetime("2026-01-12T11:47:00.346Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -375,9 +375,9 @@ with UnifiedTo(
     res = unified_to.inventory.update_commerce_inventory(request={
         "commerce_inventory": {
             "available": 337.0,
-            "id": "780fcc14-9ad9-436d-8d41-fb461de65518",
+            "id": "c4e75f51-5dca-4e0a-b00a-eaa754d41435",
             "metadata": [],
-            "updated_at": parse_datetime("2026-01-11T17:14:23.537Z"),
+            "updated_at": parse_datetime("2026-01-12T11:47:00.346Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",

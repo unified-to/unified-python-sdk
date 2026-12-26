@@ -1400,6 +1400,10 @@ if TYPE_CHECKING:
         CreateUnifiedEnvironmentResponse,
         CreateUnifiedEnvironmentResponseTypedDict,
     )
+    from .createunifiedfieldmapping import (
+        CreateUnifiedFieldmappingResponse,
+        CreateUnifiedFieldmappingResponseTypedDict,
+    )
     from .createunifiedsecretsmanager import (
         CreateUnifiedSecretsmanagerResponse,
         CreateUnifiedSecretsmanagerResponseTypedDict,
@@ -3310,6 +3314,12 @@ if TYPE_CHECKING:
         GetUnifiedConnectionRequestTypedDict,
         GetUnifiedConnectionResponse,
         GetUnifiedConnectionResponseTypedDict,
+    )
+    from .getunifiedfieldmapping import (
+        GetUnifiedFieldmappingRequest,
+        GetUnifiedFieldmappingRequestTypedDict,
+        GetUnifiedFieldmappingResponse,
+        GetUnifiedFieldmappingResponseTypedDict,
     )
     from .getunifiedintegrationauth import (
         GetUnifiedIntegrationAuthRequest,
@@ -5347,6 +5357,12 @@ if TYPE_CHECKING:
         ListUnifiedEnvironmentsResponse,
         ListUnifiedEnvironmentsResponseTypedDict,
     )
+    from .listunifiedfieldmappings import (
+        ListUnifiedFieldmappingsRequest,
+        ListUnifiedFieldmappingsRequestTypedDict,
+        ListUnifiedFieldmappingsResponse,
+        ListUnifiedFieldmappingsResponseTypedDict,
+    )
     from .listunifiedintegrations import (
         ListUnifiedIntegrationsQueryParamCategories,
         ListUnifiedIntegrationsRequest,
@@ -6718,6 +6734,12 @@ if TYPE_CHECKING:
         PatchUnifiedConnectionResponse,
         PatchUnifiedConnectionResponseTypedDict,
     )
+    from .patchunifiedfieldmapping import (
+        PatchUnifiedFieldmappingRequest,
+        PatchUnifiedFieldmappingRequestTypedDict,
+        PatchUnifiedFieldmappingResponse,
+        PatchUnifiedFieldmappingResponseTypedDict,
+    )
     from .patchunifiedsecretsmanager import (
         PatchUnifiedSecretsmanagerRequest,
         PatchUnifiedSecretsmanagerRequestTypedDict,
@@ -7768,6 +7790,12 @@ if TYPE_CHECKING:
         RemoveUnifiedEnvironmentRequestTypedDict,
         RemoveUnifiedEnvironmentResponse,
         RemoveUnifiedEnvironmentResponseTypedDict,
+    )
+    from .removeunifiedfieldmapping import (
+        RemoveUnifiedFieldmappingRequest,
+        RemoveUnifiedFieldmappingRequestTypedDict,
+        RemoveUnifiedFieldmappingResponse,
+        RemoveUnifiedFieldmappingResponseTypedDict,
     )
     from .removeunifiedperson import (
         RemoveUnifiedPersonRequest,
@@ -9107,6 +9135,12 @@ if TYPE_CHECKING:
         UpdateUnifiedConnectionResponse,
         UpdateUnifiedConnectionResponseTypedDict,
     )
+    from .updateunifiedfieldmapping import (
+        UpdateUnifiedFieldmappingRequest,
+        UpdateUnifiedFieldmappingRequestTypedDict,
+        UpdateUnifiedFieldmappingResponse,
+        UpdateUnifiedFieldmappingResponseTypedDict,
+    )
     from .updateunifiedsecretsmanager import (
         UpdateUnifiedSecretsmanagerRequest,
         UpdateUnifiedSecretsmanagerRequestTypedDict,
@@ -10139,6 +10173,8 @@ __all__ = [
     "CreateUnifiedConnectionResponseTypedDict",
     "CreateUnifiedEnvironmentResponse",
     "CreateUnifiedEnvironmentResponseTypedDict",
+    "CreateUnifiedFieldmappingResponse",
+    "CreateUnifiedFieldmappingResponseTypedDict",
     "CreateUnifiedSecretsmanagerResponse",
     "CreateUnifiedSecretsmanagerResponseTypedDict",
     "CreateUnifiedWebhookRequest",
@@ -11496,6 +11532,10 @@ __all__ = [
     "GetUnifiedConnectionRequestTypedDict",
     "GetUnifiedConnectionResponse",
     "GetUnifiedConnectionResponseTypedDict",
+    "GetUnifiedFieldmappingRequest",
+    "GetUnifiedFieldmappingRequestTypedDict",
+    "GetUnifiedFieldmappingResponse",
+    "GetUnifiedFieldmappingResponseTypedDict",
     "GetUnifiedIntegrationAuthRequest",
     "GetUnifiedIntegrationAuthRequestTypedDict",
     "GetUnifiedIntegrationAuthResponse",
@@ -12939,6 +12979,10 @@ __all__ = [
     "ListUnifiedConnectionsResponseTypedDict",
     "ListUnifiedEnvironmentsResponse",
     "ListUnifiedEnvironmentsResponseTypedDict",
+    "ListUnifiedFieldmappingsRequest",
+    "ListUnifiedFieldmappingsRequestTypedDict",
+    "ListUnifiedFieldmappingsResponse",
+    "ListUnifiedFieldmappingsResponseTypedDict",
     "ListUnifiedIntegrationWorkspacesRequest",
     "ListUnifiedIntegrationWorkspacesRequestTypedDict",
     "ListUnifiedIntegrationWorkspacesResponse",
@@ -13913,6 +13957,10 @@ __all__ = [
     "PatchUnifiedConnectionRequestTypedDict",
     "PatchUnifiedConnectionResponse",
     "PatchUnifiedConnectionResponseTypedDict",
+    "PatchUnifiedFieldmappingRequest",
+    "PatchUnifiedFieldmappingRequestTypedDict",
+    "PatchUnifiedFieldmappingResponse",
+    "PatchUnifiedFieldmappingResponseTypedDict",
     "PatchUnifiedSecretsmanagerRequest",
     "PatchUnifiedSecretsmanagerRequestTypedDict",
     "PatchUnifiedSecretsmanagerResponse",
@@ -14616,6 +14664,10 @@ __all__ = [
     "RemoveUnifiedEnvironmentRequestTypedDict",
     "RemoveUnifiedEnvironmentResponse",
     "RemoveUnifiedEnvironmentResponseTypedDict",
+    "RemoveUnifiedFieldmappingRequest",
+    "RemoveUnifiedFieldmappingRequestTypedDict",
+    "RemoveUnifiedFieldmappingResponse",
+    "RemoveUnifiedFieldmappingResponseTypedDict",
     "RemoveUnifiedPersonRequest",
     "RemoveUnifiedPersonRequestTypedDict",
     "RemoveUnifiedPersonResponse",
@@ -15568,6 +15620,10 @@ __all__ = [
     "UpdateUnifiedConnectionRequestTypedDict",
     "UpdateUnifiedConnectionResponse",
     "UpdateUnifiedConnectionResponseTypedDict",
+    "UpdateUnifiedFieldmappingRequest",
+    "UpdateUnifiedFieldmappingRequestTypedDict",
+    "UpdateUnifiedFieldmappingResponse",
+    "UpdateUnifiedFieldmappingResponseTypedDict",
     "UpdateUnifiedSecretsmanagerRequest",
     "UpdateUnifiedSecretsmanagerRequestTypedDict",
     "UpdateUnifiedSecretsmanagerResponse",
@@ -16589,6 +16645,8 @@ _dynamic_imports: dict[str, str] = {
     "CreateUnifiedConnectionReauthResponseTypedDict": ".createunifiedconnectionreauth",
     "CreateUnifiedEnvironmentResponse": ".createunifiedenvironment",
     "CreateUnifiedEnvironmentResponseTypedDict": ".createunifiedenvironment",
+    "CreateUnifiedFieldmappingResponse": ".createunifiedfieldmapping",
+    "CreateUnifiedFieldmappingResponseTypedDict": ".createunifiedfieldmapping",
     "CreateUnifiedSecretsmanagerResponse": ".createunifiedsecretsmanager",
     "CreateUnifiedSecretsmanagerResponseTypedDict": ".createunifiedsecretsmanager",
     "CreateUnifiedWebhookRequest": ".createunifiedwebhook",
@@ -17946,6 +18004,10 @@ _dynamic_imports: dict[str, str] = {
     "GetUnifiedConnectionRequestTypedDict": ".getunifiedconnection",
     "GetUnifiedConnectionResponse": ".getunifiedconnection",
     "GetUnifiedConnectionResponseTypedDict": ".getunifiedconnection",
+    "GetUnifiedFieldmappingRequest": ".getunifiedfieldmapping",
+    "GetUnifiedFieldmappingRequestTypedDict": ".getunifiedfieldmapping",
+    "GetUnifiedFieldmappingResponse": ".getunifiedfieldmapping",
+    "GetUnifiedFieldmappingResponseTypedDict": ".getunifiedfieldmapping",
     "GetUnifiedIntegrationAuthRequest": ".getunifiedintegrationauth",
     "GetUnifiedIntegrationAuthRequestTypedDict": ".getunifiedintegrationauth",
     "GetUnifiedIntegrationAuthResponse": ".getunifiedintegrationauth",
@@ -19390,6 +19452,10 @@ _dynamic_imports: dict[str, str] = {
     "ListUnifiedConnectionsResponseTypedDict": ".listunifiedconnections",
     "ListUnifiedEnvironmentsResponse": ".listunifiedenvironments",
     "ListUnifiedEnvironmentsResponseTypedDict": ".listunifiedenvironments",
+    "ListUnifiedFieldmappingsRequest": ".listunifiedfieldmappings",
+    "ListUnifiedFieldmappingsRequestTypedDict": ".listunifiedfieldmappings",
+    "ListUnifiedFieldmappingsResponse": ".listunifiedfieldmappings",
+    "ListUnifiedFieldmappingsResponseTypedDict": ".listunifiedfieldmappings",
     "ListUnifiedIntegrationsQueryParamCategories": ".listunifiedintegrations",
     "ListUnifiedIntegrationsRequest": ".listunifiedintegrations",
     "ListUnifiedIntegrationsRequestTypedDict": ".listunifiedintegrations",
@@ -20365,6 +20431,10 @@ _dynamic_imports: dict[str, str] = {
     "PatchUnifiedConnectionRequestTypedDict": ".patchunifiedconnection",
     "PatchUnifiedConnectionResponse": ".patchunifiedconnection",
     "PatchUnifiedConnectionResponseTypedDict": ".patchunifiedconnection",
+    "PatchUnifiedFieldmappingRequest": ".patchunifiedfieldmapping",
+    "PatchUnifiedFieldmappingRequestTypedDict": ".patchunifiedfieldmapping",
+    "PatchUnifiedFieldmappingResponse": ".patchunifiedfieldmapping",
+    "PatchUnifiedFieldmappingResponseTypedDict": ".patchunifiedfieldmapping",
     "PatchUnifiedSecretsmanagerRequest": ".patchunifiedsecretsmanager",
     "PatchUnifiedSecretsmanagerRequestTypedDict": ".patchunifiedsecretsmanager",
     "PatchUnifiedSecretsmanagerResponse": ".patchunifiedsecretsmanager",
@@ -21066,6 +21136,10 @@ _dynamic_imports: dict[str, str] = {
     "RemoveUnifiedEnvironmentRequestTypedDict": ".removeunifiedenvironment",
     "RemoveUnifiedEnvironmentResponse": ".removeunifiedenvironment",
     "RemoveUnifiedEnvironmentResponseTypedDict": ".removeunifiedenvironment",
+    "RemoveUnifiedFieldmappingRequest": ".removeunifiedfieldmapping",
+    "RemoveUnifiedFieldmappingRequestTypedDict": ".removeunifiedfieldmapping",
+    "RemoveUnifiedFieldmappingResponse": ".removeunifiedfieldmapping",
+    "RemoveUnifiedFieldmappingResponseTypedDict": ".removeunifiedfieldmapping",
     "RemoveUnifiedPersonRequest": ".removeunifiedperson",
     "RemoveUnifiedPersonRequestTypedDict": ".removeunifiedperson",
     "RemoveUnifiedPersonResponse": ".removeunifiedperson",
@@ -22018,6 +22092,10 @@ _dynamic_imports: dict[str, str] = {
     "UpdateUnifiedConnectionRequestTypedDict": ".updateunifiedconnection",
     "UpdateUnifiedConnectionResponse": ".updateunifiedconnection",
     "UpdateUnifiedConnectionResponseTypedDict": ".updateunifiedconnection",
+    "UpdateUnifiedFieldmappingRequest": ".updateunifiedfieldmapping",
+    "UpdateUnifiedFieldmappingRequestTypedDict": ".updateunifiedfieldmapping",
+    "UpdateUnifiedFieldmappingResponse": ".updateunifiedfieldmapping",
+    "UpdateUnifiedFieldmappingResponseTypedDict": ".updateunifiedfieldmapping",
     "UpdateUnifiedSecretsmanagerRequest": ".updateunifiedsecretsmanager",
     "UpdateUnifiedSecretsmanagerRequestTypedDict": ".updateunifiedsecretsmanager",
     "UpdateUnifiedSecretsmanagerResponse": ".updateunifiedsecretsmanager",

@@ -114,6 +114,7 @@ if TYPE_CHECKING:
     from unified_python_sdk.fax import Fax
     from unified_python_sdk.feedback import Feedback
     from unified_python_sdk.fhir import Fhir
+    from unified_python_sdk.fieldmapping import Fieldmapping
     from unified_python_sdk.file import File
     from unified_python_sdk.form import Form
     from unified_python_sdk.forms import Forms
@@ -535,6 +536,7 @@ class UnifiedTo(BaseSDK):
     apicall: "Apicall"
     connection: "Connection"
     environment: "Environment"
+    fieldmapping: "Fieldmapping"
     integration: "Integration"
     auth: "Auth"
     login: "Login"
@@ -815,6 +817,7 @@ class UnifiedTo(BaseSDK):
         "apicall": ("unified_python_sdk.apicall", "Apicall"),
         "connection": ("unified_python_sdk.connection", "Connection"),
         "environment": ("unified_python_sdk.environment", "Environment"),
+        "fieldmapping": ("unified_python_sdk.fieldmapping", "Fieldmapping"),
         "integration": ("unified_python_sdk.integration", "Integration"),
         "auth": ("unified_python_sdk.auth", "Auth"),
         "login": ("unified_python_sdk.login", "Login"),
