@@ -34,10 +34,10 @@ with UnifiedTo(
         "ticketing_note": {
             "created_at": parse_datetime("2019-07-23T15:05:03.241Z"),
             "description": "Vitiosus recusandae tristis.",
-            "id": "061c3300-0584-41c3-86cf-d1d27213264f",
+            "id": "746bf09b-7916-42ae-b544-eeac2b0707fc",
             "is_private": True,
             "metadata": [],
-            "updated_at": parse_datetime("2024-11-15T10:43:20.922Z"),
+            "updated_at": parse_datetime("2024-11-16T01:03:53.907Z"),
         },
         "connection_id": "<id>",
     })
@@ -182,10 +182,10 @@ with UnifiedTo(
         "ticketing_note": {
             "created_at": parse_datetime("2019-07-23T15:05:03.241Z"),
             "description": "Vitiosus recusandae tristis.",
-            "id": "090870e7-37ef-463c-a3c0-8f517cc253f4",
+            "id": "f77c16a0-767c-47b9-8173-be9c537e2567",
             "is_private": True,
             "metadata": [],
-            "updated_at": parse_datetime("2024-11-15T10:43:20.924Z"),
+            "updated_at": parse_datetime("2024-11-16T01:03:53.910Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
@@ -285,10 +285,10 @@ with UnifiedTo(
         "ticketing_note": {
             "created_at": parse_datetime("2019-07-23T15:05:03.241Z"),
             "description": "Vitiosus recusandae tristis.",
-            "id": "090870e7-37ef-463c-a3c0-8f517cc253f4",
+            "id": "f77c16a0-767c-47b9-8173-be9c537e2567",
             "is_private": True,
             "metadata": [],
-            "updated_at": parse_datetime("2024-11-15T10:43:20.924Z"),
+            "updated_at": parse_datetime("2024-11-16T01:03:53.910Z"),
         },
         "connection_id": "<id>",
         "id": "<id>",
